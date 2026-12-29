@@ -186,7 +186,7 @@ const tip = (t, x, y) => { $('tip').textContent = t; $('tip').style.cssText = `o
 document.addEventListener('pointermove', e => { const t = e.target.closest?.('[data-tip]'); t ? tip(t.dataset.tip, e.clientX, e.clientY) : $('tip').style.opacity = 0; });
 document.addEventListener('focusin', e => { const t = e.target.closest('[data-tip]'); if (t) { const b = t.getBoundingClientRect(); tip(t.dataset.tip, b.left, b.bottom); } else $('tip').style.opacity = 0; });
 
-Promise.all(['katalog', 'podsumowanie'].map(f => fetch(`dane/${f}.json`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }))).then(([d, s]) => {
+Promise.all(['katalog', 'podsumowanie'].map(f => fetch(`dane/${f}.json?v=2`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }))).then(([d, s]) => {
   D = d; S = s; rowsOf = {}; keys = D.podmioty.map(e => fold(e[0] + ' ' + e[2].join(' ')));
   D.opisy.forEach((r, k) => { for (const i of new Set([...r[R.aut], ...r[R.wsp], r[R.tem], r[R.czas], r[R.wyd], ...r[R.msc]])) if (i >= 0) (rowsOf[i] ||= []).push(k); });
   $('years').innerHTML = [0, ...YEARS].map(y => `<button data-y="${y}">${y || 'Wszystkie'}</button>`).join(' ');

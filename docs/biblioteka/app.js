@@ -1,6 +1,6 @@
 // Biblioteka PBL: cały katalog w pamięci przeglądarki, adresy w parametrach (?q=…, ?opis=…, ?podmiot=…, ?indeks=…).
 // ponytail: wyszukiwanie = przejście po ~72 tys. opisów (kilkadziesiąt ms); indeks odwrócony, gdy dojdą wszystkie roczniki
-const K = { rok: 0, nr: 1, rodzaj: 2, tytul: 3, aut: 4, wsp: 5, temat: 6, czas: 7, wyd: 8, msc: 9, numer: 10, rec: 11, uwagi: 12, fiz: 13, data: 14, podpis: 15, odczyt: 16, kol: 17, emisja: 18, mms: 19, gat: 20, druk: 21 };
+const K = { rok: 0, nr: 1, rodzaj: 2, tytul: 3, aut: 4, wsp: 5, temat: 6, czas: 7, wyd: 8, msc: 9, numer: 10, rec: 11, uwagi: 12, fiz: 13, data: 14, podpis: 15, odczyt: 16, kol: 17, emisja: 18, mms: 19, gat: 20, druk: 21, utwor: 22, osob: 23 };
 const RODZAJ = ["Artykuł, tekst w czasopiśmie", "Wiersz", "Proza", "Książka", "Recenzja, omówienie", "Spektakl, audycja i inne"];
 const RODZAJ1 = ["Artykuł", "Wiersz", "Proza", "Książka", "Recenzja", "Spektakl, audycja lub inne"];
 const ODCZYT = ["Reguły (pełne dopasowanie)", "Model językowy, poprawione", "Model językowy, bez zmian", "Niesprawdzone"];
@@ -29,10 +29,12 @@ const daty = e => (e[6] || e[7] ? `${e[6] || "?"}–${e[7]}` : "");
 function tytul(r) {
   if (r[K.tytul]) return [r[K.tytul], false];
   if (r[K.druk]) return [`[Inny druk: ${O[r[K.druk] - 1][K.tytul]}]`, true];
+  if (r[K.utwor]) return [`[Recenzja: ${r[K.utwor]}]`, true];
   const x = r[K.rec] ? O[r[K.rec] - 1] : null;
   if (x && x !== r && x[K.tytul]) return [`[Recenzja: ${x[K.tytul]}]`, true];
   return [r[K.temat] >= 0 ? `[Pod hasłem: ${nazwa(r[K.temat])}]` : "[Bez tytułu]", true];
 }
+const tematy = r => [...new Set([...(r[K.temat] >= 0 ? [r[K.temat]] : []), ...r[K.osob]])]; // hasło i osoby, których dotyczy opis
 const zrodlo = r => [r[K.czas] >= 0 ? nazwa(r[K.czas]) : "", r[K.msc].map(nazwa).join(", "), r[K.wyd] >= 0 ? nazwa(r[K.wyd]) : "", r[K.data], r[K.fiz], r[K.numer], r[K.emisja]].filter(Boolean).join(", ");
 const tworcy = r => [...r[K.aut].map(nazwa), r[K.podpis]].filter(Boolean).join(", ");
 
@@ -45,7 +47,7 @@ function indeksuj() {
     const z = a => a.map(i => n[i]).join("");
     H.tytul[k] = slowa(r[K.tytul]);
     H.autor[k] = z([...r[K.aut], ...r[K.wsp]]) + slowa(r[K.podpis]);
-    H.temat[k] = r[K.temat] >= 0 ? n[r[K.temat]] : "";
+    H.temat[k] = z(tematy(r)) + slowa(r[K.utwor]);
     H.zrodlo[k] = z([r[K.czas], r[K.wyd], ...r[K.msc]].filter(i => i >= 0));
     H[""][k] = H.tytul[k] + H.autor[k] + H.temat[k] + H.zrodlo[k] + slowa(`${r[K.uwagi]} ${r[K.gat]} ${r[K.nr]}`) + (T ? slowa(T[k][0]) : "");
   });
@@ -58,7 +60,7 @@ function terminy(q) {
 const FASETY = {
   rodzaj: { t: "Rodzaj", w: r => [r[K.rodzaj]], n: v => RODZAJ[v], kod: v => v },
   rok: { t: "Rocznik PBL", w: r => [r[K.rok]], n: v => TOM[v], kod: v => v },
-  autor: { t: "Autor", w: r => r[K.aut] }, temat: { t: "Temat", w: r => (r[K.temat] >= 0 ? [r[K.temat]] : []) },
+  autor: { t: "Autor", w: r => r[K.aut] }, temat: { t: "Temat", w: tematy },
   czasopismo: { t: "Czasopismo", w: r => (r[K.czas] >= 0 ? [r[K.czas]] : []) }, wspol: { t: "Tłumacz, redaktor, ilustrator…", w: r => r[K.wsp] },
   wydawca: { t: "Wydawca", w: r => (r[K.wyd] >= 0 ? [r[K.wyd]] : []) }, miejsce: { t: "Miejsce wydania", w: r => r[K.msc] },
   odczyt: { t: "Sposób odczytu", w: r => [r[K.odczyt]], n: v => ODCZYT[v], kod: v => v },
@@ -99,7 +101,7 @@ function pozycja(i, q = []) {
   const r = O[i], [t, bez] = tytul(r), kto = tworcy(r), z = zrodlo(r);
   return `<li><div><h3${bez ? ' class="bez"' : ""}><a href="?opis=${adres(r)}">${podswietl(t, q)}</a></h3>
     ${kto ? `<p>${podswietl(kto, q)}</p>` : ""}${z ? `<p class="muted">${podswietl(z, q)}</p>` : ""}
-    ${r[K.temat] >= 0 && !bez ? `<p class="muted">Temat: ${lp(r[K.temat])}</p>` : ""}</div>
+    ${tematy(r).length && !bez ? `<p class="muted">Temat: ${tematy(r).map(lp).join(", ")}</p>` : ""}</div>
     <div class="bok"><span class="label">${RODZAJ1[r[K.rodzaj]]}</span><span class="sig">PBL ${r[K.rok]}, poz. ${esc(r[K.nr])}</span></div></li>`;
 }
 
@@ -155,8 +157,8 @@ function widokOpis(k) {
   const rec = r[K.rec] ? r[K.rec] - 1 : -1, recenzje = O.reduce((a, x, i) => (x[K.rec] === k + 1 && i !== k ? [...a, i] : a), []);
   const obok = wg.calostka.get(`${r[K.rok]}-${r[K.nr]}`).filter(i => i !== k && !recenzje.includes(i));
   const pola = [["Autor", auto.join(", ")], ["Współtwórcy", r[K.wsp].map(lp).join(", ")], ["Źródło", r[K.czas] >= 0 ? lp(r[K.czas]) : ""], ["Numer, strony", esc(r[K.numer])], ["Miejsce wydania", r[K.msc].map(lp).join(", ")],
-    ["Wydawca", r[K.wyd] >= 0 ? lp(r[K.wyd]) : ""], ["Data w opisie", esc(r[K.data])], ["Wydanie, objętość", esc(r[K.fiz])], ["Emisja", esc(r[K.emisja])], ["Temat", r[K.temat] >= 0 ? lp(r[K.temat]) : ""],
-    ["Inny druk utworu", r[K.druk] ? `<a href="?opis=${adres(O[r[K.druk] - 1])}">${esc(O[r[K.druk] - 1][K.tytul])}</a>` : ""], ["Dotyczy", rec >= 0 && rec !== k ? `<a href="?opis=${adres(O[rec])}">${esc(tytul(O[rec])[0])}</a>` : ""], ["Adnotacja", esc(r[K.uwagi])], ["Gatunek (BN)", esc(r[K.gat])], ["Rocznik PBL", `<a href="?rok=${r[K.rok]}">${TOM[r[K.rok]]}</a>, poz. ${esc(r[K.nr])}`], ["Sposób odczytu", ODCZYT[r[K.odczyt]]]].filter(x => x[1]);
+    ["Wydawca", r[K.wyd] >= 0 ? lp(r[K.wyd]) : ""], ["Data w opisie", esc(r[K.data])], ["Wydanie, objętość", esc(r[K.fiz])], ["Emisja", esc(r[K.emisja])], ["Temat", tematy(r).map(lp).join(", ")],
+    ["Inny druk utworu", r[K.druk] ? `<a href="?opis=${adres(O[r[K.druk] - 1])}">${esc(O[r[K.druk] - 1][K.tytul])}</a>` : ""], ["Omawiany utwór", esc(r[K.utwor])], ["Dotyczy", rec >= 0 && rec !== k ? `<a href="?opis=${adres(O[rec])}">${esc(tytul(O[rec])[0])}</a>` : ""], ["Adnotacja", esc(r[K.uwagi])], ["Gatunek (BN)", esc(r[K.gat])], ["Rocznik PBL", `<a href="?rok=${r[K.rok]}">${TOM[r[K.rok]]}</a>, poz. ${esc(r[K.nr])}`], ["Sposób odczytu", ODCZYT[r[K.odczyt]]]].filter(x => x[1]);
   document.title = `${t} – PBL`;
   app.innerHTML = `${gora(`<a href="?rodzaj=${r[K.rodzaj]}">${RODZAJ1[r[K.rodzaj]]}</a>`)}<main class="wrap"><div class="record-head"><p class="label">${RODZAJ1[r[K.rodzaj]]}</p><h1 tabindex="-1"${bez ? ' class="bez"' : ""}>${esc(t)}</h1>
     <p class="byline">${auto.join(", ")}</p><div class="meta-row label"><span>PBL ${TOM[r[K.rok]]}</span><span>poz. ${esc(r[K.nr])}</span>${r[K.czas] >= 0 ? `<span>${esc(nazwa(r[K.czas]))}</span>` : ""}</div></div>
@@ -185,7 +187,7 @@ function widokPodmiot(i) {
   const linki = [typBN && ["Biblioteka Narodowa", typBN], e[4] && ["VIAF", `https://viaf.org/viaf/${e[4]}`], e[5] && ["Wikidata", `https://www.wikidata.org/wiki/${e[5]}`]].filter(Boolean);
   const top = (get, typ) => { const n = new Map(); for (const k of rs) for (const x of new Set(get(O[k]))) if (x >= 0 && x !== i && (typ == null || E[x][1] === typ)) n.set(x, (n.get(x) || 0) + 1); return [...n].sort((x, y) => y[1] - x[1]).slice(0, 10); };
   const lista = x => x.map(([j, n]) => `<li>${lp(j)}<span class="sig">${fmt(n)}</span></li>`).join("");
-  const boki = [["Czasopisma", top(r => [r[K.czas]])], [e[1] === 0 ? "Pisali pod tym hasłem" : "Autorzy", top(r => (e[1] !== 0 || r[K.temat] === i ? r[K.aut] : []))], ["Tematy", e[1] === 0 ? top(r => (r[K.aut].includes(i) ? [r[K.temat]] : [])) : top(r => [r[K.temat]])]].filter(x => x[1].length);
+  const boki = [["Czasopisma", top(r => [r[K.czas]])], [e[1] === 0 ? "Pisali pod tym hasłem" : "Autorzy", top(r => (e[1] !== 0 || tematy(r).includes(i) ? r[K.aut] : []))], ["Tematy", e[1] === 0 ? top(r => (r[K.aut].includes(i) ? [r[K.temat]] : [])) : top(r => [r[K.temat]])]].filter(x => x[1].length);
   document.title = `${nazwa(i)} – PBL`;
   const szukaj = (k, l) => `?${k}=${e[9]}${l || ""}`;
   app.innerHTML = `${gora(`<a href="?indeks=${INDEKSY[e[1]][0]}">${INDEKSY[e[1]][1]}</a>`)}<main class="wrap"><div class="record-head"><p class="label">${TYP[e[1]]}</p><h1 tabindex="-1">${esc(nazwa(i))}</h1>
@@ -198,7 +200,7 @@ function widokPodmiot(i) {
     ${sekcja("Opisy z tego źródła", c.length, szukaj("czasopismo"), c.slice(0, 10))}${sekcja("Wydane książki", p.length, szukaj("wydawca"), p.slice(0, 10))}${sekcja("Książki wydane w tym miejscu", m.length, szukaj("miejsce"), m.slice(0, 10))}<div style="height:48px"></div></main>`;
 }
 function siec(i, rs) {
-  const n = new Map(); for (const k of rs) { const r = O[k]; for (const x of new Set([...r[K.aut], ...r[K.wsp], r[K.temat], r[K.czas], r[K.wyd]])) if (x >= 0 && x !== i) n.set(x, (n.get(x) || 0) + 1); }
+  const n = new Map(); for (const k of rs) { const r = O[k]; for (const x of new Set([...r[K.aut], ...r[K.wsp], ...tematy(r), r[K.czas], r[K.wyd]])) if (x >= 0 && x !== i) n.set(x, (n.get(x) || 0) + 1); }
   const s = [...n].sort((a, b) => b[1] - a[1]), os = s.filter(([x]) => E[x][1] === 0).slice(0, 9), in_ = s.filter(([x]) => E[x][1] !== 0).slice(0, 9);
   if (!s.length) return '<p class="note">Brak powiązań.</p>';
   const W = 700, H1 = Math.max(os.length, in_.length, 3) * 36 + 16, cx = 350, cy = H1 / 2, max = s[0][1], kol = x => (E[x][1] === 0 ? "var(--ink)" : E[x][1] === 3 ? "var(--accent)" : "#8a8a86");
@@ -213,14 +215,15 @@ const INDEKSY = [["osoby", "Osoby"], ["instytucje", "Instytucje i wydawcy"], ["m
 function widokIndeks(P) {
   const typ = Math.max(0, INDEKSY.findIndex(x => x[0] === P.get("indeks"))), f = slowa(P.get("f") || "").trimEnd();
   const lit = e => { const c = (e[0].match(/\p{L}/u) || ["#"])[0].toUpperCase().replace(/[ÀÁÂÄÅ]/, "A").replace(/[ÈÉÊË]/, "E").replace(/[ÖÔÕØ]/, "O").replace(/Ü/, "U").replace(/[ČÇ]/, "C").replace(/[ŠŞ]/, "S").replace(/Ž/, "Z"); return /[A-ZĄĆĘŁŃÓŚŹŻ]/.test(c) ? c : "#"; };
-  const wsz = E.map((e, i) => i).filter(i => E[i][1] === typ), litery = [...new Set(wsz.map(i => lit(E[i])))].sort((a, b) => (a === "#") - (b === "#") || abc(a, b));
+  const nrz = typ === 3 && P.has("nierozpoznane"), ukryte = typ === 3 ? E.filter(e => e[10]).length : 0;
+  const wsz = E.map((e, i) => i).filter(i => E[i][1] === typ && (typ !== 3 || !!E[i][10] === nrz)), litery = [...new Set(wsz.map(i => lit(E[i])))].sort((a, b) => (a === "#") - (b === "#") || abc(a, b));
   const l = litery.includes(P.get("l")) ? P.get("l") : typ === 0 || typ === 3 ? litery[0] : "";
   const w = wsz.filter(i => (f.trim() ? slowa(E[i][0] + " " + E[i][2].join(" ")).includes(f) : !l || lit(E[i]) === l)).sort((a, b) => abc(E[a][0], E[b][0]));
   document.title = `Indeks: ${INDEKSY[typ][1]} – PBL`;
-  app.innerHTML = `<main class="wrap"><div class="page-head"><p class="label">Indeksy</p><h1 tabindex="-1">${INDEKSY[typ][1]}</h1><p>${fmt(wsz.length)} ${forma(wsz.length, "nazwa", "nazwy", "nazw")}. Liczba przy nazwie to liczba powiązanych opisów.${typ === 3 ? " Część skrótów czasopism pozostała nierozwinięta albo zniekształcona przez OCR." : ""}</p></div>
+  app.innerHTML = `<main class="wrap"><div class="page-head"><p class="label">Indeksy</p><h1 tabindex="-1">${INDEKSY[typ][1]}</h1><p>${fmt(wsz.length)} ${forma(wsz.length, "nazwa", "nazwy", "nazw")}. Liczba przy nazwie to liczba powiązanych opisów.${typ !== 3 ? "" : nrz ? ' To skróty i pojedyncze zapisy, których nie udało się połączyć z tytułem czasopisma, zwykle zniekształcone przez OCR. <a href="?indeks=czasopisma">Pokaż rozpoznane</a>' : ` <a href="?indeks=czasopisma&nierozpoznane=1">Pokaż ${fmt(ukryte)} nierozpoznanych zapisów</a>`}</p></div>
     <nav class="tabs" aria-label="Rodzaj indeksu">${INDEKSY.map(([k, n], j) => `<a href="?indeks=${k}"${j === typ ? ' aria-current="page"' : ""}>${n}</a>`).join("")}</nav>
-    <nav class="litery" aria-label="Litera">${litery.map(x => `<a href="?indeks=${INDEKSY[typ][0]}&l=${encodeURIComponent(x)}"${x === l && !f.trim() ? ' aria-current="true"' : ""}>${x}</a>`).join("")}</nav>
-    <form class="search small" style="max-width:460px"><input type="hidden" name="indeks" value="${INDEKSY[typ][0]}"><input type="search" name="f" value="${esc(P.get("f") || "")}" placeholder="Znajdź w indeksie" aria-label="Znajdź w indeksie"><button class="btn">Znajdź</button></form>
+    <nav class="litery" aria-label="Litera">${litery.map(x => `<a href="?indeks=${INDEKSY[typ][0]}${nrz ? "&nierozpoznane=1" : ""}&l=${encodeURIComponent(x)}"${x === l && !f.trim() ? ' aria-current="true"' : ""}>${x}</a>`).join("")}</nav>
+    <form class="search small" style="max-width:460px"><input type="hidden" name="indeks" value="${INDEKSY[typ][0]}">${nrz ? '<input type="hidden" name="nierozpoznane" value="1">' : ""}<input type="search" name="f" value="${esc(P.get("f") || "")}" placeholder="Znajdź w indeksie" aria-label="Znajdź w indeksie"><button class="btn">Znajdź</button></form>
     <ul class="indeks">${w.slice(0, 1500).map(i => `<li><a href="?podmiot=${E[i][9]}">${esc(E[i][0])}${daty(E[i]) ? ` <span class="muted">(${daty(E[i])})</span>` : ""}</a><span class="n">${fmt((wg.podmiot.get(i) || []).length)}</span></li>`).join("") || "<li>Nic nie znaleziono.</li>"}</ul>${w.length > 1500 ? `<p class="note">Pokazano pierwsze 1500 z ${fmt(w.length)}.</p>` : ""}</main>`;
 }
 
@@ -230,15 +233,15 @@ function widokDane() {
   app.innerHTML = `<main class="wrap"><div class="page-head"><p class="label">Dane otwarte</p><h1 tabindex="-1">Dane i metoda</h1><p>Katalog powstał z drukowanych roczników „Polskiej Bibliografii Literackiej”. Każdy opis jest też węzłem w grafie wiedzy (RDF, Schema.org i SKOS).</p></div><div class="tekst">
     <h2>Pobieranie</h2><ul><li><a href="dane/graf.ttl.gz" download>Graf bibliografii</a> (Turtle, spakowany)</li><li><a href="dane/wzbogacenia.ttl.gz" download>Połączenia z Biblioteką Narodową, VIAF, Wikidatą i Geonames</a> (Turtle, spakowany)</li><li>Wyniki dowolnego wyszukiwania: przycisk „Pobierz CSV” w katalogu</li></ul>
     <h2>Jak powstały opisy</h2><p>Tekst po OCR podzielono na rekordy, a w nich oznaczono elementy opisu. ${fmt(o[0])} opisów rozpoznały ścisłe reguły, a ${fmt(o[1] + o[2])} trudniejszych przeczytał model językowy (w ${fmt(o[1])} poprawił propozycję reguł). Sposób odczytu widać przy każdym opisie i można po nim filtrować.</p>
-    <h2>Czego się spodziewać</h2><ul><li>Opisów nie zweryfikowano ręcznie. W próbce 96 opisów rozpoznanych regułami, przejrzanej po poprawkach, błąd miało około 7 (zwykle źle ucięty tytuł lub skrót czasopisma).</li>
-    <li>Utwory wydrukowane pod hasłem pisarza nie mają w tomie podanego autora. Autorstwo przypisano im na podstawie układu działu, więc pojedyncze teksty o pisarzu mogą figurować jako jego własne.</li><li>Osoby połączono przez indeksy na końcu tomów. Imiennicy mogą być pomyleni, a warianty pisowni rozdzielone.</li><li>Adresy <code>${URI}…</code> to identyfikatory w grafie; jeszcze nie otwierają się w przeglądarce.</li><li>Rocznik 1977 obejmuje tylko część II. Skanów stron tu nie ma.</li></ul></div></main>`;
+    <h2>Czego się spodziewać</h2><ul><li>Opisów nie zweryfikowano ręcznie. W losowej próbce 96 opisów rozpoznanych regułami, przejrzanej po korekcie indeksów, błąd miało 8 (zwykle źle ucięty tytuł lub autor).</li>
+    <li>Utwory wydrukowane pod hasłem pisarza nie mają w tomie podanego autora. Autorstwo przypisano im na podstawie układu działu, więc pojedyncze teksty o pisarzu mogą figurować jako jego własne.</li><li>W recenzjach teatralnych autor sztuki jest tematem opisu, a autorem jest recenzent. Rozdzielono je tam, gdzie pozwalał na to zapis.</li><li>Część skrótów czasopism pozostała nierozpoznana. Są w <a href="?indeks=czasopisma&nierozpoznane=1">osobnym wykazie</a>.</li><li>Osoby połączono przez indeksy na końcu tomów. Imiennicy mogą być pomyleni, a warianty pisowni rozdzielone.</li><li>Adresy <code>${URI}…</code> to identyfikatory w grafie; jeszcze nie otwierają się w przeglądarce.</li><li>Rocznik 1977 obejmuje tylko część II. Skanów stron tu nie ma.</li></ul></div></main>`;
 }
 
 // --- eksport ---
 function pobierz(nazwaPliku, tresc, typ) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([tresc], { type: typ })); a.download = nazwaPliku; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
 function csv() {
   const pole = s => `"${String(s).replace(/^([=+\-@\t])/, "'$1").replaceAll('"', '""')}"`; // apostrof: arkusz nie potraktuje szumu OCR jako formuły
-  const w = biezace.map(k => { const r = O[k]; return [`${r[K.rok]}`, r[K.nr], RODZAJ1[r[K.rodzaj]], r[K.tytul], [...r[K.aut].map(i => E[i][0]), r[K.podpis]].filter(Boolean).join("; "), r[K.wsp].map(i => E[i][0]).join("; "), r[K.temat] >= 0 ? E[r[K.temat]][0] : "", r[K.czas] >= 0 ? E[r[K.czas]][0] : "", r[K.numer], r[K.msc].map(nazwa).join("; "), r[K.wyd] >= 0 ? nazwa(r[K.wyd]) : "", r[K.data], r[K.fiz], r[K.uwagi], ODCZYT[r[K.odczyt]], location.origin + location.pathname + "?opis=" + adres(r)].map(pole).join(","); });
+  const w = biezace.map(k => { const r = O[k]; return [`${r[K.rok]}`, r[K.nr], RODZAJ1[r[K.rodzaj]], r[K.tytul], [...r[K.aut].map(i => E[i][0]), r[K.podpis]].filter(Boolean).join("; "), r[K.wsp].map(i => E[i][0]).join("; "), tematy(r).map(i => E[i][0]).join("; "), r[K.czas] >= 0 ? E[r[K.czas]][0] : "", r[K.numer], r[K.msc].map(nazwa).join("; "), r[K.wyd] >= 0 ? nazwa(r[K.wyd]) : "", r[K.data], r[K.fiz], r[K.uwagi], ODCZYT[r[K.odczyt]], location.origin + location.pathname + "?opis=" + adres(r)].map(pole).join(","); });
   pobierz("pbl-wyniki.csv", "\ufeff" + ["rocznik,pozycja,rodzaj,tytuł,autor,współtwórcy,temat,czasopismo,numer,miejsce,wydawca,data,objętość,adnotacja,odczyt,adres", ...w].join("\r\n"), "text/csv");
 }
 const opisDo = r => ({ t: tytul(r)[0], a: r[K.aut].map(i => E[i][0]), c: r[K.czas] >= 0 ? nazwa(r[K.czas]) : "", w: r[K.wyd] >= 0 ? nazwa(r[K.wyd]) : "", m: r[K.msc].map(nazwa).join(", "), n: `Polska Bibliografia Literacka ${TOM[r[K.rok]]}, poz. ${r[K.nr]}`, u: location.origin + location.pathname + "?opis=" + adres(r) });
@@ -285,7 +288,7 @@ document.addEventListener("submit", e => {
 });
 addEventListener("popstate", pokaz);
 
-const json = f => fetch(`dane/${f}.json`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
+const json = f => fetch(`dane/${f}.json?v=2`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
 json("katalog").then(d => {
   E = d.podmioty; O = d.opisy;
   poKodzie = new Map(E.map((e, i) => [e[9], i])); poAdresie = new Map(O.map((r, k) => [adres(r), k]));
@@ -293,8 +296,9 @@ json("katalog").then(d => {
   const dodaj = (m, i, k) => { const x = m.get(i); x ? x.push(k) : m.set(i, [k]); };
   O.forEach((r, k) => {
     for (const p of ["aut", "wsp", "msc"]) for (const i of new Set(r[K[p]])) dodaj(wg[p], i, k);
-    for (const p of ["temat", "czas", "wyd"]) if (r[K[p]] >= 0) dodaj(wg[p], r[K[p]], k);
-    for (const i of new Set([...r[K.aut], ...r[K.wsp], ...r[K.msc], r[K.temat], r[K.czas], r[K.wyd]])) if (i >= 0) dodaj(wg.podmiot, i, k);
+    for (const i of tematy(r)) dodaj(wg.temat, i, k);
+    for (const p of ["czas", "wyd"]) if (r[K[p]] >= 0) dodaj(wg[p], r[K[p]], k);
+    for (const i of new Set([...r[K.aut], ...r[K.wsp], ...r[K.msc], ...tematy(r), r[K.czas], r[K.wyd]])) if (i >= 0) dodaj(wg.podmiot, i, k);
     dodaj(wg.calostka, `${r[K.rok]}-${r[K.nr]}`, k);
   });
   indeksuj(); pokaz();
