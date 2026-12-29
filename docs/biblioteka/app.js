@@ -1,7 +1,7 @@
 // Biblioteka PBL: cały katalog w pamięci przeglądarki, adresy w parametrach (?q=…, ?opis=…, ?podmiot=…, ?indeks=…).
 // ponytail: wyszukiwanie = przejście po ~72 tys. opisów (kilkadziesiąt ms); indeks odwrócony, gdy dojdą wszystkie roczniki
-const K = { rok: 0, nr: 1, rodzaj: 2, tytul: 3, aut: 4, wsp: 5, temat: 6, czas: 7, wyd: 8, msc: 9, numer: 10, rec: 11, uwagi: 12, fiz: 13, data: 14, podpis: 15, odczyt: 16, kol: 17, emisja: 18, mms: 19, gat: 20, druk: 21, utwor: 22, osob: 23 };
-const RODZAJ = ["Artykuł, tekst w czasopiśmie", "Wiersz", "Proza", "Książka", "Recenzja, omówienie", "Spektakl, audycja i inne"];
+const K = { rok: 0, nr: 1, rodzaj: 2, tytul: 3, aut: 4, wsp: 5, temat: 6, czas: 7, wyd: 8, msc: 9, numer: 10, rec: 11, uwagi: 12, fiz: 13, data: 14, podpis: 15, odczyt: 16, kol: 17, emisja: 18, mms: 19, gat: 20, druk: 21, utwor: 22, osob: 23, rel: 24 };
+const RODZAJ = ["Artykuł, tekst w czasopiśmie", "Wiersz", "Proza", "Książka", "Recenzja, polemika, omówienie", "Spektakl, audycja i inne"];
 const RODZAJ1 = ["Artykuł", "Wiersz", "Proza", "Książka", "Recenzja", "Spektakl, audycja lub inne"];
 const ODCZYT = ["Reguły (pełne dopasowanie)", "Model językowy, poprawione", "Model językowy, bez zmian", "Niesprawdzone"];
 const TYP = ["Osoba", "Instytucja lub wydawca", "Miejsce", "Czasopismo lub źródło", "Hasło rzeczowe"];
@@ -31,7 +31,8 @@ function tytul(r) {
   if (r[K.druk]) return [`[Inny druk: ${O[r[K.druk] - 1][K.tytul]}]`, true];
   if (r[K.utwor]) return [`[Recenzja: ${r[K.utwor]}]`, true];
   const x = r[K.rec] ? O[r[K.rec] - 1] : null;
-  if (x && x !== r && x[K.tytul]) return [`[Recenzja: ${x[K.tytul]}]`, true];
+  if (x && x !== r && x[K.tytul]) return [`[${r[K.rel] || "Recenzja"}: ${x[K.tytul]}]`, true];
+  if (r[K.rel] && r[K.temat] >= 0) return [`[${r[K.rel]}, pod hasłem: ${nazwa(r[K.temat])}]`, true];
   return [r[K.temat] >= 0 ? `[Pod hasłem: ${nazwa(r[K.temat])}]` : "[Bez tytułu]", true];
 }
 const tematy = r => [...new Set([...(r[K.temat] >= 0 ? [r[K.temat]] : []), ...r[K.osob]])]; // hasło i osoby, których dotyczy opis
@@ -158,9 +159,9 @@ function widokOpis(k) {
   const obok = wg.calostka.get(`${r[K.rok]}-${r[K.nr]}`).filter(i => i !== k && !recenzje.includes(i));
   const pola = [["Autor", auto.join(", ")], ["Współtwórcy", r[K.wsp].map(lp).join(", ")], ["Źródło", r[K.czas] >= 0 ? lp(r[K.czas]) : ""], ["Numer, strony", esc(r[K.numer])], ["Miejsce wydania", r[K.msc].map(lp).join(", ")],
     ["Wydawca", r[K.wyd] >= 0 ? lp(r[K.wyd]) : ""], ["Data w opisie", esc(r[K.data])], ["Wydanie, objętość", esc(r[K.fiz])], ["Emisja", esc(r[K.emisja])], ["Temat", tematy(r).map(lp).join(", ")],
-    ["Inny druk utworu", r[K.druk] ? `<a href="?opis=${adres(O[r[K.druk] - 1])}">${esc(O[r[K.druk] - 1][K.tytul])}</a>` : ""], ["Omawiany utwór", esc(r[K.utwor])], ["Dotyczy", rec >= 0 && rec !== k ? `<a href="?opis=${adres(O[rec])}">${esc(tytul(O[rec])[0])}</a>` : ""], ["Adnotacja", esc(r[K.uwagi])], ["Gatunek (BN)", esc(r[K.gat])], ["Rocznik PBL", `<a href="?rok=${r[K.rok]}">${TOM[r[K.rok]]}</a>, poz. ${esc(r[K.nr])}`], ["Sposób odczytu", ODCZYT[r[K.odczyt]]]].filter(x => x[1]);
+    ["Inny druk utworu", r[K.druk] ? `<a href="?opis=${adres(O[r[K.druk] - 1])}">${esc(O[r[K.druk] - 1][K.tytul])}</a>` : ""], ["Omawiany utwór", esc(r[K.utwor])], [r[K.rel] ? `Dotyczy (${r[K.rel].toLowerCase()})` : "Dotyczy", rec >= 0 && rec !== k ? `<a href="?opis=${adres(O[rec])}">${esc(tytul(O[rec])[0])}</a>` : ""], ["Adnotacja", esc(r[K.uwagi])], ["Gatunek (BN)", esc(r[K.gat])], ["Rocznik PBL", `<a href="?rok=${r[K.rok]}">${TOM[r[K.rok]]}</a>, poz. ${esc(r[K.nr])}`], ["Sposób odczytu", ODCZYT[r[K.odczyt]]]].filter(x => x[1]);
   document.title = `${t} – PBL`;
-  app.innerHTML = `${gora(`<a href="?rodzaj=${r[K.rodzaj]}">${RODZAJ1[r[K.rodzaj]]}</a>`)}<main class="wrap"><div class="record-head"><p class="label">${RODZAJ1[r[K.rodzaj]]}</p><h1 tabindex="-1"${bez ? ' class="bez"' : ""}>${esc(t)}</h1>
+  app.innerHTML = `${gora(`<a href="?rodzaj=${r[K.rodzaj]}">${RODZAJ1[r[K.rodzaj]]}</a>`)}<main class="wrap"><div class="record-head"><p class="label">${r[K.rel] || RODZAJ1[r[K.rodzaj]]}</p><h1 tabindex="-1"${bez ? ' class="bez"' : ""}>${esc(t)}</h1>
     <p class="byline">${auto.join(", ")}</p><div class="meta-row label"><span>PBL ${TOM[r[K.rok]]}</span><span>poz. ${esc(r[K.nr])}</span>${r[K.czas] >= 0 ? `<span>${esc(nazwa(r[K.czas]))}</span>` : ""}</div></div>
     <div class="record-body" style="border-top:1px solid var(--line)"><div class="record-main">
       <section class="block"><h2 class="label">Zapis w tomie</h2><p class="zapis" id="zapis">${T ? zapis(k) : "Wczytywanie…"}</p><p class="note">Tekst po OCR, z błędami druku i skanowania. Podkreślono rozpoznane elementy opisu.</p></section>
@@ -168,7 +169,7 @@ function widokOpis(k) {
     <aside class="record-side"><section class="block"><h2 class="label">Jak cytować</h2><p class="cite" id="cyt">${esc(cyt)}</p><button class="btn-line" type="button" data-kopiuj>Kopiuj cytowanie</button> <button class="btn-line" type="button" data-bib="${k}">BibTeX</button> <button class="btn-line" type="button" data-ris="${k}">RIS</button></section>
       <section class="block"><h2 class="label">Identyfikatory</h2><ul class="links"><li><span>Pozycja</span><span class="sig">PBL ${r[K.rok]}/${esc(r[K.nr])}</span></li><li><span>URI w grafie</span><span class="sig">${esc(uri)}</span></li></ul></section>
       ${r[K.mms] ? `<section class="block"><h2 class="label">Zobacz też</h2><ul class="links"><li><span>Książka w katalogu</span>${zew(bn(r[K.mms]), "Biblioteka Narodowa")}</li></ul></section>` : ""}</aside></div>
-    ${sekcja("Recenzje i omówienia", recenzje.length, "", recenzje)}
+    ${sekcja("Recenzje, polemiki i omówienia", recenzje.length, "", recenzje)}
     ${sekcja("W tej samej pozycji bibliografii", obok.length, `?q=${encodeURIComponent(r[K.nr])}`, obok)}
     ${r[K.aut].slice(0, 2).map(a => { const x = wg.aut.get(a).filter(i => i !== k); return sekcja(`Tego samego autora: ${esc(nazwa(a))}`, x.length, `?autor=${E[a][9]}`, x.slice(0, 5)); }).join("")}<div style="height:48px"></div></main>`;
 }
@@ -288,7 +289,7 @@ document.addEventListener("submit", e => {
 });
 addEventListener("popstate", pokaz);
 
-const json = f => fetch(`dane/${f}.json?v=3`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
+const json = f => fetch(`dane/${f}.json?v=4`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
 json("katalog").then(d => {
   E = d.podmioty; O = d.opisy;
   poKodzie = new Map(E.map((e, i) => [e[9], i])); poAdresie = new Map(O.map((r, k) => [adres(r), k]));
