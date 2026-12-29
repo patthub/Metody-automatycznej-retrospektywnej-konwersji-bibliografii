@@ -19,6 +19,92 @@ def unclosed(t):
     return t.rfind('[') > max(t.rfind(c) for c in ']}') and len(t) - t.rfind('[') < 200
 
 
+def ciag_dalszy(recs, i, kody):
+    """Ile następnych rekordów dokańcza nawias otwarty w rekordzie `i` („… [Pow” | „Fragm.:] Podniebny egzamin. Wici nr 51”)."""
+    t = recs[i]['text']
+    if not unclosed(t) or kody and re.search(r'[Jj]\W*$', t):  # w skrótowych rocznikach J na końcu to zwykle źle odczytany nawias
+        return 0
+    for k, r in enumerate(recs[i + 1:i + 5], 1):
+        t, p = r['text'], r['text'].find(']')
+        if r['nr'] != recs[i]['nr'] or r['hasla'] or r['calostka'] or r.get('zob'):
+            return 0
+        srodek = t[:p] if p >= 0 else t
+        if len(srodek) > 200 or '[' in srodek or re.search(r'\d\s?:\s?\d|\bnr\s?\d|\s[—–]\s', srodek):  # w środku jest już osobny opis
+            return 0
+        if p >= 0:
+            return k
+    return 0
+
+
+NUMER = re.compile(r'\d\s?:\s?\d|\b(?:nr|z\.|s\.)\s?\d')
+
+
+def nowy_opis(a, b):
+    """Miejsce w `b`, od którego za domkniętym nawiasem stoi już następny opis („; z fot.]. — Grabowski T.: …”); 0 = nie ma go."""
+    t, p = b['text'], b['text'].find(']')
+    if p < 0 or not NUMER.search(a['text'][:a['text'].rfind('[')]):  # opis bez numeru dopiero czeka na swoje źródło
+        return 0
+    m = p + 1 + len(re.match(r'[\s.,;—–~-]*', t[p + 1:])[0])
+    if 'encje' in b:
+        return m if {'AUTOR', 'TYTUL', 'CZASOPISMO'} & {l for x, _, l in b['encje'] if x >= m - 1} else 0
+    return m if re.match(rf'[„\[(]?[{U}]', t[m:]) and NUMER.search(t[m:]) else 0
+
+
+def z_numerem(r):
+    """Czy graf nada temu kawałkowi własny numer opisu."""
+    return bool(r['encje']) and {l for *_, l in r['encje']} != {'ADNOTACJA'}
+
+
+def zlacz(a, b):
+    """Dwa kawałki przecięte w nawiasie -> jeden rekord; treść nawiasu to jedna adnotacja, chyba że wymienia współpracowników."""
+    spoiwo = '' if b['text'].lstrip()[:1] == ';' else '. — '
+    n, od, p = len(a['text'] + spoiwo), a['text'].rfind('['), b['text'].find(']')
+    r = {**a, 'text': a['text'] + spoiwo + b['text'], 'flagi': list(dict.fromkeys([*a['flagi'], *b['flagi']]))}
+    if 'encje' not in a:
+        return r
+    ea, eb = a['encje'], [[x + n, y + n, l] for x, y, l in b['encje']]
+    do = n + p + 1 if p >= 0 else len(r['text'])
+    wsp = {'WSPOLAUTOR', 'OZNACZENIE_RODZAJU_WSPOLPRACY'}
+    if any(l in wsp and x >= od for x, _, l in ea) or any(l in wsp and y <= do for _, y, l in eb):
+        r['encje'] = ea + eb
+    else:
+        przed = [[x, len(r['text'][:min(y, od)].rstrip(' .')) if y > od else y, l] for x, y, l in ea if x < od]
+        po = [[x if x >= do else do + len(r['text'][do:y]) - len(r['text'][do:y].lstrip(' .,')), y, l] for x, y, l in eb if y > do and (x >= do or l != 'ADNOTACJA')]
+        r['encje'] = [e for e in przed + [[od, do, 'ADNOTACJA']] + po if r['text'][e[0]:e[1]].strip(' .,;')]
+    r['powody'] = sorted({*a['powody'], *b['powody']})
+    r['zrodlo'] = next((x['zrodlo'] for x in (a, b) if x['zrodlo'].startswith('model')), 'gramatyka')
+    # dołączony kawałek miał własny numer opisu: zostaje luka, żeby adresy następnych się nie przesunęły
+    r['luka'] = a.get('luka', 0) + z_numerem(a) + z_numerem(b) - z_numerem(r)
+    return r
+
+
+def sklej(recs, kody):
+    recs, out, i = list(recs), [], 0
+    while i < len(recs):
+        r = recs[i]
+        while k := ciag_dalszy([r, *recs[i + 1:i + 5]], 0, kody):
+            for b in recs[i + 1:i + k]:
+                r = zlacz(r, b)
+            b = recs[i + k]
+            m = nowy_opis(r, b)
+            if m:
+                koniec = b['text'].find(']') + 1
+                reszta = {**b, 'text': b['text'][m:]}
+                b = {**b, 'text': b['text'][:koniec], 'flagi': []}
+                if 'encje' in b:
+                    reszta['encje'] = [[max(x - m, 0), y - m, l] for x, y, l in b['encje'] if y > m and reszta['text'][max(x - m, 0):y - m].strip(' .,;')]
+                    b['encje'] = [[x, min(y, koniec), l] for x, y, l in b['encje'] if x < koniec and l == 'ADNOTACJA']
+                recs[i + k] = reszta
+                r = zlacz(r, b)
+                i += k - 1
+                break
+            r = zlacz(r, b)
+            i += k
+        out.append(r)
+        i += 1
+    return out
+
+
 def records(year):
     """Rekordy po rozcięciu sklejonych opisów, z numerem całostki i kontekstem poprzednika."""
     prev, nr = '', None
@@ -42,6 +128,8 @@ def records(year):
 
 def convert(year):
     recs = list(records(year))
+    if year in POZOSTALE:  # trzy roczniki skleja dopiero `scal`, bo odczyty modelu odnoszą się do starych kawałków
+        recs = sklej(recs, bool(POZOSTALE[year][3]))
     lex = build_lexicon([r['text'] for r in recs], [a for a, _ in abbreviations(year)])
     pelne, kody = POZOSTALE[year][2:] if year in POZOSTALE else (ROCZNIKI[year][2], year == '1977')
     verse, nr = False, None
@@ -208,6 +296,10 @@ def dokoncz(y, recs, n):
             r['zrodlo'] = 'gramatyka (niepewne)'
         n[r['zrodlo']] += 1
     ile = len(recs)
+    if y in ROCZNIKI:
+        recs = sklej(recs, y == '1977')
+        popraw.licznik['kawałki przecięte w nawiasie, dołączone'] = ile - len(recs)
+        ile = len(recs)
     recs = [x for r in recs for x in rozetnij_relacje(r)]
     popraw.licznik['opisy wydzielone przy relacji'] = len(recs) - ile
     nr = gatunek = None
@@ -295,6 +387,14 @@ def main(argv):
 
 
 if __name__ == '__main__':
+    R = [{'nr': '1', 'text': t, 'hasla': [], 'calostka': None, 'flagi': [], 'zrodlo': 'gramatyka', 'powody': [], 'encje': align(t, e)} for t, e in (
+        ('Maryśka ze Śląska. [Pow', [('TYTUL', 'Maryśka ze Śląska'), ('ADNOTACJA', '[Pow')]), ('Fragm.:] Egzamin. Wici nr 51', [('TYTUL', 'Fragm.:] Egzamin'), ('CZASOPISMO', 'Wici'), ('NUMER_CZASOPISMA', 'nr 51')]),
+        ('Kot. Odra 2:3 [not', [('TYTUL', 'Kot'), ('CZASOPISMO', 'Odra'), ('NUMER_CZASOPISMA', '2:3')]), ('; z fot.]', [('ADNOTACJA', 'z fot.]')]), ('A. Odra 1:2 [polem.: B', []), ('Orka 20:5]', []))]
+    x = sklej(R, False)
+    assert [[r['text'][a:b] for a, b, _ in r['encje']] for r in x[:2]] == [['Maryśka ze Śląska', '[Pow. — Fragm.:]', 'Egzamin', 'Wici', 'nr 51'], ['Kot', 'Odra', '2:3', '[not; z fot.]']]
+    y = sklej([{**R[2], 'nr': '2'}, {'nr': '2', 'text': '; z fot.]. — Sum. Wić nr 4', 'hasla': [], 'calostka': None, 'flagi': [], 'zrodlo': 'gramatyka', 'powody': [], 'encje': [[2, 9, 'ADNOTACJA'], [13, 16, 'TYTUL'], [18, 21, 'CZASOPISMO'], [22, 26, 'NUMER_CZASOPISMA']]}], False)
+    assert [[r['text'][a:b] for a, b, _ in r['encje']] for r in y] == [['Kot', 'Odra', '2:3', '[not; z fot.]'], ['Sum', 'Wić', 'nr 4']]
+    assert len(x) == 4 and [r.get('luka') for r in x] == [1, 0, None, None]
     t = 'Od 13:7, 26:6; 49:7, 9'
     assert [t[a:b] for a, b, _ in split_numbers(t, [[3, len(t), 'NUMER_CZASOPISMA']])] == ['13:7', '26:6', '49:7, 9']
     t = 'Szonert E. Kier. 28:11, [polem.:] Daniłowska J., 37:10 [odp.:] Szonert E., 38:1'

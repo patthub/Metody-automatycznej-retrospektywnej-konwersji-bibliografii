@@ -455,11 +455,13 @@ def odczytaj(lata, rej, osoby, czas):
                 continue
             wydzielony = 'r' in r['id'] or 'zawartosc' in r  # osobna numeracja, żeby adresy pozostałych opisów się nie zmieniły
             order[c['id'], wydzielony] += 1
+            nr_opisu = order[c['id'], wydzielony]
+            order[c['id'], wydzielony] += r.get('luka', 0)
             by['AUTOR'] = [x for x in by['AUTOR'] if '(' not in x or ')' in x or osoby.get(x, year, nr)]  # „Świat Dzieci (dod”
             if not by['TYTUL'] and pelne_imiona(year):  # „Nasze Warszawskie Zoo” wzięte za osobę
                 by['TYTUL'] = [x for x in by['AUTOR'] if x[0].isalpha() and split_name(x) and '.' not in x and not osoby.get(x, year, nr)]
                 by['AUTOR'] = [x for x in by['AUTOR'] if x not in by['TYTUL']]
-            o = {'id': c['id'][:-4] + f"{order[c['id'], wydzielony] + 9000 * wydzielony:04d}", 'cid': c['id'], 'rid': r['id'], 'rok': rok, 'nr': nr, 'zrodlo': r['zrodlo'], 'tekst': t,
+            o = {'id': c['id'][:-4] + f"{nr_opisu + 9000 * wydzielony:04d}", 'cid': c['id'], 'rid': r['id'], 'rok': rok, 'nr': nr, 'zrodlo': r['zrodlo'], 'tekst': t,
                  'tytul': by['TYTUL'], 'uwagi': by['ADNOTACJA'], 'numer': by['NUMER_CZASOPISMA'], 'wydanie': by['NUMER_WYDANIA'], 'data': by['DATA_WYDANIA'],
                  'strony': by['OPIS_FIZYCZNY'], 'relacja': by['RODZAJ_DZIELA_ZALEZNEGO']}
             if not rej.pewny:
