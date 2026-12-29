@@ -12,6 +12,8 @@ from nazwy import NIE_OSOBA, czysta_nazwa
 INDEKSY = {'1946': 'WA248_79355_P-II-387_pbl-1946_o_indeksy.txt', '1959': 'WA248_79366_P-II-387_pbl-1959_o_indeksy.txt',
            '1977': 'WA248_79383_P-II-387_pbl-1977-czII_o_indeksy.txt'}
 SURNAME = rf'(?:(?:de|von|van|da|di|la|le|du|del)\s)?[{U}][{L}{U}’\']+(?:\s?-\s?[{U}][{L}]+)*'
+# „[Id.]: Nahum” – ten sam autor co w poprzednim opisie; OCR oddaje nawias jako /, £, f, J
+IDEM = re.compile(r'^[\s;*—–•-]*[\[/£f({^*J]{1,3}\s?[Il1|J][_.-]?d\s?[.,-]?_?\s?[\]J/7})](?:\s?\.)?|^[\s;*—–•-]*[Il1]d\s?\.\s?[\]J](?:\s?\.)?')
 
 
 def key(s):

@@ -84,9 +84,9 @@ def main():
             return 3
         if o.get('cytuje') or o.get('utwor') or 'Review' in f or re.match(r'\W*Rec', ''.join(o['relacja'])):
             return 4
-        if 'Wiersz' in f:
+        if 'Wiersz' in f or o.get('gatunek') == 'Wiersz' and o.get('z_hasla'):
             return 1
-        if 'Proza' in f:
+        if 'Proza' in f or o.get('gatunek') == 'Proza' and o.get('z_hasla'):
             return 2
         return 0 if o['typ'] == 'Article' else 5
     rows, teksty = [], []
@@ -98,7 +98,7 @@ def main():
                      [ids[m] for m in o.get('miejsca', [])], ', '.join(o['numer']), nr_opisu[o['cytuje']] + 1 if o.get('cytuje') else 0,
                      ' '.join(o['uwagi']), ', '.join(o['wydanie'] + o['strony']), ', '.join(o['data']), ', '.join(o['podpis']), Z.index(o['zrodlo']), int(o['id'][-4:]),
                      o.get('emisja') or '', w.get('mms') or '', w.get('gatunek') or '', nr_opisu[o['druk']] + 1 if o.get('druk') else 0,
-                     o.get('utwor') or '', [ids[a] for a in o['o_osobach']]])
+                     o.get('utwor') or '', [ids[a] for a in o['o_osobach']], o.get('rodzaj_relacji') or ''])
         teksty.append([o['tekst'], [[a, b, L.index(l)] for a, b, l in encje[o['rid']]]])
     assert len({(r[0], r[1], r[17]) for r in rows}) == len(rows)  # adres opisu: rok-całostka-kolejny
     bib = REPO / 'docs/biblioteka/dane'

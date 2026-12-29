@@ -13,7 +13,7 @@ from rapidfuzz import fuzz, process
 from dane_wejsciowe import REPO, ROCZNIKI, WYNIKI
 from gramatyka import EMISJA, L, NUM, U, norm
 from nazwy import DOPISANE, MIEJSCA_OCR, NIE_MIEJSCE, NIE_OSOBA, SAMODZIELNE, Skroty, czysta_nazwa, instytucja, temat, wydawca
-from osoby import Index, initials, key, split_name, SURNAME
+from osoby import IDEM, Index, initials, key, split_name, SURNAME
 
 BASE = 'https://retropbl.ibl.waw.pl/'
 TYP = {'osoba': ('0001', 'persons', 'schema:Person'), 'organizacja': ('0002', 'organizations', 'schema:Organization'),
@@ -32,6 +32,21 @@ MIEJSCA = {'Warszawa': 'wwa warszawa warsz waw wwaw', 'Kraków': 'kr krak krakow
            'Ratyzbona': 'regensburg', 'Lozanna': 'lausanne', 'Frankfurt a.M': 'frankfurtam frankfurtammain', 'Ostrawa': 'ostrava', 'Bielsko-Biała': 'bielbiala'}
 MIEJSCA = {k: n for n, ks in MIEJSCA.items() for k in ks.split()} | {key(n): n for n in MIEJSCA} | {'kyiv': 'Kijów', 'kiev': 'Kijów'}
 BEZ_MIEJSCA = re.compile(r'[\[(]?B\.?\s?m\.', re.I)  # „B. m. w.” – bez miejsca wydania
+# relacje zależności wg rozprawy (rozdz. 1.2 i 3.3.1): opis łączy się z tym, po którym stoi
+RELACJE = {'polem': 'Polemika', 'odp': 'Odpowiedź', 'nawiąz': 'Nawiązanie', 'sprost': 'Sprostowanie', 'omów': 'Omówienie'}
+RELACJA = re.compile(r'[\W_]*(?:[a-zJ£]{1,2}(?=[a-z]{4}))??(' + '|'.join(RELACJE) + r')', re.I)
+ROK_W_SKROCIE = re.compile(r'[^\W\d]\s?\(?([4-7]\d)(?:/([4-7]\d))?\)?$')
+GATUNEK = re.compile(r'[\W_f]{0,4}(?:\d+[a-z]?\s?[.,-]\s*)?[\[/£f({]{0,2}(W|P|Pr)\s?:')
+
+
+def relacja(text, etykiety):
+    """Rodzaj relacji z etykiety albo z małej litery na początku opisu („; sprost., 285:27”)."""
+    for x in [*etykiety, re.sub(r'^[;\s]*', '', text)[:12] if re.match(r'[\W_]*(?:' + '|'.join(RELACJE) + r')\w{0,3}\s?[.:,]', text) else '']:
+        m = RELACJA.match(x)
+        if m:
+            return RELACJE[m[1].lower()]
+
+
 PRODUCENT = re.compile(r'\W*(?:PRF|TWF|WFD|SFR|Zespół|Zesp\.|Zespoły Film)')
 
 
@@ -63,18 +78,26 @@ ANTYCZNI = set('aristophanes aristoteles homerus homeros plato platon sophocles 
                 'terentius seneca moliere stendhal voltaire sappho hesiodus lucianus iuvenalis catullus klabund multatuli gomulicki'.split())
 
 
+NUMERY = WYNIKI / 'identyfikatory.json'
+
+
 class Rejestr:
     """Podmioty z trwałym identyfikatorem, wariantami nazwy i licznikiem wystąpień."""
 
     def __init__(self):
-        self.items, self.n = {}, Counter()
+        self.items = {}
+        # numery nadane w poprzednich przebiegach; bez tego każda poprawka reguł przesuwałaby adresy podmiotów
+        self.numery = json.load(open(NUMERY, encoding='utf-8')) if NUMERY.exists() else {}
+        self.n = {t: max(x.values()) for t, x in self.numery.items()}
 
     def get(self, typ, klucz, nazwa, wariant=None, rok=None, **extra):
         k = (typ, klucz)
         if k not in self.items:
-            self.n[typ] += 1
+            nr = self.numery.setdefault(typ, {}).get(klucz)
+            if nr is None:
+                nr = self.numery[typ][klucz] = self.n[typ] = self.n.get(typ, 0) + 1
             kod, katalog, _ = TYP[typ]
-            pid = f'a0000{kod}{self.n[typ]:08d}'
+            pid = f'a0000{kod}{nr:08d}'
             self.items[k] = {'id': pid, 'typ': typ, 'nazwa': nazwa, 'warianty': Counter(), 'lata': Counter(), 'uri': f'{BASE}authorities/{katalog}/{pid}', **extra}
         p = self.items[k]
         if wariant and wariant != p['nazwa']:
@@ -334,9 +357,10 @@ def build():
     for year in ROCZNIKI:
         path = WYNIKI / f'rekordy_{year}.json'
         heading, druga, od, nr, last, journal, order = None, [], 0, None, None, None, Counter()
+        glowny = autor = gatunek = None  # w obrębie całostki: ostatni opis niezależny, ostatni podany autor, wiersz/proza
         for r in json.load(open(path, encoding='utf-8')):
             if r['nr'] != nr:
-                nr, last, journal = r['nr'], None, None
+                nr, last, journal, glowny, autor, gatunek = r['nr'], None, None, None, None, None
                 d = re.match(r'(\d+)([a-z]?)', nr)
                 cid = f'b{year}0000{int(d[1]):05d}{d[2]}0000'
                 real = [h for h in r['hasla'] if not re.search(r'\bzob\.', h, re.I)]
@@ -372,18 +396,26 @@ def build():
                     last['uwagi'] += by['ADNOTACJA']
                 stat['ciąg dalszy uwagi'] += 1
                 continue
-            order[c['id']] += 1
+            wydzielony = 'r' in r['id']  # osobna numeracja, żeby adresy pozostałych opisów się nie zmieniły
+            order[c['id'], wydzielony] += 1
             by['AUTOR'] = [x for x in by['AUTOR'] if '(' not in x or ')' in x or osoby.get(x, year, nr)]  # „Świat Dzieci (dod”
             if not by['TYTUL'] and year == '1946':  # „Nasze Warszawskie Zoo” wzięte za osobę
                 by['TYTUL'] = [x for x in by['AUTOR'] if x[0].isalpha() and split_name(x) and '.' not in x and not osoby.get(x, year, nr)]
                 by['AUTOR'] = [x for x in by['AUTOR'] if x not in by['TYTUL']]
-            o = {'id': c['id'][:-4] + f"{order[c['id']]:04d}", 'cid': c['id'], 'rid': r['id'], 'rok': year, 'nr': nr, 'zrodlo': r['zrodlo'], 'tekst': t,
+            o = {'id': c['id'][:-4] + f"{order[c['id'], wydzielony] + 9000 * wydzielony:04d}", 'cid': c['id'], 'rid': r['id'], 'rok': year, 'nr': nr, 'zrodlo': r['zrodlo'], 'tekst': t,
                  'tytul': by['TYTUL'], 'uwagi': by['ADNOTACJA'], 'numer': by['NUMER_CZASOPISMA'], 'wydanie': by['NUMER_WYDANIA'], 'data': by['DATA_WYDANIA'],
                  'strony': by['OPIS_FIZYCZNY'], 'relacja': by['RODZAJ_DZIELA_ZALEZNEGO']}
             if dziela:
                 o['utwor'] = re.sub(r'\s+', ' ', t[min(a for a, _, _ in dziela):max(b for _, b, _ in dziela)]).strip(' .')
                 o['o_osobach'] = [p for p in (osoby.get(t[a:b], year, nr) for a, b, lab in dziela if lab == 'AUTOR') if p]
                 stat['recenzje z nazwanym utworem'] += 1
+            rel = relacja(t, by['RODZAJ_DZIELA_ZALEZNEGO'])
+            if by['CZASOPISMO'] and year == '1977' and not by['DATA_WYDANIA']:  # „RkL(74)”, „Sg76/77”: rocznik czasopisma
+                m = ROK_W_SKROCIE.search(by['CZASOPISMO'][-1])
+                o['data'] = [f'19{m[1]}' + (f'/{m[2]}' if m[2] else '')] if m else []
+            if last and last['typ'] == 'Book' and t.lstrip()[:1] == ';' and not by['CZASOPISMO'] and not by['TYTUL'] and re.match('ss', ''.join(by['NUMER_CZASOPISMA'])):
+                by['OPIS_FIZYCZNY'], by['NUMER_CZASOPISMA'] = by['NUMER_CZASOPISMA'] + by['OPIS_FIZYCZNY'], []  # „; ss. 500” – następny tom
+                o['strony'], o['numer'] = by['OPIS_FIZYCZNY'], []
             if by['WYDAWNICTWO'] and not by['MIEJSCE_WYDANIA'] and PRODUCENT.match(by['WYDAWNICTWO'][0]):
                 by['WYDAWNICTWO'], by['DATA_WYDANIA'] = [], []  # film: producent, nie wydawca książki
                 stat['filmy z producentem'] += 1
@@ -397,10 +429,15 @@ def build():
                 pelny = m and norm(t[m.start():skrot[1]]) in czas.own[year].znane
                 journal = czas.get(t[m.start():skrot[1]] if pelny else by['CZASOPISMO'][-1], year)
                 o['czasopismo'] = journal
-            elif o['typ'] == 'Article' and journal and t.lstrip().startswith(';'):
+            elif o['typ'] == 'Article' and journal and (t.lstrip().startswith(';') or rel):
                 o['czasopismo'], o['czasopismo_z_poprzedniego'] = journal, True
             o['autorzy'] = [p for p in (osoby.get(x, year, nr) for x in by['AUTOR']) if p]
             o['podpis'] = [x for x in by['AUTOR'] if not osoby.get(x, year, nr)]
+            if IDEM.match(t) and not o['autorzy']:
+                o['autorzy'], o['podpis'], by['AUTOR'] = [autor] if autor else [], [] if autor else ['[Id.]'], ['Id.']
+                stat['[Id.] zastąpione autorem' if autor else '[Id.] bez autora'] += 1
+            elif by['AUTOR']:
+                autor = o['autorzy'][0] if len(o['autorzy']) == 1 and not o['podpis'] else None
             o['wspol'] = [p for x in by['WSPOLAUTOR'] for p in osoby.malzenstwo(x, year, nr) or [osoby.get(x, year, nr, True)] if p]
             review = 'Review' in r['flagi'] or bool(dziela) or re.match(r'\W*(?:Re[co]|Rcc)', ''.join(by['RODZAJ_DZIELA_ZALEZNEGO']))
             first = c.get('pierwszy')
@@ -414,6 +451,18 @@ def build():
                     o['o_osobach'] = [*o.get('o_osobach', []), *druga]
             if first and (review or c.get('recenzje')) and o['typ'] == 'Article':
                 o['cytuje'], c['recenzje'] = first, True
+            cel = last and (last['id'] if rel == 'Odpowiedź' else glowny)
+            if rel and cel:
+                o['cytuje'], o['rodzaj_relacji'] = cel, rel
+                stat[f'relacja: {rel.lower()}'] += 1
+            m = GATUNEK.match(t)
+            gatunek = 'Wiersz' if m and m[1] == 'W' or 'Wiersz' in r['flagi'] else 'Proza' if m or 'Proza' in r['flagi'] else gatunek
+            if by['AUTOR'] or review or rel or o['typ'] == 'Book':
+                gatunek = None
+            elif gatunek and o['tytul']:
+                o['gatunek'] = gatunek  # znacznik obowiązuje do końca wyliczenia: „W: Kolęda. DzB 305:5. — Medium. DzB 132:5”
+            if not rel:
+                glowny = o['id']
             if by['MIEJSCE_WYDANIA']:
                 o['miejsca'] = []
                 for x in by['MIEJSCE_WYDANIA']:
@@ -465,6 +514,8 @@ def build():
     stat['osoby połączone między rocznikami'] = len(swap)
     utwory_wlasne(opisy, {p['id']: p for p in rej.items.values()}, stat)
     podmioty = {p['id']: {**p, 'warianty': [w for w, _ in p['warianty'].most_common(12)], 'lata': dict(p['lata'])} for p in rej.items.values()}
+    assert all(len(x) == len(set(x.values())) for x in rej.numery.values()), 'powtórzone numery podmiotów'
+    json.dump(rej.numery, open(NUMERY, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     return opisy, list(calostki.values()), podmioty, stat
 
 
@@ -518,6 +569,8 @@ def serialize(opisy, calostki, podmioty, path):
 
 
 if __name__ == '__main__':
+    assert [relacja(*x) for x in (('', ['[polem.:]']), ('; sprost., 285:27', []), ('Odpowiedź. Kuźn. nr 24', []), ('', ['/nawiąz.:J']), ('', ['Rec.:']))] == ['Polemika', 'Sprostowanie', None, 'Nawiązanie', None]
+    assert ROK_W_SKROCIE.search('RkL(74)')[1] == '74' and ROK_W_SKROCIE.search('Sg76/77').groups() == ('76', '77') and not ROK_W_SKROCIE.search('Od A do Z')
     opisy, calostki, podmioty, stat = build()
     for name, obj in (('opisy', opisy), ('calostki', calostki), ('podmioty', podmioty)):
         json.dump(obj, open(WYNIKI / f'{name}.json', 'w', encoding='utf-8'), ensure_ascii=False)

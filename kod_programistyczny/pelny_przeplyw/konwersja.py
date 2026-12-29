@@ -9,6 +9,7 @@ import re
 import sys
 from collections import Counter
 
+from graf import relacja
 from poprawki import Poprawki
 from dane_wejsciowe import ROCZNIKI, WYNIKI, abbreviations, load
 from gramatyka import L, NUM, U, build_lexicon, parse, split_joined
@@ -92,6 +93,24 @@ def split_numbers(text, ents):
     return out
 
 
+def rozetnij_relacje(r):
+    """„Szonert E. Kier. 28:11, [polem.:] Daniłowska J., 37:10” to dwa opisy połączone relacją (reguły podziału z rozdz. 3.3.1)."""
+    out, tresc = [r], {'AUTOR', 'TYTUL', 'CZASOPISMO', 'NUMER_CZASOPISMA'}
+    for a, b, l in list(r['encje']):
+        t, od = out[-1], sum(len(x['text']) for x in out[:-1])
+        a -= od
+        if l != 'RODZAJ_DZIELA_ZALEZNEGO' or not relacja('', [r['text_caly' if 'text_caly' in r else 'text'][a + od:b]]):
+            continue
+        przed, po = [e for e in t['encje'] if e[1] <= a], [e for e in t['encje'] if e[0] >= a]
+        if tresc & {e[2] for e in przed} and tresc & {e[2] for e in po}:
+            r.setdefault('text_caly', r['text'])
+            out.append({**r, 'id': f"{r['id']}r{len(out)}", 'text': t['text'][a:], 'encje': [[x - a, y - a, z] for x, y, z in po], 'hasla': [], 'calostka': None, 'flagi': [], 'zob': None})
+            t['text'], t['encje'] = t['text'][:a], przed
+    for x in out:
+        x.pop('text_caly', None)
+    return out
+
+
 def draft(r):
     short = lambda f: f if len(f) <= 60 else f'{f[:25]}…{f[-20:]}'
     return ' ¦ '.join(f"{KOD[l]}={short(flat(r['text'][a:b]))}" for a, b, l in r['encje']) or '-'
@@ -161,6 +180,9 @@ def main(argv):
                 if r['zrodlo'] == 'gramatyka' and r['powody']:
                     r['zrodlo'] = 'gramatyka (niepewne)'
                 n[r['zrodlo']] += 1
+            ile = len(recs)
+            recs = [x for r in recs for x in rozetnij_relacje(r)]
+            popraw.licznik['opisy wydzielone przy relacji'] = len(recs) - ile
             json.dump(recs, open(WYNIKI / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
             print(y, dict(n), 'odrzucone poprawki:', len(errs), dict(popraw.licznik))
         return
@@ -181,4 +203,9 @@ def main(argv):
 if __name__ == '__main__':
     t = 'Od 13:7, 26:6; 49:7, 9'
     assert [t[a:b] for a, b, _ in split_numbers(t, [[3, len(t), 'NUMER_CZASOPISMA']])] == ['13:7', '26:6', '49:7, 9']
+    t = 'Szonert E. Kier. 28:11, [polem.:] Daniłowska J., 37:10 [odp.:] Szonert E., 38:1'
+    e = [[t.index(x, od), t.index(x, od) + len(x), l] for x, l, od in (('Szonert E.', 'AUTOR', 0), ('28:11', 'NUMER_CZASOPISMA', 0), ('[polem.:]', 'RODZAJ_DZIELA_ZALEZNEGO', 0), ('Daniłowska J.', 'AUTOR', 0),
+                                                                    ('37:10', 'NUMER_CZASOPISMA', 0), ('[odp.:]', 'RODZAJ_DZIELA_ZALEZNEGO', 0), ('Szonert E.', 'AUTOR', 60), ('38:1', 'NUMER_CZASOPISMA', 0))]
+    x = rozetnij_relacje({'id': 'q', 'text': t, 'encje': e, 'hasla': ['H'], 'calostka': t, 'flagi': [], 'zob': None})
+    assert [[r['text'][a:b] for a, b, _ in r['encje']] for r in x] == [['Szonert E.', '28:11'], ['[polem.:]', 'Daniłowska J.', '37:10'], ['[odp.:]', 'Szonert E.', '38:1']] and ''.join(r['text'] for r in x) == t
     main(sys.argv[1:])

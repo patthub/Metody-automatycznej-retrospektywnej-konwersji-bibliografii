@@ -7,7 +7,7 @@ from collections import Counter
 from gramatyka import norm
 from nazwy import CZLONY, Skroty
 from graf import source_authority
-from osoby import L, SURNAME, U, Index, key
+from osoby import IDEM, L, SURNAME, U, Index, key
 
 IMIE = rf'[{U}][{L}]{{2,}}(?:\s[{U}](?:[{L}]+|\.))?'
 
@@ -94,6 +94,20 @@ class Poprawki:
         def znak(nazwa):
             self.licznik[nazwa] += 1
         out, i = self.zrodlo_zamiast_ksiazki(text, sorted(list(e) for e in ents)), 0
+        m = IDEM.match(text)
+        if m and out and out[0][0] < m.end():  # samo „[Id.]” zostaje bez etykiety, autora wstawia graf
+            a, b, l = out.pop(0)
+            a = m.end() + len(text[m.end():]) - len(text[m.end():].lstrip(' :.'))
+            if b > a and text[a:b].strip(' .:'):
+                dwukropek = re.match(r'\s?:', text[m.end():])
+                k = re.search(r'\.\s+(?=[^\s.]+\s\d)', text[a:b]) if l == 'ADNOTACJA' and dwukropek else None
+                b = a + k.start() if k else b
+                out[:0] = [[a, a + len(text[a:b].rstrip(' .')) if dwukropek else b, 'TYTUL' if dwukropek else l]]
+            znak('[Id.] oddzielone od reszty opisu')
+        m = re.match(r"[\W_]*(?:J\s)?([^\W\d_][^:;,\[\]()]{0,24}?)\s?(?::|\.?\*\.)\s+(?=[^\W\d_a-z„])", text)
+        if m and out and out[0][2] == 'TYTUL' and out[0][0] < m.end() < out[0][1] and not any(e[2] == 'CZASOPISMO' for e in out) and self.wykaz(m[1]):
+            out[:1] = [[m.start(1), m.end(1), 'CZASOPISMO'], [m.end(), out[0][1], 'TYTUL']]  # „; Rob.: Huragan, nr 87; Urlop, nr 57”
+            znak('czasopismo podane przed tytułem')
         while i < len(out):
             a, b, l = out[i]
             if l == 'CZASOPISMO':
@@ -296,6 +310,9 @@ if __name__ == '__main__':
     assert g('; Koniec świata, nr 62 s. 5', [('Koniec świata', 'CZASOPISMO')]) == [('TYTUL', 'Koniec świata')]
     assert g('[W:] Na Zmartwychwstanie (1907 rok). Kai. Ludowca s. 153.', [('Na Zmartwychwstanie (1907 rok). Kai', 'TYTUL'), ('Ludowca', 'CZASOPISMO')]) == [('TYTUL', 'Na Zmartwychwstanie (1907 rok)'), ('CZASO', 'Kai. Ludowca')]
     assert g('O buduj się Warszawo. Kai. Warsz. s. 118', [('O buduj się Warszawo', 'TYTUL'), ('Kai', 'TYTUL'), ('Warsz.', 'MIEJSCE_WYDANIA'), ('s. 118', 'OPIS_FIZYCZNY')]) == [('TYTUL', 'O buduj się Warszawo'), ('CZASO', 'Kai. Warsz'), ('NUMER', 's. 118')]
+    assert g('/Id.J: Nahum. Arg 26:15', [('/Id.J: Nahum', 'TYTUL'), ('Arg', 'CZASOPISMO')]) == [('TYTUL', 'Nahum'), ('CZASO', 'Arg')]
+    assert not IDEM.match('Idzie wiosna') and not IDEM.match('[Idzikowski J.]') and IDEM.match('[Id.J. KP 207:4') and IDEM.match('£ld.J. ŻW')
+    assert g('; Rob.: Huragan, nr 87 s. 4', [('Rob.: Huragan', 'TYTUL'), ('nr 87 s. 4', 'NUMER_CZASOPISMA')])[:2] == [('CZASO', 'Rob.'), ('TYTUL', 'Huragan')]
     assert g('Zet. Cl. Wlkp. nr 1', [('Zet', 'TYTUL'), ('Cl.', 'TYTUL'), ('Wlkp.', 'CZASOPISMO')]) == [('TYTUL', 'Zet'), ('CZASO', 'Cl. Wlkp.')]
     assert g("Jabłonowski Władysław': Książka. Kuźn.", [("Jabłonowski Władysław': Książka", 'TYTUL'), ('Kuźn.', 'CZASOPISMO')])[:2] == [('AUTOR', "Jabłonowski Władysław'"), ('TYTUL', 'Książka')]
     print('ok')
