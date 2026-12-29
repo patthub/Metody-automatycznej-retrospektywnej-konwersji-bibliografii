@@ -396,7 +396,7 @@ def build():
                     last['uwagi'] += by['ADNOTACJA']
                 stat['ciąg dalszy uwagi'] += 1
                 continue
-            wydzielony = 'r' in r['id']  # osobna numeracja, żeby adresy pozostałych opisów się nie zmieniły
+            wydzielony = 'r' in r['id'] or 'zawartosc' in r  # osobna numeracja, żeby adresy pozostałych opisów się nie zmieniły
             order[c['id'], wydzielony] += 1
             by['AUTOR'] = [x for x in by['AUTOR'] if '(' not in x or ')' in x or osoby.get(x, year, nr)]  # „Świat Dzieci (dod”
             if not by['TYTUL'] and year == '1946':  # „Nasze Warszawskie Zoo” wzięte za osobę

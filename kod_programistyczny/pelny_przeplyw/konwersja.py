@@ -9,7 +9,7 @@ import re
 import sys
 from collections import Counter
 
-from graf import relacja
+from graf import GATUNEK, relacja
 from poprawki import Poprawki
 from dane_wejsciowe import ROCZNIKI, WYNIKI, abbreviations, load
 from gramatyka import L, NUM, U, build_lexicon, parse, split_joined
@@ -111,6 +111,56 @@ def rozetnij_relacje(r):
     return out
 
 
+# druga część po kropce to zwykle podtytuł, a nie drugi utwór: „Rudin. Powieść”, „Serca za drutem. Wspomnienia z Sachsenhausen”
+PODTYTUL = re.compile(r'(?:Powie|Opowi|Baj[ek]|Baś|Wspomn|Fragm|Poemat|Humoresk|Szkic|Komedi|Nowel|Sztuk|Dramat|Satyr|Felieton|Reporta|Obraz|Legend|Akt|Cz|Rzecz|Wesoł|Mał[ay]\s|Zes?\s|Tom|Wybór|Studi|Wiersz|Pieśń|Piosenk|Śpiew|Apel|Dalszy|Dokończ)', re.I)
+NIE_CZESC = re.compile(r'(?:[TI]?ł?[łl]um|J[łl]ui?[nm]|Oprac?|Przeł|Przekł|Rys|Ilustr|Muz|Dod|Tyg|Świat Dzieci|Według|Wydawn|Przedm|Wstęp)', re.I)
+
+
+def rozdziel_wyliczenie(text, a, b, gatunek, dalej=False):
+    """„Twarze: Nieobecna. Augustyna. Marta” -> cztery tytuły; [] gdy to jeden tytuł. Nawiasy i cudzysłowy są nietykalne.
+
+    `dalej`: zaraz po tym tytule stoi następny, więc „Fraszki: Dowcip rówieśnik” zaczyna się nazwą cyklu."""
+    s = text[a:b]
+    if re.search(r'(?:^|\s)[IVX]+\.\s', s) or s.count('(') != s.count(')') or s.count('[') != s.count(']'):
+        return []
+    maska = re.sub(r'\([^()]*\)|\[[^\[\]]*\]|„[^„”]*”', lambda m: 'x' * len(m[0]), s)
+    ciecia = [(m.start() if m[0][0] == '.' and m[0][:2] != '..' else m.end(1), m.end())
+              for m in re.finditer(rf'((?<=[^\W\d_]{{3}})\.(?!\.)|\.\.\.|[?!…]+)\s+(?=[{U}„x\d])', maska)
+              if not re.fullmatch(r'(?:\[[^\]:]*\]|\([^)]*\))[\s.]*', s[m.end():])]  # „[Fragm.]” i dedykacja należą do tytułu
+    kropki = any(maska[x] == '.' and maska[x:x + 2] != '..' for x, _ in ciecia)
+    cz = list(zip([0] + [y for _, y in ciecia], [x for x, _ in ciecia] + [len(s)]))
+    naglowek = re.match(rf'[^:.]{{3,70}}:\s+(?=[{U}„x\d])', maska[:cz[0][1]])
+    if naglowek and not re.search(r'[^\W\d_]{3}', s[:naglowek.end()].split('[')[0]):  # samo „[Z tego cyklu:]”
+        naglowek = None
+    if not ciecia and not (dalej and naglowek):
+        return []
+    teksty = [s[x:y] for x, y in cz]
+    if any(len(t) > (140 if k == 0 and naglowek else 70) or NIE_CZESC.match(t) or not re.search(r'[^\W\d_]{2}', t) for k, t in enumerate(teksty)):
+        return []
+    if len(cz) == 2 and not naglowek and not re.match(r'\[Z tego cyklu', teksty[1]) and (
+            gatunek != 'Wiersz' or not kropki or PODTYTUL.match(re.sub(r'^\[[^\]]*\]\s*', '', teksty[1])) or teksty[0][0] == '['):
+        return []
+    if naglowek:
+        n = naglowek.end()
+        cz[0:1] = [(0, len(s[:n].rstrip(' :'))), (n, cz[0][1])]
+    out = []
+    for x, y in cz:
+        m = re.match(r'(?:\[[^\]]*:\]|\d{1,2}\.)\s*(?=\S)', s[x:y])  # „[Z tego cyklu:] Sen”, „2. Łuna nad miastem”
+        out.append([a + x + (m.end() if m else 0), a + y, 'TYTUL'])
+    return out
+
+
+def spis_zawartosci(text):
+    """„Wiersze wojenne: Pióro. Rozmowa. Żart. Świt” – rekord bez źródła, same tytuły utworów z tomu."""
+    m = re.match(r'[\W_]*(?:\[?[^\W\d][^:\]\[]{0,14}:\]\s*|(?:Cz\.\s?)?(?:\d{1,2}|[IVX]{1,4})[.:]\s+)?', text)
+    a, b = m.end(), len(text.rstrip(' .'))
+    s = re.sub(r'\([^()]*\)|\[[^\[\]]*\]', '', text[a:b])
+    if re.search(rf'(?<![\w])[{U}]\.\s?[{U}][{L}]{{2}}|\s—\s|\s{{2,}}[{U}]{{3}}|\b(?:nr|s|zob|Zob|ser|Seria)\b\.?\s?\d|\d{{4}}[^)]', s) or re.search(rf'[{U}]{{4,}}', s):
+        return []
+    e = rozdziel_wyliczenie(text, a, b, 'Proza')
+    return e if len(e) >= 4 and sum(':' in text[x:y] for x, y, _ in e) < 2 and max(y - x for x, y, _ in e[1:]) < 60 else []
+
+
 def draft(r):
     short = lambda f: f if len(f) <= 60 else f'{f[:25]}…{f[-20:]}'
     return ' ¦ '.join(f"{KOD[l]}={short(flat(r['text'][a:b]))}" for a, b, l in r['encje']) or '-'
@@ -183,6 +233,27 @@ def main(argv):
             ile = len(recs)
             recs = [x for r in recs for x in rozetnij_relacje(r)]
             popraw.licznik['opisy wydzielone przy relacji'] = len(recs) - ile
+            nr = gatunek = None
+            for r in recs:
+                if r['nr'] != nr:
+                    nr, gatunek = r['nr'], None
+                m = GATUNEK.match(r['text'])
+                gatunek = 'Wiersz' if m and m[1] == 'W' or 'Wiersz' in r['flagi'] else 'Proza' if m or 'Proza' in r['flagi'] else gatunek
+                typy = {l for *_, l in r['encje']}
+                if typy & {'AUTOR', 'RODZAJ_DZIELA_ZALEZNEGO', 'WYDAWNICTWO', 'MIEJSCE_WYDANIA'} or 'Review' in r['flagi']:
+                    gatunek = None
+                if not r['encje'] and not r['zob']:
+                    r['encje'] = spis_zawartosci(r['text'])
+                    if r['encje']:
+                        r['zawartosc'] = True
+                        popraw.licznik['spis zawartości tomu'] += 1
+                elif gatunek:
+                    for e in [e for e in r['encje'] if e[2] == 'TYTUL']:
+                        i = r['encje'].index(e)
+                        nowe = rozdziel_wyliczenie(r['text'], *e[:2], gatunek, r['encje'][i + 1:i + 2] and r['encje'][i + 1][2] == 'TYTUL')
+                        if nowe:
+                            r['encje'][i:i + 1] = nowe
+                            popraw.licznik['wyliczenie rozdzielone na tytuły'] += 1
             json.dump(recs, open(WYNIKI / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
             print(y, dict(n), 'odrzucone poprawki:', len(errs), dict(popraw.licznik))
         return
@@ -208,4 +279,11 @@ if __name__ == '__main__':
                                                                     ('37:10', 'NUMER_CZASOPISMA', 0), ('[odp.:]', 'RODZAJ_DZIELA_ZALEZNEGO', 0), ('Szonert E.', 'AUTOR', 60), ('38:1', 'NUMER_CZASOPISMA', 0))]
     x = rozetnij_relacje({'id': 'q', 'text': t, 'encje': e, 'hasla': ['H'], 'calostka': t, 'flagi': [], 'zob': None})
     assert [[r['text'][a:b] for a, b, _ in r['encje']] for r in x] == [['Szonert E.', '28:11'], ['[polem.:]', 'Daniłowska J.', '37:10'], ['[odp.:]', 'Szonert E.', '38:1']] and ''.join(r['text'] for r in x) == t
+    w = lambda t, g='Wiersz': [t[a:b] for a, b, _ in rozdziel_wyliczenie(t, 0, len(t), g)]
+    assert w('Twarze: Nieobecna. Augustyna. Marta') == ['Twarze', 'Nieobecna', 'Augustyna', 'Marta']
+    assert w('Nowe wiersze: Rozdroże. Wysokość świtu') == ['Nowe wiersze', 'Rozdroże', 'Wysokość świtu'] and w('Jan w Oleju. Powrót. Wolność', 'Proza') == ['Jan w Oleju', 'Powrót', 'Wolność']
+    assert not w('Rudin. Powieść') and not w('Epigram (Anthol. Palat. I cap. V 16)') and not w('Europo! Europo!') and not w('Na morzu. Iłum. Edward Martuszewski') and not w('Sen. Jawa', 'Proza') and not w('Oleandry i krew. [Fragm.]')
+    assert w('Drwiny. [Z tego cyklu:] Towar') == ['Drwiny', 'Towar'] and w('Powrót (Łódź): 1. Świt. 2. Rano nad miastem') == ['Powrót (Łódź)', 'Świt', 'Rano nad miastem']
+    t = 'Cz. 4. Fraszki i bajdy: Odpowiedź Morawskiemu. Dola piosenki. Spust w hucie'
+    assert [t[a:b] for a, b, _ in spis_zawartosci(t)] == ['Fraszki i bajdy', 'Odpowiedź Morawskiemu', 'Dola piosenki', 'Spust w hucie'] and not spis_zawartosci('Biblioteka dla Wszystkich. Seria 1, nr 4a, b.')
     main(sys.argv[1:])
