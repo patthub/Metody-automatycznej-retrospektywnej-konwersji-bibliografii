@@ -1,0 +1,460 @@
+1977-06516 ~ ; UJ.
+   T=UJ.
+1977-06517 ~ Na dnie. Tł. A- Konstantynowicz. ŚMł 91:4.
+   T=Na dnie. Tł. A- Konstantynowicz ¦ C=ŚMł ¦ N=91:4
+1977-06521 ~ /WypowiedzJ. ŻL 45:14 £nt. własnych pow.J.  PIENJAK BORIS właśc. nazw. Yogau Boris
+   T=/WypowiedzJ. ¦ C=ŻL ¦ N=45:14 ¦ Z=£nt. własnych pow.J
+1977-06522 ~ Korpała-Kirszak E.: Twórczość B. P. w najnowszej krytyce radzieckiej. ZszNUJ 465:171-80
+   A=Korpała-Kirszak E. ¦ T=Twórczość B. P. w najnowszej krytyce radzieckiej ¦ C=ZszNUJ ¦ N=465:171-80
+1977-06523 ~ £ld.J. SpPANKr t. 20 nr 2 s. 368—9 fstreszcz. ref.J
+   T=£ld.J. ¦ C=SpPANKr ¦ N=t. 20 nr 2 s. 368—9
+1977-06525 ~ DruŻnikov J.: Siedem namiętności pisarza. £W ks.: id. J Odpoczynek z pasją. Wwa, s. 92—6.  PLATONOY ANDREJ właśc. nazw. Klimentov Andrej
+   T=DruŻnikov J.: Siedem nami…J Odpoczynek z pasją ¦ C=Wwa ¦ N=s. 92—6
+1977-06528 ~ /Id.J: O tłumaczeniu powieści A. P. „Dżan” na język polski. SlOr 2:223-34 /trudności tłumacza
+   T=/Id.J: O tłumaczeniu powieści A. P. „Dżan” na język polski ¦ C=SlOr ¦ N=2:223-34 ¦ Z=/trudności tłumacza
+1977-06530 ~ Kolibel’naja pesn’ v burju (Kołysanka). WychMz nr 3 dod. muz. s. 17—23.
+   T=Kolibel’naja pesn’ v burju (Kołysanka). WychMz nr 3 dod. muz ¦ N=s. 17—23
+1977-06531 ~ Tł. J. Goczoł: Dalej w las. Nad nocnym  pokosem. Ojcze, czego milczysz... Rozmowa z pastuchem. Wania. P^ 21:15 fz not. i fotj
+   R=Tł. ¦ W=J. Goczoł ¦ C=P^ ¦ N=21:15 ¦ Z=fz not. i fotj
+1977-06535 ~ W ogólnych zarysach. Tł. J. Czopik. Pj_34:17 [z notąj
+   T=W ogólnych zarysach ¦ R=Tł. ¦ W=J. Czopik ¦ Z=[z notąj
+1977-06542 ~ Zimowy zdobyty. Tł. J. J. Stachurski. GłLnr 128-130
+   T=Zimowy zdobyty ¦ R=Tł. ¦ W=J. J. Stachurski
+1977-06544 ~ Kucharska E.: Kontakty M. P. z S. B. Lin dem na tle jego zainteresowań kwestią polską. SgOTPN(B)t. 13 s. 51-9.
+   A=Kucharska E. ¦ T=Kontakty M. P. z S. B. Li…sowań kwestią polską ¦ C=SgOTPN(B) ¦ N=t. 13 s. 51-9
+1977-06546 ~ Plac Czerwony. Tł. J. Litwiniuk.  Ogn77/7£3:65.  POLEYOJ BORIS właśc. nazw. Kampov Boris
+   T=Plac Czerwony ¦ R=Tł. ¦ W=J. Litwiniuk ¦ N=3:65
+1977-06547 ~ Do Berlina 896 kilometrów £fragm.J. Tł. T. Gosk. P[nr 28-30.   Movśenson Elizaveta
+   T=Do Berlina 896 kilometrów £fragm.J. ¦ R=Tł. ¦ W=T. Gosk ¦ C=P[ ¦ N=nr 28-30
+1977-06552 ~ Tł. J. Czopik: Dedykacje (Fragmenty): Narodziny świata — słońce nad Simuszirem. Nadbrzeżne piaski Oceanu Spokojnego. Noc w Sandanski. NWz 11:32—4 [z notąj
+   R=Tł. ¦ W=J. Czopik ¦ C=NWz ¦ N=11:32—4 ¦ Z=[z notąj
+1977-06556 ~ Pod północnym niebem £pow-> fragm.:J Więzień w celi nr 193.
+   T=Pod północnym niebem £pow-> fragm.:J Więzień w celi ¦ N=nr 193
+1977-06562 ~ Sady i lasy... Tł. I. Sikirycki. Om 76/77 10:308.
+   T=Sady i lasy... ¦ R=Tł. ¦ W=I. Sikirycki ¦ N=10:308
+1977-06563 ~ Wywiad. Ławrecka W. \VdWt 24:13 fz fot//
+   Q=Wywiad ¦ T=Ławrecka W. \VdWt ¦ N=24:13 ¦ Z=fz fot//
+1977-06566 ~ Dymowicz W.: Parodia i groteska w  twórczości dramatycznej K. P. RkWSPRz_33:87— 119
+   A=Dymowicz W. ¦ T=Parodia i groteska w  twó…. RkWSPRz_33:87— 119
+1977-06567 ~ £ldj. SOjr 4:479-80 frec. ks??D7Źukov: Koz’ma Prutkov i ego druz’ja. Moskva 1976J.
+   T=£ldj ¦ C=SOjr ¦ N=4:479-80 ¦ Z=frec. ks??D7Źukov: Koz’ma…ruz’ja. Moskva 1976J
+1977-06569 ~ Puszkin. Materiały z I Ogólnopolskiego konkursu na przekład poezji Aleksandra Puszkina zorganizowanego przez Koło Młodego Tłumacza przy Centrum Literackim Gremium w Warszawie. Warszawa, ZG SZSP — Wydz. Kult., s. 30, powiel. SZSP. Centrum Literackie Gremium. Koło Młodego Tłumacza. £Tyt okł.: Aleksander PuszkinJ.  Wybór: P. Soroka i A Wójcik
+   T=Puszkin. Materiały z I Og… Gremium w Warszawie ¦ M=Warszawa ¦ P=ZG SZSP — Wydz. Kult. ¦ F=s. 30
+1977-06570 ~ Red.: £wstęp_J
+   T=Red.: £wstęp_J
+1977-06571 ~ ^Tłumacze:./ J. Delura, B. Dohnalik, E. Parszewska, W. Paszkowicz, G. Pazuchina, K. Nk Sieniawski, K A Stanio-rowski, S. Ulicki.
+   T=^Tłumacze:./ J. Delura, B…io-rowski, S. Ulicki
+1977-06576 ~ Do***. Tł. L Lewin? ŻL 49:9
+   T=Do***. Tł. L Lewin? ¦ C=ŻL ¦ N=49:9
+1977-06577 ~ ; Tł. S. Ulicki. 01^4:57
+   R=Tł. ¦ W=S. Ulicki ¦ N=4:57
+1977-06578 ~ Do Anny Kern. Tł. K. M. Sieniaw-ski. LitŚJ0:313
+   T=Do Anny Kern ¦ R=Tł. ¦ W=K. M. Sieniaw-ski
+1977-06588 ~ Kaukaz. Tł. G. Pazuchina. 10:321-2
+   T=Kaukaz ¦ R=Tł. ¦ W=G. Pazuchina ¦ N=10:321-2
+1977-06591 ~ Kwiatek. Tł. K. M. Sieniawski. 4:43
+   T=Kwiatek ¦ R=Tł. ¦ W=K. M. Sieniawski ¦ N=4:43
+1977-06595 ~ Połtawa /"fragm.J. Tł. B. Dohnalik. LitŚ 10:317-9, 11:377
+   T=Połtawa /"fragm.J. ¦ R=Tł. ¦ W=B. Dohnalik ¦ C=LitŚ ¦ N=10:317-9 ¦ N=11:377
+1977-06599 ~ Rusłan i Ludmiła /"poemat, fragm.J. Tł. W. Paszkowicz. LitŚ 10:315-6
+   T=Rusłan i Ludmiła /"poemat, fragm.J. ¦ R=Tł. ¦ W=W. Paszkowicz ¦ C=LitŚ ¦ N=10:315-6
+1977-06601 ~ To Dawe... Tł. K. A. Staniorowski. 4:56
+   T=To Dawe... ¦ R=Tł. ¦ W=K. A. Staniorowski ¦ N=4:56
+1977-06602 ~ Ty i ja. Tł. J. Delura. 4:52-3
+   T=Ty i ja ¦ R=Tł. ¦ W=J. Delura ¦ N=4:52-3
+1977-06606 ~ ; ytŚ 10:314
+   T=ytŚ ¦ N=10:314
+1977-06609 ~ Zimowy wieczór. Tł. R. GrosbarL Ok 4:53-4.
+   T=Zimowy wieczór ¦ T=Tł. R. GrosbarL Ok ¦ N=4:53-4
+1977-06615 ~ ffd.J. SlOr  1:126-30 £rec. ks.: G. P. Makogonenko: Tvorćestvo A. S. PuSkina v 1830-e gody. Leningrad 1974J
+   T=ffd.J. ¦ C=SlOr ¦ N=1:126-30 ¦ Z=£rec. ks.: G. P. Makogone…ody. Leningrad 1974J
+1977-06616 ~ Kusiak Ł.: Uwagi o kompozycji i stylu listów poetyckich P. (1826-1836). ^1^^381:45-60
+   A=Kusiak Ł. ¦ T=Uwagi o kompozycji i styl…P. (1826-1836). ^1^^ ¦ N=381:45-60
+1977-06619 ~ Pianow A.: Moje jesienne wywczasy £fragm.J Świadectwo Franciszka Malewskiego. Tł. B. Termer. NWz 11:73-5 £o przyjaźni z A. Mickiewiczem i F. Malew-skimj
+   A=Pianow A. ¦ T=Moje jesienne wywczasy £f…anciszka Malewskiego ¦ R=Tł. ¦ W=B. Termer ¦ C=NWz ¦ N=11:73-5 ¦ Z=£o przyjaźni z A. Mickiewiczem i F. Malew-skimj
+1977-06620 ~ Piwowarska D.: Ballady A. P. w polskich przekładach doby romantyzmu. SjPANKr t. 20 nr 1 s. 82—3 £streszcz. ref.J
+   A=Piwowarska D. ¦ T=Ballady A. P. w polskich przekładach doby romantyzmu ¦ C=SjPANKr ¦ N=t. 20 nr 1 s. 82—3 ¦ Z=£streszcz. ref.J
+1977-06624 ~ Toporow A.: Chłopi o pisarzach £fragm.:_J P. w czytelni wiejskiej. Tł. J. Litwiniuk. Rg 3:6—25 £ze wstępem podp. R. S., s. 5-6J
+   A=Toporow A. ¦ T=Chłopi o pisarzach £fragm.:_J P. w czytelni wiejskiej ¦ R=Tł. ¦ W=J. Litwiniuk ¦ C=Rg ¦ N=3:6—25 ¦ Z=£ze wstępem podp. R. S., s. 5-6J
+1977-06628 ~ Dama pikowa. £ Putrament M._J mmp: Syn „Damy pikowej”. P[ 47:7 ^szczegóły dot. pierwowzoru J
+   T=Dama pikowa. £ Putrament M._J mmp: Syn „Damy pikowej” ¦ C=P[ ¦ N=47:7
+1977-06633 ~ nawiąz._J, 1700:8 [teksty listów czyt z próbami własnych przekł. poematu i komentJ
+   T=nawiąz._J ¦ N=1700:8 ¦ Z=[teksty listów czyt z pró…ł. poematu i komentJ
+1977-06634 ~ £ld.J. Pan 7:18-9 £o trudnościach w przekł. na jęz. poi.
+   T=£ld.J. ¦ C=Pan ¦ N=7:18-9 ¦ Z=£o trudnościach w przekł. na jęz. poi.
+1977-06638 ~ Listy. Oprać. D. Wawiłow i O. Usenko. Wwa 1976.
+   T=Listy. Oprać. D. Wawiłow i O. Usenko ¦ M=Wwa ¦ D=1976
+1977-06640 ~ Panna-Włościanka. Poddubna R.: „Panna Włościanka” P. (Problematyka opowieści w systemie idei artystycznych jesieni boł-dinowskiej 1830 r.). PjzHjnv5
+   A=Poddubna R. ¦ T=„Panna Włościanka” P. (Pr…j 1830 r.). PjzHjnv5
+1977-06641 ~ ;89-103.
+   T=89-103
+1977-06642 ~ Kult. £K°zub K.J (KK). TgKl 23:12 £hist. pomn. A. P. w MoskwieJ
+   T=Kult. £K°zub K.J (KK) ¦ C=TgKl ¦ N=23:12 ¦ Z=£hist. pomn. A. P. w MoskwieJ
+1977-06643 ~ Muzeum A. P. w Leningradzie. Kozicka H. ChŁ 91:8 £rep.
+   T=Muzeum A. P. w Leningradzie ¦ A=Kozicka H. ¦ C=ChŁ ¦ N=91:8 ¦ Z=£rep.
+1977-06645 ~ ^Sarachanowa A._? (as). P 1665:12-3.  PUTJAEY ALEKSANDR  RACER BORIS zob. KONSTANTINOY VLA-DIMIR, RACER BORIS  RAPOPORT KIRILL zob. MAKUARSKIJ MICHAIŁ, RAPOPORT KIRILL  RASPUTIN YALENTIN
+   T=^Sarachanowa A._? (as) ¦ C=P ¦ N=1665:12-3
+1977-06646 ~ Żyj i pamiętaj £Żivi i pomnij. [Pow.J. Tł. J. Pański. Wwa, Czyt., s. 276
+   T=Żyj i pamiętaj £Żivi i pomnij ¦ Z=[Pow.J. Tł. J. Pański. Wwa, Czyt., s. 276
+1977-06653 ~ Ostrowski M. Ndod^22:l 1
+   T=Ostrowski M. Ndod^22:l 1
+1977-06654 ~ ^Rajska I.J Mól. WdWr. 18:15
+   T=^Rajska I. ¦ C=J Mól. WdWr. ¦ N=18:15
+1977-06666 ~ ; ®dWr 33:13 [o życiu i twórcz.J
+   T=®dWr ¦ N=33:13 ¦ Z=[o życiu i twórcz.J
+1977-06672 ~ Pomazniowa W. Tł. W. Paszkowicz. NWz 11:122-5
+   T=Pomazniowa W. ¦ R=Tł. ¦ W=W. Paszkowicz ¦ C=NWz ¦ N=11:122-5
+1977-06677 ~ Stańcie na naszym miejscu! Tł. A.  Ochocki. ExP 267:9.
+   T=Stańcie na naszym miejscu! Tł. A.  Ochocki ¦ C=ExP ¦ N=267:9
+1977-06678 ~ Tł. W. Maksymkin: Kopciuszek. P[ 28:21
+   R=Tł. ¦ W=W. Maksymkin ¦ C=P[ ¦ N=28:21
+1977-06682-1 ~ 10017. P: Wspinaczka. Tł. A. Konstantyn o wicz. ŚMł 22:7.
+   T=Wspinaczka ¦ R=Tł. ¦ W=A. Konstantyn ¦ C=ŚMł ¦ N=22:7
+1977-06687 ~ Witaj, mamo! Tł. W. Maksymkin. KR 1 Ó:38.
+   T=Witaj, mamo! ¦ R=Tł. ¦ W=W. Maksymkin
+1977-06690 ~ Brzozy. Cichy mój kraj. Człowiek w swe ręce... Gwiazda mych pól. Noc we wsi rodzinnej. Po burzy. Pozwól mi ziemio... Sianokosy. Wiersz. Żurawie. Tł. A. Gdalewicz. LR^4:119—24 wstęp: E. Jewtuszenko, s. 114—8
+   T=Brzozy ¦ T=Cichy mój kraj ¦ T=Człowiek w swe ręce... ¦ T=Gwiazda mych pól ¦ T=Noc we wsi rodzinnej ¦ T=Po burzy ¦ T=Pozwól mi ziemio... ¦ T=Sianokosy ¦ T=Wiersz ¦ T=Żurawie ¦ R=Tł. ¦ W=A. Gdalewicz ¦ C=Jewtuszenko ¦ N=s. 114—8
+1977-06692 ~ Witaj, Galaktyko! Tł. R. Szczechura.  KR 34:32-3.  RYLENKOY NIKOŁAJ
+   T=Witaj, Galaktyko! ¦ R=Tł. ¦ W=R. Szczechura ¦ C=KR ¦ N=34:32-3
+1977-06693 ~ Buszmin A. S.: Śmiech S
+   A=Buszmin A. S. ¦ T=Śmiech S
+1977-06694 ~ Sz. Tł. Z. Lenar-czyk. PrzHm 3:13—21
+   T=Sz. ¦ R=Tł. ¦ W=Z. Lenar-czyk ¦ C=PrzHm ¦ N=3:13—21
+1977-06697 ~ Szyszko T.: S
+   A=Szyszko T. ¦ T=S
+1977-06698 ~ Sz. w oczach Polaków. PrzHm^3:l-ll
+   T=Sz. w oczach Polaków. PrzHm^3:l-ll
+1977-06700 ~ Sega nauk. pośw. twórcz. M. S
+   T=Sega nauk. pośw. twórcz. M. S
+1977-06701 ~ Sz. (Białystok, 26-27 III 1976; org. Zakł. Filol. Ros. Filii UW w Białymstoku). Okienczyc T. PrzHn^3:135—6 £spraw.J
+   T=Sz. (Białystok, 26-27 III… Okienczyc T. PrzHn^ ¦ N=3:135—6 ¦ Z=£spraw.J
+1977-06702 ~ Sesja nauk. pośw. M. S
+   T=Sesja nauk. pośw. M. S
+1977-06703 ~ Sz. (Wwa, 10 XII 1976; org. Inst. Rusycyst. UW). Okienczyc T. PrzHm^3:135—7 £spraw.J.
+   T=Sz. (Wwa, 10 XII 1976; org. Inst. Rusycyst. UW) ¦ A=Okienczyc T. ¦ C=PrzHm^ ¦ N=3:135—7 ¦ Z=£spraw.J
+1977-06705 ~ ^Misiorny M.J (m. m.). TrL 254:7.  SAMOJLOY DAVID właśc. nazw. Kaufman David
+   T=^Misiorny M. ¦ C=J (m. m.). TrL ¦ N=254:7
+1977-06706-2 ~ SARTAKOY SERGEJ  RYŹOY KONSTANTIN
+   T=SARTAKOY SERGEJ  RYŹOY KONSTANTIN
+1977-06708-1 ~ SACHARNOY S.
+   T=SACHARNOY S.
+1977-06708-2 ~ 10033. P: Tł. H. Zielińska: Na ratunek. Śwr 37:586—7, 38:602:3; Tsunami. Śwr nr 39^42.  SAFONOY YADIM
+   R=Tł. ¦ W=H. Zielińska ¦ C=Śwr ¦ N=nr 39
+1977-06708-3 ~ 10034. Afanasey V.: Powieści W. S. TrL 28:7.
+   A=Afanasey V. ¦ T=Powieści W. S. ¦ C=TrL ¦ N=28:7
+1977-06708-4 ~ SALI AS DE TOURNEMIR ELIZA YETA  pseud. Tur Eygenija
+   T=SALI AS DE TOURNEMIR ELIZA YETA  pseud ¦ T=Tur Eygenija
+1977-06708-5 ~ 10035. Laszczak W.: Twórczość E. Tur — zapomniany epizod z dziejów dziewiętnastowiecznej literatury rosyjskiej. Z^zNWSPO^FilRos) 15:215—25.
+   A=Laszczak W. ¦ T=Twórczość E. Tur — zapomn…ej. Z^zNWSPO^FilRos) ¦ N=15:215—25
+1977-06712 ~ Ona. Tł. £M. PutramentJ mp. P[ 21:15
+   T=Ona. Tł. £M. PutramentJ mp ¦ C=P[ ¦ N=21:15
+1977-06713 ~ Pomogli. Tł. K. Kłem. Wc^Wr 51:8.
+   T=Pomogli ¦ R=Tł. ¦ W=K. Kłem ¦ N=51:8
+1977-06714 ~ Biegnące dni £Dnej ćereda_J. /jOpow._J. Tł. H. Klemińska. Wwa, KiW, s. 289.
+   T=Biegnące dni £Dnej ćereda_J. /jOpow._J. ¦ R=Tł. ¦ W=H. Klemińska ¦ M=Wwa ¦ P=KiW ¦ F=s. 289
+1977-06715 ~ Spalanie £pow., fragm.J Styczniowy miękki śnieg. Tł. J. Litwiniuk. L 44:10—1 [z notj.  SEMENOY MANUIL  S1BIRCEY IYAN
+   T=Spalanie £pow., fragm.J Styczniowy miękki śnieg ¦ R=Tł. ¦ W=J. Litwiniuk ¦ C=L ¦ N=44:10—1 ¦ Z=[z notj.
+1977-06719 ~ Na , J<A” przez Atlantyk £Na „RA” Ćerez AtlantikuJ. £Rep. z podróżyj. Tł. J. Godwod. Posł.: W. M. Bachta. Gd., WM, s. 244, tabl. 16, il., portr. Sławni Żeglarze
+   T=Na , J<A” przez Atlantyk …uJ. £Rep. z podróżyj ¦ R=Tł. ¦ W=J. Godwod ¦ R=Posł. ¦ W=W. M. Bachta ¦ M=Gd. ¦ P=WM ¦ F=s. 244, tabl. 16, il., portr.
+1977-06729 ~ W^A ludzie chcą mówić o sobie... Mówią, że sto papierosów... Tł. K. Koszutski. WdWr 5:13.
+   T=W^A ludzie chcą mówić o sobie... Mówią, że sto papierosów... ¦ R=Tł. ¦ W=K. Koszutski ¦ C=WdWr ¦ N=5:13
+1977-06735 ~ Zaczarowane gwiazdy (druk OktjabTO nr 5—6). Pędy czak S.: Nekotorye aspekty frazeologu sovremennoj russkoj razgovornoj reĆi (Na materiale romana I. S. ,,Okoldovannye zvezdy”). ZszNWSPO-(FilRos) 15:95-106.  SIJANIN MAR’JAN zob. KAZANCEY ALEKSANDR, SIJANIN MAR’JAN  SIMONOY KONSTANTIN
+   T=Zaczarowane gwiazdy (druk…). ZszNWSPO-(FilRos) ¦ N=15:95-106
+1977-06739 ~ Nikt nie rodzi się żołnierzem. Tł. J. Laskowska. Cz. 1—2. Wyd. 4. Wwa, MON, s. 388
+   T=Nikt nie rodzi się żołnierzem ¦ R=Tł. ¦ W=J. Laskowska ¦ E=Wyd. 4. ¦ M=Wwa ¦ P=MON ¦ F=s. 388
+1977-06740 ~ ; s. 409. Kolekcja Lit Radź. £Cz. 2 cyklu
+   N=s. 409
+1977-06745 ~ Pamiętnik wojenny £fragm.:_7 Komisarze. Tł. J. Leżakowski P[ 49:15, 20.
+   T=Pamiętnik wojenny £fragm.:_7 Komisarze ¦ R=Tł. ¦ W=J. Leżakowski ¦ N=49:15, 20
+1977-06746 ~ Wywiad. Piesków W. Tł. M. Putrament j 25:3, 7, 9, 11, 15, 17, 19, 23 £nt. ks. „Różne dni wojny”
+   Q=Wywiad ¦ T=Piesków W. ¦ R=Tł. ¦ W=M. Putrament ¦ N=25:3, 7, 9, 11, 15, 17, 19, 23 ¦ Z=£nt. ks. „Różne dni wojny”
+1977-06748 ~ Od Chałchyn-goł go Berlina. Wojciechowski J. ^4czLk 6:128—9
+   T=Od Chałchyn-goł go Berlina. Wojciechowski J. ^4czLk ¦ N=6:128—9
+1977-06750 ~ Diament „Maria” £Almaz ,,Marija”_7. £Pow._J. Tł. A. Szymański. Łódź, WŁ, s. 142
+   T=Diament „Maria” £Almaz ,,Marija”_7. £Pow._J. ¦ R=Tł. ¦ W=A. Szymański ¦ M=Łódź ¦ P=WŁ ¦ F=s. 142
+1977-06753 ~ ; £polem.^J Kuncewicz P. JCL 36:15, Nieuważny F., 36:15
+   T=£polem.^J Kuncewicz P. JCL 36:15, Nieuważny F. ¦ N=36:15
+1977-06755 ~ Ardeńskie namiętności £pow., fragm.^J Pan ma na myśli Rosjan? Tł. M. Romanowska. P( 5:15
+   T=Ardeńskie namiętności £po… ma na myśli Rosjan? ¦ R=Tł. ¦ W=M. Romanowska ¦ C=P( ¦ N=5:15
+1977-06756 ~ Ostrze na ostrze £pow., fragm.J. Tł. T. Orzechowski. TgKl nr 1—11.
+   T=Ostrze na ostrze £pow., fragm.J. ¦ R=Tł. ¦ W=T. Orzechowski ¦ C=TgKl ¦ N=nr 1—11
+1977-06757 ~ Ardeńskie strasti (druk. Novyj Mir76 nr 9—10). Romanowski Z. Pj^5:7
+   T=Ardeńskie strasti (druk. Novyj Mir76 nr 9—10) ¦ A=Romanowski Z. ¦ C=Pj^ ¦ N=5:7
+1977-06759 ~ Tł. S. Ulicki: ,,Arcydzieło Sojewa”. NWz 11:49— 51
+   R=Tł. ¦ W=S. Ulicki ¦ C=NWz ¦ N=11:49— 51
+1977-06761 ~ Fiołkowa dal. Tł. £M. Putrament 7 mmp. P^ 52:15.
+   T=Fiołkowa dal. Tł. £M. Putrament 7 mmp ¦ C=P^ ¦ N=52:15
+1977-06769 ~ Miśniakiewicz Jj Jowit A. hit 48:10.
+   T=Miśniakiewicz Jj Jowit A. hit ¦ N=48:10
+1977-06771 ~ Poranki. Tł. W. Maksymkin. Q?cłi 182:8
+   T=Poranki ¦ R=Tł. ¦ W=W. Maksymkin ¦ N=182:8
+1977-06778 ~ Siedem listów paschalnych £z tego cyklu^J I. Chrystus Zmartwychwstał! V. Dwa strumienie. VI. Ślepota i zaślepienie. VII. Znaczene dogmatu. Tł. A. Hauke-Ligowski. WDr 5:3—16.
+   T=Siedem listów paschalnych…II. Znaczene dogmatu ¦ R=Tł. ¦ W=A. Hauke-Ligowski ¦ C=WDr ¦ N=5:3—16
+1977-06779 ~ £PrzemówienieJ. Polon7£ 40:5
+   T=£PrzemówienieJ. ¦ C=Polon7£ ¦ N=40:5
+1977-06781 ~ £WypowiedźJ. Polgn76J8:5.
+   T=£WypowiedźJ. Polgn76J8:5
+1977-06782 ~ Re&tovskaja N. A.: Sołżenicyn — realia i mistyfikacje [V spore so vremenemj. Tł. Sz. Marych. Wwa, KAW, s. 256.
+   T=Re&tovskaja N. A.: Sołżenicyn — realia i mistyfikacje ¦ Z=[V spore so vremenemj. Tł. Sz. Marych. Wwa, KAW, s. 256.
+1977-06783 ~ Borkowski P. Wd. 13:2 ^słownictwo w utworach A. S._J
+   A=Borkowski P. ¦ C=Wd. ¦ N=13:2
+1977-06789 ~ Ojczyste słowa. Tł. £B. S. KundaJ (BSK). GłL 81:5 [z art. tł.J
+   T=Ojczyste słowa. Tł. £B. S. KundaJ (BSK) ¦ C=GłL ¦ N=81:5 ¦ Z=[z art. tł.J
+1977-06802 ~ Symfonia tęsknoty i nadziei £Velikij kompozitor]. Powieść o Czajkowskim. Tł. S. Niewiadomski. Kr., PWM, s. 395, nlb. 5, tabl. 12, il., portr.
+   T=Symfonia tęsknoty i nadzi…owieść o Czajkowskim ¦ R=Tł. ¦ W=S. Niewiadomski ¦ M=Kr. ¦ P=PWM ¦ F=s. 395, nlb. 5, tabl. 12, il., portr.
+1977-06803 ~ Druga młodość. Tł. £M. PutramentJ mmp. P£ 35:15
+   T=Druga młodość. Tł. £M. PutramentJ mmp ¦ C=P£ ¦ N=35:15
+1977-06805 ~ Piknik na skraju drogi ^Piknik na oboćinęj. Las £LesJ. ^PowieściJ. Tł. I. Lewandowska. Posł.: S. Lem. II. J. Skarżyński. Kr., WL, s. 287. S. Lem Poleca
+   T=Piknik na skraju drogi ^P…s £LesJ. ^PowieściJ. ¦ R=Tł. ¦ W=I. Lewandowska ¦ R=Posł. ¦ W=S. Lem ¦ M=Kr. ¦ P=WL ¦ F=s. 287
+1977-06811 ~ £WypowiedźjJ Do przyjaciół Polaków. N 11:30 £nt kont, z Pol.
+   T=£WypowiedźjJ Do przyjaciół Polaków ¦ C=N ¦ N=11:30 ¦ Z=£nt kont, z Pol.
+1977-06816 ~ Tł. W. Maksymkin: Czy to deszczyk, czy to śnieg. P[ 49:21
+   R=Tł. ¦ W=W. Maksymkin ¦ C=P[ ¦ N=49:21
+1977-06822 ~ ^Wypowiedź^J Historia — najlepszy dramaturg. FI 46:16—7 £nt własnej twórcz. o tematyce hist
+   T=^Wypowiedź^J Historia — najlepszy dramaturg ¦ C=FI ¦ N=46:16—7 ¦ Z=£nt własnej twórcz. o tematyce hist
+1977-06826 ~ Probl: Bawiliśmy się pod twoim oknem... Tł. J. Beher, 5:54—6
+   T=Probl: Bawiliśmy się pod twoim oknem... Tł. J. ¦ C=Beher ¦ N=5:54—6
+1977-06827 ~ ; Czytelnik. Tł. J. Belier, 10:56
+   T=Czytelnik. Tł. J. ¦ C=Belier ¦ N=10:56
+1977-06836 ~ Rzeczy. Tł. W. Dąbrowski. PrzwK46:3.
+   T=Rzeczy ¦ R=Tł. ¦ W=W. Dąbrowski
+1977-06839 ~ Moiseeva G. N. Izyestija^ĄN SSSR. ^r. Ht. j j^yka (ZSRR; ros.) 1:87-90 [Uj
+   T=Moiseeva G. N. Izyestija^…j j^yka (ZSRR; ros.) ¦ N=1:87-90 ¦ Z=[Uj
+1977-06840 ~ Przyboś A. StH 3*339-44
+   T=Przyboś A. StH 3*339-44
+1977-06841 ~ Wójcicka U. SlOr 4:461-4.  śer3enević vadim
+   A=Wójcicka U. ¦ C=SlOr ¦ N=4:461-4
+1977-06843 ~ Tł. M. Wawrzkiewicz: Miasto wielkie, tętniące... NWz 11:5
+   R=Tł. ¦ W=M. Wawrzkiewicz ¦ C=NWz ¦ N=11:5
+1977-06846 ~ Cichy Don. Tł. W. Rogowicz, A. Sta war. T. 1—4. Wyd. 17. Wwa, Czyt, s. 401
+   T=Cichy Don ¦ R=Tł. ¦ W=W. Rogowicz ¦ W=A. Sta ¦ E=Wyd. 17. ¦ M=Wwa ¦ P=Czyt ¦ F=s. 401
+1977-06851 ~ Nauka nienawiści £Nauka nenavisti_/. £Opow._/. Walczyli za ojczyznę £Oni srazalis za Rodinu J. [Pow.J. Los człowieka. Tł. I. Piotrowska, W. Kiwilszo. Wwa, CzyL, s. 304. Bibl. Zwycięstwa.
+   T=Nauka nienawiści £Nauka n…razalis za Rodinu J. ¦ Z=[Pow.J. Los człowieka. Tł…o. Wwa, CzyL, s. 304
+1977-06852 ~ Tł. R. Gorzelski: Próba. Arg^38:8
+   R=Tł. ¦ W=R. Gorzelski ¦ C=Arg^ ¦ N=38:8
+1977-06856 ~ Białokozowicz B.: PoFskie pis a te li o Ś. £W ks.£j Mirovoe znaćenie tvorÓestva M. Śolochova. Moskva 1976, s. 295-305 £z wy po w. aut: S. Gro-chowiak, J. Iwaszkiewicz, J. Jędrzejewicz, B. Kogut, J. Ozga-Michalski, T. Parnicki, J. Putrament, J. Woło-szynowski, S. Zieliński, W. Żukrowski
+   A=Białokozowicz B. ¦ T=PoFskie pis a te li o Ś. …rÓestva M. Śolochova ¦ M=Moskva ¦ D=1976 ¦ Z=£z wy po w. aut: S. Gro-c…liński, W. Żukrowski
+1977-06857 ~ ; SoySlay 5:126J
+   T=SoySlay 5:126J
+1977-06859 ~ Jerszow L. Tł. M. Zielińska. SlOr 4:481—3 -  £rec. ks.: F. G. Birjukov: Chudoźestvennye otkrytija Michaiła Solochova. Moskva 1976_J
+   T=Jerszow L. ¦ R=Tł. ¦ W=M. Zielińska ¦ C=SlOr ¦ N=4:481—3
+1977-06860 ~ Zaworski W.: M. Sz. w polskich przekładach, nauce o literaturze i krytyce literackiej (Bibliografia). StP§0 s. 189—226 £z not. biogr. o aut art, s. 259J
+   A=Zaworski W. ¦ T=M. Sz. w polskich przekła…Bibliografia). StP§0 ¦ N=s. 189—226 ¦ Z=£z not. biogr. o aut art, s. 259J
+1977-06861 ~ £lcL_7- SlOr 3:360—2 /jrec. ks.: M. Andriasov: VeJenskie byli. Moskva 1975J
+   T=£lcL_7- SlOr ¦ N=3:360—2 ¦ Z=/jrec. ks.: M. Andriasov: VeJenskie byli. Moskva 1975J
+1977-06865 ~ Opowiadania znad Donu. Zaworski W. SlOr 4:425—34.  v ŚPITAL’NYJ JURIJ zob. BRUMEL’ VALERIJ, ŚPITAUNYJ JURIJ  ŚTEJN ALEKSANDR
+   T=Opowiadania znad Donu ¦ A=Zaworski W. ¦ C=SlOr ¦ N=4:425—34
+1977-06867 ~ Wersja. Szydłowski R. PgTV£półcz(Wr) s. 2-6.
+   T=Wersja. Szydłowski R. PgTV£półcz(Wr) ¦ N=s. 2-6
+1977-06869 ~ Diariewnia. Dobrolot, Irkuck, Wostoczno — Sibirskoje kniżnoje izdatielstwo £fragm.:J Brzeg Tunguski. Tł. J. Jarco. SłP 159:3
+   T=Diariewnia. Dobrolot, Irk…gm.:J Brzeg Tunguski ¦ R=Tł. ¦ W=J. Jarco ¦ C=SłP ¦ N=159:3
+1977-06872 ~ Zapomniany sen. Tł. W. Kiwilszo. KRnr 20—29
+   T=Zapomniany sen ¦ R=Tł. ¦ W=W. Kiwilszo
+1977-06881 ~ Szymański A. 10:376-81
+   A=Szymański A. ¦ N=10:376-81
+1977-06884 ~ ; z notą o W. Sz., s. 17
+   T=z notą o W. ¦ C=Sz. ¦ N=s. 17
+1977-06891 ~ Zdarzenie w restauracji. Tł. W. Radalińska. jtd^43:26—7
+   T=Zdarzenie w restauracji ¦ R=Tł. ¦ W=W. Radalińska ¦ N=43:26—7
+1977-06893 ~ B. R. Ę<TDram(Gdyjriia) z II s. 1-3
+   T=B. R. Ę<TDram(Gdyjriia) z II ¦ N=s. 1-3
+1977-06894 ~ Gostkowski J. ŚMł 133:6 fdziałaln.lit. i aktorskiej]
+   A=Gostkowski J. ¦ C=ŚMł ¦ N=133:6
+1977-06896 ~ Jarco J. PgTPol-(Wwa[ z VII s. 12-7 [z — Lenart J.
+   T=Jarco J. PgTPol-(Wwa ¦ Z=[ z VII ¦ N=s. 12-7 ¦ Z=[z — Lenart J
+1977-06897 ~ Lipiński A. PgTSło^cki^go(Kog)77/78 2:4-5
+   T=Lipiński A. PgTSło^cki^go(Kog)77/78 ¦ N=2:4-5
+1977-06904 ~ £ldj. PgTPol(Wwa[z VII s. 3 fbiogrj
+   T=£ldj. PgTPol(Wwa ¦ Z=[z VII ¦ N=s. 3
+1977-06906 ~ [Id.J. Tł. G. Strumiłło-Miłosz. PgTDrjjn(Gdynia) z II s. 16-8 ^głównie o roli Jegora ProkudinaJ
+   Z=[Id.J. ¦ R=Tł. ¦ W=G. Strumiłło-Miłosz ¦ N=s. 16-8
+1977-06907 ~ Szukszyna LTł. G. Strumiłło-Miłosz.PgTPol(Wwa) z  VII s. 5-9 £wspomn. o mężu
+   T=Szukszyna LTł. G. Strumiłło-Miłosz.PgTPol(Wwa) z  VII ¦ N=s. 5-9 ¦ Z=£wspomn. o mężu
+1977-06912 ~ wczesny okres twórczości (Zarys problematyki). RkWSPRz 33:191-207
+   T=wczesny okres twórczości (Zarys problematyki) ¦ C=RkWSPRz ¦ N=33:191-207
+1977-06915 ~ Wywiad. Popow S.: „Trzeba pracować!” PgTDram(Gdynia^ z II s. 19—20 £przedr. z LR75 nr 4y
+   Q=Wywiad ¦ A=Popow S. ¦ T=„Trzeba pracować!” PgTDram(Gdynia^ z II ¦ N=s. 19—20 ¦ Z=£przedr. z LR75 nr 4y
+1977-06916 ~ kalina czerwona. PgTDramGdy rua) z II s. 6-9, 14-5 £przedr. z LR76 nr 5
+   T=kalina czerwona. PgTDramGdy rua) z II ¦ N=s. 6-9, 14-5 ¦ Z=£przedr. z LR76 nr 5
+1977-06917 ~ ; z fotjt-Ludzie energiczni. Pawlak E. N 4:27-30
+   T=z fotjt-Ludzie energiczni ¦ A=Pawlak E. ¦ C=N ¦ N=4:27-30
+1977-06918 ~ Wańka Tieplaszyn (druk. LitŚ nr 4). Łastawiecki K. DzB 235:5.
+   T=Wańka Tieplaszyn (druk. LitŚ nr 4) ¦ A=Łastawiecki K. ¦ C=DzB ¦ N=235:5
+1977-06921 ~ Wywiad. ^Zinowiec em. P[32:17 £z  okazji pobytu w Pol.
+   Q=Wywiad ¦ T=^Zinowiec em ¦ C=P[ ¦ N=32:17 ¦ Z=£z  okazji pobytu w Pol.
+1977-06923 ~ Tł. M. Chrzanowski: Chciałem żebyś była... GPł 244:5 fz not7
+   R=Tł. ¦ W=M. Chrzanowski ¦ C=GPł ¦ N=244:5 ¦ Z=fz not7
+1977-06925 ~ ; Sewan. Stdn 21:8.  394
+   T=Sewan ¦ C=Stdn ¦ N=21:8
+1977-06929 ~ Brzózka. Huczą słupy. Liść klonu. Tł. A. Kr ej dliii. LR 5:76—80 £wstęp: N. Kuprijanowa, s. 74-6
+   T=Brzózka. Huczą słupy. Liść klonu ¦ R=Tł. ¦ W=A. Kr ¦ C=LR ¦ N=5:76—80 ¦ Z=£wstęp: N. Kuprijanowa, s. 74-6
+1977-06933 ~ 10128, £WypowiedźJ. KI 45:11 £w ank. KI „Co to znaczy: człowiek kulturalny? ”
+   T=£WypowiedźJ. ¦ C=KI ¦ N=45:11 ¦ Z=£w ank. KI „Co to znaczy: człowiek kulturalny? ”
+1977-06936 ~ Noc po balu. Gajkowski W. £ 2:11
+   T=Noc po balu. Gajkowski W. £ ¦ N=2:11
+1977-06939 ~ fldj. Kd 23:5
+   T=fldj ¦ C=Kd ¦ N=23:5
+1977-06947 ~ £WypowiedŹ£7 Socjalizm i pokój są nierozłączne. WL 11:32-3.
+   T=£WypowiedŹ£7 Socjalizm i pokój są nierozłączne ¦ C=WL ¦ N=11:32-3
+1977-06947-1 ~ TARKOYSKIJ ARSENU
+   T=TARKOYSKIJ ARSENU
+1977-06947-2 ~ 10123. W: Księga trawy. Po pogrzebie N. A. Zabołockiego. Poeci. Portret. Późna dojrzałość. Tł. I. Ratajczak. N 11:12
+   T=Księga trawy. Po pogrzebi…et. Późna dojrzałość ¦ R=Tł. ¦ W=I. Ratajczak ¦ C=N ¦ N=11:12
+1977-06949-2 ~ TATARINOY YITALIJ
+   T=TATARINOY YITALIJ
+1977-06949-3 ~ 10125. W: Tł. W. Maksymkin: Do mnie wróć. KR 41:39
+   R=Tł. ¦ W=W. Maksymkin ¦ C=KR ¦ N=41:39
+1977-06951 ~ Odg£ 1:11 /^sylwetka
+   C=Odg£ ¦ N=1:11
+1977-06958 ~ ; [sttesz.cz. refjJ SgPANKr L 20 nP2 s. 363-4. ' ~
+   Z=[sttesz.cz. refjJ SgPANKr L 20 nP2 ¦ N=s. 363-4
+1977-06961 ~ Borzywój. Tł. T. Chró ściele wski. Pomer 2:31—2 [z wstępem — Hej, żeby tak Wołga — matka... Prawda. Sen Popowa. Tł. J.
+   T=Borzywój ¦ R=Tł. ¦ W=T. Chró ¦ C=Pomer ¦ N=2:31—2 ¦ Z=[z wstępem — Hej, żeby ta…a. Sen Popowa. Tł. J
+1977-06962 ~ Orłowski J.: Aleksy K. Tołstoj. Z dziejów polsko-rosyjskich związków kulturalnych. Lubi. 1974.
+   A=Orłowski J. ¦ T=Aleksy K. Tołstoj. Z dzie…uralnych. Lubi. 1974
+1977-06966 ~ Sen Popowa (druk. Wd nr 28). ^Nawiązj/ Pola-nowski T.: Przekłady A. T. Wd 38/39:10 £dot. noty J. Łobodowskiego przy przekŁj
+   T=Sen Popowa (druk. Wd nr 2… T.: Przekłady A. T. ¦ C=Wd ¦ N=38/39:10 ¦ Z=£dot. noty J. Łobodowskiego przy przekŁj
+1977-06968 ~ Baśnie, bajki, bajeczki. Ludowe bajki rosyjskie. Tł. I. Tuwim. II. J. Makowski. Wyd. 3. Wwa, NK, s. 128. Klasyka Dziecięca.
+   T=Baśnie, bajki, bajeczki. Ludowe bajki rosyjskie ¦ R=Tł. ¦ W=I. Tuwim ¦ E=Wyd. 3. ¦ M=Wwa ¦ P=NK ¦ F=s. 128
+1977-06969 ~ Droga przez mękę. Tł. W. Broniewski. T. 1—3. Wyd. 12. Wwa, Czyt. Kolekcja Lit. Radź.  T. 1: Siostry, s. 322.
+   T=Droga przez mękę ¦ R=Tł. ¦ W=W. Broniewski ¦ E=Wyd. 12. ¦ T=Wwa, Czyt. Kolekcja Lit. Radź.  T. 1: Siostry ¦ N=s. 322
+1977-06969-1 ~ T. 2: Rok osiemnasty, s. 333.
+   T=T. 2: Rok osiemnasty ¦ N=s. 333
+1977-06969-2 ~ T. 3: Pochmurny ranek. Tł. W. Broniewski, W. Rogowicz, s. 419.
+   T=T. 3: Pochmurny ranek ¦ R=Tł. ¦ W=W. Broniewski ¦ C=Rogowicz ¦ N=s. 419
+1977-06970 ~ Łuczyńska L. pWd 11:31—2
+   T=Łuczyńska L. pWd ¦ N=11:31—2
+1977-06972 ~ /^Repka. Russkaja narodnaja skazka v obrabotke A. N. TolstogoJ. Tł. M. Dolińska. II. W. Łosin. Moskwa, Małysz, s. 12. £W jęz. poi.
+   T=/^Repka. Russkaja narodna…tke A. N. TolstogoJ. ¦ R=Tł. ¦ W=M. Dolińska ¦ M=Moskwa ¦ P=Małysz ¦ F=s. 12 ¦ Z=£W jęz. poi.
+1977-06973 ~ ; LI /.
+   T=LI /
+1977-06976 ~ Lubicz K. Flj? 23:10.
+   T=Lubicz K. Flj? ¦ N=23:10
+1977-06982 ~ Zdaniem pisarzy. £Wypow.:J Fiedin K., Gorki M., Rolland R., Szołochow M. P£ 46:7.
+   T=Zdaniem pisarzy. £Wypow.:…and R., Szołochow M. ¦ C=P£ ¦ N=46:7
+1977-06984 ~ ; Filol. Ros., 8.  £Rozdz.J Główne zagadnienia teorii przekładu. Przekład jednostek leksykalnych. Przekład zwrotów frazeologicznych. Stylistyczne zagadnienia przekładu.
+   T=Filol. Ros., 8.  £Rozdz.J…agadnienia przekładu
+1977-06990 ~ /jSarachanowa Aj (as): L. T. przed obiektywem. P 1684:8 £L. T. w fotografii
+   T=/jSarachanowa Aj (as): L. T. przed obiektywem ¦ C=P ¦ N=1684:8 ¦ Z=£L. T. w fotografii
+1977-07003 ~ /Jezierski H._J (H. J.). NKlub 6:24—5
+   T=/Jezierski H._J (H. J.) ¦ C=NKlub ¦ N=6:24—5
+1977-07005 ~ 'Smaga J. ŻL 18:14
+   T='Smaga J. ¦ C=ŻL ¦ N=18:14
+1977-07010 ~ Zmartwychwstanie. Krajewska-Wieczorek A.  PgTPowsz(Łódż) s. 3—7 £z fot., s. 2]t
+   T=Zmartwychwstanie. Krajewska-Wieczorek A.  PgTPowsz(Łódż) ¦ N=s. 3—7 ¦ Z=£z fot., s. 2]t
+1977-07011 ~ Kult. Baczewska A. 35:16—7 £rep. z domu-muzeum L. T. w Moskwie
+   T=Kult ¦ A=Baczewska A. ¦ N=35:16—7 ¦ Z=£rep. z domu-muzeum L. T. w Moskwie
+1977-07015 ~ W samolocie. Tł. H. RUD. Odg^33:12.
+   T=W samolocie. Tł. H. RUD. ¦ C=Odg^ ¦ N=33:12
+1977-07015-1 ~ TOŁSTOJ JAKOV  TRIFONOY JURIJ
+   T=TOŁSTOJ JAKOV  TRIFONOY JURIJ
+1977-07016 ~ Dom na bulwarze £fragmj. Tł. F. Nieuważny. LitŚ 4:138—83.
+   T=Dom na bulwarze £fragmj ¦ R=Tł. ¦ W=F. Nieuważny ¦ C=LitŚ ¦ N=4:138—83
+1977-07018 ~ Biały Bim Czarne Ucho. Łukowski A. B.  NKsJklO—1
+   T=Biały Bim Czarne Ucho. Łukowski A. B.  NKsJklO—1
+1977-07025-1 ~ 10156. Racje bez dowodu £pokazatel’stvaj. /^PowJ. Tl. T. Gosk. Wwa, Czyt., s. 179
+   T=Racje bez dowodu £pokazatel’stvaj. /^PowJ. Tl. T. Gosk ¦ M=Wwa ¦ P=Czyt. ¦ F=s. 179
+1977-07027-1 ~ 10157. Dobrogoszcz M.: Nowelistyka I. T. w latach 1862—1883. BS£ 2:106—11 £tezy rozpr. doktorskiej^
+   A=Dobrogoszcz M. ¦ T=Nowelistyka I. T. w latach 1862—1883 ¦ C=BS£ ¦ N=2:106—11 ¦ Z=£tezy rozpr. doktorskiej^
+1977-07030 ~ Semczuk A., Szyszko T.: O naćale izvestno-sti T. v Pol’śe. Tł. E. S. Brynskij. £W ks. zbjJ Sravni-tel’noe izuĆenie literatur. Leningrad 1976 s. 153—9
+   A=Semczuk A. ¦ A=Szyszko T. ¦ T=O naćale izvestno-sti T. v Pol’śe ¦ R=Tł. ¦ W=E. S. Brynskij ¦ M=Leningrad ¦ D=1976
+1977-07032-1 ~ TVARDOVSKIJ ALEKSANDR
+   T=TVARDOVSKIJ ALEKSANDR
+1977-07032-3 ~ URVANCEV NIKOŁAJ
+   T=URVANCEV NIKOŁAJ
+1977-07032-4 ~ 10159. P: Jacques Noir i Henri Zagoubi czyli zagubiony paszport (Melodramat w jednym akcie i trzech obrazach). Tł. R. Śliwowski. D 8:82—9.
+   T=acques Noir i Henri Zagou…e i trzech obrazach) ¦ R=Tł. ¦ W=R. Śliwowski ¦ C=D ¦ N=8:82—9
+1977-07032-5 ~ UYAR0V JURIJ
+   T=UYAR0V JURIJ
+1977-07032-7 ~ UYAROYA UUDMILA
+   T=UYAROYA UUDMILA
+1977-07032-8 ~ 10161. P: Pasażer pod koniec dnia. Tł. E. Leszczyńska. Od^l 1:63—9.  VAMPILOV ALEKSANDR
+   T=Pasażer pod koniec dnia ¦ R=Tł. ¦ W=E. Leszczyńska ¦ N=1:63—9
+1977-07032-9 ~ 10162. P: Kartka z albumu. Tł. E. Hessen. LR
+   T=Kartka z albumu ¦ R=Tł. ¦ W=E. Hessen
+1977-07033 ~ Młodość. Ni strachu nie czując... (J. Trifonowowi). Wybaczyć mu zechciejcie... Tł. J. Bill. Spałem na wodzie. W kościółku jakimś starym... W Krasnej Pachrze [pośw. A. Twardowskiemu^. Wiosną czterdziestego piątego. Tł. W. Arcimowicz. LR 5:132—6 [z autobiogr.: O sobie, s. 130-1
+   T=Młodość. Ni strachu nie c…yć mu zechciejcie... ¦ R=Tł. ¦ W=J. Bill ¦ R=Tł. ¦ W=W. Arcimowicz ¦ C=LR ¦ N=5:132—6 ¦ Z=[z autobiogr.: O sobie, s. 130-1
+1977-07048 ~ Nieśmiertelny Kościej. Kucharska E.   Yikentij
+   T=Nieśmiertelny Kościej. Kucharska E.   Yikentij
+1977-07049 ~ W zaułku. Stefaniakowa IG: U źródeł prozy radzieckiej. £W ks. zb.jJ 60 Rocznica Wielkiej Socjalistycznej Rewolucji Październikowej. Gd., s. 145—52.
+   T=W zaułku. Stefaniakowa IG…ucji Październikowej ¦ C=Gd. ¦ N=s. 145—52
+1977-07050 ~ Dziennik z Rejonu Specjalnego Chin z lat 1942—1945 £Osobyj Rajon KitająJ. Tł. J. Olszowska. Wstęp, posł., przyp.: A. Halimarski. Wwa, KiW, s. 640, tabl. 4, il., portr.
+   T=Dziennik z Rejonu Specjal…sobyj Rajon KitająJ. ¦ R=Tł. ¦ W=J. Olszowska ¦ M=Wwa ¦ P=KiW ¦ F=s. 640, tabl. 4, il., portr.
+1977-07051-1 ~ YERGASOY IL’JA  VLASOV ALEKSANDR zob. MLODIK  ARKADU, YLASOY ALEKSANDR
+   T=YERGASOY IL’JA  VLASOV AL…DU, YLASOY ALEKSANDR
+1977-07051-2 ~ 10176. Ostanetsja s toboju navsegda (druk. NoyyjL Mir 1976 nr 11—12). Wojciechowski J.: Jeszcze raz wojna? LitŚ4:336-9.  YESELOYSKIJ ALEKSANDR
+   T=Ostanetsja s toboju navsegda (druk. NoyyjL Mir ¦ N=1976 nr 11—12
+1977-07052 ~ ; Zbyrowski Z. glQr 2:246-9 £rec. ks.: I. K. Gorskij: Aleksandr Veselovskij i sovremennost’. Moskva 1975J.  YLAŚIN A.
+   T=Zbyrowski Z. glQr ¦ N=2:246-9 ¦ Z=£rec. ks.: I. K. Gorskij:…nnost’. Moskva 1975J
+1977-07054 ~ Zdobycie Cytadeli Poznańskiej. Tł. [L. HofmanJ. ExP nr 2—103.
+   T=Zdobycie Cytadeli Poznańskiej. Tł. ¦ Z=[L. HofmanJ. ExP nr 2—103.
+1977-07055-1 ~ 10178. P: Klub 12 krzeseł. Tł. B. Piątkowski^. Kar 21:10.  YOLKONSKAJA MARIJA  YILENSKIJ MARK
+   T=Klub 12 krzeseł. Tł. B. Piątkowski^ ¦ C=Kar ¦ N=21:10
+1977-07056 ~ Pamiętnik. £Kijas A._J A. K. StŹ t. 22 s. 279-80.
+   T=Pamiętnik. £Kijas A._J A. K. ¦ C=StŹ ¦ N=t. 22 s. 279-80
+1977-07056-1 ~ 10179. P: Kibic. Tł. £M. PutramentJ mp. Pj^ 21:15
+   T=Kibic. Tł. £M. PutramentJ mp ¦ C=Pj^ ¦ N=21:15
+1977-07057 ~ Kubełki z premią. Tł. £J. KleynyJ YAK. Szp9:14.
+   T=Kubełki z premią. Tł. £J. KleynyJ YAK. ¦ C=Szp ¦ N=9:14
+1977-07057-1 ~ YINOGRADOY ANATOLU
+   T=YINOGRADOY ANATOLU
+1977-07057-3 ~ YINOKUROY EYGENIJ
+   T=YINOKUROY EYGENIJ
+1977-07064 ~ Spotkanie w metro. Tł. T. Olczak KiZ 38:8-9
+   T=Spotkanie w metro ¦ R=Tł. ¦ W=T. Olczak ¦ N=38:8-9
+1977-07067 ~ WdWr: Anatol z Moskwy i Szymon z Warszawy. Oprać. A. O., 24:3
+   T=WdWr: Anatol z Moskwy i Szymon z Warszawy. Oprać. A. O. ¦ N=24:3
+1977-07069-1 ~ 10182. P: Jezioro Niebieskich Noży. Tł. S.  Kamiński. ExP 82:4.
+   T=ezioro Niebieskich Noży. Tł. S.  Kamiński ¦ C=ExP ¦ N=82:4
+1977-07070 ~ Kozieja L: W. W. jako krytyk literatury polskiej. StFil s. 122-52.
+   T=Kozieja L: W. W. jako krytyk literatury polskiej ¦ C=StFil ¦ N=s. 122-52
+1977-07074 ~ Jesion kocha. Tł. £M. Leśniewską}. P 1664:8 £z fot.
+   T=Jesion kocha. Tł. £M. Leśniewską} ¦ C=P ¦ N=1664:8 ¦ Z=£z fot.
+1977-07075 ~ ;uzup. nazw, tł., 1671:14}
+   T=uzup. nazw, tł. ¦ N=1671:14
+1977-07076 ~ Mastera £fragm._}. SMł 137:3 £tekst oryg._}
+   T=Mastera £fragm._} ¦ C=SMł ¦ N=137:3 ¦ Z=£tekst oryg._}
+1977-07083 ~ Światło. Tł. R. Marciniak. PtzrnKJl:15 £z not.J
+   T=Światło ¦ R=Tł. ¦ W=R. Marciniak
+1977-07084 ~ Wypuść ptaszynę. Tł. I. Sikirycki. 21^50:1
+   T=Wypuść ptaszynę ¦ R=Tł. ¦ W=I. Sikirycki ¦ N=50:1
+1977-07090 ~ Tł. £A. Sara-ch ano w aj as. P 1664:8 £nt. własnej twórcz.
+   T=Tł. £A. Sara-ch ano w aj as ¦ C=P ¦ N=1664:8 ¦ Z=£nt. własnej twórcz.
+1977-07095 ~ Bork M. Oprać. £A. Sarachanową} as. P 1671:8 ^sylwetka
+   T=Bork M. Oprać. £A. Sarachanową} as ¦ C=P ¦ N=1671:8
+1977-07099-1 ~ Kasprowiczu, W. Leninie; z fot}.  go). Tł. H. Broniatowska. LR 1:5-50, 2:74-131, 3:47—87, 4:41—79 £wstęp autora: Do czytelnika zagranicznego
+   T=Kasprowiczu, W. Leninie; z fot}.  go) ¦ R=Tł. ¦ W=H. Broniatowska ¦ C=LR ¦ N=1:5-50 ¦ N=2:74-131 ¦ N=3:47—87 ¦ N=4:41—79 ¦ Z=£wstęp autora: Do czytelnika zagranicznego
+1977-07103 ~ £Pawlak E.: Sybir, Czechow i wielka miłość. MczL75 nr 11
+   T=£Pawlak E.: Sybir, Czechow i wielka miłość ¦ C=MczL75 ¦ N=nr 11
+1977-07104 ~ ; omów.J Kondratovic A. InLi£ 1:205—9
+   T=omów.J Kondratovic A. ¦ C=InLi£ ¦ N=1:205—9
+1977-07109 ~ Różowy bocianek. Tł. £M. Hornung}. KR 3:36-7
+   T=Różowy bocianek. Tł. £M. Hornung} ¦ C=KR ¦ N=3:36-7
+1977-07112 ~ Przepastne wyżyny £fragm._}. Tł. i wybór M. Broński. Kit 6:11—25.
+   T=Przepastne wyżyny £fragm._} ¦ R=Tł. i wybór ¦ W=M. Broński ¦ C=Kit ¦ N=6:11—25
+1977-07117 ~ Przyjęcia. Tł. H
+   T=Przyjęcia. Tł. H
+1977-07119-1 ~ 10200. P: Komisja (Pamięci A. T. Twardowskie-
+   T=Komisja (Pamięci A. T. Twardowskie-
+1977-07128 ~ Z notatników... /Jragm.:J Wspomnienia. Myśli o sztuce. Szkice literackie, migawki, spostrzeżenia: Żal. Wódka smimowska. Pouczający wypadek. O dzieciach. Tł. A. Krejdlin. LR 4:102-13 [wstęp: B. Polewoj
+   T=Z notatników... /Jragm.:J…wypadek. O dzieciach ¦ R=Tł. ¦ W=A. Krejdlin ¦ C=LR ¦ N=4:102-13 ¦ Z=[wstęp: B. Polewoj
+1977-07134 ~ Suchanek L.: Tvorćestvo V. Z. JR 2:51—6.  Literatura abchaska  LITERATURA WSPÓŁCZESNA  ISKANDER FAZIL
+   A=Suchanek L. ¦ T=Tvorćestvo V. Z. ¦ C=JR ¦ N=2:51—6
+1977-07139 ~ Kino. Tł. I. Bielska. Itd 3:26-7, 4?26-7 £z fotj.
+   T=Kino ¦ R=Tł. ¦ W=I. Bielska ¦ C=Itd ¦ N=3:26-7, 4
+1977-07140-1 ~ 10218. P: Nosidła. Tł. z ros. H. Szylkin, J. Koniusz. Ndod 11:6-7.
+   T=Nosidła. Tł. z ros. H. Szylkin, J. Koniusz ¦ C=Ndod ¦ N=11:6-7
+1977-07140-2 ~ GULI A GEORGIJ
+   T=GULI A GEORGIJ
+1977-07142 ~ Zacznij swą drogę na Syberii. Tł. z ros. A. Sobecka. Ndod 17:9.  adygejska
+   T=Zacznij swą drogę na Syberii ¦ T=Tł. z ros ¦ T=A. Sobecka ¦ C=Ndod ¦ N=17:9
+1977-07144 ~ Gazel dla Matki. Głos niespokojny. Mojej Muzie (Rondo). Słodkiej Armenii mowę. Tł. A. Międzyrzecki. LR 3:134-6 £wstęp: S. Gajsarjan: W 80 rocznicę urodzin E. Cz., s. 131-^1
+   T=Gazel dla Matki. Głos nie…łodkiej Armenii mowę ¦ R=Tł. ¦ W=A. Międzyrzecki ¦ C=LR ¦ N=3:134-6 ¦ Z=£wstęp: S. Gajsarjan: W 8…in E. Cz., s. 131-^1
+1977-07147 ~ ; Ulice wspomnień. Tł. W. Maksymkin. £[51:21.
+   T=Ulice wspomnień ¦ R=Tł. ¦ W=W. Maksymkin ¦ N=51:21
+1977-07148 ~ Tł. I. Sikirycki: Dwudziesty czwarty rok.. KR 44/45:77
+   R=Tł. ¦ W=I. Sikirycki ¦ C=KR ¦ N=44/45:77
+1977-07150 ~ ; Lepiej ostrożnie mów... 21^45:7
+   T=Lepiej ostrożnie mów... ¦ T=21^ ¦ N=45:7
+1977-07154 ~ ^Wypowiedź?. LR, 12:160-3 £nt. przekł. z lit. pol.J.  GRAŚI ASOT właśc. nazw. Grigorian Aśot
+   T=^Wypowiedź? ¦ C=LR ¦ N=12:160-3 ¦ Z=£nt. przekł. z lit. pol.J

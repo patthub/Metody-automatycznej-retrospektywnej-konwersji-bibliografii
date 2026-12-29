@@ -1,0 +1,165 @@
+1959-22455 ~ A=Dzieduszycki W. ¦ C=Kultura 59 (czes.) ¦ N=22:8 ¦ Z=[/B] ¦ A=[K [imas-Błahutowa M.] (MKB) ¦ C=Panor. ¦ N=27:6
+1959-22460 ~ A=Karcze wska-Markiewicz Z. ¦ C=Ż.r-u/y ¦ N=267:6
+1959-22466 ~ A=Gogol' N. ¦ T=Płaszcz ¦ A=Hugo V. ¦ T=Dzwonnik z Notre Damę ¦ A=Książka, (icz) ¦ C=Z.radom. ¦ N=17:4 ¦ Z=[wyst. w Radomiu]
+1959-22476 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=5, 9, 11, 20, 24
+1959-22498 ~ A=Herbert Z. ¦ T=Drugi pokój ¦ A=Zelenay T. ¦ T=Zielone światło ¦ A=[Kelera J.] Jók. ¦ C=Odra ¦ N=36:12 ¦ Q=[polem.:] ¦ A=[Kubikowski Z.] zk ¦ N=37:12
+1959-22502 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=3, 7, 10. 16, 20, 24
+1959-22521 ~ A=[Leszczyński R.] Leszcz. ¦ C=Tryb.rob. ¦ N=246:4 ¦ A=[Małachowski A.] W.L.N. ¦ C=Przegl.kult. ¦ N=26:6 ¦ Z=[starania o teatr]
+1959-22535 ~ A=Kubicka I. ¦ C=G.ziel
+1959-22537 ~ A=[Solińska 4.] (iws). ¦ C=G. ziel
+1959-22538-1 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=1, 2, 10, 12, 21
+1959-22539 ~ A=Becąue 11. ¦ T=Paiyżanka ¦ A=Giżejewski Z. ¦ C=G. ziel
+1959-22541 ~ A=Broszkiewicz J. ¦ T=Jonasz i błazen ¦ A=Konopacka-Csala K. ¦ C=T eatr ¦ N=1:8 -9 ¦ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=10 ¦ Z=[wkładka)
+1959-22542 ~ A=Gor'kij M. ¦ T=Na dnie ¦ A=Giże-jewski Z. ¦ C=G. ziel
+1959-22544 ~ A=Solinska I. ¦ C=G. ziel
+1959-22545 ~ C=gór. ¦ N=296:4 ¦ A=Ibsen II. ¦ T=John Gabriel Borkman ¦ A=Bąk B. ¦ C=Odra ¦ N=40:8
+1959-22546 ~ A=Giźejew-ski Z. ¦ C=G.ziel
+1959-22549 ~ A=Korzeniowski J. ¦ T=Panna mężatka ¦ A=Kubicka I. ¦ C=G. ziel
+1959-22552 ~ A=Solinska I. ¦ C=G. ziel
+1959-22558 ~ A=Kubicka I. ¦ C=G.ziel
+1959-22563 ~ A=Kubicka I. ¦ C=G. ziel
+1959-22565 ~ A=Sohdnthan F. ¦ T=Porwanie Sabinek ¦ A=Woja-czyński D. ¦ C=Odta ¦ N=8:8
+1959-22567 ~ A=Giżejewski Z. ¦ C=G. ziel
+1959-22569 ~ A=Odojewski W. ¦ C=Teatr ¦ N=6:10—2 ¦ Q=[polem.:] ¦ A=Siwicka Z. ¦ N=9:13 ¦ A=Odojewski W. ¦ N=9:13 ¦ Z=[sprost.]
+1959-22570 ~ A=Solińska I. ¦ C=G. ziel
+1959-22572 ~ A=Słowacki J ¦ T=Fantazy ¦ A=Bąk B. ¦ C=Odra ¦ N=16:8,11
+1959-22573 ~ A=Giżejewski Z. ¦ C=G. ziel
+1959-22576 ~ A=Kubicka I. ¦ C=G. ziel
+1959-22585 ~ T=Lalka w teatrze. Sezon 1957—58 ¦ R=Red. ¦ W=G. Bachtin-Karłowska ¦ W=A. Bunsch ¦ W=E. Burczyk ¦ M=Gd. ¦ P=Państw. Teatr Lalki i Aktora „Miniatura” ¦ F=k. 12, tabl. 32
+1959-22587 ~ A=Galewicz J. ¦ T=A jeśte Liberec oćima polskebo 1 out karę ¦ C=Ceskoslovensky loutkar ¦ N=12:276—7 ¦ Z=[/6]
+1959-22593 ~ A=Tem-poral J.L. ¦ T=Sztuka i pedagogika ¦ C=Teatr Lalek ¦ N=7:32^ ¦ A=Tomaszewska A. ¦ T=Lubelska szopka z dawnych lat ¦ C=Kam. ¦ N=23/24:1,6-7 ¦ Z=[z tekstem szopki]
+1959-22605 ~ A=Matveev G. ¦ T=Czarodziejski kalosz ¦ A=Dutkiewicz L. ¦ C=Kron.besk. ¦ N=5:4 ¦ A=Serafinowicz L. (Dominika) ¦ T=0 słonku, sroce i krasnoludkach ¦ A=Dutkiewicz L. ¦ C=Kron.besk. ¦ N=48:4
+1959-22606 ~ A=Szeiburg-Zarembina E. ¦ T=Najdzielniejszy z rycerzy ¦ A=Dutkiewicz L. ¦ C=Kron. besk. ¦ N=52:5
+1959-22610 ~ A=[Łar będzki Z.] (Łab.i ¦ C=Wiec z. Wybrz. ¦ N=66:3
+1959-22619 ~ A=Leśmian B. ¦ T=Cudowna lampa Aladyna ¦ R=Oprać. ¦ W=J. Dorman ¦ A=[Mężni cki W.] (m.dul.) ¦ C=Dz.batt. ¦ N=227:6
+1959-22622 ~ A=Kriigerowa M. ¦ T=Zaczarowane jabłuszka ¦ A=[Blumski-Rafałowski T.] T.R. ¦ C=GŁIłyńrz. ¦ N=123:3
+1959-22628 ~ A=[Jagoszewski M.] M. J. ¦ C=Dz.tódz. ¦ N=30:3 ¦ Z=[wywiad z H. Rylem]
+1959-22631 ~ A=Tudorovskaja E. ¦ A=Metal-nikov V. ¦ T=Ptasie mleko ¦ A=[Jagoszewski M.] M.J. ¦ C=Dz.tódz. ¦ N=237:3
+1959-22637 ~ A=Morawska J. ¦ T=Dziadek Zmruż Oczko ¦ R=Wg ¦ W=J. Ch. Andersena ¦ A=Galewic z J. ¦ C=Teatr Lalek ¦ N=7:16-7
+1959-22648 ~ A=Sienkiewicz II. ¦ T=W pustyni i w puszczy ¦ R=Adapt. ¦ W=M. Pla-skota ¦ A=[Bieńkowska W.] (bień). ¦ C=Stoi. ¦ N=6:4
+1959-22662 ~ A=Jastrzębska 7. ¦ T=Z wi-  zytą w „Lalce” ¦ C=Sł.powsz. ¦ N=305:4
+1959-22663 ~ A=Lubaszewska L ¦ T=... niezwykła droga teatru „Lalka” i jego zasłużone piętnastolecie ¦ C=Expr. wiec z. ¦ N=27:6
+1959-22668 ~ A=Januszewska U. ¦ T=Krzesiwo ¦ R=Wg ¦ W=J.Ch. Ander-
+1959-22682 ~ A=Januszewska H. ¦ T=Kot w butach ¦ A=Hemar M. ¦ C=Dz. pol.i Żołn. ¦ N=44:2 ¦ A=[Kossowska S.] Big Ben ¦ C=Wiad. ¦ N=10:5 ¦ A=Nowakowski Z. ¦ C=Dz.pol.i Żołn. ¦ N=37:2 ¦ T=Pierwszy teatr dla dzieci ¦ C=Orzeł Biały ¦ N=7:3
+1959-22683 ~ A=Lisiewicz M. ¦ T=Powrót pana Twardowskiego ¦ A=Danile-wiczowa M. ¦ C=Tydz.pol. ¦ N=26:13 ¦ A=Dobek Cz. ¦ C=Dz.pol. i Żołn. ¦ N=152t3 ¦ A=Malinowski I. ¦ C=Tydz.pol. ¦ N=22:13 ¦ A=Terlecki T. ¦ C=Wiad. ¦ N=33:4 ¦ A=[Brandys M.] Zosia. ¦ C=Świat ¦ N=1:21
+1959-22684 ~ Q=[polem.:] ¦ A=Kucowski A.f ¦ N=7:23
+1959-22687-1 ~ -
+1959-22690 ~ A=Broń czy k K. ¦ T=Rejtan ¦ C=Z.lit. ¦ N=35:11
+1959-22704 ~ A=Havlasek J. ¦ C=Nova svoboda (czes.) ¦ N=z 15 III ¦ Z=[/B]
+1959-22715 ~ A=Rusinsky M. ¦ C=Nova svoboda (czes.) ¦ N=z 28 XI ¦ Z=[/#]
+1959-22724 ~ A=Grodzicki A. ¦ T=W Teatrze Narodów ¦ C=Z. IT-ury ¦ N=178:4
+1959-22741 ~ A=Szydłowski R.z ¦ C=Tryb.L. ¦ N=227:4 ¦ Z=[spraw, z wyst. gość. Opery Syczuańskiej]
+1959-22745 ~ A=Mildner E. ¦ T=Przykład godny naśladowania ¦ C=Teatr ¦ N=20:22 ¦ A=Witkowski M. ¦ T=Prostujemy ¦ N=23:17
+1959-22751 ~ A=Marzec J. ¦ T=Występy gościnne SND. ¦ C=G.kr. ¦ N=158:4 ¦ A=Famira E. ¦ C=Ceskoslovensky loutkar ¦ N=7:182—4
+1959-22752 ~ A=Kocvarova M. ¦ T=„Divadelko w Gdańsku ¦ C=Dz.batl. ¦ N=102:3 ¦ Z=[wywiad z J. JanovskynJ
+1959-22763 ~ A=Bogusławski W. ¦ T=Krakowiacy i górale ¦ A=Cimmer F. ¦ A=Stary Z. ¦ C=Nova svoboda (czes.) ¦ N=z 18 IV ¦ Z=[/B]
+1959-22764 ~ A=Stranska A. ¦ C=Dioadelni noviny (czes.) ¦ N=22:5 ¦ Z=[/B]
+1959-22765 ~ A=Vycpalek V. ¦ C=Hudebni rozhledy (czes.) ¦ N=8:337 ¦ Z=[wyst. w Ostrawie
+1959-22767 ~ A=Brandstaetter R. ¦ T=Upadek kamiennego domu ¦ A=Fixa J. ¦ C=Rude prdvo (czes.) ¦ N=z 8 IV ¦ Z=[/B] ¦ A=[Grym P.] Gm. ¦ C=Lidova demokracie (czes.) ¦ N=z 4 IV ¦ Z=[/B]
+1959-22768 ~ A=[Kroh M.] (mkh). ¦ C=Obrana lidu (czes.) ¦ N=z 5 IV ¦ Z=[w Pradze
+1959-22770 ~ A=[Prochazka J.] jp. ¦ C=Svobodne slooo (czes.) ¦ N=z 4 IVa3 ¦ Z=[/S]
+1959-22771 ~ A=Jurandot J. ¦ T=Knock-oul. ¦ A=[Jaros S.] sj. ¦ C=Lidova demokracie (czes.) ¦ N=z 7 VII ¦ Z=[ZBj
+1959-22773 ~ A=Stranska A. ¦ C=Divadelnl noviny (czes.) ¦ N=3:4 ¦ Z=[ZB]
+1959-22774 ~ A=Zapletal A. ¦ C=Młoda fronta (czes.) ¦ N=z 10 VII ¦ Z=[w Pradze
+1959-22776 ~ A=Kann M. ¦ T=Złoty kaczor ¦ A=Bek J. ¦ C=Rovnost (czes.) ¦ N=z 10 X ¦ Z=[ZB]
+1959-22777 ~ A=Kruczkowski L. ¦ T=Pierwszy dzień wolności ¦ A=Gótz F. ¦ C=Divadelm noviny (czes.) ¦ N=9/10:12 ¦ Z=[ZB]
+1959-22778 ~ A=Krzywoszewski S. ¦ T=Diabeł i karczmarka ¦ A=Prochazka J. ¦ C=Slov. Prehl. (czes.) ¦ N=1:25 ¦ C=Teatr ¦ N=l:26 ¦ Z=[Mlada Boleslav]
+1959-22778-1 ~ A=Salaburska K. ¦ T=Krzysztof ¦ A=[Gryrn P.] Gm. ¦ C=Lidova demokracie (czes.) ¦ N=z 25 VIII ¦ Z=[ZB]
+1959-22779 ~ A=Słowacki J. ¦ T=Mazepa ¦ A=Prochazka J. ¦ C=Slov.Prehl. (czes.) ¦ N=10:374
+1959-22780 ~ A=[Prochazka jj jp. ¦ C=Svobodne slovo (czes.) ¦ N=z 28 X ¦ Z=[IB]
+1959-22781 ~ A=Vrbka S. ¦ C=bivadelnl noviny (czes.) ¦ N=11:5 ¦ Z=[ZB]
+1959-22789 ~ A=F otez M. ¦ T=Nasa dramska dela w Pol-jskoj ¦ C=Borba (jugosł.) ¦ N=z 17 V ¦ Z=[ZB]
+1959-22793 ~ A=Beylin K. ¦ A=Rowiński A. ¦ C=Expr.wiecz. ¦ N=114:2
+1959-22794 ~ A=[Bańkowski B.] |(d). ¦ C=Tryb.L. ¦ N=126:2 ¦ Z=[o przedst. w W-wie]
+1959-22819 ~ T=„Theater der Zeit” o naszym teatrze ¦ R=Oprać. ¦ W=J. Sell ¦ C=Teatr ¦ N=19:23 ¦ Z=[po wizycie niem. kry U teatr, w Pol.]
+1959-22823 ~ A=Heidicke M. ¦ C=GŁszczec. ¦ N=75 Dod.lit. ¦ Z=[wg Theater der Zeit nr 3] ¦ N=152 Dod.lit. ¦ Z=[wg Theater der Zeit nr 5/9]
+1959-22824 ~ A=[Messer E.] (Z-a). ¦ C=K.szczec. ¦ N=24:6
+1959-22825 ~ A=Misi orny M. ¦ C=Gł.szczec. ¦ N=44 Dod. lit
+1959-22832 ~ A=Weideli W'. ¦ T=Teatr szwajcarski ¦ R=Tłum. ¦ W=W. Natan son ¦ C=Teatr ¦ N=11:18-20
+1959-22836 ~ A=Brandstaetter R. ¦ T=Milczenie ¦ A=Rembe B. ¦ C=Studiekamraten (szwedz.) ¦ N=2:26 ¦ Z=[/B]
+1959-22837 ~ A=Janzon A. ¦ C=Bonniers Litterara Magasinet (szwedz.) ¦ N=s. 233-4 ¦ Z=[wyst. w Sztokholmie w Teatrze Alle
+1959-22854 ~ A=[Axer E.] e.a. ¦ C=Teatr ¦ N=10:17
+1959-22859 ~ T=Bilans występów teatru leni ngradzki ego ¦ C=Teatr ¦ N=13:23
+1959-22874 ~ A=Treugutt S. ¦ C=Przegl.kult. ¦ N=22:1, 6
+1959-22920 ~ A=Daszewska A. ¦ T=Autobus odchodzi o szóstej ¦ A=Ostrowski A. ¦ C=Radio i Tel. ¦ N=19:21 ¦ Q=[polem.:] ¦ A=Daszewska A. ¦ N=25:21 ¦ A=Stański A. ¦ N=25:21
+1959-22924 ~ A=[Janicki J. ¦ A=Stampil S.t ¦ A=Ze sławski W.*J ¦ T=Matysiakowie ¦ Z=[Pow. rad.] ¦ A=Grochowiak S. ¦ C=Wsp&łcz. ¦ N=21:3
+1959-22929 ~ A=Morgan A ¦ T=Wielki człowiek ¦ R=Adapt
+1959-22930 ~ R=rad. ¦ W=M. Komorowska ¦ W=A« Szen-waldowa ¦ T=Niech źyje król ¦ A=Szydłowski R. ¦ C=Tryb.L. ¦ N=164:4
+1959-22944 ~ A=Tonecki M. ¦ T=Pójdę do niego ¦ A=Ostrowski A. ¦ C=Radio i lei. ¦ N=42:6
+1959-22945 ~ A=lur-genev I. ¦ T=Pustki w kieszeni ¦ A=Szydłowski R. ¦ C=Iryb.L. ¦ N=120:4
+1959-22949 ~ A=Williams T« ¦ T=Tatuowana róża ¦ A=Kamiński S. ¦ C=Tyg.zach. ¦ N=18:7 ¦ A=Szydłowski R. ¦ C=Tryb.L* ¦ N=120:4
+1959-22950 ~ A=Ostrowski A. ¦ C=Radio i TeL ¦ N=11:5
+1959-22956 ~ A=Czapińska W. ¦ T=Sąd nie-ostateczny czyli o rocznej działalności Teatru TV ¦ C=Ekran ¦ N=51/52
+1959-22957 ~ N=27
+1959-22964 ~ A=Kamiński S. ¦ C=Tyg.zach. ¦ N=1—51/52 ¦ Z=[rec. tel.
+1959-22966 ~ A=Kamiński S. ¦ T=Teatr Telewizji Poznańskiej na cenzurowanym ¦ C=C.pozn. ¦ N=85:3 ¦ Q=[polem.:] ¦ A=Hoffmann J. ¦ A=Paluchowski M. ¦ N=97:3 ¦ A=Kamiński S. ¦ N=98:4
+1959-22967 ~ A=Kogut B. ¦ C=Ty&zach* ¦ N=18:6 ¦ N=19:6—7 ¦ N=20:6 ¦ Q=[sprost.:] ¦ N=21:7
+1959-22969 ~ A=[Lasota G.] G.L. ¦ T=TV z Sy-reną ¦ C=Polit* ¦ Z=[prawie w każdym nr pocz. od nr 25]
+1959-22991 ~ A=Misiorny M. ¦ C=Gł*wlkp* ¦ N=34:X ¦ A=Doyle A. Conan ¦ T=Żebrak ¦ A=[Kubikowski Z.] zk. ¦ C=Odra ¦ N=24:12
+1959-22994 ~ A=Ritt J. ¦ C=Tryb.L* ¦ N=132-4
+1959-22996 ~ Z=[Fot. z przedst.] ¦ C=DiaL ¦ N=7 ¦ Z=[wkładka]
+1959-22997 ~ A=Diirrennratt F. ¦ T=Jesienny wieczór ¦ A=[Elczaska H.] (HA ¦ C=Stoi* ¦ N=6:4
+1959-22998 ~ A=Perski L. ¦ C=PrzegL kult* ¦ N=47
+1959-23006 ~ A=Eisenreich H. ¦ T=Czym źyją i od czego umierają? ¦ A=Kaźmierczak B. ¦ C=Ekran ¦ N=18:15
+1959-23009 ~ A=Flaubert G. ¦ T=Pani Bovary ¦ R=Adapt. ¦ W=J. Wilczek ¦ A=Beylin K. ¦ C=Expr,wiecz. ¦ N=48 [49]:6 ¦ A=Czapińska W. ¦ C=Ekran ¦ N=10:20
+1959-23012 ~ A=(M. Kos). ¦ C=Ź. JF-wy ¦ N=49:6
+1959-23030 ~ A=Maupassant G. de ¦ T=Naszyjnik ¦ A=Kaźmierczak B. ¦ C=Ekran ¦ N=32:14
+1959-23043-1 ~ A=Riddle W. ¦ T=Wygrywa nr 247
+1959-23056 ~ A=Szydłowski R. ¦ C=Tryb.L. ¦ N=297:4 ¦ A=[Słomczyński M.] Alex Joe ¦ T=Powiem wam kto zabił ¦ A=Czapińska W. ¦ C=Ekran ¦ N=11:6
+1959-23057 ~ A=[Słomczyński M.] Alex Joe ¦ T=Umarły zbiera oklaski ¦ R=Adapt. tel. ¦ W=J. Słotwińskiego ¦ A=[Szydłowski R.J R.Sz. ¦ C=Tryb.  L. ¦ N=162:6
+1959-23059 ~ A=Słowacki J
+1959-23065 ~ A=Żmij D. ¦ C=Dial. ¦ N=8:149:51
+1959-23081-1 ~ C=Tryb.rob. ¦ N=38:7 ¦ C=Teatr ¦ N=1:12
+1959-23082 ~ -
+1959-23083 ~ A=Broszkiewicz ¦ N=102:7
+1959-23085 ~ A=Rusinek K. ¦ C=Teatr ¦ N=24: : 19—21 ¦ Z=[przemów, jubil. na uroczyst. w Kr.]
+1959-23087 ~ C=Teatr ¦ A=Adwentowicz K. ¦ T=Praca nad rolą Hamleta ¦ N=14:4—5 ¦ A=Górecki W. ¦ N=s. 6 ¦ A=Borecka I. ¦ N=s. 10 ¦ A=Kwaskowski S. ¦ N=s. 10—1 ¦ A=Natanson W. ¦ N=s. 4 ¦ A=Papće S. ¦ N=s. 5—6 ¦ A=Ronard-Bujański J. ¦ N=s. 7—9 ¦ A=Strachocki J. ¦ T=Adwentowicz w Teatrze im. Bogusławskiego ¦ N=s. 7
+1959-23097 ~ Q=Wywiady ¦ A=Bonusiak E. ¦ C=Panor. Pótn. ¦ N=15:16
+1959-23120 ~ A=Macierakowski J. ¦ A=Kellner L ¦ C=Teatr ¦ N=19:21
+1959-23125 ~ C=Z.IT-uy ¦ N=92:2 ¦ N=95:5 ¦ Z=[nekrologi]
+1959-23148 ~ A=Hebanowski S. ¦ C=Progr. T. Fredry (Gniezno)
+1959-23151 ~ C=Progr. T. Nar. (W-wa) ¦ N=1958/59
+1959-23153 ~ A=Terlecki T. ¦ C=Wiad. ¦ N=51/52: :14—5
+1959-23156 ~ A=Wróblewski A. ¦ C=Enc. wspótcz. ¦ N=8:343—5
+1959-23162 ~ A=Iwaszkiewicz J. ¦ C=Progr.T.Nar. (W-wa) ¦ N=1958/59
+1959-23164 ~ A=Natanson W. ¦ C=Theatre en PoL ¦ N=<:5—7
+1959-23178 ~ C=Ź.JF-wy ¦ N=53—56 ¦ Z=[nekrologi]
+1959-23191 ~ A=[Rowiński A.] (A. Row.) ¦ C=Expr.wiecz. ¦ N=165:2 ¦ Z=[wspomn. pośmiertne]
+1959-23229 ~ A=M. Pattison M. ¦ T=Wspomnienie o mej babci H.M. ¦ C=Świat ¦ N=37:20—1
+1959-23237 ~ A=Skinner C. Otis ¦ T=Madame Modjeska ¦ R=Tłum. ¦ W=A. Dębnicki ¦ C=Pam. teatr. ¦ N=4:559:72
+1959-23260 ~ A=Schiller L. ¦ T=Od zbieracza i inscenizatora ¦ C=Progr. T. Węgierki (Białystok)
+1959-23297 ~ A=Bonusiak E. ¦ C=Archip. ¦ N=2:3 ¦ Z=Lwyw.] ¦ A=(czo) ¦ T=Złote gody z Melpomeną ¦ C=Z.alszt. ¦ N=16:8
+1959-23299 ~ A=Marek Sz. ¦ C=Z.alszt. ¦ N=11:4
+1959-23316 ~ C=Zuierc- ¦ N=6:4 ¦ Z=[wywiadj
+1959-23324 ~ A=Cybulski Z. ¦ C=SzkMŁ ¦ N=312:3 ¦ Z=[wypow.]
+1959-23328 ~ A=[Bańkowski B.] (b) ¦ T=Polski reżyser na stypendium we Włoszech ¦ C=Tryb.L. ¦ N=34:3 ¦ Z=[not.]
+1959-23329 ~ A=Dryll I. ¦ A=Wyrzykowska K. ¦ C=DzSódz. ¦ N=311/312.4
+1959-23333 ~ A=Dzieduszycki W. ¦ C=Si. poi. ¦ N=3:2
+1959-23337 ~ A=Kaźmier czak B. ¦ C=Ekran ¦ N=31:4 ¦ A=Padwa W. ¦ C=Dz.l. ¦ N=289:6
+1959-23347 ~ C=Wiecz.Wybrz. ¦ N=274:4 ¦ A=Witwinska E. ¦ C=Kraj ¦ N=12:16
+1959-23350 ~ A=[Lubaszewska 1.] (i.I.^. ¦ C=Expr.wiecz. ¦ N=138:3
+1959-23357 ~ Q=Wywiady ¦ A=[Ostrowska R.] r.o. ¦ C=Pom. ¦ N=11:4
+1959-23374 ~ T=,,Gdy myślę: ojciec ¦ C=Świat ¦ N=39:15 ¦ Z=[wspomn. córki S.J
+1959-23376 ~ A=Rudnicki D. ¦ C=Panor. Pótn. ¦ N=40:14
+1959-23383 ~ A=Fogiel L. ¦ C=Ź. W-wy (Bod.) ¦ N=12:3
+1959-23437 ~ C=Z. W-wy ¦ N=41—43 ¦ Z=[nekrologii
+1959-23441 ~ A=Kopalko Z. (wnuk). ¦ C=Teatr ¦ N=17:13 ¦ Z=[wspomn. pośmiertne]
+1959-23446 ~ A=Bielecki T. ¦ C=Spójrz. ¦ N=83 [85]:3 ¦ Z=[wywiad]
+1959-23451 ~ A=Polsa-kiewicz Z. ¦ C=Spójrz. ¦ N=83 [85]:3
+1959-23452 ~ T=Z życia wybitnej artystki ¦ C=Spójrz. ¦ N=83 [85]:3
+1959-23461 ~ A=Ornatowski Z. ¦ C=Zotn.pol. ¦ N=12:15
+1959-23505 ~ A=[Boniecka E.] Ebon| ¦ T=Skuszanka o inscenizacji „Burzy [W. Szekspi  ra] w Warszawie ¦ C=K.pol. ¦ N=291:4 ¦ Z=[wywiad]
+1959-23506 ~ T=Irena Skwierczyńska. 40 lat pracy na scenie. 28 września 1959 ¦ M=W-wa ¦ P=Państw. Teatr Ziemi Maz. w W-wie ¦ F=ss. 16
+1959-23512 ~ A=[Ziegenhirte J.] (jota) ¦ T=Podwójne złote gody H.S. ¦ C=Dz.batt ¦ N=69:8
+1959-23522 ~ A=[Boniecka E.] (Ę. Bon.). ¦ C=K.pol. ¦ N=38.4 ¦ Z=[wywiad]
+1959-23523 ~ A=[Danilewiczowa M.] Szperacz ¦ T=Szyfman o życiu teatralnym w Polsce ¦ C=Wiad. ¦ N=48 [43]: 1
+1959-23524 ~ A=[Maśliński J.] J.M. ¦ C=Ż.lit. ¦ N=45:10 ¦ A=Para J. ¦ C=Teatr ¦ N=24:13 ¦ A=[Vogler H.] H.V. ¦ C=Dz.pol ¦ N=253:3
+1959-23526 ~ A=Malecha H. ¦ C=Zotn, Woln ¦ N=113:1, 5
+1959-23530 ~ T=50-lecie pracy artystycznej Gwidona Trzywdai^Rakow  skiego. 4IV 1959 r. ¦ M=[Gd.] ¦ F=ss. 15, portr
+1959-23534 ~ T=Wysokie odznaczenie dla aktora ¦ C=Dz.batt. ¦ N=190:2 ¦ Z=[not.] ¦ T=Dziś oklaskujemy T.Wr ¦ C=Dz,pol. ¦ N=82:3 ¦ Z=[not.]
+1959-23538 ~ A=[Bieniewski H.J H.B. ¦ C=Świat ¦ N=40:16—7
+1959-23544 ~ A=[Bańkowski B.] (d) ¦ T=40-lecie pracy artystycznej S.W. ¦ C=Tryb,L ¦ N=250:8 ¦ Z=[not.]
+1959-23546 ~ A=Dybowski J.T. ¦ T=Kilka słów o S.W. ¦ C=Progr.T.Batt. (Koszal.)
+1959-23548 ~ A=Święcicki B.W. ¦ C=Gt, Wybrz. ¦ N=227:5
+1959-23556 ~ A=[Surówka B.] (bo) ¦ T=Zmarł W.Z. ¦ C=Dz.zach. ¦ N=279:2
+1959-23559 ~ A=Szczublewski J. ¦ A=Szwankowski E. ¦ T=Alojzy Żółkowski — syn ¦ W=Korzeniewski B. ¦ R=Przedmowa ¦ E=Wyd. 1. ¦ M=W-wa ¦ P=PIW ¦ F=ss. IX, 251, tabl. 25t biblio^.

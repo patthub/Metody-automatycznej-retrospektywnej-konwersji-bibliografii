@@ -1,0 +1,460 @@
+1946-03542 ~ ; Warszawa — Wrocław, nr 51 s. [24] [z ilustr.]
+   T=Warszawa — Wrocław ¦ N=nr 51 ¦ Z=[z ilustr.]
+1946-03545 ~ ; Za Odrę, hen precz! nr 55 s. 17 [z ilustr. S. Tópfera]
+   T=Za Odrę, hen precz! ¦ N=nr 55 s. 17 ¦ Z=[z ilustr. S. Tópfera]
+1946-03546 ~ Szpilki: Bubski, nr 45 s. 6
+   T=Szpilki: Bubski ¦ N=nr 45 s. 6
+1946-03548 ~ ; Dni bezmięsne, nr 17 s. 7, Groźny objaw, nr 52 s. 9
+   T=Dni bezmięsne, nr 17 s. 7, Groźny objaw ¦ N=nr 52 s. 9
+1946-03589 ~ [W:] Świerszczyk: [Inc.] Ach ten wiatr, pusty wiatr..., nr 12 s. [1] [z rys.]
+   T=Świerszczyk: [Inc.] Ach ten wiatr, pusty wiatr... ¦ N=nr 12 ¦ Z=[z rys.]
+1946-03590 ~ ; Braciszkowie z całego świata, nr 3 s. [1]
+   T=Braciszkowie z całego świata ¦ N=nr 3
+1946-03593 ~ ; [Inc.] Głośno trąbka gra na wietrze..., nr 7 s. [1] [z rys.]
+   T=[Inc.] Głośno trąbka gra na wietrze... ¦ N=nr 7 ¦ Z=[z rys.]
+1946-03596 ~ ; [Inc.] Mruży ślepia kocur..., nr 2 s. [1] [z rys.]
+   T=[Inc.] Mruży ślepia kocur... ¦ N=nr 2 ¦ Z=[z rys.]
+1946-03598 ~ ; [Inc.] W chłodnym blasku księżycowym..., nr 31 s. [1] [z rys.]
+   T=[Inc.] W chłodnym blasku księżycowym... ¦ N=nr 31 ¦ Z=[z rys.]
+1946-03599 ~ ; W kraju z bajki, nr 3 s. [16] [z rys.]
+   T=W kraju z bajki ¦ N=nr 3 ¦ Z=[z rys.]
+1946-03601 ~ ; [Inc.] Żadne dziecko się nie leni.... nr 29 s. [1] [z rys.]
+   T=[Inc.] Żadne dziecko się nie leni.... ¦ N=nr 29 ¦ Z=[z rys.]
+1946-03612 ~ ;] Przyj.: Bolechowy gród, nr 32/33 s. 26 — 27
+   T=] Przyj.: Bolechowy gród ¦ N=nr 32/33 s. 26 — 27
+1946-03633 ~ Świerszczyk: Dom czarodzieja, nr 9 s. 6 — 7 [z rys.]
+   T=Świerszczyk: Dom czarodzieja ¦ N=nr 9 s. 6 — 7 ¦ Z=[z rys.]
+1946-03644 ~ ; 17 styczeń 1945, nr 3 s. 2 —3
+   T=17 styczeń ¦ N=1945, nr 3 s. 2 —3
+1946-03653 ~ Paderewski. Montreal Parizeau. [W języku francuskim]. [Zab.].
+   T=Paderewski. Montreal Parizeau ¦ Z=[W języku francuskim] ¦ Z=[Zab.]
+1946-03655 ~ Tchaikovsky. Buenos Aires Biblioteca Nueva. [W języku hiszpańskim]. [Zab.].
+   T=Tchaikovsky. Buenos Aires Biblioteca Nueva ¦ Z=[W języku hiszpańskim] ¦ Z=[Zab.]
+1946-03656 ~ Tchaikovsky. Montreal Parizeau. [W języku francuskim]. [Zab.].
+   T=Tchaikovsky. Montreal Parizeau ¦ Z=[W języku francuskim] ¦ Z=[Zab.]
+1946-03659 ~ [W:] Hora. Sł. Ml. czerwiec s. 6.
+   T=Hora ¦ T=Sł. Ml. czerwiec ¦ N=s. 6
+1946-03659-1 ~ Szabat. Sł. Ml. grudzień s. 7.
+   T=Szabat ¦ T=Sł. Ml. grudzień ¦ N=s. 7
+1946-03660 ~ [P:] Szewet achim gam jachad (Pamięci bohaterów krakowskiego ghetta). Sł. Ml. sierpień s. 8 -9 [w języku polskim].
+   T=Szewet achim gam jachad (…a). Sł. Ml. sierpień ¦ N=s. 8 -9 ¦ Z=[w języku polskim]
+1946-03661 ~ Simchat Hora (Jak narodziła się i rozwijała Hora). Sł. Ml. wrzesień s. 12 -14, 22 [z ilustr.].
+   T=Simchat Hora (Jak narodzi…a). Sł. Ml. wrzesień ¦ N=s. 12 -14, 22 ¦ Z=[z ilustr.]
+1946-03687-1 ~ Kiepurze], —
+   T=Kiepurze]
+1946-03704 ~ Z Warszawy do Wrocławia droga wiodła przez Zaleszczyki, Bukareszt, Belgrad, Mediolan, Paryż, Pireneje, Anglię, Afrykę... SI. Pol. nr 42 s. 3
+   T=Z Warszawy do Wrocławia d…t, Belgrad, Mediolan ¦ M=Paryż ¦ P=Pireneje, Anglię, Afrykę... SI. Pol. nr 42 ¦ F=s. 3
+1946-03709 ~ Dz. Pol., Mł. Rzeczposp., Od A do Z [liczne artykuły].
+   T=Dz. Pol., Mł. Rzeczposp., Od A do Z ¦ Z=[liczne artykuły]
+1946-03710 ~ [W:] Iskierki Bydg. 1945/46: Bydgoszcz wolna, nr 4 s. 3
+   T=Iskierki Bydg ¦ T=1945/46: Bydgoszcz wolna ¦ N=nr 4 s. 3
+1946-03711 ~ ; Lutowa bajka, nr 4 s. [16]
+   T=Lutowa bajka ¦ N=nr 4 ¦ Z=[16]
+1946-03715 ~ ; Przygoda Tomka, nr 5 s. [16]
+   T=Przygoda Tomka ¦ N=nr 5 ¦ Z=[16]
+1946-03717 ~ ; Widowisko jasełkowe w 1 odsłonie, nr 3 s. 9 12 [utwór sceniczny]
+   T=Widowisko jasełkowe w 1 odsłonie ¦ N=nr 3 s. 9 ¦ Z=[utwór sceniczny]
+1946-03721 ~ [P:] Iskierki Bydg.: 1945/46: Bohaterowie pracy, nr 5 s. 8 — 9
+   T=Iskierki Bydg.: 1945/46: Bohaterowie pracy ¦ N=nr 5 s. 8 — 9
+1946-03723 ~ Miastu nad Brdą. [Poezje]. Okł. proj. Z. Wesołek. Bydgoszcz „Nauka” Pomorska  Spółdz. Księgarska i Papiernicza, ss. 75
+   T=Miastu nad Brdą. [Poezje]. Okł. proj. Z. Wesołek ¦ M=Bydgoszcz ¦ P=„Nauka” Pomorska  Spółdz. Księgarska i Papiernicza ¦ F=ss. 75
+1946-03724 ~ Rec. zob. 5325.  Franciszek Grott: Dni pod niebem: I. Bohaterskiemu miastu: Ulica nad Brdą. Stare śpichlerze. Fara. Klaryski. Nad śluzami. Siersz do ziemi. Zaułek. Egzekucja (Straconym nauczycielom). 21 stycznia. II. Rozdarta ziemia: Straconym. W okopach. Na śmierć Tetmajera. Pieśń uwięzionych. Do światła. Matce przyjaciela. III. Skalista granica: W górach. Skłon dnia. Ulewa. Codzienny widok. Wiatr halny. O wschodzie. IV. Spojrzenie za siebie: Dwie drogi. W majowy wieczór. W niedzielę. Dzień jesienny. Dni pod niebem. Melancholia. Miasto się budzi. Wigilia. Świt w miasteczku. Nasza młodość. O szarym człowieku. Marsz. My i wy
+   A=Franciszek Grott ¦ T=Dni pod niebem: I. Bohate…ieku. Marsz. My i wy
+1946-03725 ~ Zofia Strzelecka: Mowa serdeczna: I. Sercem związane: Wyzwolonej Bydgoszczy. Ogród botaniczny. Dom Sztiki. Powrót. II. Chopin: Preludium deszczowe. Polonez Es-Mol. Marsz żałobny. III. Siejba bolesna: Listopad 1913. Warszawa. Kontakt. IV. Drugie życie: De profundis... Kuszenie umarłych. Twórczość. Już nie patrzę za siebie... Skrzydła. Chandra jesienna. Wcielenie. Oczy zasypał popiół... Padam śniegiem... Gdy wszystko... Wtajemniczenie. Most. Owoc ciszy.
+   A=Zofia Strzelecka ¦ T=Mowa serdeczna: I. Sercem…ie. Most. Owoc ciszy
+1946-03730 ~ [W:] Walka Ml.: Ballada o Racheli, nr 28 s. 9
+   A=Walka Ml. ¦ T=Ballada o Racheli ¦ N=nr 28 s. 9
+1946-03749 ~ Od Karpat nad Bałtyk. Opowieść. Z iluslr. Jerzego Karolaka. Warszawa Czytelnik, ss. 284, 2 nlb.
+   T=Od Karpat nad Bałtyk. Opowieść. Z iluslr. Jerzego Karolaka ¦ M=Warszawa ¦ P=Czytelnik ¦ F=ss. 284, 2 nlb.
+1946-03750 ~ Pruski huzar. Powieść. [Okł. rys.] A. Ch. Kraków Krakowskie Tow. Wyd. Banek i Sp., ss. 183
+   T=Pruski huzar. Powieść. [Okł. rys.] A. Ch ¦ M=Kraków ¦ P=Krakowskie Tow. Wyd. Banek i Sp. ¦ F=ss. 183
+1946-03752 ~ Na mroźnym szlaku. Powieść dla młodzieży. Włocławek Nakł. Księg. Powszechna i Druk. Diecezjalna, ss. 104.
+   T=Na mroźnym szlaku. Powieś… i Druk. Diecezjalna ¦ N=ss. 104
+1946-03753 ~ W krainie śniegów. Powieść dla młodzieży. [Okł. proj.] M. Rom. Włocławek Księg. Powszechna i Druk. Diecezjalna, ss. 93, 1 nlb
+   T=W krainie śniegów. Powieś… i Druk. Diecezjalna ¦ N=ss. 93, 1
+1946-03755 ~ [W:] G. Kuj.: Bałtyku! nr 168 s. 3
+   T=G. Kuj.: Bałtyku! ¦ N=nr 168 s. 3
+1946-03756 ~ ; Cóż mam powiedzieć? nr 56 s. 3
+   T=Cóż mam powiedzieć? ¦ N=nr 56 s. 3
+1946-03758 ~ ; Matko! nr 119 s. 3
+   T=Matko! ¦ N=nr 119 s. 3
+1946-03759 ~ ; Młodości! nr 75 s. 3
+   T=Młodości! ¦ N=nr 75 s. 3
+1946-03760 ~ ; Nasze miasto. [Rewia — Fragm.:] Pieśń o ziemi kujawskiej. Dziwna opowieść. Włocławku! W którąś niedzielę. O komitecie. O śmieciach. O zebraniu. W piwnicy mojej. Włocławku nasz, nr 57 s. 3 [z not. inf. A. Tur-czynowicza]
+   T=Nasze miasto. [Rewia — Fr…ojej. Włocławku nasz ¦ N=nr 57 s. 3 ¦ Z=[z not. inf. A. Tur-czynowicza]
+1946-03765 ~ ; Warszawo! nr 172 s. 3
+   T=Warszawo! ¦ N=nr 172 s. 3
+1946-03766 ~ ; Zmartwychwstał Pan! nr 93 s. 1
+   T=Zmartwychwstał Pan! ¦ N=nr 93 s. 1
+1946-03769 ~ Nauk
+   T=Nauk
+1946-03776 ~ G. Kuj.: [liczm* artykuły].
+   T=G. Kuj. ¦ Z=[liczm* artykuły]
+1946-03778 ~ Gdy zachód był dziki. Powieść sensacyjna. [Okł. ilustr.] W. D. [B. m. w.] Księg. Spółdz. Na straży, ss. 96.
+   T=Gdy zachód był dziki. Pow…m. w.] Księg. Spółdz ¦ C=Na straży ¦ N=ss. 96
+1946-03783 ~ [W:] Tryb. Rob.: Baranek z cukru, nr 109 s. 5
+   T=Tryb ¦ T=Rob.: Baranek z cukru ¦ N=nr 109 s. 5
+1946-03789 ~ - Zapomniana rewolucja. Przekrój nr 46 s. [8—9] [o rewolucji 1846 r.
+   T=Zapomniana rewolucja ¦ C=Przekrój ¦ N=nr 46 ¦ Z=[o rewolucji 1846 r.
+1946-03791 ~ Juliusz Szylong czyli ludzie są ludźmi. Komedia w 3 aktach. Z przedmową Konrada Górskiego. Oki. proj. Z. Wesołek. Bydgoszcz Nauka, ss. 126
+   T=Juliusz Szylong czyli lud…ki. proj. Z. Wesołek ¦ M=Bydgoszcz ¦ P=Nauka ¦ F=ss. 126
+1946-03800 ~ /. K. P.: Ich matki, nr 40 s. 3
+   T=/. K. P.: Ich matki ¦ N=nr 40 s. 3
+1946-03814 ~ [W:] Sztandar L.: Ballada o zaginionym marynarzu, nr 203 s. 1
+   A=Sztandar L. ¦ T=Ballada o zaginionym marynarzu ¦ N=nr 203 s. 1
+1946-03820 ~ ; Na Ludowe Święta, nr 155 s. [1 ]
+   T=Na Ludowe Święta ¦ N=nr 155 ¦ Z=[1 ]
+1946-03838 ~ muzyka]
+   T=muzyka]
+1946-03845 ~ W sprawie prawnuka po kądzieli Tadeusza Kościuszki. Kuzn.nr8s. 12
+   T=W sprawie prawnuka po kąd…uszki. Kuzn.nr8s. 12
+1946-03850 ~ Hier. Souvenirs. Paris fiditions du Pa-vois, ss. 300, 2 nlb.
+   T=Hier. Souvenirs. Paris fiditions du Pa-vois ¦ N=ss. 300, 2
+1946-03854-2 ~ Zwycięstwo matki. Tryb. Dolnośl. nr 159, 165.
+   T=Zwycięstwo matki ¦ C=Tryb. Dolnośl. ¦ N=nr 159
+1946-03873 ~ [W:] Kuźn.: Ballada zimowa, nr 6 s. 6
+   T=Kuźn.: Ballada zimowa ¦ N=nr 6 s. 6
+1946-03877 ~ ; Lublin 1946, nr 30 s. 1
+   M=Lublin ¦ D=1946
+1946-03891 ~ [P:] Zryw : Fragmenty dziennika Marii S., nr 8 s. 7
+   T=Zryw : Fragmenty dziennika Marii S. ¦ N=nr 8 s. 7
+1946-03900 ~ W piastowskich grodach Pomorza Zachodniego. Szczecin Komitet 1 Obchodu „Trzymamy Straż nad Odrą” Czytelnik, ss. 70, 1 nlb
+   T=W piastowskich grodach Pomorza Zachodniego ¦ M=Szczecin ¦ P=Komitet 1 Obchodu „Trzymamy Straż nad Odrą” Czytelnik ¦ F=ss. 70, 1 nlb
+1946-03909 ~ Po siedmiu latach w kraju Kasprowicza i Przybyszewskiego. Arkona nr lis. 1—3 [polemika: H. W.: Spodziewać się należy... Robotnik Kujaicski nr 259 s. 4]
+   T=Po siedmiu latach w kraju…. Arkona nr lis. 1—3 ¦ Z=[polemika: H. W.: Spodzie…jaicski nr 259 s. 4]
+1946-03916 ~ W okowach i w walce. Wiersze z lat 1939 -1944. Ilustracje autora. Monachium — Rzym Księgarnia Polska, ss. 29, 2 nlb. [Zab.].
+   T=W okowach i w walce. Wier…je autora. Monachium ¦ M=Rzym ¦ P=Księgarnia Polska ¦ F=ss. 29, 2 nlb. ¦ Z=[Zab.]
+1946-03918 ~ Pisanki. [Poemat]. Okładka, pismo i rysunki Wfojciecha] Jastrzębowskiego. Londyn Światowy Związek Polaków z Zagranicy, ss. 30.
+   T=Pisanki. [Poemat]. Okładk…ha] Jastrzębowskiego ¦ M=Londyn ¦ P=Światowy Związek Polaków z Zagranicy ¦ F=ss. 30
+1946-03920 ~ Płomyk. Rózgi nr 9 s. 3 Z tej i z tamtej strony „żelaznej kurtyny” [z komentarzem red. i wierszowaną odpowiedzią J. Minkiewicza pt.: Wyjaśnienie]
+   T=Płomyk ¦ C=Rózgi ¦ N=nr 9 s. 3 ¦ Z=[z komentarzem red. i wie…za pt.: Wyjaśnienie]
+1946-03922 ~ [W:] Żołn. Pol.: Fraszki. [Z tego cy-klu:] Na trzech (senatorów). Na czterech, nr 41 s. 21
+   T=Żołn. Pol.: Fraszki. [Z t…atorów). Na czterech ¦ N=nr 41 s. 21
+1946-03923 ~ ; O królu Humbcrcic. O zrozpaczonym Z. Nowakowskim. Letnik w cywilu (Z ros.), nr 23 s. 13
+   T=O królu Humbcrcic. O zroz…ik w cywilu (Z ros.) ¦ N=nr 23 s. 13
+1946-03929 ~ [P:] Żołn. Pol.: Arystokrata (Spowiedź aktualna), nr 47 s. 21
+   T=Żołn. Pol.: Arystokrata (Spowiedź aktualna) ¦ N=nr 47 s. 21
+1946-03932 ~ ; Mój ojciec u marł..., nr 21 s. 10 11 [z rys.]
+   T=Mój ojciec u marł... ¦ N=nr 21 s. 10 ¦ Z=[z rys.]
+1946-03938 ~ Agencja L. I. P. A. donosi z Terenów Sobaczych... Kocynder nr 37 s. 3
+   T=Agencja L. I. P. A. donosi z Terenów Sobaczych... ¦ C=Kocynder ¦ N=nr 37 s. 3
+1946-03939 ~ Agencja L. I. P. A. donosi, że... Kocynder nr 36 s. 2
+   T=Agencja L. I. P. A. donosi, że... ¦ C=Kocynder ¦ N=nr 36 s. 2
+1946-03945 ~ Żołn. Pol.: Ostatnia poza Hermanna, nr 12 s. 6
+   T=Żołn. Pol.: Ostatnia poza Hermanna ¦ N=nr 12 s. 6
+1946-03946 ~ ; Sąd, nr 8 s. [7].
+   T=Sąd ¦ N=nr 8
+1946-03947 ~ [W:] Zryw: Noc nad morzem, nr 8 s. 3
+   T=Zryw: Noc nad morzem ¦ N=nr 8 s. 3
+1946-03950 ~ Ml. Rzeczposp.: Dzień w Słowacji, nr 15 s. 8
+   T=Ml. Rzeczposp.: Dzień w Słowacji ¦ N=nr 15 s. 8
+1946-03954 ~ zob. KYDRYŃSKI JULIUSZ, HERMANOWICZ H.  HERTZ BENEDYKT
+   T=zob. KYDRYŃSKI JULIUSZ, HERMANOWICZ H.  HERTZ BENEDYKT
+1946-03955 ~ [W:] K. Codz.: Bogobojne krezusy, nr 260 s. 10
+   T=K. Codz.: Bogobojne krezusy ¦ N=nr 260 s. 10
+1946-03969 ~ ; Kto winien? nr 283 s. 15
+   T=Kto winien? ¦ N=nr 283 s. 15
+1946-04001 ~ Przyj. Dzieci (Dod. Robotnika): Byłeś w sercu miał słońce..., nr 10 s. 2
+   T=Przyj. Dzieci (Dod. Robotnika): Byłeś w sercu miał słońce... ¦ N=nr 10 s. 2
+1946-04011 ~ Bal na Wielkanocnym stole. GL L. nr 110 s. 12 Świat dzieci nr 17
+   T=Bal na Wielkanocnym stole ¦ T=GL L. nr 110 s. ¦ C=12 Świat dzieci ¦ N=nr 17
+1946-04012 ~ Boćki-nieuki. Gl. L. nr 276 s. 7 Świat dzieci nr 41
+   T=Boćki-nieuki ¦ T=Gl. L. nr 276 s. ¦ C=7 Świat dzieci ¦ N=nr 41
+1946-04013 ~ Do P. Ministra Rzymowskiego. Szpilki nr 38 s. 3
+   T=Do P. Ministra Rzymowskiego ¦ C=Szpilki ¦ N=nr 38 s. 3
+1946-04023 ~ Pijany kaczor. GL L. nr 1 Świat Dzieci s. 2
+   T=Pijany kaczor ¦ T=GL L. ¦ C=nr 1 Świat Dzieci ¦ N=s. 2
+1946-04032 ~ [P:] GL L.: Gdybym się jeszcze raz urodził..., nr 206 s. 7, nr 213 s. 7
+   T=GL L.: Gdybym się jeszcze raz urodził... ¦ N=nr 206 s. 7 ¦ N=nr 213 s. 7
+1946-04042 ~ K. Codz.: Echa ulicy, nr 205 s. 8
+   T=K. Codz.: Echa ulicy ¦ N=nr 205 s. 8
+1946-04071 ~ Dwie podróże. [Poezje]. [B. m. w.] Czytelnik, ss. 74, 1 nlb.  (Wiersze w tej książce zawarte pisane były w 1936 r. w Warszawie, w latach 1937 — 38 we Włosz. Ci, w 1938 — 39 r. w Paryżu, w latach 1941—44 na emigracji w ZSRR, w 1945 r. w kraju). I: Do poety (Paryż, 1938). Poeta trzydziestoletni (Z Jeana Gocteau 1937). Ciężka lira (1936). Stopień na Parnas (1936). Wąska brama (1936). [Inc.] Muzyka gaśnie na sukni fioletach... (1936). Muza. Legenda (1936). Koń trojański (1938). Strój Dcdala. [Inc.] Samotność z wąskiej studni... Do Safony (1938). Tristan. Pióro. [Inc.] Włosy siwe (z Jeana Cocteau 1937). Wiedza (Paryż 1938). Nocleg (Fontainebleau 1938). Rue Seryan-doni. Zaproszenie do podróży (Janowi Kottowi). [Inc.] Siostra moja ma uśmiech inny... [Inc.] W widmowym Petropolu... (Z Osipa Mendelsztama). [Inc.] Kochankowie umarli na łożu z purpury... (1938). II: Do malarza (Wenecja 1938). ITnc.l Strumień piękności... [Inc.l Natura  to też Rzym... (Z Osipa Mandełsztama). Portret z roku 1938. [Inc.] Pełne lato (1939). [Inc.] Klucz pieśni gdzież jest... (Rzym 1938). Baedeker. [Inc.] Tak się splątało... Na szczątki nawy greckiej (Jarosławowi Iwaszkiewiczowi). Powrót z Sycylii. [Inc.] Leonora pieśń rzuciła... Oda na sen nieznajomego. Prospekt (Paryż, lipiec 1939). III: Określenie sztuki (1941). Paryż 1939 (1942). Proust (1942). [Inc.] Zamknięte okno (Samarkanda 1943). Szymanowski. [Inc.] Sen bez śmierci... [Inc.] Białe śniegi pościeli w Rzymie... [Inc.] Niezamieszkały dom Etrusków... Na ruiny muzeum w*** (1944). [Inc.] Pamiętam cię... (Mieczysławowi Jastrunowi. 1944). Do przyjaciół Moskali. Portret na emigracji. Prawdziwy smak snu (1945). Prawdziwy smak wody. Prawdziwy smak chleba (Czesławowi Miłoszowi). Dialektyka. Z „Ody na śmierć Józefa Czechowicza” (1941). Pamięci plutonowego. Pożegnanie z bronią. [Inc.] Niech łata miną nad książkami... Do Dymitra. Powrót do domu.
+   T=Dwie podróże. [Poezje]. […ślenie sztuki (1941) ¦ M=Paryż ¦ D=1939
+1946-04100 ~ n  Siena. Ż. Lit. nr 5/6 s. 15
+   T=n  Siena ¦ C=Ż. Lit. ¦ N=nr 5/6 s. 15
+1946-04102 ~ Podróż do nieznanej ziemi (A jednak „biedni Niemcy” wyglądają dobrze. Amatorski teatr „dopasowany” do publiczności
+   T=Podróż do nieznanej ziemi…any” do publiczności
+1946-04103 ~ Ani jednego kiosku z gazetami
+   T=Ani jednego kiosku z gazetami
+1946-04105 ~ Prawo wyboru. Echo (W-wa) nr 2 s. 7 — 9
+   T=Prawo wyboru. Echo (W-wa) ¦ N=nr 2 s. 7 — 9
+1946-04107 ~ Przegląd prasy. Kuźn. [stała rubryka prawie w każdym numerze]
+   T=Przegląd prasy. Kuźn ¦ Z=[stała rubryka prawie w każdym numerze]
+1946-04108 ~ Reporter tygodnia. Pobudka [rubryka w każdym numerze].  HERTZ PAWEŁ - zob. BRANDYS KAZIMIERZ, HERTZ PAWEŁ  HERTZ PAWEŁ - zob. ROJEWSKI JAN, HERTZ PAWEŁ  HESSEL-ZALESKA WIKTORIA
+   T=Reporter tygodnia. Pobudk…SEL-ZALESKA WIKTORIA
+1946-04112 ~ O Śląsk za Olzą. Katowice Polski Zw. Zachodni — Okręg Śląsko-Dąbrowski, ss. 6, 1 idb. Materiały Odczytowe nr 6.
+   T=O Śląsk za Olzą ¦ M=Katowice ¦ P=Polski Zw. Zachodni — Okręg Śląsko-Dąbrowski ¦ F=ss. 6, 1
+1946-04120 ~ ; od nr 40 tytuł rubryki: Wśród czasopism]
+   T=od ¦ N=nr 40
+1946-04126 ~ Historia jednego życia. [B. m. w.] Czytelnik, ss. 369, 1 nlb. Żywoty Nicurojone t. 1.
+   T=Historia jednego życia. [B. m. w.] Czytelnik ¦ N=ss. 369, 1
+1946-04129 ~ [W:] Ballada podwórzowa o Franku krwawym. Rob. nr 1 s. 5 [z książki: Satyra w konspiracji], nr 209 s. 10
+   T=Ballada podwórzowa o Fran…atyra w konspiracji] ¦ N=nr 209 s. 10
+1946-04131 ~ Kultura i sztuka. Tryb. Rob. nr 150 s. 3 2
+   T=Kultura i sztuka ¦ C=Tryb. Rob. ¦ N=nr 150 s. 3
+1946-04136 ~ ; Rob. nr 209 s. 10. ■— Warszawa 1942. [Fragm.]. Radio i Świat nr 31 s. 11
+   T=Rob. nr 209 s. 10. ■— Warszawa 1942 ¦ Z=[Fragm.] ¦ C=Radio i Świat ¦ N=nr 31 s. 11
+1946-04137 ~ Wizja („Szpilki”, nr 7 rok 1937). Szpilki nr 12 s. 8
+   T=Wizja („Szpilki”, nr 7 rok 1937) ¦ C=Szpilki ¦ N=nr 12 s. 8
+1946-04139 ~ Oświęcim. Z przedmową Wacława Bar-cikowskiego. Oprać, graf. St. Brzęczkowski. Bydgoszcz Książka, ss. 308, 1 nlb., tabl. 14, ss. 4 nlb., + errata 1 k. luźna.
+   T=Oświęcim. Z przedmową Wac…af. St. Brzęczkowski ¦ M=Bydgoszcz ¦ P=Książka ¦ F=ss. 308, 1 nlb., tabl. 14
+1946-04140 ~ Próba ognia. Powieść. [B. m. w.] Czytelnik, ss. 278, 1 nlb
+   T=Próba ognia. Powieść. [B. m. w.] Czytelnik ¦ N=ss. 278, 1
+1946-04141 ~ Rcc. zob. 5339.
+   T=Rcc. zob. 5339
+1946-04142 ~ Rok 1846. Rewolucja i rabacja. [B. m. w.] Nakł. Komitet Obchodu Stulecia 1846 Roku, ss. 64.
+   T=Rok 1846. Rewolucja i rab…u Stulecia 1846 Roku ¦ N=ss. 64
+1946-04143 ~ Wiersze z obozu. (Wiersze z lat konspiracji i obozów koncentracyjnych 1939—1945). [B. m. w.] Książka, ss. 69, 1 nlb
+   T=Wiersze z obozu. (Wiersze…. [B. m. w.] Książka ¦ N=ss. 69, 1
+1946-04144 ~ Rec. zob. 5340.  Nad rzeczułką (Kraków, zima 1939). śmieszne (Warszawa kwiecień 1940). Niemcy o 80 kilometrów od Paryża (Warszawa, czerwiec 1940). Marsz triumfalny [fragm. z not.]. Nie myśl (Górna Bawaria, lipiec 1940). Głodne miasto (Kraków, jesień 1941). List żegnający (Kraków, wiosna 1940). Ocknij się (Kraków, 1942). Groteska (Kraków, 1942). List sentymentalny (Kraków, 1942). Odprawa podchorążych (Kraków, wiosna 1942). Wabi (Kraków, czerwiec 1942). Opis bitwy (Kraków, lato 1942). Sprawa męska (Obóz Oświęcim, październik 1942). Patrząc na rozstrzelanie przyjaciela (Obóz Oświęcim, jesień  1942). Piosenka dla córeczki (Obóz Oświęcim, zima 1942). Krajobraz (Obóz Oświęcim, zima 1942). Jak się nazywa ten ptak (Obóz Oświęcim, lato 1943). Przeciw otchłani (Józefowi Cyrankiewiczowi. Obóz Oświęcim, zima 1943). Dzieciątko (Obóz Oświęcim, Boże Narodzenie 1943). Dziewczęta (Obóz Oświęcim, zima 1943/44). Czterech i wielu (Obóz Oświęcim, wiosna 1944). Taka piosenka (Towarzyszom obozu Rosjanom. Obóz Oświęcim, wiosna 1944). Uciec (Obóz Oświęcim, lato 1944). Na pewno (Obóz Oświęcim, 1944 inwazja). Przybycie cyganów (Obóz Oświęcim, lipiec 1944). Trzy drzewa (Obóz Oświęcim, jesień 1944). Prawo wolnego człowieka (Obóz Lito-micrzyca, październik 1944). Wiem, zdechnąć mogę (Obóz flossenburski. Litomierzycc, marzec 1945, epidemia tyfusu). Opowieść o nocy ostatniej (Praga Czeska, maj 1945). Rozrachunek (Kraków, maj 1945). O tym wierszu (Kraków, czerwiec 1915).
+   T=Nad rzeczułką (Kraków, zi…aków, czerwiec 1915)
+1946-04147 ~ ; Patrząc na rozstrzelanie przyjaciela (Obóz Oświęcim, jesień 1942). IPola L. nr 254 s. 3
+   T=Patrząc na rozstrzelanie …sień 1942). IPola L. ¦ N=nr 254 s. 3
+1946-04148 ~ ; Przeciw otchłani (Józefowi Cyrankiewiczowi. Obóz Oświęcim, zima 1943). Druty s. 4
+   T=Przeciw otchłani (Józefow…m, zima 1943). Druty ¦ N=s. 4
+1946-04154 ~ Na marginesie pewnego kongresu. Przekrój nr 48 s. [4] [z ilustr.]
+   T=Na marginesie pewnego kongresu ¦ C=Przekrój ¦ N=nr 48 ¦ Z=[z ilustr.]
+1946-04155 ~ Próba ognia. [Pow
+   T=Próba ognia ¦ Z=[Pow
+1946-04156 ~ Fragm.:] Gl. L. nr 13 Dod. Niedz. s. 3
+   T=Gl. L. nr 13 Dod ¦ C=Niedz. ¦ N=s. 3
+1946-04159 ~ Tułacze. [Pow
+   T=Tułacze ¦ Z=[Pow
+1946-04161 ~ Budowanie solidarności za drutami Oświęcimia. Druty s. 2
+   T=Budowanie solidarności za drutami Oświęcimia. Druty ¦ N=s. 2
+1946-04179 ~ ; Z ostatniej książki. Pielgrzym Pol. nr 12 s. [9 — 10].
+   T=Z ostatniej książki ¦ C=Pielgrzym Pol. ¦ N=nr 12 ¦ Z=[9 — 10]
+1946-04182 ~ Łbem o ścianę. [Humoreski]. Okł. proj. Kazimierz Grus. [B. m. w.] Książka, ss. 130
+   T=Łbem o ścianę. [Humoreski…. [B. m. w.] Książka ¦ N=ss. 130
+1946-04184 ~ Pastopol. Teatr objazdowy. W opałach. Przemianowywanie. Dla repatriantów. Uau. Ofiara uzgadniania. Zdarzenie z Jędruszczakiem. Poradnik dla chorych. Reklama dźwignią urzędów. Najczęściej spotykany zawód. Znaleziony pamiętnik. Potęga reklamy.  MłynFnad Raczanką. Kalendarz. Premie. Ucieczka. Swój człowiek. Papier (Dramat w jednym akcie). Obywatel Prąciak. Most. Dwie komisje. Klub. Zielone Świątki. Sąsicdzi. Bajki, przypowieści, aforyzmy. Łatwowierność. Od... do... Zdobywca. Tytuły. Czy pani już ma? Czynów stal. Dziesięć wskazówek praktycznych dla pijaków. Ewaryst Ciurlik (Materiały do monografii). Fraszka na oh. Pietraszka.
+   T=Pastopol. Teatr objazdowy…ka na oh. Pietraszka
+1946-04200 ~ Fraszki. [Z tego cyklu:] Nieuzasadnione pretensje. Obraz rozdwojenia. Próba perswazji (Panu J. W.). Na poniektórych satyryków pism satyrycznych. Program radiowy. Na początkującego dygnitarza. Kuźn. nr 39 s. 12
+   T=Fraszki. [Z tego cyklu:] …tkującego dygnitarza ¦ C=Kuźn. ¦ N=nr 39 s. 12
+1946-04216 ~ Spojrzenie wstecz. Dz. Łódź. nr 352 s. 6 Dod.: Panorama
+   T=Spojrzenie wstecz ¦ C=Dz. Łódź. ¦ N=nr 352 s. 6
+1946-04223 ~ ; Wspomnienie XI: Maj. Odrodź, nr 41 s. 2
+   T=Wspomnienie XI: Maj ¦ C=Odrodź ¦ N=nr 41 s. 2
+1946-04224 ~ ; Wspomnienie XVI: Odwiedziny sąsiedzkie. Odrodź, nr 41 s. 2
+   T=Wspomnienie XVI: Odwiedziny sąsiedzkie ¦ C=Odrodź ¦ N=nr 41 s. 2
+1946-04225 ~ ; Wspomnienie XXI: Późna jesień w miasteczku. Odrodź, nr 41 s. 2
+   T=Wspomnienie XXI: Późna jesień w miasteczku ¦ C=Odrodź ¦ N=nr 41 s. 2
+1946-04227 ~ [P:] Szpilki: Całuję rączki, nr 37 s. 5 [z ilustr. Ha-ga (Gosławska Hanna)]
+   T=Szpilki: Całuję rączki ¦ N=nr 37 s. 5 ¦ Z=[z ilustr. Ha-ga (Gosławska Hanna)]
+1946-04229 ~ ; Drobiazgi: Dlaczego jeż ma kolce? (Bajka). Skrzynka zażaleń. Luźne notatki. Czy wiecie, że... Marzenie. Podsłuchana rozmowa, nr 46 s. 6
+   T=Drobiazgi: Dlaczego jeż m… Podsłuchana rozmowa ¦ N=nr 46 s. 6
+1946-04231 ~ ; Na scenie życia: Wzór nr 1: Cudzoziemiec w Koluszkach. Wzór nr 2: Figura urzędowa. Wzór nr 3: Kobieta tragiczna. Wzór nr 4: Osoba ustosunkowana. Wzór nr 5: Złota rybka. Wzór nr 6: Człowiek, któremu nic nie imponuje, nr 42 s. 4 [z ilustr. Jerzego Zaruby]
+   T=Na scenie życia: Wzór nr …emu nic nie imponuje ¦ N=nr 42 s. 4 ¦ Z=[z ilustr. Jerzego Zaruby]
+1946-04235 ~ ; Pretensje i żale: W obronie kamieni węgielnych. Krzywdząca opinia. Na marginesie Święta Lasu. Maszyna do pisania. Na recitalu fortepianowym. ???, nr 19 s. 4
+   T=Pretensje i żale: W obron…u fortepianowym. ??? ¦ N=nr 19 s. 4
+1946-04236 ~ ; Recenzje i sprawozdania: Prus Bolesław: Placówka. Powieść. Sienkiewicz Henryk: Janko Muzykant. Mickiewicz Adam: Pan Tadeusz. Wieczór rccytacyjny młodych żab w stawie jakich wiele. Zachód słońca w lesie (Teatr Matki Przyrody reż. ob. Maj), nr 20 s. 4
+   T=Recenzje i sprawozdania: …zyrody reż. ob. Maj) ¦ N=nr 20 s. 4
+1946-04240 ~ ; Wspomnienia o ludziach: Szurguń z Wierp-ska. Ładwinowicz z Czerbichowa. Hacelkowa z Perlejewa. Mamnicka z Białych Mogił. Stup-czcwski z Milejczyc, nr 23 s. 5 [z ilustr. Henryka Tomaszewskiego]
+   T=Wspomnienia o ludziach: S…-czcwski z Milejczyc ¦ N=nr 23 s. 5 ¦ Z=[z ilustr. Henryka Tomaszewskiego]
+1946-04255 ~ Dz. Łódź.: Drugi list z Łodzi do Warszawy, nr 13 s. 5
+   T=Dz. Łódź.: Drugi list z Łodzi do Warszawy ¦ N=nr 13 s. 5
+1946-04287 ~ Z podróży po Polsce: Jeszcze w kwestii mieszkaniowej. O intensywnym przejawianiu uczuć. Walka » o wolność i brak taktu. Moje ogłoszenie. Szpilki nr 3 s. 3.
+   T=Z podróży po Polsce: Jesz…ktu. Moje ogłoszenie ¦ C=Szpilki ¦ N=nr 3 s. 3
+1946-04288 ~ [P:] Tygodnik aktualności. Nr 1. Rok I. Szpilki nr 14 s. [5] [parodia dziennika].
+   T=Tygodnik aktualności. Nr 1 ¦ A=Rok I. ¦ C=Szpilki ¦ N=nr 14 ¦ Z=[parodia dziennika]
+1946-04292 ~ [W:] Opłatek wigilijny. Informator s. 4.
+   T=Opłatek wigilijny ¦ T=Informator ¦ N=s. 4
+1946-04294 ~ Do mojej Grabosi. Świat się Zmienia nr 3 s. 3 [z not. od redakcji]
+   T=Do mojej Grabosi ¦ T=Świat się Zmienia ¦ N=nr 3 s. 3 ¦ Z=[z not. od redakcji]
+1946-04303 ~ Przysięga Kościuszki. Widowisko historyczne. Warszawa [Nakł.] Tow. Teatru i Muzyki Lud., ss. 15, 1 nlb
+   T=Przysięga Kościuszki. Wid…Teatru i Muzyki Lud. ¦ N=ss. 15, 1
+1946-04307 ~ ; Polsko blbl. liter.
+   T=Polsko blbl. liter
+1946-04310 ~ Czas Don Kichota. Poezje. Okładkę proj. Wojciech Jastrzębowski. Londyn Światowy Związek Polaków z Zagranicy, ss. 31. [Zab.].
+   T=Czas Don Kichota. Poezje.…jciech Jastrzębowski ¦ M=Londyn ¦ P=Światowy Związek Polaków z Zagranicy ¦ F=ss. 31 ¦ Z=[Zab.]
+1946-04323 ~ Nowa miłość i inne opowiadania. [B. m. w.] Czytelnik, ss. 237, 2 nlb
+   T=Nowa miłość i inne opowiadania. [B. m. w.] Czytelnik ¦ N=ss. 237, 2
+1946-04327 ~ [Stara cegielnia] Stara ciglana. Prev. Julije BeneŚić. Republika nr 9/10 s. 757 — 795.
+   T=[Stara cegielnia] Stara c…e BeneŚić. Republika ¦ N=nr 9/10 s. 757 — 795
+1946-04328 ~ Wiersze wybrane. [B. m. w.] Czytelnik, ss. 239, 1 nlb., tabl. 1.  [Wiersze ze zbiorów: Oktostychy, Dionizje, Z księgi dnia, Z księgi nocy, Podróż zimowa, Lato 1932, Powrót do Europy, Inne życie, Sonety sycylijskie, Elegie].
+   T=Wiersze wybrane. [B. m. w.] Czytelnik ¦ N=ss. 239, 1 ¦ Z=[Wiersze ze zbiorów: Okto…sycylijskie, Elegie]
+1946-04335 ~ Metro. Kuźn. nr 13 s. 1 Wiersze paryskie [z fot. J. I.]
+   T=Metro ¦ C=Kuźn. ¦ N=nr 13 s. 1 ¦ Z=[z fot. J. I.]
+1946-04347 ~ ; polemika: Ficowski Jerzy: List do redakcji. Dziś i Jutro nr 44 s. 7]
+   T=polemika: Ficowski Jerzy: List do redakcji ¦ C=Dziś i Jutro ¦ N=nr 44 s. 7
+1946-04349 ~ Podróż do Włoch. [Z tego cyklu:] Syrakuzy (1933). Miasto Hierona. W teatrze marionetki. Podróże polskich pisarzy do Wioch s. 93 —101
+   T=Podróż do Włoch. [Z tego …ich pisarzy do Wioch ¦ N=s. 93 —101
+1946-04350 ~ Wspomnienie o Karolu Szymanowskim. Przekrój nr 42 s. [7] [z fot. K. Szymanowskiego]
+   T=Wspomnienie o Karolu Szymanowskim ¦ C=Przekrój ¦ N=nr 42 ¦ Z=[z fot. K. Szymanowskiego]
+1946-04355-1 ~ I. z S. Starzyńskim], Szanowny Panie Redaktorze! Kuźn. nr 30 s. 2 [protest w sprawie kieleckiej]
+   T=I. z S. Starzyńskim], Szanowny Panie Redaktorze! ¦ C=Kuźn. ¦ N=nr 30 s. 2 ¦ Z=[protest w sprawie kieleckiej]
+1946-04359-1 ~ IWASZKIEWICZ JAROSŁAW - zob. CELT MAREK, IWASZKIEWICZ JAROSŁAW  JABŁECKA KAZIMIERA [krypt. K. J.] 918. [W:] Pol. L.: Kwitną jabłonie, nr 49  s. 4
+   T=IWASZKIEWICZ JAROSŁAW - z… L.: Kwitną jabłonie ¦ N=nr 49  s. 4
+1946-04366 ~ Pol. L.: Do Koleżanek, nr 20 s. 5
+   T=Pol. L.: Do Koleżanek ¦ N=nr 20 s. 5
+1946-04367 ~ Wiciarki radziły..., nr 44 s. 5.
+   T=Wiciarki radziły... ¦ N=nr 44 s. 5
+1946-04368 ~ [W:] I. K. P.: Ballada sundajska, nr 289 s. 3
+   A=I. K. P. ¦ T=Ballada sundajska ¦ N=nr 289 s. 3
+1946-04379 ~ Morze: Beche de mer nr 2/3 s. 19
+   T=Morze: Beche de mer ¦ N=nr 2/3 s. 19
+1946-04385 ~ [P:] I. K. P.: Geografia (Nowela szkolna), nr 283 s. 5, nr 284 s. 3
+   A=I. K. P. ¦ T=Geografia (Nowela szkolna) ¦ N=nr 283 s. 5 ¦ N=nr 284 s. 3
+1946-04387 ~ I. K. P.: Listy z Zakopanego: (1) Spojrzenie na Giewont, nr 352 s. 3 [z ilustr.]
+   A=I. K. P. ¦ T=Listy z Zakopanego: (1) Spojrzenie na Giewont ¦ N=nr 352 s. 3 ¦ Z=[z ilustr.]
+1946-04390 ~ [W:] Odrodź.: [Inc.] Dziś pęka nów..., nr 41 s. 4
+   T=Odrodź.: [Inc.] Dziś pęka nów... ¦ N=nr 41 s. 4
+1946-04395 ~ [W:] Dz. Łódź.: Bug i strumyk, nr 192 s. 4
+   T=Dz. Łódź.: Bug i strumyk ¦ N=nr 192 s. 4
+1946-04416 ~ Mój Przyj.: Chory kotek, nr 11 s. 41 — 42
+   T=Mój Przyj.: Chory kotek ¦ N=nr 11 s. 41 — 42
+1946-04434 ~ Sclayus saltans. Wspomnienie lekarza obozowego. Krzysztof Radziwiłł: Zamiast przedmowy. Warszawa Nakł. Lekarski Instytut Nauk
+   T=Sclayus saltans. Wspomnie…karski Instytut Nauk
+1946-04435 ~ Wyd., ss. 118, 2 nlb., tabl. 3
+   T=Wyd. ¦ N=ss. 118, 2
+1946-04436 ~ Rec. zob. 5350.  Genezys. Sclavus saltans. Organizacja. Marzenia i bajki. Antyfaszyści. Miłość w obozie. Hadżi nie umiera. Zmierzch obozowych dyktatorów. Dziesięcin z Pawiaka. Kultura i sztuka. Sport i ,,sport”. Eksperymenty i medycyna. Redivivus
+   T=Genezys. Sclavus saltans.… medycyna. Redivivus
+1946-04437 ~ Spis nazwisk wymienionych w tekście.
+   T=Spis nazwisk wymienionych w tekście
+1946-04441 ~ [P:] Expr. Ilustr.: Codzienna nowelka „Expresu”, nr 15 — 342.  JAGUSZTYNOWA WERONIKA - zob. WILBIK-JAGUSZTYNOWA WERONIKA  JAKÓBCZYK HENRYK
+   T=Expr. Ilustr.: Codzienna nowelka „Expresu” ¦ N=nr 15 — 342
+1946-04465 ~ Przyj. Dzieci (Dod. Robotnika): Babie lato, nr 24 s. 3—4
+   T=Przyj. Dzieci (Dod. Robotnika): Babie lato ¦ N=nr 24 s. 3—4
+1946-04486 ~ Proso krasnalków. Gl. L. nr 234 s. 8 Świat Dzieci nr 35
+   T=Proso krasnalków ¦ T=Gl. L. nr 234 s. ¦ C=8 Świat Dzieci ¦ N=nr 35
+1946-04496 ~ Przyj. Dzieci (Dod. Robotnika): Dlaczego hity ma 28 dni, nr 36 s. 14 — 15
+   T=Przyj. Dzieci (Dod. Robotnika): Dlaczego hity ma 28 dni ¦ N=nr 36 s. 14 — 15
+1946-04511 ~ [W:] Pol. Zach.: Jesteśmy na Zachodzie, nr 13 s. 4 Dod.: Mały Osadnik nr 4 [z ilustr.]
+   T=Pol ¦ T=Zach.: Jesteśmy na Zachodzie, nr 13 s. 4 Dod.: Mały Osadnik ¦ N=nr 4 ¦ Z=[z ilustr.]
+1946-04512 ~ ; Matce (Tej, która przywraca polskość na Ziemiach Odzyskanych), nr 22 s. 6 Dod.: Mały Osadnik nr 11
+   T=Matce (Tej, która przywra…6 Dod.: Mały Osadnik ¦ N=nr 11
+1946-04513 ~ ; O przygodzie na Zachodzie, nr 29/30 s. 7 Dod.: Mały Osadnik nr 18, nr 31 s. 6
+   T=O przygodzie na Zachodzie, nr 29/30 s. 7 Dod.: Mały Osadnik ¦ N=nr 18 ¦ N=nr 31 s. 6
+1946-04515 ~ ; Polska wola, nr 21 s. 6 Dod.: Mały Osadnik nr 10
+   T=Polska wola, nr 21 s. 6 Dod.: Mały Osadnik ¦ N=nr 10
+1946-04516 ~ ; Wesołych Świąt! nr 16/17 s. 9 Dod.: Mały Osadnik nr 7
+   T=Wesołych Świąt! nr 16/17 s. 9 Dod.: Mały Osadnik ¦ N=nr 7
+1946-04517 ~ ; Zawody, nr 34 s. 6 Dod.: Mały Osadnik nr 21
+   T=Zawody, nr 34 s. 6 Dod.: Mały Osadnik ¦ N=nr 21
+1946-04519 ~ Szum Polskiego Morza. Mój Przyj. (Dod. Polski Zachodniej) nr 6 s. 24.
+   T=Szum Polskiego Morza. Mój Przyj. (Dod. Polski Zachodniej) ¦ N=nr 6 s. 24
+1946-04520 ~ [P:] Burek osadnik. Mój Przyj. (Dod. Polski Zachodniej) nr 7—8
+   T=Burek osadnik. Mój Przyj. (Dod. Polski Zachodniej) ¦ N=nr 7—8
+1946-04521 ~ ; Pol. Zach, nr 10 s. [10] Dod.: Mały Osadnik nr 1, nr 11 s. [10] Dod.: Mały Osadnik nr 2 [cd. z Mojego Przyjaciela]
+   T=Pol. Zach, nr 10 s. [10] …] Dod.: Mały Osadnik ¦ N=nr 2 ¦ Z=[cd. z Mojego Przyjaciela]
+1946-04525 ~ Otwarty semafor. Mój Przyj. (Dod. Polski Zachodniej) nr 4 s. 13 — 14
+   T=Otwarty semafor. Mój Przyj. (Dod. Polski Zachodniej) ¦ N=nr 4 s. 13 — 14
+1946-04527 ~ Nasz plac. Opowiadanie dla dzieci. Wyd. 6 z licznymi rysunkami. Kraków T. Giesz-czykiewicz, M. Arct, Łódź, ss. 123, 1 nlb.
+   T=Nasz plac. Opowiadanie dla dzieci ¦ E=Wyd. 6 ¦ T=z licznymi rysunkami ¦ M=Kraków ¦ P=T. Giesz-czykiewicz, M. Arct, Łódź ¦ F=ss. 123, 1 nlb.
+1946-04536 ~ Widzenie wiary. [Wiersze]. Montreal Autor, ss. 123. [Zab.].
+   T=Widzenie wiary. [Wiersze]. Montreal Autor ¦ N=ss. 123 ¦ Z=[Zab.]
+1946-04537 ~ [W:] Horyzonty: Pejzaże pomorskie. [Z tego cyklu:] Miara niedopełnienia, nr 5 s. 25
+   T=Horyzonty: Pejzaże pomors…Miara niedopełnienia ¦ N=nr 5 s. 25
+1946-04546 ~ [P:] Piast: Chłopska bieda, nr 17 s. 7
+   T=Piast: Chłopska bieda ¦ N=nr 17 s. 7
+1946-04548 ~ Kowal z pod Racławic. Ilustr. Zofia Fijałkowska, Jan Marcin Szancer. [Łódź] Łódzki Instytut Wydawn., ss. 23.
+   T=Kowal z pod Racławic ¦ R=Ilustr. ¦ W=Zofia Fijałkowska ¦ W=Jan Marcin ¦ N=ss. 23
+1946-04549 ~ Siwa gąska, siwa... Ilustr. Zofia Jaki-mowiczówna. [Okł. proj.] D. Bocianowski. Warszawa Nasza Księgarnia, ss. 70, 1 nlb
+   T=Siwa gąska, siwa... ¦ R=Ilustr. ¦ W=Zofia Jaki-mowiczówna ¦ M=Warszawa ¦ P=Nasza Księgarnia ¦ F=ss. 70, 1 nlb
+1946-04578 ~ [P:] Dziś i Jutro: Akcja „Lotnisko —  Bielany”, nr 9 s. 4
+   T=Dziś i Jutro: Akcja „Lotnisko —  Bielany” ¦ N=nr 9 s. 4
+1946-04582 ~ [P:] Dz. Pol.: Majówka, nr 150 s. 7
+   T=Dz. Pol.: Majówka ¦ N=nr 150 s. 7
+1946-04585 ~ Tyg. Powsz.: Ciało, nr 4 s. 3
+   T=Tyg. Powsz.: Ciało ¦ N=nr 4 s. 3
+1946-04596-1 ~ Biblioteka Teatrów Amatorskich nr 227.
+   T=Biblioteka Teatrów Amatorskich ¦ N=nr 227
+1946-04607 ~ Naprzód, ku naszej przyszłości (Dwa zjazdy: Londyn i Praga). Życiowcy nr za styczeń s. 10 — 11
+   T=Naprzód, ku naszej przysz…ciowcy nr za styczeń ¦ N=s. 10 — 11
+1946-04620 ~ Tyg. Powsz.: Akcesoria katastrofy, nr 16 s. 14
+   T=Tyg. Powsz.: Akcesoria katastrofy ¦ N=nr 16 s. 14
+1946-04624 ~ ; Co z tym tytoniem? nr 19 s. 8
+   T=Co z tym tytoniem? ¦ N=nr 19 s. 8
+1946-04626 ~ ; Czy dobrze rozumiem? nr 22 s. 8
+   T=Czy dobrze rozumiem? ¦ N=nr 22 s. 8
+1946-04627 ~ ; Dlaczego? nr 41 s. 12
+   T=Dlaczego? ¦ N=nr 41 s. 12
+1946-04632 ~ ; polemika: (Szczepański J. A.) jaszcz: Ma rację. Odrodzenie nr 51/52 s. 24]
+   T=polemika: (Szczepański J. A.) jaszcz: Ma rację ¦ C=Odrodzenie ¦ N=nr 51/52 s. 24
+1946-04650 ~ ; polemika: Matuszewski Ryszard: W sprawie „Kampanii wrześniowej”. Kuźnica nr 51 s. 10 —11 z karykaturą P. J.
+   T=polemika: Matuszewski Rys…ampanii wrześniowej” ¦ C=Kuźnica ¦ N=nr 51 s. 10 —11
+1946-04651 ~ ; Matuszewski Ryszard: Casus Jasienica. Polska Zbrojna nr 294 s. 3
+   A=Matuszewski Ryszard ¦ T=Casus Jasienica. Polska Zbrojna ¦ N=nr 294 s. 3
+1946-04652 ~ ; Matuszewski Ryszard: Jak to było z „trzymaniem się kupy?” Polska Zbrojna nr 295 s. 5
+   A=Matuszewski Ryszard ¦ T=Jak to było z „trzymaniem się kupy?” Polska Zbrojna ¦ N=nr 295 s. 5
+1946-04653 ~ ; Matuszewski Ryszard: „Krzepa” i „realizm”. Polska Zbrojna nr 296 s. 5
+   A=Matuszewski Ryszard ¦ T=„Krzepa” i „realizm”. Polska Zbrojna ¦ N=nr 296 s. 5
+1946-04654 ~ ; Matuszewski Ryszard: Wnioski polityczne. Polska Zbrojna nr 297 s. 5
+   A=Matuszewski Ryszard ¦ T=Wnioski polityczne. Polska Zbrojna ¦ N=nr 297 s. 5
+1946-04661 ~ ; polemika: Brzeziński Bogdan: Wygrałem konia i byka! Dziennik Polski nr 302 s. 5]
+   T=polemika: Brzeziński Bogdan: Wygrałem konia i byka! ¦ C=Dziennik Polski ¦ N=nr 302 s. 5
+1946-04677 ~ ; Znowu Polska B? nr 7 s. 8
+   T=Znowu Polska B? ¦ N=nr 7 s. 8
+1946-04691 ~ Tragedia Maginota. Przekrój nr 49 s. [15] —
+   A=Tragedia Maginota ¦ C=Przekrój ¦ N=nr 49
+1946-04691-1 ~ [16]
+   Z=[16]
+1946-04694 ~ Słowo o Jakubie Szełi. Przedmowa:  D. Gałaj. Łódź Wydz. Oświaty i Kultury Zw. Ml. Wiejsk. R. P. Wici, ss. 52 -f- errata 1 k. luźna
+   T=Słowo o Jakubie Szełi. Przedmowa:  D. Gałaj ¦ M=Łódź ¦ P=Wydz. Oświaty i Kultury Zw. Ml. Wiejsk. R. P. Wici ¦ F=ss. 52
+1946-04701 ~ ; Zapaliła się obora. Chi. Z. Gosp. nr 5/6 s. 4
+   T=Zapaliła się obora ¦ T=Chi ¦ T=Z. Gosp ¦ N=nr 5/6 s. 4
+1946-04707 ~ Zob. 1999.  JASKŁOWSKI JÓZEF [pseud. DERWISZ] 969. [W:] Na niemądrych wdowców. Szpilki nr 49 s. 3 Fraszki wyróżnione na konkursie.   JASTRUN MIECZYSŁAW [krypt, mj] 970. Rzecz ludzka. Poezje. Okł. proj. Olga  Siemaszkowa. [B. m. w.] Książka, ss. 103, 2 nlb
+   T=JASKŁOWSKI JÓZEF [pseud. …ążka, ss. 103, 2 nlb
+1946-04708 ~ Rec. zob. 4508.  Liryka. [Inc.] Dokąd i w jaką stronę... (1938). I wszystko znów (1938). Fragment odnaleziony (1938). Nad morzeni. Rozmowa z morzem. O wschodzie słońca. Sierpień 1939. Cienie wędrówki: Dom. Młodość. Wspomnienie września. Noc grudniowa. List z Krzemieńca. [Inc.] O nasze dawne zabawy... Dwa deszcze. W Tatrach (1911). Noc Bożego Narodzenia (1941). Osaczenie (1941). Cień (1946). [Inc.| A jednak trzeba... Nagie fakty (1941). Drzewa. Inwokacja (1941). Kwiecień (1942). Z tysiąca deszczów. Żywy. Pożegnanie. Głos więźnia Generalnej Guberni!. Noc kamienna. Więzień godzin. W śnieżycy. Zdarzenie (1944). Nauka (1941). [Inc.] Czasowi płynąć wolno pozwoliłem... Pokusa. Wspomnienie (1944). Na zgliszczach (1944). Do Grecji. Ręką, spod której pierzchła śmierć (1913). Wojna w stepie (1943). Pieśń Jarosławny (1913). Spojrzenie w oczy. Na rodzinnych polach (1941). Pocisk (Moskwa, 1944). Zima 1913. Do Warszawy. [Inc.] W losie ojczyzny swej... Ocalenie. Maj (1945). Zwycięstwo. Pomnik. Czytanie Homera. Dedykacja (1945). [Inc.] W tych latach śmierci... Pierwsza wiosna (1945). Porównanie. Ludzie wolni. O Mickiewiczu. Elegie. Zapomniana.  W nocy. Rozstanie (1945). O Francji. Legenda współczesna. Wrzesień. Ruiny katedry Świętego Jana. Pieśń gminna.
+   T=Liryka. [Inc.] Dokąd i w …o Jana. Pieśń gminna
+1946-04732 ~ [W:] Kuźn.: Ballada o puszczy świętokrzyskiej, nr 45 s. 6
+   T=Kuźn.: Ballada o puszczy świętokrzyskiej ¦ N=nr 45 s. 6
+1946-04744 ~ Odrodź.: 9 maj, nr 18 s. 6 [sprostowanie: nr 19 s. 9 Korespondencja]
+   T=Odrodź.: 9 maj ¦ N=nr 18 s. 6 ¦ Z=[sprostowanie: nr 19 s. 9 Korespondencja]
+1946-04763 ~ Przypo  mnienie na czasie. Echo (W-wa) nr 1 s. 3 — 5 [art. polityczny o tradycjach polskiej reakcji]
+   T=Przypo  mnienie na czasie. Echo (W-wa) ¦ N=nr 1 s. 3 — 5 ¦ Z=[art. polityczny o tradycjach polskiej reakcji]
+1946-04770 ~ [W:] Przyj. Dzieci: (Dod. Robotnika): Cygan i smok, nr 19 — 21
+   T=Przyj. Dzieci: (Dod. Robotnika): Cygan i smok ¦ N=nr 19 — 21
+1946-04782 ~ Śmierć (Pamięci Antoniego Szulca, żołnierza Armii Ludowej, który zginął w czasie akcji w Warszawie 22.12. 1943 roku. Konspiracyjna „Walka Młodych” nr 2 25.1.1944). Pol. Zbrój, nr 172 s. 5
+   T=Śmierć (Pamięci Antoniego…ych” nr 2 25.1.1944) ¦ C=Pol. Zbrój ¦ N=nr 172 s. 5
+1946-04784 ~ [P:] Jak
+   T=Jak
+1946-04785 ~ nawiązano łączność pomiędzy Powstaniem a Armią Czerwoną. Pol. Zbrój, nr 183 s. 3.
+   T=nawiązano łączność pomiędzy Powstaniem a Armią Czerwoną ¦ C=Pol. Zbrój ¦ N=nr 183 s. 3
+1946-04786 ~ [W:] Sztandar L.i Zezem [stała rubryka wierszy satyrycznych].
+   T=Sztandar L.i Zezem ¦ Z=[stała rubryka wierszy satyrycznych]
+1946-04815 ~ [P:] Kocynder: Piszę powieść, nr 63 s. 14
+   T=Kocynder: Piszę powieść ¦ N=nr 63 s. 14
+1946-04817 ~ [P:] Cychry: Chłopcy wrócili, nr 6 s. 13
+   T=Cychry: Chłopcy wrócili ¦ N=nr 6 s. 13
+1946-04819-1 ~ JELLACZYC JANINA - zob. WĘŻYK PAULA, JELLACZYC JANINA, SOKOŁOWSKA ZOFIA  JERZAK MIECZYSŁAW WŁADYSŁAW 987. [W:] Jesień. Ml. Rzeczposp. nr 23 s. I.  JESIONOWSKI JERZY
+   T=JELLACZYC JANINA - zob. W…ŁAW 987. [W:] Jesień ¦ C=Ml. Rzeczposp. ¦ N=nr 23
+1946-04824 ~ Rec. zob. 3920.  Wiersze autorów: N. Bonczyk, K. Damrot, J. Kochanowski, M. Konopnicka, A. Mickiewicz, E. Osmańczyk, J. Wybicki, S. Wyspiański i śląskie piosenki ludowe
+   T=Wiersze autorów: N. Boncz…skie piosenki ludowe
+1946-04825 ~ Proza autorów: S. Bełza, S. Żeromski.
+   T=Proza autorów: S. Bełza, S. Żeromski
+1946-04829 ~ ; 1946] Wydawn. Zespołu „Inaczej”, k. nlb. 8. Arkusz Poetycki nr 1
+   T=1946] Wydawn. Zespołu „Inaczej”, k. nlb. 8. Arkusz Poetycki ¦ N=nr 1
+1946-04837 ~ [W:] Zdrój: Floksy kwitnące (Sierpień, 1943), nr 11 s. 5
+   T=Zdrój: Floksy kwitnące (Sierpień, 1943) ¦ N=nr 11 s. 5
+1946-04845 ~ ; Książki Józefa May ora. Tyg. Powsz. nr 30 s. 6 Listy do redakcji [prośba do posiadaczy o przysłanie M. J. jego książeczek dla dzieci oraz książek „Szóste przykazanie” i „Wesoła Zabawka czyli Bajki Sanacyjne”].
+   T=Książki Józefa May ora ¦ C=Tyg. Powsz. ¦ N=nr 30 s. 6 ¦ Z=[prośba do posiadaczy o p…li Bajki Sanacyjne”]
+1946-04852 ~ G. do redakcji]
+   T=G. do redakcji]
+1946-04855 ~ Hydroplanem z Triestu do Wenccjj Echo Krak, nr 287 (Dod. Świąteczny) s. 5.
+   T=Hydroplanem z Triestu do Wenccjj Echo Krak ¦ N=nr 287 ¦ Z=(Dod. Świąteczny) s. 5.
+1946-04869 ~ Kwiat na bagnisku. Przekrój nr 52 s. 16 — 17.  15  JURANDOT JERZY - zob. GRODZIEŃSKA STEFANIA, JURANDOT JERZY  JURKOWSKI ZYGMUNT
+   T=Kwiat na bagnisku ¦ C=Przekrój ¦ N=nr 52 s. 16 — 17
+1946-04870 ~ Wielki egzamin. Powieść. Dokończył Jarosław Janowski. Przedmowa: Jarosław Janowski. Okł. proj. Witold Kalicki. Warszawa Wydawn. E. Kuthan, ss. 323
+   T=Wielki egzamin. Powieść. …proj. Witold Kalicki ¦ M=Warszawa ¦ P=Wydawn. E. Kuthan ¦ F=ss. 323
+1946-04872 ~ Z własnej zagrody. Poezje... Tytułowa strona: Wład. Ryszka. Linoryty w tekście: Zygmunt Introwski. Arolsen Biblioteka Polak w Waldeck, ss. 58. Biblioteka Polak w Waldeck z. 2.  [Maszynopis powielany]
+   T=Z własnej zagrody. Poezje…teka Polak w Waldeck ¦ N=ss. 58 ¦ Z=[Maszynopis powielany]
+1946-04873 ~ [Nota informacyjno-biogr.]
+   Z=[Nota informacyjno-biogr.]
+1946-04874 ~ Z ojczystych stron: Pińsk. Olchy. Wieczór lipcowy. Polesie
+   T=Z ojczystych stron: Pińsk. Olchy. Wieczór lipcowy. Polesie
+1946-04875 ~ Erotyki: Wieści obłędne. Twoje oczy. Wspomnienie. Wiśnie. Przebudzenie. Sen niezmienny. Ty
+   T=Erotyki: Wieści obłędne. …. Sen niezmienny. Ty
+1946-04876 ~ Ballady: Ballada poleska. Flet zaczarowany. Kłamstwo gwiazd
+   T=Ballady: Ballada poleska. Flet zaczarowany. Kłamstwo gwiazd
+1946-04877 ~ Refleksje: D. P. Zły mrok. Cień zapomnianych godzin. Dzień słotny. Jest cudna noc miesięczna... Pogoń.
+   T=Refleksje: D. P. Zły mrok… miesięczna... Pogoń
+1946-04880 ~ Nad brzegiem wielkiej rzeki. Bari Delegatura PCK przy 2 Korpusie, ss. 2 nlb., 40. Biblioteczka „Dziatwy” nr 6. [Wyd. ilustr., maszynopis powielany].
+   T=Nad brzegiem wielkiej rze…blioteczka „Dziatwy” ¦ N=nr 6 ¦ Z=[Wyd. ilustr., maszynopis powielany]
+1946-04882-1 ~ KAŁUŻYŃSKI ZYGMUNT [krypt. Z. K.] 1012. Kanikuła. Fantazja dramatyczna w 9 scenach. Przedmowa: Stefan Lichański. Okł. rys. Władysław Stańczykowski. Łódź Sgł. Czytelnik, ss. 79
+   T=KAŁUŻYŃSKI ZYGMUNT [krypt…wa: Stefan Lichański ¦ R=Okł. rys. ¦ W=Władysław Stańczykowski ¦ M=Łódź ¦ P=Sgł. Czytelnik ¦ F=ss. 79
+1946-04887 ~ • Nowy realizm malarski (Wystawa prac J. Mie  rzejewskiego w Łodzi). Wieś nr 11 8. 6—7 [z ilustr.]
+   T=Nowy realizm malarski (Wy…zejewskiego w Łodzi) ¦ C=Wieś ¦ N=nr 11 ¦ Z=[z ilustr.]
+1946-04897 ~ Wiersze. Szkocja [Nakł. autora], ss. 35. [Zab.].
+   T=Wiersze. Szkocja [Nakł. autora] ¦ N=ss. 35 ¦ Z=[Zab.]
+1946-04907 ~ Proza poetycka: Poezja. Wtedy. Wiosna. W szkole. Jesień. Drogowskaz. Miłość. Garncarz. Na front. Nalot nocny. Do młodego partyzanta. Wieś nr 1 s. 5 [z fot. A. K. i not. biogr.].
+   T=Proza poetycka: Poezja. W…o młodego partyzanta ¦ C=Wieś ¦ N=nr 1 s. 5 ¦ Z=[z fot. A. K. i not. biogr.]

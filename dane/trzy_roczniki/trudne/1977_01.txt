@@ -1,0 +1,460 @@
+1977-00567 ~ ; J. D. ulubionym poetą prezydenta Jimmy Cartera/.
+   T=J. D. ulubionym poetą prezydenta Jimmy Cartera/
+1977-00570 ~ Salska A.: ED. commanding consciousness. AUL 20:47—55 fze streszcz. w jęz. poi. J.
+   A=Salska A. ¦ T=ED. commanding consciousness ¦ C=AUL ¦ N=20:47—55
+1977-00573 ~ Tł. J. Nogaj: Nie wolno się mylić... WczW 3:6, 4:6
+   R=Tł. ¦ W=J. Nogaj ¦ C=WczW ¦ N=3:6 ¦ N=4:6
+1977-00575 ~ Taksówkarz. Tł. F. Welczar. JP 1706/1707:32-5 fcd. w 1978J.
+   T=Taksówkarz ¦ R=Tł. ¦ W=F. Welczar ¦ C=JP ¦ N=1706/1707:32-5
+1977-00577 ~ Dzikie palmy. Tł. 1C Wojciechowska. Wyd. 2 Wwa, KiW, s. 253. Koliber, 37
+   T=Dzikie palmy. Tł. 1C Wojciechowska ¦ E=Wyd. 2 ¦ M=Wwa ¦ P=KiW ¦ F=s. 253
+1977-00581 ~ ; £fragm.J. W 40:5 [z art. biogr.J.
+   T=£fragm ¦ C=J. W ¦ N=40:5 ¦ Z=[z art. biogr.J
+1977-00583 ~ / Hamerliński A.J A.H. ZSzt 72:8 - Madajczyk B. DzB 108:5 £ art.z okazji zapow. cyklu wykładów pt „Pisarze świata”, org. przez Wydz. Kult, i Szt Urzędu Woj. w Gd.J
+   T=/ Hamerliński A.J A.H. ZSzt 72:8 - Madajczyk B. ¦ C=DzB ¦ N=108:5 ¦ Z=£ art.z okazji zapow. cyk…t Urzędu Woj. w Gd.J
+1977-00585 ~ Słojewski J. Z. Per 34:28 /^fel.J
+   A=Słojewski J. Z. ¦ C=Per ¦ N=34:28
+1977-00588 ~ 2 x tyle albo nic. Tł. J. Lemir. LitŚ 3:86-99 fwiersz graficzny, z not. tł., s. 100- 1J.
+   T=2 x tyle albo nic ¦ R=Tł. ¦ W=J. Lemir ¦ N=s. 100
+1977-00590 ~ Lunapark mojego umysłu [z tego  cyklu:J 3. Oko poety... 4. W surrealistycznym roku... 8. Pewnego dnia... 13. Inaczej niż Dante... 15. Poeta wciąż narażając się... 20. W sklepiku ze słodyczami... Obrazki minionego świata [z tego cyklu:] 8. Była to twarz... 9. Śmieszne bajeczki... 11. Świat na który przychodzimy... Ustne przekazy fz tego cyklu:J Czekam. Tł. A. Kołyszko. LitŚ 3:102-15
+   T=Lunapark mojego umysłu [z… tego cyklu:J Czekam ¦ R=Tł. ¦ W=A. Kołyszko ¦ C=LitŚ ¦ N=3:102-15
+1977-00593 ~ Był sobie biedny paw (Druga strona raju). Tł. H. Olekinaz.^P 1670:15—7
+   T=Był sobie biedny paw (Druga strona raju) ¦ R=Tł. ¦ W=H. Olekinaz ¦ N=1670:15—7
+1977-00595 ~ Sprusiński M.: Piękni, potępieni, ocaleni — Zelda i Scott L 7:4—5 /"szkic na marg. ks.: N. Milford: Zelda, ks. wyd. w USAj.
+   A=Sprusiński M. ¦ T=Piękni, potępieni, ocaleni — Zelda i Scott L ¦ N=7:4—5 ¦ Z=/"szkic na marg. ks.: N. Milford: Zelda, ks. wyd. w USAj.
+1977-00601 ~ Rendez vous at Katyń. Rowiński IC Wd 20:4.
+   T=Rendez vous at Katyń. Rowiński IC Wd ¦ N=20:4
+1977-00602 ~ JR /"pow., fragm.:J Symetryczny ruch wielkich kół. Tł. J. Anders. Li(Ś 3:132—91 [z not.J.
+   T=JR /"pow., fragm.:J Symetryczny ruch wielkich kół ¦ R=Tł. ¦ W=J. Anders ¦ N=3:132—91 ¦ Z=[z not.J
+1977-00603 ~ Adorator panny West The case of the terryfied typistj. £Pow.J. Tł. K. Tomorowicz. Wwa, KAW, s. 217, 7 nlb.
+   T=Adorator panny West The c…ied typistj. £Pow.J. ¦ R=Tł. ¦ W=K. Tomorowicz ¦ M=Wwa ¦ P=KAW ¦ F=s. 217, 7 nlb.
+1977-00604 ~ Potrzebna atrakcyjna brunetka £The case of the borrowed brunettej. Tł. A
+   T=Potrzebna atrakcyjna brun…wed brunettej. Tł. A
+1977-00605 ~ ; Morawińska. Wyd. 1 nakład 1. Wwa, KAW, s. 246, 10 nlb.
+   T=Morawińska ¦ E=Wyd. 1 ¦ T=nakład 1 ¦ M=Wwa ¦ P=KAW ¦ F=s. 246, 10 nlb.
+1977-00606 ~ Siostrzenica lunatyka £The case of the sleepwalkefs niecej. Pow.J. Tł. R. Dzierżko. Wwa, KAW, s. 253.
+   T=Siostrzenica lunatyka £Th…lkefs niecej. Pow.J. ¦ R=Tł. ¦ W=R. Dzierżko ¦ M=Wwa ¦ P=KAW ¦ F=s. 253
+1977-00608 ~ Perry Mason i ostatni czek. Tł. [B. J. FriihhngJ FR. FK nr 1-8 fcd. z 1976J.
+   T=Perry Mason i ostatni czek. Tł. ¦ Z=[B. J. FriihhngJ FR. FK nr 1-8 fcd. z 1976J.
+1977-00610 ~ Wybór broni. Tł. L Nogaj. Now 31:7
+   T=Wybór broni. Tł. L Nogaj ¦ C=Now ¦ N=31:7
+1977-00613 ~ Europo! Europo! Tł. M. Pęczak Qk 3:93—8
+   T=Europo! ¦ T=Europo! ¦ R=Tł. ¦ W=M. Pęczak ¦ N=3:93—8
+1977-00615 ~ Sześć dni Kondora. Tł. S. Wilkosz.  DzPpp nr 229-296 fcd. w 1978j
+   T=Sześć dni Kondora ¦ R=Tł. ¦ W=S. Wilkosz ¦ C=DzPpp ¦ N=nr 229-296
+1977-00616 ~ ;DzZnr 121-150
+   T=DzZnr 121-150
+1977-00624 ~ [_ Staśko-Wójcik Bj BW. Fk 30:10, 12^-P 1685:12-3.
+   Z=[_ Staśko-Wójcik Bj BW. Fk 30:10, 12^-P ¦ N=1685:12-3
+1977-00625 ~ Ta noc bezpieczna. Tł. A. Leszczyński.  NW 47:8-9.  HARDWICK RICHARD
+   T=Ta noc bezpieczna ¦ R=Tł. ¦ W=A. Leszczyński ¦ C=NW ¦ N=47:8-9
+1977-00626 ~ Vera nosiła żałobę. Tł. D. FreyJ D.F. TgD 39:17.
+   T=Vera nosiła żałobę. Tł. D. FreyJ D.F. ¦ C=TgD ¦ N=39:17
+1977-00628 ~ Przesłanie. Tł. z niem. T. Jasiński. Km
+   T=Przesłanie ¦ T=Tł. z niem ¦ T=T. Jasiński ¦ T=Km
+1977-00630 ~ ; ffragm.:J Nikt nie wie,co zrobiłem. Tł. A. Skarbińska. Itd 1:26 fcd. z 1976J.
+   T=ffragm.:J Nikt nie wie,co zrobiłem ¦ R=Tł. ¦ W=A. Skarbińska ¦ C=Itd ¦ N=1:26
+1977-00634 ~ Słońce też wschodzi. Tł. B. Zieliński. Wyd.
+   T=Słońce też wschodzi ¦ R=Tł. ¦ W=B. Zieliński
+1977-00635 ~ Baker C.: E.H
+   A=Baker C. ¦ T=E.H
+1977-00636 ~ historia życia ffragm.J. Tł. B. Zieliński. K nr 1-7, 9 £cd. z 19767
+   T=historia życia ffragm.J. ¦ R=Tł. ¦ W=B. Zieliński ¦ C=K ¦ N=nr 1-7
+1977-00638 ~ /"Baliński S.J (sL> DzPŻ 140:3? -Dorwska H. TdP 32:8
+   T=/"Baliński S.J (sL> DzPŻ 140:3? -Dorwska H. ¦ C=TdP ¦ N=32:8
+1977-00639 ~ Konieczny A. Pan 21:14—5 jfrep. z domu E.H. w Hawanie, z fot.J
+   A=Konieczny A. ¦ C=Pan ¦ N=21:14—5
+1977-00643 ~ Warneńska M.: Eliksir papy Hemingwaya ^fragm/J Ernest i Marta w Hiszpanii. Arg 51/52:15-6 [z fotj
+   A=Warneńska M. ¦ T=Eliksir papy Hemingwaya ^fragm/J Ernest i Marta w Hiszpanii ¦ C=Arg ¦ N=51/52:15-6 ¦ Z=[z fotj
+1977-00646 ~ Welsh Hemingway M.: Jak to było £fragm.:J Połączone działanie. Tł. H. Olekinaz. 1706/1707:19-21, 45 fwspomn.J
+   T=Welsh Hemingway M.: Jak t… Połączone działanie ¦ R=Tł. ¦ W=H. Olekinaz ¦ N=1706/1707:19-21, 45 ¦ Z=fwspomn.J
+1977-00648 ~ Komu bije dzwon. Tumialis A. Raz 11:9-10, Jpolem.:J Warneńska M., 21:15, Tumialis A., 21:15
+   T=Komu bije dzwon. Tumialis…, 21:15, Tumialis A. ¦ N=21:15
+1977-00652 ~ Sprzysiężenie. Sprusiński M. L 34:10 fsprosL: M. Sprusiński, 37:5J.
+   T=Sprzysiężenie ¦ A=Sprusiński M. ¦ C=L ¦ N=34:10
+1977-00653 ~ Staw. Tł. S. Varcaby.^P 1698:15-7.
+   T=Staw ¦ R=Tł. ¦ W=S. Varcaby ¦ N=1698:15-7
+1977-00654 ~ Filip zakochał się. Tł. J» Nogaj. Now 26:5.
+   T=Filip zakochał się. Tł. J» Nogaj ¦ C=Now ¦ N=26:5
+1977-00658 ~ ; Tł. B. Piotrowska Ki? 41:8 —
+   R=Tł. ¦ W=B. Piotrowska ¦ N=41:8
+1977-00662 ~ Ramona ^RamonaJ. Pow.J. Tł. A. Lalewicz. Wwa, Pax, s. 314
+   T=Ramona ^RamonaJ. Pow.J. ¦ R=Tł. ¦ W=A. Lalewicz ¦ M=Wwa ¦ P=Pax ¦ F=s. 314
+1977-00664 ~ /^Dolecki Z.J. K 42:8
+   T=/^Dolecki Z. ¦ C=J. K ¦ N=42:8
+1977-00666 ~ Życie wśród dzikusów [Life among the savagesj. Pow.J. Tł. M. Michałowska. Wwa, Czyt., s. 212. Ser. z Kotem.
+   T=Życie wśród dzikusów ¦ Z=[Life among the savagesj.…. Wwa, Czyt., s. 212
+1977-00667 ~ Loteria, czyli przygody Jakuba Harrisa.  Myszkowski A. MczL 11:125—f>.
+   T=Loteria, czyli przygody Jakuba Harrisa.  Myszkowski A. ¦ C=MczL ¦ N=11:125
+1977-00669 ~ Goldgart S.: Z problematyki związków pomiędzy prozą I. Turgieniewa a twórczością H. J. SpPĄNKr t 20 nr 1 s. 83-4 £streszcz. ref.J
+   A=Goldgart S. ¦ T=Z problematyki związków p…ą H. J. SpPĄNKr t 20 ¦ N=nr 1 s. 83-4 ¦ Z=£streszcz. ref.J
+1977-00671 ~ Mężczyzna spotyka kobietę. [Jodłowski M.J Lector. Op 1:35.
+   T=Mężczyzna spotyka kobietę ¦ Z=[Jodłowski M.J Lector. Op 1:35.
+1977-00678 ~ Noone J.A.: Lutnia po Bekwarku? Am 199:61-4 fzfot.J.
+   A=Noone J.A. ¦ T=Lutnia po Bekwarku? ¦ C=Am ¦ N=199:61-4
+1977-00680 ~ Wypowiedź J. JR 19:13 fna konf. prasowej we Francji nt. własnej twórcz. J.
+   A=Wypowiedź J. ¦ C=JR ¦ N=19:13
+1977-00685-1 ~ 7263. Portret damy £The portrait of the iadyj. Pow.J. Tł. M. Skibniewska. Wwa, Czyt., s. 804
+   T=Portret damy £The portrait of the iadyj. Pow.J. ¦ R=Tł. ¦ W=M. Skibniewska ¦ M=Wwa ¦ P=Czyt. ¦ F=s. 804
+1977-00687 ~ Budrecki L KJ 30:4 [not]
+   T=Budrecki L KJ ¦ N=30:4 ¦ Z=[not]
+1977-00693 ~ Malin L PgTPowszWwa) s. 16
+   T=Malin L PgTPowszWwa) ¦ N=s. 16
+1977-00697 ~ The thousand hour day /pow., fragm.J. Tł. [G. RysiakJ Spectator. Stdn 18:6—7, 15.
+   T=The thousand hour day /pow., fragm.J. Tł. ¦ Z=[G. RysiakJ Spectator. Stdn 18:6—7, 15.
+1977-00698 ~ Sztuka i ład. ŻL 50:2, 15 fesejj.
+   T=Sztuka i ład ¦ C=ŻL ¦ N=50:2, 15
+1977-00701 ~ Zgon (XII 1976> Not P 1658:3
+   T=Zgon (XII 1976> Not P ¦ N=1658:3
+1977-00703 ~ „Uwaga! Zaginęło dziecko!”. Tł. Z.  Bukiewicz. SłP 212:3-4
+   T=„Uwaga! Zaginęło dziecko!”. Tł. Z.  Bukiewicz ¦ C=SłP ¦ N=212:3-4
+1977-00707 ~ Poezje wybrane. Wybór, tł. i oprać. R. Stiller. WwaJ, LSW, s. 133, 7 nlb. Klub Poet. ZSMP, Red. NW, LSW. Bibl. Poetów.  LONDON JACK właśc. nazw. Griffith John
+   T=Poezje wybrane. Wybór, tł. i oprać. R. Stiller. WwaJ, LSW ¦ N=s. 133, 7
+1977-00711 ~ Zew krwi. Tł. E. Romanowicz-Podoska.  II. M. Majewski. Wyd. 13. Wwa, Iskry, s. 54.
+   T=Zew krwi ¦ R=Tł. ¦ W=E. Romanowicz-Podoska ¦ E=Wyd. 13. ¦ M=Wwa ¦ P=Iskry ¦ F=s. 54
+1977-00713 ~ ; z koment F. Lyry: Epizod z polsko-amerykańskich kontaktów literackich, s. 511-2].
+   T=z koment F. Lyry: Epizod …ontaktów literackich ¦ N=s. 511-2
+1977-00722 ~ Czyż nie dobija się koni? £They shoot horses, don’t they? J. Pow.J. Tł. Z. Zinserling. Wwa, PIW, s. 120
+   T=Czyż nie dobija się koni?…on’t they? J. Pow.J. ¦ R=Tł. ¦ W=Z. Zinserling ¦ M=Wwa ¦ P=PIW ¦ F=s. 120
+1977-00725 ~ Mętrak IC Kul 18:5
+   T=Mętrak IC Kul ¦ N=18:5
+1977-00731 ~ Wunderkind. Tł. I. Czubińska. £ 47:12— 3, 26.
+   T=Wunderkind ¦ R=Tł. ¦ W=I. Czubińska ¦ N=47:12— 3, 26
+1977-00732 ~ Coindreau M. E.: Mćmoires d’un traducteur ffragm.:J C. McC. i Truman Capote. Tł. E. Jogałła. P 1671:9 /^znoL i foLj
+   A=Coindreau M. E. ¦ T=Mćmoires d’un traducteur ffragm.:J C. McC. i Truman Capote ¦ R=Tł. ¦ W=E. Jogałła ¦ C=P ¦ N=1671:9
+1977-00734 ~ Po drugiej stronie dolara. Tł. K. Wojciechowska. DzZ nr 285—296 fcd. w 1978J
+   T=Po drugiej stronie dolara ¦ R=Tł. ¦ W=K. Wojciechowska ¦ C=DzZ ¦ N=nr 285—296
+1977-00735 ~ ; ExW nr VWV*< WWW.  87—212.
+   T=ExW nr VWV*< WWW.  87—212
+1977-00737-1 ~ MCGINNISS JOE
+   T=MCGINNISS JOE
+1977-00737-2 ~ 7286. P: Utracona twarz. Tł. O. Żeromska. DzPŻ 7295. P: Jak sprzedawano prezydenta w nr 9, 11, 13-15. 1968 roku. Tł. J. Anders. LitŚ 7:116-33.  MAILER NORMAN  MOORE MARIANNĘ
+   T=Utracona twarz ¦ R=Tł. ¦ W=O. Żeromska ¦ R=Tł. ¦ W=J. Anders ¦ C=LitŚ ¦ N=7:116-33
+1977-00739 ~ Tamerlan Wielki £TamburlainJ. DramatJ. Tł. J. Kydryński. Post.: I. Strzetelski. Kr., WL, s. 210. Ser. Dawnej Lit. Ang
+   T=Tamerlan Wielki £TamburlainJ. DramatJ. ¦ R=Tł. ¦ W=J. Kydryński ¦ M=Kr. ¦ P=WL ¦ F=s. 210
+1977-00746-3 ~ MILLER ARTHUR
+   T=MILLER ARTHUR
+1977-00752 ~ Boeth R. Frtn 31:20 fzfot.J
+   A=Boeth R. ¦ C=Frtn ¦ N=31:20
+1977-00765 ~ Zgon (I 1977). NoŁ L 5:2
+   T=Zgon (I 1977). NoŁ L ¦ N=5:2
+1977-00769 ~ Błońska C.J C.B. Prof 3:29.
+   T=Błońska C.J C.B. ¦ C=Prof ¦ N=3:29
+1977-00769-1 ~ MITCHELL ADRIAN  NORTH HOWARD  7302 W: Norman Morrisom Arg 27:13.
+   T=MITCHELL ADRIAN  NORTH HOWARD  7302 W: Norman Morrisom Arg ¦ N=27:13
+1977-00769-3 ~ MITCHELL MARGARET
+   T=MITCHELL MARGARET
+1977-00769-5 ~ T. 2, 1977 fwłaścj 1978, s. 393.
+   T=T. 2, 1977 fwłaścj ¦ N=1978, s. 393
+1977-00769-6 ~ T. 3/ 1977 [właśc.J 1978, s. 371.
+   T=T. 3/ 1977 ¦ Z=[właśc.J 1978, s. 371.
+1977-00777 ~ Gay Ch. W.: Three contemporary American women writers. LMNf(75) t. 4 s. 49—60. <  MOMADAY N. SCOTT  O’CONNOR FLANNERY
+   A=Gay Ch. W. ¦ T=Three contemporary American women writers ¦ C=LMNf(75) ¦ N=t. 4 s. 49—60
+1977-00782 ~ Wise blood. Bałazy T.: External mediation in F. O’C. „Wise blood”. StAP L 9 s. 169-95.
+   A=Bałazy T. ¦ T=External mediation in F. O’C. „Wise blood”. StAP L 9 ¦ N=s. 169-95
+1977-00783 ~ Wyspa Błękitnych Delfinów. Riss B. NKs 1:20-1.  0’HARA JOHN HENRY
+   T=Wyspa Błękitnych Delfinów ¦ A=Riss B. ¦ C=NKs ¦ N=1:20-1
+1977-00784 ~ Tł. Z. Sołtyńska: Krótkie przejście ze stacji. KiŻ 32:8, 17
+   R=Tł. ¦ W=Z. Sołtyńska ¦ C=KiŻ ¦ N=32:8, 17
+1977-00786 ~ ; Pozory. Widn 7:114-9.  0’KEEFFE PATRICK  731 & P: Noc spędzona na lądzie. Tł. Z. Sołtyńska. KrBB 33:16, 34:11, 16.
+   T=Pozory. Widn 7:114-9.  0’…c spędzona na lądzie ¦ R=Tł. ¦ W=Z. Sołtyńska ¦ C=KrBB ¦ N=33:16 ¦ N=34:11, 16
+1977-00790 ~ Kwestia czasu. Tł. J
+   T=Kwestia czasu. Tł. J
+1977-00797 ~ » Sprusiński M. JL 26:11 frec. ks.: G. D. Heymann: Ezra Pound. London 1976J.
+   T=» Sprusiński M. ¦ C=JL ¦ N=26:11 ¦ Z=frec. ks.: G. D. Heymann: Ezra Pound. London 1976J
+1977-00802 ~ Ojciec chrzestny. Baranowska M. LitŚ 2:379 not.J.  QUEEN ELLERY właśc. nazw. Dannay Frede-rick, Lee Manfred B.
+   T=Ojciec chrzestny ¦ A=Baranowska M. ¦ C=LitŚ ¦ N=2:379
+1977-00804 ~ 7331/7332. P: Człowiek o szatańskim śmiechu. Tł. M. Kozłowski. E\W nr 1-18 cd. z 1976J.
+   T=7331/7332. P: Człowiek o szatańskim śmiechu ¦ R=Tł. ¦ W=M. Kozłowski ¦ N=nr 1-18
+1977-00805 ~ Dziesięć dni, które wstrząsnęły światem. Tł. A. Dobrot W, GroszJ. Wyd. 6. Wwa, KiW, s. 448, 12 k., tabl., il., portr.
+   T=Dziesięć dni, które wstrząsnęły światem ¦ R=Tł. ¦ W=A. Dobrot ¦ E=Wyd. 6. ¦ M=Wwa ¦ P=KiW ¦ F=s. 448, 12 k., tabl., il., portr.
+1977-00806-1 ~ RITCHIE JACK  POE EDGAR ALLAN
+   T=RITCHIE JACK  POE EDGAR ALLAN
+1977-00806-2 ~ 7324. P: DzB: Tł. /Tł. H. BykowskaJ H.B.: Beczka Amontillado, 17:5
+   T=DzB: Tł. /Tł. H. BykowskaJ H.B.: Beczka Amontillado ¦ N=17:5
+1977-00809 ~ Powrót. Tł. i oprać. Z. Pero. SłP 46:3—4
+   T=Powrót. Tł. i oprać. Z. Pero ¦ C=SłP ¦ N=46:3—4
+1977-00810-1 ~ ROSĘ MARK  POUND EZRA LOOMIS
+   T=ROSĘ MARK  POUND EZRA LOOMIS
+1977-00810-2 ~ 7325. W: Epitafia. Koda. Medytacja. 8 listopada. Sprzedawczyni. Temperamenty. Tł. K. Boczkowski. LjtŚ 3:195—6
+   T=Epitafia. Koda. Medytacja…wczyni. Temperamenty ¦ R=Tł. ¦ W=K. Boczkowski ¦ C=LjtŚ ¦ N=3:195—6
+1977-00811 ~ „Homage to Sextus Propertius” ffragm.:_7 1. Cienie Kallimacha... III. Północ, list przychodzi... Tł. J. Marszałek. Pakt Tł. K. Boczkowski. Pieśń III. Pieśń IV. Pieśń VII. Tł. J. Niemojowski. Po 1:76-85 fsprosL tł., 8:88J.
+   T=„Homage to Sextus Propert…, list przychodzi... ¦ R=Tł. ¦ W=J. Marszałek ¦ R=Tł. ¦ W=K. Boczkowski ¦ R=Tł. ¦ W=J. Niemojowski ¦ C=Po ¦ N=1:76-85
+1977-00813 ~ The Polish memoirs. Toronto 1975.
+   T=The Polish memoirs. Toronto 1975
+1977-00814 ~ Carsten F. L. §1R 3:418-9
+   T=Carsten F. L. §1R ¦ N=3:418-9
+1977-00816 ~ Przyszedłem pana zabić. Tł. £D. FreyJ D.F. TgD 2:21.
+   T=Przyszedłem pana zabić. Tł. £D. FreyJ D.F. ¦ C=TgD ¦ N=2:21
+1977-00819-1 ~ S1MAK CLIFFORD
+   T=S1MAK CLIFFORD
+1977-00823-1 ~ SCHAEFER JACK
+   T=SCHAEFER JACK
+1977-00823-3 ~ Ser. z Kogutem.
+   T=Ser. z Kogutem
+1977-00823-4 ~ 7342. P: Pierwsza krew ffragm. J. Tł. Z. Kierszys. WiŻ 3:76—82.
+   T=Pierwsza krew ffragm. J. ¦ R=Tł. ¦ W=Z. Kierszys ¦ C=WiŻ ¦ N=3:76—82
+1977-00823-5 ~ SEGAL ERICH
+   T=SEGAL ERICH
+1977-00823-6 ~ 7343. P: Oliver’s story fpow., fragm.J. Tł. [J. Janicka J (jj).^ 1681:15-6
+   T=Oliver’s story fpow., fragm.J. Tł. ¦ Z=[J. Janicka J (jj).^ 1681:15-6
+1977-00825 ~ ; Kul nr 32—47 jftł. pt. Historia OliveraJ.
+   C=Kul ¦ N=nr 32—47
+1977-00827 ~ S. o sobie. JFk 30:12 /^wyw. dla ParisrMatch
+   T=S. o sobie ¦ C=JFk ¦ N=30:12
+1977-00831 ~ Rosenblatt R. Frm 27:19. ****  SELTZER DAY1D
+   A=Rosenblatt R. ¦ C=Frm ¦ N=27:19
+1977-00831-3 ~ SHAW IRWIN
+   T=SHAW IRWIN
+1977-00831-4 ~ 7347. P: Dziewczęta w letnich sukienkach. Tł. H. BykowskaJ H.B. DzB 91:5.
+   T=Dziewczęta w letnich sukienkach. Tł. H. BykowskaJ H.B. ¦ C=DzB ¦ N=91:5
+1977-00834 ~ Kupidyn bez głowy /^The headless CupidJ. Z~PowJ. Tł. A. Pizedpełska-Trzeciakowska. II. S. Rozwadowski. Wwa, NK, s. 210.
+   T=Kupidyn bez głowy /^The headless CupidJ. Z~PowJ. ¦ R=Tł. ¦ W=A. Pizedpełska-Trzeciakowska ¦ M=Wwa ¦ P=NK ¦ F=s. 210
+1977-00835 ~ Tł. Z. Sołtyńska: Biała azalia,  28:10—1
+   R=Tł. ¦ W=Z. Sołtyńska ¦ N=28:10—1
+1977-00837 ~ W imieniu obrony. Tł. J. MilnikieL Wyd. 3. Wwa, KiW, s. 699.
+   T=W imieniu obrony. Tł. J. MilnikieL ¦ E=Wyd. 3. ¦ M=Wwa ¦ P=KiW ¦ F=s. 699
+1977-00854 ~ Opoczyńska E.J Awar. WdWr 12:15
+   T=Opoczyńska E.J Awar ¦ C=WdWr ¦ N=12:15
+1977-00858-1 ~ 7364. Pianola /TMayer pian oj. ZPow.J.
+   T=Pianola /TMayer pian oj. ZPow.J.
+1977-00858-3 ~ 7365. Śniadanie mistrzów, czyli Żegnaj, czarny poniedziałku ^Breakfast of champions or Goodbye blue MondaylJ. ^Pow.J. Tł. L. Jęcz myk 11. aut Wwa, PIW, s. 263, 5 nlb. Współcz. Proza Świat
+   T=Śniadanie mistrzów, czyli…ue MondaylJ. ^Pow.J. ¦ R=Tł. ¦ W=L. Jęcz ¦ M=Wwa ¦ P=PIW ¦ F=s. 263, 5 nlb.
+1977-00865 ~ Kocia kołyska fpow., fragm.:J Rowery dla Afganistanu. Śniadanie mistrzów ffragm.:J Plaga na kółkach. Tł. L. Jęczmyk WiŻ 9:85-9.
+   T=Kocia kołyska fpow., frag….:J Plaga na kółkach ¦ R=Tł. ¦ W=L. Jęczmyk ¦ N=9:85-9
+1977-00865-1 ~ 7367. Ciecierska B.J B.C. WiŻ 9:84-5
+   T=Ciecierska B.J B.C. ¦ C=WiŻ ¦ N=9:84-5
+1977-00868 ~ Ślapstick Anders J% LJtŚ 12:351-6.
+   T=Ślapstick Anders J% LJtŚ ¦ N=12:351-6
+1977-00868-1 ~ WALKER MARY
+   T=WALKER MARY
+1977-00869 ~ Pieśń o sobie samym [z tego cyklu:J Jestem poetą Ciała i jestem poetą Duszy... Tł. L. Mariańska. Radar 8:30 Z~z notą M.K. właśc. M. Karpiński J.
+   T=Pieśń o sobie samym ¦ Z=[z tego cyklu:J Jestem po…aśc. M. Karpiński J.
+1977-00870 ~ Borges J. L.: Notatka na temat W.W. Tł. A.  Sobol-Jurczykowski. Po 1:35-9.   Thomas
+   A=Borges J. L. ¦ T=Notatka na temat W.W. Tł. A.  Sobol-Jurczykowski ¦ C=Po ¦ N=1:35-9
+1977-00871 ~ Pierzchała J.: Człowiek w sztukach T.W. PgTZagłębia(Sosn) z 201 s. 6—8
+   A=Pierzchała J. ¦ T=Człowiek w sztukach T.W. PgTZagłębia(Sosn) z 201 ¦ N=s. 6—8
+1977-00872 ~ Surówka B. PgTZagł ębia(SosnJz 201 s. 4—5.
+   T=Surówka B. PgTZagł ębia(SosnJz 201 ¦ N=s. 4—5
+1977-00874-1 ~ P: Dziewczynka. Tł. [H. BykowskaJ(h.b.). DzB 5:5.
+   T=Dziewczynka. Tł. ¦ Z=[H. BykowskaJ(h.b.). DzB 5:5.
+1977-00875-1 ~ WASYLYK STEPHEN
+   T=WASYLYK STEPHEN
+1977-00881 ~ 7382 P: Muszę umrzeć przed północą. Tł. R. GorzelskŁ ZmŁ 50:4.
+   T=7382 P: Muszę umrzeć przed północą. Tł. R. GorzelskŁ ZmŁ ¦ N=50:4
+1977-00881-1 ~ ZELAZNY ROGER
+   T=ZELAZNY ROGER
+1977-00881-2 ~ 7381. P: Diabelski samochód. Tł. M. Węglińska.  Probl 4:53-6.  Literatura arabska  HISTORIA LITERATURY
+   T=Diabelski samochód ¦ R=Tł. ¦ W=M. Węglińska ¦ C=Probl ¦ N=4:53-6
+1977-00882 ~ Bouhdiba A.: La sexuality en islam /’fragm.:J Erotologia arabska (Pogranicze literatury). Tł. J. Danecki. LitŚ 6:192—211
+   A=Bouhdiba A. ¦ T=La sexuality en islam /’f…granicze literatury) ¦ R=Tł. ¦ W=J. Danecki ¦ C=LitŚ ¦ N=6:192—211
+1977-00884 ~ fld.J: Rym, rytm i melodia w poezji arabskiej. LitŚ 6:120—7
+   T=fld.J: Rym, rytm i melodia w poezji arabskiej ¦ C=LitŚ ¦ N=6:120—7
+1977-00887 ~ Skarżyńska-Bocheńska K.: Dziedzictwo pustyni (Rozważania nad rodowodem współczesnej prozy arabskiej). LitŚ 6:56—67 fliL Egiptu, Libanu, Iraku, Syrii i TunezjiJ
+   A=Skarżyńska-Bocheńska K. ¦ T=Dziedzictwo pustyni (Rozw…nej prozy arabskiej) ¦ C=LitŚ ¦ N=6:56—67
+1977-00889 ~ ; Postawy pisarzy wobec naruszenia honoru rodziny przez kobietęj.
+   T=Postawy pisarzy wobec nar…dziny przez kobietęj
+1977-00890 ~ Księga tysiąca i jednej nocy. Wybór i wstęp: W. Kubiak. Tł. A. Czapkiewicz fi in.J. Wiersze tł. J. Ficowski. Wyd. 2 Wwa, PIW, s. 576, ii.
+   T=Księga tysiąca i jednej nocy ¦ R=Wybór i wstęp ¦ W=W. Kubiak ¦ R=Tł. ¦ W=A. Czapkiewicz ¦ E=Wyd. 2 ¦ M=Wwa ¦ P=PIW ¦ F=s. 576
+1977-00894 ~ ; Źizneopisanie Sajfa syna carja Zu-Jazana. Tł. I. FiTstinskij i B. Sidfar. Moskya 1975
+   T=Źizneopisanie Sajfa syna … Sidfar. Moskya 1975
+1977-00895 ~ ;  Źizneopisanie Sułtana Az-Zachira Bejbarsa. Tł. V. KirpiĆenko. Moskva 1975j
+   T=Źizneopisanie Sułtana Az-…iĆenko. Moskva 1975j
+1977-00896 ~ Koran. Bielawski J. „Koran” święta księga islamu. LitŚ 6:4—9
+   T=Koran. Bielawski J. „Koran” święta księga islamu ¦ C=LitŚ ¦ N=6:4—9
+1977-00901 ~ Ej ty, który jeszcze nie śpisz... Kiedy umrę... Tł. J. Danecki PrzO 2:96, 110.
+   T=Ej ty, który jeszcze nie śpisz... ¦ T=Kiedy umrę... ¦ R=Tł. ¦ W=J. Danecki ¦ N=2:96, 110
+1977-00903 ~ Alf gariya wa-gariya [z tego zbioru:J 9 epigramów. Tł. na jęz. niem. J. W. Weil.RJkOr 76 t. 37 z. 2 s. 7-12 /z tekstem oryg.
+   T=Alf gariya wa-gariya ¦ Z=[z tego zbioru:J 9 epigra… J. W. Weil.RJkOr 76 ¦ N=t. 37 z. 2 s. 7-12 ¦ Z=/z tekstem oryg.
+1977-00905 ~ ; 9 epigramów. Tł. na jęz. niem. J. W. Weil. RkOr L 39 z. 1 s. 138-41 [z tekstem oryg.
+   T=9 epigramów. Tł. na jęz. niem. J. W. Weil. RkOr L 39 ¦ N=z. 1 s. 138-41 ¦ Z=[z tekstem oryg.
+1977-00910 ~ Naszyjnik gołębicy. O miłości i kochankach. £ Machnicki M.J (mm), g 8:21
+   T=Naszyjnik gołębicy. O mił…achnicki M.J (mm), g ¦ N=8:21
+1977-00914 ~ KM1:5 fnotj.  IBN 'ABD AR-RABBIHI  IBN KUZMAN ABU BAKR
+   T=KM1:5 fnotj.  IBN 'ABD AR-RABBIHI  IBN KUZMAN ABU BAKR
+1977-00914-2 ~ IBN AUMUTAZZ właśc. Abd Allah abul-Abbas ibn al-Mu'tazz  7397. W: Dzban wody postawiła... Tł. A.  Witkowska i J. Danecki. LitŚ 6:133 [z not tł.J.
+   T=IBN AUMUTAZZ właśc. Abd A…tkowska i J. Danecki ¦ C=LitŚ ¦ N=6:133 ¦ Z=[z not tł.J
+1977-00914-3 ~ IBN AL-ZAQQAQ (Ben Al-Zaqqaq)
+   T=IBN AL-ZAQQAQ (Ben Al-Zaqqaq)
+1977-00914-4 ~ 7398. W: Jego tchnienie jest łagodniejsze... Zabiły mnie oczy... Tł. A. Witkowska i J. Danecki. LitŚ 6:177 [z not. tł.J.
+   T=ego tchnienie jest łagodniejsze... Zabiły mnie oczy... ¦ R=Tł. ¦ W=A. Witkowska ¦ W=J. Danecki ¦ C=LitŚ ¦ N=6:177 ¦ Z=[z not. tł.J
+1977-00916 ~ Księga drogocennych klejnotów Kit ab al-Arlaq an-nafiśaj. Źródła arabskie do dziejów Słowiańszczyzny. Oprac.J T. Lewicki Wr., Ossol. PAN, Oddz. w Kr.
+   T=Księga drogocennych klejn…ol. PAN, Oddz. w Kr.
+1977-00917 ~ ; Pr. Komisji Orient, 14.  T. 2 cl 2. Współpr.: M. Czapkiewicz, A. Kmietowicz, F. Kmietowicz, s. 151. ^Fragmenty tekstu arab., przekł. poi, komenLj.
+   T=Pr. Komisji Orient, 14.  …z, A. Kmietowicz, F. ¦ C=Kmietowicz ¦ N=s. 151
+1977-00918 ~ Mu’allaka. Tł. A. Witkowska i J.  Danecki. LitŚ 6:112-9 [z not tł.J.  Literatura argentyńska  ARLT ROBERTO  BORGES JORGE LUIS
+   T=Mu’allaka ¦ R=Tł. ¦ W=A. Witkowska ¦ C=LitŚ ¦ N=6:112-9 ¦ Z=[z not tł.J.  Literatura …O  BORGES JORGE LUIS
+1977-00921 ~ Szczury. Przyobleka się w cienie Las ratas. Sombras suele yestirj. Opow.J. Tł. L. Katra. Posł.: J. Kuhn. Kr., WL, s. 117. Proza Iberoamery-kańska
+   T=Szczury. Przyobleka się w…ele yestirj. Opow.J. ¦ R=Tł. ¦ W=L. Katra ¦ R=Posł. ¦ W=J. Kuhn ¦ M=Kr. ¦ P=WL ¦ F=s. 117
+1977-00927 ~ Mateusz, XXV, 30. Oda ułożona w roku 1960. Poemat o darach (Dla M. E. V£zquez). Świt. Tł. A. Sobol-Jurczykowski. j^M 10:99—104
+   T=Mateusz, XXV, 30. Oda uło…M. E. V£zquez). Świt ¦ R=Tł. ¦ W=A. Sobol-Jurczykowski ¦ N=10:99—104
+1977-00931 ~ Tł. A. Sobol-Jurczykowski: Czas i J. W. Dunne. Tk 1:173—6 /o ks. J. W. Dunne: Nothing dies. 1940J
+   R=Tł. ¦ W=A. Sobol-Jurczykowski ¦ C=Tk ¦ N=1:173—6 ¦ Z=/o ks. J. W. Dunne: Nothing dies. 1940J
+1977-00939 ~ ; /fragm.J K 24:10
+   T=/fragm ¦ C=J K ¦ N=24:10
+1977-00961 ~ Miejscowość zwana Kindberg. Tł. /Z. Chądzyńska? J. TgKl 12:8-9
+   T=Miejscowość zwana Kindberg. Tł. /Z. Chądzyńska? J. ¦ C=TgKl ¦ N=12:8-9
+1977-00964 ~ Kolankiewicz L.: J.C
+   A=Kolankiewicz L. ¦ T=J.C
+1977-00965 ~ zwiastun antropo-fanii (Studium o ideach). MęzL 3:57-64
+   T=zwiastun antropo-fanii (Studium o ideach) ¦ C=MęzL ¦ N=3:57-64
+1977-00968 ~ Gra w klasy. Zalewski  M. NWz 1:83:8
+   T=Gra w klasy. Zalewski  M. NWz 1 ¦ N=83:8
+1977-00977 ~ Wajs A. Kł_9:5» - Wielkie wygrane. Komorowski A. MczL 3:129—30.
+   T=Wajs A. Kł_9:5» - Wielkie wygrane ¦ A=Komorowski A. ¦ C=MczL ¦ N=3:129—30
+1977-00986 ~ ŚMł
+   T=ŚMł
+1977-00987 ~ ; Tł. T. Marzyńska: Mały tarzan z argentyńskiej selwy, 56:1, 3—4
+   R=Tł. ¦ W=T. Marzyńska ¦ N=56:1, 3—4
+1977-00990 ~ ; Tł. z franc. I. Żyłkowska: Taniec Pióra, 70:5.
+   T=Tł. z franc. I. Żyłkowska: Taniec Pióra ¦ N=70:5
+1977-00995 ~ /Rajska I.J Mól. WdWr 29:15.  Literatura australijska
+   T=/Rajska I. ¦ C=J Mól. WdWr ¦ N=29:15
+1977-00997 ~ MczL: Tł z przekł. szwedz. J. B. Roszkowski: Djangawul — pieśni, 8:53—4 [z Ziemi ArhemąJ
+   T=MczL: Tł z przekł. szwedz…: Djangawul — pieśni ¦ N=8:53—4 ¦ Z=[z Ziemi ArhemąJ
+1977-00999 ~ Ucieczka Fenian. H ar twig-Sosnowska J. NKs 3:51—2.
+   T=Ucieczka Fenian. H ar twig-Sosnowska J. ¦ C=NKs ¦ N=3:51—2
+1977-01000 ~ Senne widziadła £Stradbroke dreamtimej. /~Pow.J. Tł. A. Przedpełska-Trzeciakowska. II. J. Towpik. Wwa, NK, s. 96.
+   T=Senne widziadła £Stradbroke dreamtimej. /~Pow.J. ¦ R=Tł. ¦ W=A. Przedpełska-Trzeciakowska ¦ M=Wwa ¦ P=NK ¦ F=s. 96
+1977-01001 ~ Żeglarz. Tł. A. Szymanowski. SłP nr 265-292 fcd. w 1978J.
+   T=Żeglarz ¦ R=Tł. ¦ W=A. Szymanowski ¦ C=SłP ¦ N=nr 265-292
+1977-01001-1 ~ BUDDEE PAUL  WHITE PATRICK
+   T=BUDDEE PAUL  WHITE PATRICK
+1977-01004 ~ Nagi, za przekł. zob. 378.  Literatura austriacka
+   T=Nagi, za przekł. zob. 378.  Literatura austriacka
+1977-01009 ~ Kaszyński S. H.: Nowe akcenty w prozie austriackiej. vN 5:16—8 [z foL pisarzy: T. Bernhard, R. P. Gruber, P. Handke, F. Innerhofer, A. Kolie-ritschj
+   A=Kaszyński S. H. ¦ T=Nowe akcenty w prozie austriackiej. vN ¦ N=5:16—8 ¦ Z=[z foL pisarzy: T. Bernha…er, A. Kolie-ritschj
+1977-01010 ~ £ld.J: Surrealismus in der ósterreichischen Lyrik der Nachkriegszeit. SGP s. 3—17
+   T=£ld.J: Surrealismus in de…k der Nachkriegszeit ¦ C=SGP ¦ N=s. 3—17
+1977-01011 ~ [ Kr ze miński A.J kz. Tw 2:149-51, 6:144-5, 9:140-1 jTpizegL zawartości czas. lit.J
+   Z=[ Kr ze miński A.J kz. ¦ C=Tw ¦ N=2:149-51 ¦ N=6:144-5 ¦ N=9:140-1
+1977-01018 ~ Wywiad. Walęcka-Kowalska A. Tł. F. Przybylak. Od 6:37-40 [wyw. dla PR z 1973 r.
+   Q=Wywiad ¦ T=Walęcka-Kowalska A. ¦ R=Tł. ¦ W=F. Przybylak ¦ C=Od ¦ N=6:37-40 ¦ Z=[wyw. dla PR z 1973 r.
+1977-01020 ~ ; art. koment.: H. Hóller: Wrażliwość na historię. Tł. F. Przybylak, s. 36-7J
+   T=art. koment.: H. Hóller: Wrażliwość na historię. Tł. F. ¦ C=Przybylak ¦ N=s. 36
+1977-01027 ~ Przybecki M.: W.B. Theater gegen den Strich. SGP s. 39-47 ftwórcz. dramatyczna W.B.J.
+   A=Przybecki M. ¦ T=W.B. Theater gegen den Strich ¦ C=SGP ¦ N=s. 39-47
+1977-01028 ~ Minetti. /^Feliksiak E.J ef. D 1:184—6 fgłosy kryt. austr. o nowej sztuce T.B.J.
+   T=Minetti ¦ A=/^Feliksiak E.J ef. ¦ C=D ¦ N=1:184—6
+1977-01030 ~ Die Schlafwandler. Cz. 2: Esch oder die Anarchie. Wiśniewski W.: „Esch oder die Anarchie” und das Scheitern der Selbstver-wirklichung. AUL 10:45—50 [ze streszcz. w jęz. pol.J.
+   T=Die Schlafwandler. Cz. 2:…elbstver-wirklichung ¦ C=AUL ¦ N=10:45—50 ¦ Z=[ze streszcz. w jęz. pol.J
+1977-01031 ~ Gorąca ziemia. Tł. K. Radziwiłł i J.  Zeltzer. II. B. Zieleniec. Wyd. 2. Wwa, NK, s. 174, il.
+   T=Gorąca ziemia ¦ R=Tł. ¦ W=K. Radziwiłł ¦ E=Wyd. 2. ¦ M=Wwa ¦ P=NK ¦ F=s. 174, il.
+1977-01032 ~ Głosy Marrakeszu. /^Aforyzmy, opow., szkice.J. Wybór i wstęp: H. Orłowski. Tł. H. Orłowski, B. L. Surowska. Wwa, Czyt., s. 294, portr. £ Wy bór z: „Die Stimmen von Marrakesch. Aufzeich-nungen nach einer Reise. Die Provinz des Menschen. Aufzeichnungen 1942—1972. Der Ohrenzeuge: funfzig Charaktere”J.
+   T=Głosy Marrakeszu. /^Aforyzmy, opow., szkice.J. ¦ R=Wybór i wstęp ¦ W=H. Orłowski ¦ R=Tł. ¦ W=H. Orłowski ¦ W=B. L. Surowska ¦ M=Wwa ¦ P=Czyt. ¦ F=s. 294, portr.
+1977-01033 ~ Charaktery: Kontroler cudzej sławy. Łowca cudzych nieszczęść. Gadający w próżnię. Czystomówna. Nauszny świadek. Oblizywacz nazwisk. Donosiciel. Tł. B. Surowska. Prowincja człowieka (Zapiski 1942-1972). Tł. H. Orłowski. Od 6:43-51 [zfot.J
+   T=Charaktery: Kontroler cud… nazwisk. Donosiciel ¦ R=Tł. ¦ W=B. Surowska ¦ R=Tł. ¦ W=H. Orłowski ¦ C=Od ¦ N=6:43-51 ¦ Z=[zfot.J
+1977-01038 ~ KI 7J3fnotJ.
+   T=KI 7J3fnotJ.
+1977-01044 ~ Bereza H.: Opowiadania G. Tw 11:135—7.
+   A=Bereza H. ¦ T=Opowiadania G. ¦ C=Tw ¦ N=11:135—7
+1977-01045 ~ Nyczek T. PgT Kochanowski ego (Opole) z 7 V
+   T=Nyczek T. PgT Kochanowski ego (Opole) z 7 V
+1977-01047 ~ Bunt pielęgniarek. Tł. M. Krysztofiak N 5:20-1.
+   T=Bunt pielęgniarek ¦ R=Tł. ¦ W=M. Krysztofiak ¦ N=5:20-1
+1977-01049 ~ ; koment.:J Golańska K. Fk 11:9
+   T=koment.:J Golańska K. ¦ C=Fk ¦ N=11:9
+1977-01051 ~ Janouch G.: Rozmowy z Kafką /.fragm.J. Tł. J. Borysiak i E. Dy czek. D 4:142-6 /"dot. zag. zw. z dramaturgią i teatrem
+   A=Janouch G. ¦ T=Rozmowy z Kafką /.fragm.J. ¦ R=Tł. ¦ W=J. Borysiak ¦ W=E. Dy ¦ C=D ¦ N=4:142-6 ¦ Z=/"dot. zag. zw. z dramaturgią i teatrem
+1977-01053 ~ Słojewski J. Z.J Hamilton. KI 40:16
+   T=Słojewski J. Z.J Hamilton ¦ C=KI ¦ N=40:16
+1977-01061 ~ Matuszyńska I.J im: „Kraus-Hefte”. Tw 5:165 fo serii zesz. nt. twórcz. K.K., wyd. Text-Kri-tik, Monachium^.
+   T=Matuszyńska I.J im: „Kraus-Hefte” ¦ C=Tw ¦ N=5:165 ¦ Z=fo serii zesz. nt. twórcz…Kri-tik, Monachium^.
+1977-01068 ~ II Internationale Nestroy-Gesprache (Schwechat-Rannersdorf 29 VI - 2 VII 1976). Donath A. JOSz 1:63 spraw.J.
+   T=II Internationale Nestroy… 29 VI - 2 VII 1976) ¦ A=Donath A. ¦ C=JOSz ¦ N=1:63
+1977-01070 ~ Pieśni Rilkego. Na baryton i orkiestrę. Muz.:J B. Matuszczak. Kr., PWM, s. 35, nuty.  /Tłumacze:.? M. Jastrun, A. Włodek.
+   T=Pieśni Rilkego. Na baryton i orkiestrę. Muz.:J B. Matuszczak ¦ M=Kr. ¦ P=PWM ¦ F=s. 35, nuty.
+1977-01071-1 ~ Przypomnienie. Tł. M. Jastrun. Radar 5:26 /^znotą M.K właśc. M. Karpińskiego].
+   T=Przypomnienie ¦ R=Tł. ¦ W=M. Jastrun ¦ C=Radar ¦ N=5:26
+1977-01084 ~ Charly Traktor Charly TraktorJ. /"Pow.7. Tł. W. Piwowarczyk. Przedm.: S. H. Kaszyński. Pozn., WP, s. 146
+   T=Charly Traktor Charly TraktorJ. /"Pow.7 ¦ R=Tł. ¦ W=W. Piwowarczyk ¦ R=Przedm. ¦ W=S. H. Kaszyński ¦ M=Pozn. ¦ P=WP ¦ F=s. 146
+1977-01093 ~ Wywiad. Sauerland K. Tł. A. Wołkowicz. L 34:6—7 /"również nt. życia lit. w AustriiJ.
+   Q=Wywiad ¦ T=Sauerland K. ¦ R=Tł. ¦ W=A. Wołkowicz ¦ C=L ¦ N=34:6—7 ¦ Z=/"również nt. życia lit. w AustriiJ
+1977-01100 ~ W zwyczajny dzień. Tł. E. Rosner. P 1660:15-7 fznot.7.
+   T=W zwyczajny dzień ¦ R=Tł. ¦ W=E. Rosner ¦ C=P ¦ N=1660:15-7
+1977-01102 ~ Bereza K: Opowiadania U. Tw 5:138-42.
+   T=Bereza K: Opowiadania U. ¦ C=Tw ¦ N=5:138-42
+1977-01103 ~ Coś w rodzaju nadziei. Doniesienie. Działania. Historyczne doświadczenia. Tł. L. Herbst. Sg77/78 1:28 fz not. tł.J.
+   T=Coś w rodzaju nadziei ¦ T=Doniesienie ¦ T=Działania ¦ T=Historyczne doświadczenia ¦ R=Tł. ¦ W=L. Herbst ¦ N=1:28 ¦ Z=fz not. tł.J
+1977-01104 ~ Wiem, że życie to walka £fragm.J. Tł. E. Dyczek i M. Nowak. WdWr 34:13 /"z notą o aut.J.
+   T=Wiem, że życie to walka £fragm.J. ¦ R=Tł. ¦ W=E. Dyczek ¦ W=M. Nowak ¦ C=WdWr ¦ N=34:13 ¦ Z=/"z notą o aut.J
+1977-01105 ~ Noc księżycowa. Opowiadania. Wybór, autoryz. przekł. i posł.: H. Vogler. Kr., WL, s. 141, il
+   T=Noc księżycowa. Opowiadan…. i posł.: H. Vogler ¦ M=Kr. ¦ P=WL ¦ F=s. 141, il
+1977-01111 ~ Prix Rossel (V. Feyder). ^Tazbir M.J TEM. K52:ll.
+   T=Prix Rossel (V. Feyder). ^Tazbir M.J TEM. K52:ll
+1977-01112 ~ (S.K.): La personnification des ćtudes polon aises en Belgique. PnPplgupl 6:X—XI
+   A=(S.K.) ¦ T=La personnification des ć…ue. PnPplgupl 6:X—XI
+1977-01113 ~ Wywiad. Wrzesiński M. PnPolSupl 6: X.
+   Q=Wywiad ¦ T=Wrzesiński M. PnPolSupl 6: X.
+1977-01114 ~ Zapomniana ulica £Vergeten straatj. /?Pow.J. Z flamandzkiegoj tł. R. Pyciak. Wwa, PIW, s. 251. Współcz. Proza Świat.
+   T=Zapomniana ulica £Vergete…kiegoj tł. R. Pyciak ¦ M=Wwa ¦ P=PIW ¦ F=s. 251
+1977-01118 ~ Księga Joachima z Babilonu, która daje wierne świadectwo o życiu jego i jego sławnej małżonki Zuzanny, odkryta niedawno przy wykopaliskach Nat-tah-nam, po raz pierwszy pieczołowicie przełożona i wydana przez pewnego miłośnika historii starożytnej Het boek van Joachim van BabylonJ. /^Pow.J. Tł. z niem. K. Szyszkowska. Wwa, PIW, s. 133.
+   T=Księga Joachima z Babilon…niem. K. Szyszkowska ¦ M=Wwa ¦ P=PIW ¦ F=s. 133
+1977-01121 ~ Elżbieta van Dijck /Elisabeth. TrilogieJ. /Pow.J. Z niem. tł. T. Jętkiewicz. Wwa,Pax, s. 353.
+   T=Elżbieta van Dijck /Elisa…m. tł. T. Jętkiewicz ¦ M=Wwa ¦ P=Pax ¦ F=s. 353
+1977-01122 ~ Ja, chrześcijanin, zabiłem... Tł. /z niem.J Z. Lichniak. Wyd. 2. Wwa, Pax, s. 364, nlb. 5, tabl. 2.
+   T=Ja, chrześcijanin, zabiłem... Tł. /z niem.J Z. Lichniak ¦ E=Wyd. 2. ¦ M=Wwa ¦ P=Pax ¦ F=s. 364, nlb. 5, tabl. 2
+1977-01125 ~ Kiihn J, NKs 20:9-10 fz fot. aut. ks.J.
+   T=Kiihn J ¦ C=NKs ¦ N=20:9-10 ¦ Z=fz fot. aut. ks.J
+1977-01126 ~ Opowiadania brazylijskie. Wybrała, tł. i oprać. J. Z. Klave. Kr., WL, s. 307. Proza Iberoamery-kańska.  /Opowiadania autorów:J J. AntSnio, A Arinos, A Azevedo, L. Barreto, R. C. Coldnia, S. Coutinho, C. Drummond de Andrade, R. Drummond, L. Fagundes Telles, O. F ranę a Junior, V. Giudice, J. Guimaraes Rosa, Q Li spec tor, M. Lobato, A Mach ad o, F. Moreira da Costa, N. Pińon, W. Piroli, A Quintella, G. Ram os, P. Rangel, S. Ravet, M. Rubi5o, F. Sebino, M. Seliar, J. SimoSs Lopes Neto, A Torres, D. Tievisan, J. J. Yeiga, L. Yitela.
+   T=Opowiadania brazylijskie. Wybrała, tł. i oprać. J. Z. Klave ¦ M=Kr. ¦ P=WL ¦ F=s. 307
+1977-01130 ~ KJ 14:13 fnot.J, /"polem.:] Wrzoskowa J., 18:15
+   T=KJ 14:13 fnot.J, /"polem.:] Wrzoskowa J. ¦ N=18:15
+1977-01138 ~ Manodan Casas C., Mazur J. NKs 16:9-11
+   T=Manodan Casas C., Mazur J. ¦ C=NKs ¦ N=16:9-11
+1977-01140 ~ Quincas Borba £Quincas BorbaJ. [Pow.J.  TŁ, przyp. i posł.: J. Z. Klave. Kr., WL, s. 242. Proza Iberoamerykańska
+   T=Quincas Borba £Quincas BorbaJ. ¦ Z=[Pow.J.  TŁ, przyp. i posł.: J. Z. Klave. Kr., WL, s. 242
+1977-01144 ~ Wspomnienia pośmiertne Brasa Cubas. TL, posł. i przyp.: J. Z. Klave. Wyd. 2 przejrz. i popr. Kr., WL, s. 243. Bibl. Klas. Pol. i Obcej.
+   T=Wspomnienia pośmiertne Br… przyp.: J. Z. Klave ¦ E=Wyd. 2 przejrz. i popr. ¦ M=Kr. ¦ P=WL ¦ F=s. 243
+1977-01145 ~ Założyciel /"Fundator}. [Pow.J. Tł. J. Z. Klave. Kr., WL, s. 248, nlb. 5. Proza Iberoamery-kańska.
+   T=Założyciel /"Fundator} ¦ Z=[Pow.J. Tł. J. Z. Klave. …a Iberoamery-kańska.
+1977-01148 ~ Bibliografia anglistyki polskiej 1945—1975. Bibliography of writings on English language and lite* rature in Poland 1945—1975. Językoznaw-stwo-literaturoznawstwo. Oprać. A. Wegner, S. Makowiecki, K- Napiórkowska, D. Zacharzewska. Red. nauk J. Fisiak Wwa, PWN, s. 204
+   T=Bibliografia anglistyki p… Red. nauk J. Fisiak ¦ M=Wwa ¦ P=PWN ¦ F=s. 204
+1977-01155 ~ /fcalbus Sj FIL. &L 5:12/not}
+   T=/fcalbus Sj FIL. &L ¦ N=5:12 ¦ Z=/not}
+1977-01156 ~ Chrzanowski T. JJ/ź 11.71-3
+   T=Chrzanowski T. JJ/ź 11.71-3
+1977-01162 ~ L Romantyczne dziedzictwo. II. Nowa powieść gotycka w latach 1830-1845. W. HL Ainsworth i E. Bulwer-Lytton. III. Gotycka powieść okultystyczna w Anglii w latach 1845-1860
+   T=L Romantyczne dziedzictwo…i w latach 1845-1860
+1977-01163 ~ Uwagi końcowe.
+   T=Uwagi końcowe
+1977-01164 ~ Woolf V.: Pochyła wieża. Eseje literackie. /.The common readerj. Wybrała i oprać. A. Ambros. Tł. A. Ambros i E. Życieńska. Wwa, Czyt., s. 378. Nad książką. Mecenas i krokus. Obcy Elżbietanie G. HaivcyJ
+   A=Woolf V. ¦ T=Pochyła wieża. Eseje lite…a i oprać. A. Ambros ¦ R=Tł. ¦ W=A. Ambros ¦ W=E. Życieńska ¦ M=Wwa ¦ P=Czyt. ¦ F=s. 378
+1977-01165 ~ „Arkadia hrabiny Pembroke” Arkadia" P. SidneyaJ. Przypadki Robinsona Kruzoe /D. DefoeJ. Listy  lorda Chesterfielda do syna. /"„Lord Chesterfield's letters to his son”}. Madame de Sćvigne. Romans gotycki /rec. ks.: E. Birkhead: The tale of terror. A study of the gothic romance}. J. Au sten, J. Mytton, H. Wilson. Beau Brummel [G. Bryan Brummel}. Namiętna proza TT. De QuinceyJ. „Nie był jednym z nas" /rec. ks.: W. E» Peck: Shelley: his life and workj. Di Copperfield Ch. Dickensa}. J. Eyre: Wichrowe wzgórza /Ch. Bron tej. G> Eliot L. CarroL Marzenie frec. ks.: G. Bullock: The life and death of a bestsellerJ, .Jestem Christina Rossę tli”. J.1 Conrad. Pan Conrad: rozmowa. Uwagi o D. H. Lawrence’ie. Bardzo wrażliwy umysł /K. Mansfield}. Rosyjski punkt widzenia /lit ro&J. Goście u W. Whitmana. Powieść amerykańska. Esej o krytyce /"E. Hemingway}. Nowoczesna powieść fang.}. Obrazy /"związki ht z malarstwem.}. Spojrzenie współczesnych /krytyka lit}. Kino. E. Terry. Sztuka biografii. Rozmowa o memu ar ach. Pochyła wieża frola pisarza}.
+   T=„Arkadia hrabiny Pembroke…Wilson. Beau Brummel ¦ Z=[G. Bryan Brummel}. Namię…ieża frola pisarza}.
+1977-01169 ~ Goraj M.^Bryll E.: Czy można pisać poezję w umierającym języku? Lit 11:178—91 /“sytuacja lit pisanej w Irlandii w galickim języku — hist. tej literatury, próby odrodzenia lit. w XIX i XX w.}.
+   T=Goraj M.^Bryll E.: Czy mo… umierającym języku? ¦ C=Lit ¦ N=11:178—91 ¦ Z=/“sytuacja lit pisanej w … lit. w XIX i XX w.}
+1977-01172 ~ Reed R. B. §tĄP t. 9 s. 236-8 /rec. ks.: L. Barkan: Naturę’s work of art: the human body as image of the  world. London 1975?
+   T=Reed R. B. §tĄP ¦ N=t. 9 s. 236-8 ¦ Z=/rec. ks.: L. Barkan: Nat… world. London 1975?
+1977-01179 ~ /Baranowska A.? at. Tw nr 1—6, 10—12 /przegl. zawartości czasopism lit?
+   T=/Baranowska A.? at ¦ C=Tw ¦ N=nr 1—6
+1977-01181 ~ £ld. ?. TrL 93:7 /lit. „kryminalno-dydaktyczna” dla młodzieży?
+   T=£ld. ? ¦ C=TrL ¦ N=93:7 ¦ Z=/lit. „kryminalno-dydaktyczna” dla młodzieży?
+1977-01182 ~ /Id.?. TrL 194:7 £o komiksie z życia Chrystusa?
+   T=/Id.? ¦ C=TrL ¦ N=194:7 ¦ Z=£o komiksie z życia Chrystusa?
+1977-01184 ~ Cybulska M. E. Wd nr 3/4, 5, 8, 17, 18, 20, 42, 46 Sprzęgi, nowości lit.?
+   A=Cybulska M. E. ¦ C=Wd ¦ N=nr 3/4
+1977-01185 ~ Esslin M.^, 49:13 /wyw. nt. współcz. dramatu ang.
+   T=Esslin M.^ ¦ N=49:13 ¦ Z=/wyw. nt. współcz. dramatu ang.
+1977-01188 ~ /Karpiński W.? wk Tw nr 8—9 /"przegl. zawartości czasopism lit.?
+   T=/Karpiński W.? wk Tw ¦ N=nr 8—9 ¦ Z=/"przegl. zawartości czasopism lit.?
+1977-01191 ~ ; sprost. błędów, 10:145?
+   T=sprost. błędów ¦ N=10:145
+1977-01192 ~ /"Kubicki M.? mk: Najmłodsi dramatopisarze. D 8:167-8 /omów. sztuk nagr. na konk. dla młodzieży na utwór dram. zorg. przez teatr Royal Court w Londynie i dod. młodz. czas. Obseryer?
+   T=/"Kubicki M.? mk: Najmłodsi dramatopisarze ¦ C=D ¦ N=8:167-8 ¦ Z=/omów. sztuk nagr. na kon…odz. czas. Obseryer?
+1977-01197 ~ /Poezja irlandzka:? Boże, bądź ze mną. Tł. E. Bryll. Doire. Tł. M. Goraj. Moja ręka jest pisaniem umęczona. Niebieskie oko, cicho zaopatrzone. Trzy miasta ukochane. Tł. E. Bryll. K 52:5 /z not. inf.?
+   T=/Poezja irlandzka:? Boże, bądź ze mną ¦ R=Tł. ¦ W=E. Bryll ¦ R=Tł. ¦ W=M. Goraj ¦ R=Tł. ¦ W=E. Bryll ¦ C=K ¦ N=52:5 ¦ Z=/z not. inf.?
+1977-01198 ~ ; Drzewo życia. Tł. M. Goraj. Ona. Urwiska w Alterany. Tł. E. Bryll. LjtŚ 11:193-5
+   T=Drzewo życia ¦ R=Tł. ¦ W=M. Goraj ¦ R=Tł. ¦ W=E. Bryll ¦ C=LjtŚ ¦ N=11:193-5
+1977-01199 ~ ; Dzikus i kościół. Etain. Kasia z Gornayilla. Nienawiść. Pocałunki. Ptaszek z ptaszką małą... Tarninowa szpilka. Tł. E. Bryll. Kos. Miodopój. O Mael Mhuru — poecie. Ona. Piosenka kosa. Szczęśliwy chłopak.. Sztorm. Wiatr. Tł. M. Goraj. Rg 4:79—84 /ze wstępem tłumaczy: Irlandzka poezja ludowa, s. 78?
+   T=Dzikus i kościół ¦ T=Etain ¦ T=Kasia z Gornayilla ¦ T=Nienawiść ¦ T=Pocałunki ¦ T=Ptaszek z ptaszką małą... ¦ T=Tarninowa szpilka ¦ R=Tł. ¦ W=E. Bryll ¦ R=Tł. ¦ W=M. Goraj ¦ C=Rg ¦ N=4:79—84 ¦ Z=/ze wstępem tłumaczy: Irlandzka poezja ludowa, s. 78?
+1977-01200 ~ ; Gościnność w dawnej Irlandii. Jezus i szabat. Tł. M. Goraj. Lament na śmierć Williama Gould — poety i szlachcica. Tł. E. Bryll. O Boże Munster pobłogosław. Tł. M. Goraj. Odmień mi serce... Tł. E. Bryll. Święty. Tł. M. Goraj. K 8:10
+   T=Gościnność w dawnej Irlandii ¦ T=Jezus i szabat ¦ R=Tł. ¦ W=M. Goraj ¦ R=Tł. ¦ W=E. Bryll ¦ R=Tł. ¦ W=M. Goraj ¦ R=Tł. ¦ W=E. Bryll ¦ R=Tł. ¦ W=M. Goraj ¦ C=K ¦ N=8:10
+1977-01201 ~ ; Kasia z Gornavilla. Tł. E. Bryll. Lament poety. Tł. M. Goraj. Proroctwo. Tł. E. Bryll. Sz£ 51/52:11
+   T=Kasia z Gornavilla ¦ R=Tł. ¦ W=E. Bryll ¦ R=Tł. ¦ W=M. Goraj ¦ R=Tł. ¦ W=E. Bryll ¦ C=Sz£ ¦ N=51/52:11
+1977-01205-1 ~ 7511. Nagrody. Booker Prize (1976: D. Storey). TgP 2:6. * (1977: P. Scott). /Tazbir M.? TEM. K 52:11
+   T=Nagrody. Booker Prize (19…t). /Tazbir M.? TEM. ¦ C=K ¦ N=52:11
+1977-01207 ~ ; ^L 50:15 /not?
+   T=^L ¦ N=50:15 ¦ Z=/not?
+1977-01209 ~ Im. G. Devine’a, przyzn. teatr Royal Court w Londynie dla młodych dramatopisarzy (R. Holman i S. Lowe). D 8:170 /not.?
+   T=Im. G. Devine’a, przyzn. …R. Holman i S. Lowe) ¦ C=D ¦ N=8:170 ¦ Z=/not.?

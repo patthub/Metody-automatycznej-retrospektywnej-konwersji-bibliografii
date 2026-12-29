@@ -1,0 +1,225 @@
+1977-00001 ~ A=Sauerland K. ¦ C=MczL ¦ N=nr 12 ¦ Q=polem.:7 ¦ A=Kmita J. ¦ C=MczL ¦ N=5:142—3 ¦ A=Sauerland K. ¦ N=5:143
+1977-00004 ~ T=Bibliografia literatury tłumaczonej na język polski wydanej w latach 1945—1976. Biblio-graphy of the literaturę translated into Polish and published between the years 1945—1976 ¦ R=Kom red. ¦ W=S. Bębenek ¦ W=M. Jaskowski ¦ W=M. Mirecka ¦ W=W. Stankiewicz ¦ M=Wwa ¦ P=CzyL ¦ R=pod kier. ¦ W=H. Michalak ¦ R=Koordynacja prac zesp. ¦ W=R. Cybulski ¦ R=Przedm. ¦ W=J. Iwaszkiewicz ¦ F=s. XI, 5 nlb., 475
+1977-00010 ~ A=Mentzel Z.J (zm) ¦ C=KiZ ¦ N=35:7
+1977-00013 ~ Z=toż w mutacjach ¦ A=Pluta J. ¦ C=L ¦ N=49:15 ¦ Z=fuzup. dot ks.: M. Kawara właśc. H. Worcell: Słoń Bob, władca dzikiej wyspy. Kr. 1945, będącej przekładem niem. opow. T. Volbehra wyd. w Kolonii 1940J
+1977-00014 ~ A=Zechenter W. ¦ C=ŻL ¦ N=26:12 ¦ Z=/"sprost. błędów rzeczowych J ¦ T=Rozmiar dokonań ¦ Q=£Wypow.:J ¦ A=Macużanka Z. ¦ A=Sadkowski W. ¦ A=Siekierski S. ¦ A=Skórnie ki J. ¦ A=Szaniawski K. ¦ A=Żurowski M. ¦ C=NKs
+1977-00015 ~ T=Dzieje literatur europejskich ¦ R=Pod red. ¦ W=W. Floryana ¦ M=Wwa ¦ P=PWN ¦ F=s. 1243, ii, portr. ¦ W=W. Florian ¦ T=Wstęp
+1977-00017 ~ W=J. Łanowski ¦ T=Literatura starogrecka
+1977-00018 ~ W=O. Jurewicz ¦ T=Literatura bizantyńska
+1977-00019 ~ W=N. Chadzinikolau ¦ T=Literatura nowogrecka (po roku 1453)
+1977-00020 ~ W=L. Rychlewska ¦ T=Literatura rzymska
+1977-00021 ~ W=Sb Zabłocki ¦ T=Literatura nowołacińska (Średniowiecze — Renesans - Barok)
+1977-00022 ~ W=K. Żaboklicki ¦ W=J. Heistein ¦ T=Literatura włoska
+1977-00023 ~ W=A. Nikliborcowa ¦ W=K. Fali oka ¦ W=J. Falicki ¦ T=Literatura francuska
+1977-00024 ~ W=M. Strzałkowa ¦ T=Literatura hiszpańska
+1977-00025 ~ W=M. Strzałkowa ¦ R=poprawiła i uzupełniła ¦ W=J. Z Klawe ¦ T=Literatura portugalska
+1977-00032 ~ W=J. Heistein ¦ T=Futuryzm we Włoszech
+1977-00033 ~ W=Z. Barański ¦ T=Futuryzm w Rosji
+1977-00034 ~ W=J. Tnynadlowski ¦ T=Futuryzm polski ¦ W=J. Heistein ¦ T=Futuryzm a awangardowe prądy literackie we Francji ¦ W=M. Szyrocki ¦ T=Futuryzm włoski a niemiecki ekspresjonizm
+1977-00035 ~ W=J. Heistein ¦ T=Próba syntezy
+1977-00038 ~ Q=fpolem.:J ¦ A=Konarski J. ¦ C=KI ¦ N=40:4—5 ¦ A=Kurowicki J. ¦ N=47:6 ¦ A=Konarski J. ¦ N=51:4 ¦ A=Janion M. ¦ N=51:15
+1977-00040 ~ W=D. Mazurek ¦ T=Związki literatury polskiej z wydarzeniami wojny domowej w Hiszpanii ¦ W=H. Ch. Trepte ¦ T=Die Funktionen des Spanienbil-des im Romanwerk „Sława i chwała” von J. Iwaszkiewicz
+1977-00041 ~ W=J. Góralczyk ¦ T=Der Spanienkrieg in der polnischen Presse 1936—1939
+1977-00042 ~ W=W. Rieck ¦ T=Die Verteidigung der Spanischen Republik in der antifaschistischen Exilzeitschrift „Das W ort”
+1977-00043 ~ W=J. Miziński ¦ T=Wojna hiszpańska w oczach jej uczestników (Wybór)
+1977-00044 ~ W=M. Straub ¦ T=A Seghers: Zeitgeschichtsroman „Das siebte Kreuz” und der antifaschistische Befreiungskampf in Spanien
+1977-00045 ~ W=E. Rebschlager ¦ T=„Romancero de la Guerra Cwil” und „Camaradas” (Zum Aspekt der Dialektik des Nationalen und Internationalen in der Spaniendichtung E. Weinerts)
+1977-00046 ~ W=I. Bobrova ¦ T=Michaił Kol*cov i ego kniga „Ispanskij dnevnik”
+1977-00047 ~ W=J. Orłowski ¦ T=Temat hiszpański w poezji M. Tichonowa
+1977-00048 ~ W=J. Falicki ¦ T=Hiszpańska wojna domowa w dziele A Malraux
+1977-00049 ~ W=F. Lyra ¦ T=The Spanish Civil War in E. Hemingway’s work
+1977-00050 ~ W=G. Hyde ¦ W=T. Jurczyński ¦ T=English literaturę and the Spanish Civil War
+1977-00051 ~ W=A Zagórska ¦ T=Wizja wojny domowej w „The Fifth Column” E. Hemingwaya
+1977-00052 ~ W=E. Błock ¦ T=Zum Verhaltnis von Nationalen und Internationalen in der Literatur iiber den Spanienkrieg (1936-1939). Einige Bemerkungen auskompa-ratistischer SichL ¦ W=S. Sohlenstedt ¦ T=Spanien im Herzen (Der Spanische Krieg im Welt - und Zeitbewusstsein der Poesie)
+1977-00053 ~ W=H. Pawlik ¦ T=Literatura radziecka o wojnie domowej w Hiszpanii (Ze szczególnym uwzględnieniem Polaków)
+1977-00057 ~ A=Kusy I. ¦ C=Slovenske Pokl’ady76 (Czechosł.; słowackie) ¦ N=3:151—2 ¦ Z=^C1SJ
+1977-00058 ~ A=Miłosz Cz. ¦ T=Emperor of the Earth. Modes of eccentric yision ¦ M=Berkeley ¦ P=University of Califomia Press ¦ F=s. X, 253
+1977-00059 ~ -
+1977-00072 ~ T=We własnych oczach. XX-wieczny esej zachodnio- i południowo-słowiański ¦ R=Wyboru dokonała ¦ W=H. Janaszek-Ivanickova ¦ R=we współpr. z ¦ W=E. Madanym ¦ W=J. Wierzbickim ¦ W=T. Dąbek-Wirgową ¦ M=Wwa ¦ P=PIW ¦ F=s. 407 ¦ A=Janaszek-Ivanićkovrf H.
+1977-00074 ~ W=F. X Salda ¦ T=Problem narodowości w sztuce ¦ R=Tł. ¦ W=J. Baluch
+1977-00075 ~ W=S. K. Neumann ¦ T=O realizmie socjalistycznym ¦ T=Sztuka a lud ¦ R=Tł. ¦ W=K. A. Węgierski
+1977-00076 ~ W=B. Vaclavek ¦ T=Co dalej? ¦ R=Tł. ¦ W=K. A. Węgierski ¦ W=K. Ćapek ¦ T=Miejsce dla Jonathana ¦ R=Tł. ¦ W=E. Madany
+1977-00077 ~ W=J. Fućik ¦ T=B. NBmcova walcząca ¦ R=Tł. ¦ W=Z. Niedziela
+1977-00078 ~ W=A. Matuśka ¦ T=Szturowcy ¦ T=Literatura czeska i słowacka ¦ T=Duch literatury słowackiej ¦ T=Między krajem a światem ¦ T=O słowackim charakterze narodowym ¦ T=Słowackie powstanie narodowe £1945] — ludzie, fakty, historia ¦ R=Tł. ¦ W=H. Janaszek-Ivanićkova
+1977-00079 ~ W=V. Minąć ¦ T=Rozdmuchiwanie zarzewia ¦ R=Tł. ¦ W=A. Piotrowski
+1977-00080 ~ W=L Novomesky ¦ T=Dwie tendencje w rozwoju literatury socjalistycznej ¦ R=Tł. ¦ W=H. Jana-szek-Ivanićkova
+1977-00081 ~ W=J. Skala ¦ T=...Od Wojerec... ¦ R=Tł. ¦ W=E. Siatkowska
+1977-00082 ~ W=K. Lorenc ¦ T=Struga ¦ R=Tł. ¦ W=E. Siatkowska
+1977-00083 ~ W=L Se kulić ¦ T=Problem małego narodu ¦ R=Tł. ¦ W=M. Głowacka
+1977-00084 ~ W=L Andrić ¦ T=Njegoś jako tragiczny bohater Kosowskiej idei ¦ R=Tł. ¦ W=J. Komhauser
+1977-00085 ~ W=M. Krleża ¦ T=Kilka słów o drobnomieszczańskim historyzmie w ogólności ¦ R=Tł. ¦ W=J. Wierzbicki ¦ W=R. Konstanti-novlć ¦ T=Kim jest Barbarogeniusz ¦ Z=£o dadaizmiej ¦ R=Tł. ¦ W=M. Petryńska
+1977-00086 ~ W=M. Kramberger ¦ T=Esej o innej miłości do Słoweńców ¦ R=Tł. ¦ W=H. Orzechowska
+1977-00087 ~ W=B. Koneski ¦ T=O literaturze macedońskiej ¦ R=Tł. ¦ W=J. Topolińska
+1977-00088 ~ W=P. Shawejkow ¦ T=Na wyspie sczęśliwych ¦ R=Tł. ¦ W=T. Dąbek-Wirgowa
+1977-00089 ~ W=L Meszekow ¦ T=Baj Ganio — pisarzem ¦ R=Tł. ¦ W=T. Dąbek-Wirgowa
+1977-00090 ~ W=I. Hadżijski ¦ T=Optymistyczna teoria naszego narodu ¦ R=Tł. ¦ W=W. Medyńska-Gor-dziejewska
+1977-00091 ~ W=T. Żeczew ¦ T=Naród a inteligencja (w aspekcie  humanistycznej problematyki kultury współczesnej) ¦ R=Tł. ¦ W=K. Wierzbicka
+1977-00092 ~ Z=/Art biogr. o aut:J ¦ W=J. Baluch ¦ T=F. X. Salda
+1977-00093 ~ W=K. Aj Węgierski ¦ T=S. K. Neumann
+1977-00094 ~ A=/icL:] ¦ T=B. Vaclavek
+1977-00095 ~ W=E. Madany ¦ T=K. Ćapek
+1977-00096 ~ W=Z. Niedziela ¦ T=J. FuSik
+1977-00097 ~ W=J. Jana-szek-Ivani£kova ¦ T=A. MatuŚka
+1977-00098 ~ A=/Id.: J ¦ T=L. (baco) Novomesky
+1977-00099 ~ W=A. Piotrowski ¦ T=V. Minąć
+1977-00100 ~ W=E. Siatkowska ¦ T=J. Skala
+1977-00101 ~ A=/Id.:J ¦ T=K. Lorenc
+1977-00102 ~ W=J. Wierzbicki ¦ T=I. Sekulić
+1977-00103 ~ A=fld.:J ¦ T=M. Krieża
+1977-00104 ~ A=[ld.:J ¦ T=M. Kramberger
+1977-00105 ~ W=J. Komhauser ¦ T=L Andrić
+1977-00106 ~ W=M. Petryńska ¦ T=R. Kon stan tinović
+1977-00107 ~ W=Z. Topolińska ¦ T=B. KoneskL ¦ W=T. Dąbek-Wirgowa ¦ T=P. Sławejkow
+1977-00108 ~ A=/ld<,:J ¦ T=L Meszekow
+1977-00109 ~ W=W. Medyńska-Gordziejewska ¦ T=1. Hadżijski
+1977-00110 ~ W=K. Wierzbicka ¦ T=T. Żeczew
+1977-00120 ~ A=Łyczkowska K. ¦ T=Starożytny Wschód sługa bogów (Mity początku) ¦ C=Arg ¦ N=7:ll ¦ Z=/mity w lit. sumeryjskiej, babilońskiej i asyryjskiejJ
+1977-00126 ~ A=Sierecki S. ¦ T=Lektury z dreszczykiem ¦ C=WcgW ¦ N=nr 8-11 ¦ Z=fpow. kryminalnaj
+1977-00127 ~ A=Stelmaszczyk-Swion-tek B. ¦ C=_ZRL ¦ N=1:95—7 ¦ Z=/rec. ks.: Roman et Lumiżres au XVIIIe siecle. Colloąue sous la presidence de MM. W. Krauss, R. Pomeau, R. Garaudy, J. Fabre. Paris 1970J
+1977-00131 ~ A=Tomkow-ski J. ¦ T=Eseizacja prozy narracyjnej ¦ C=TgKl ¦ N=44:6 ¦ Z=^rezygnacja z dominującej roli fabuły w po w. współcz., zbliżenie pow. i eseju, na przykł. twórcz. T. Manna, R. Musila, J. BorgesaJ
+1977-00133 ~ A=Żółtowski S. ¦ T=Sen na jawie (O fantastyce naukowej) ¦ C=JNdW ¦ N=6:6, 7:6 ¦ Z=fprzegl. hist. gatunkuj
+1977-00134 ~ A=Promiński M. ¦ T=Świat w stylach  lit ¦ T=W kręgu socjologii lit
+1977-00136 ~ Q=/^Spraw.:J ¦ A=Budzisz A. ¦ C=BIKUL ¦ N=2:35
+1977-00140 ~ Q=/Spraw.:J ¦ A=Scholze D. ¦ C=JIP ¦ N=4:101-4
+1977-00142 ~ -
+1977-00146 ~ A=Misiorny M.J (m) ¦ C=TrL. ¦ N=165:5
+1977-00148 ~ A=SzewczyCW.J WISZ. ¦ C=TrR ¦ N=194:9 ¦ A=Zaworska H. ¦ C=Tw ¦ N=11:119—22
+1977-00152 ~ A=Delumeau J. ¦ T=Bojaźń morza w dawnych kulturach klasycznych ¦ R=Tł. ¦ W=J. Kaźmierczak ¦ C=RkGd ¦ N=L 37 s. 5—16 ¦ Z=/~na przykładzie twórcz.: Jakuba de Vitry, F. Rabelais’egó, La Bruyere’a, Piotra Męczennika d’Anghiera, P. Ronsarda, W. HugoJ
+1977-00154 ~ A=Merdas A. ¦ T=Waria literackie o pokucie ¦ C=AtK ¦ N=L 88 z. 1 s. 386—401 ¦ Z=/"motyw pokuty w lit.J
+1977-00157 ~ A=Wnuk L ¦ T=Pieśń życia ¦ C=PrzmK ¦ N=5:24 ¦ Z=/"przegląd współcz. utworów nt. miłości ]
+1977-00159 ~ -
+1977-00160 ~ -
+1977-00161 ~ -
+1977-00162 ~ -
+1977-00163 ~ -
+1977-00164 ~ -
+1977-00168 ~ A=Bauer Z. ¦ A=Próchnic ki W. ¦ C=RL ¦ N=5:398^400 ¦ Z=frec. ks.: Novye jaylenija v literaturę evropejskich socialisti&skich stran. Chydoźestvennaja proza ndSala 70-tych godov. Red.: D. F. Markoy, V. A. Chorey, S. A. Śerlaimoya. Moskva 1976J
+1977-00169 ~ A=Burska E. ¦ C=LitS ¦ N=1:296-7 ¦ Z=fprzegl. zawartości czasopismJ
+1977-00172 ~ A=Jęczmyk L. ¦ T=Dzień dzisiejszy literatury przyszłości ¦ C=Raz ¦ N=46:36—7 ¦ Z=fwyw. z red. Czyt nt. sytuacji lit. science fiction
+1977-00181 ~ A=£ld.J TEM ¦ T=Retro ¦ C=K ¦ N=9:10 ¦ Z=[o najważniejszych wydarzeniach lit. w 1976J
+1977-00182 ~ A=Umiński Z. ¦ C=K ¦ N=16:12 ¦ Z=o hermetyczności współcz. lit.J
+1977-00185-1 ~ A=Jagodziński A. ¦ A=Kuptel W. ¦ C=PrzHrn ¦ N=7/8:237—8 ¦ Z=fspraw.J
+1977-00186 ~ A=Magnuszewski J. ¦ A=Chojnacki A. ¦ A=Markowski A. ¦ C=JPrzHm ¦ N=10:223-7 ¦ Z=/^spraw.J
+1977-00187 ~ A=Brotherston G. ¦ T=W granicach samotności. Nowa powieść Ameryki Łacińskiej ¦ Z=^Confines of solitude. The new novel in Latin AmencaJ ¦ R=Tł. [z ang.J ¦ W=K. Wojciechowska ¦ M=Wwa ¦ P=CzyL ¦ F=s. 178
+1977-00187-1 ~ -
+1977-00189 ~ A=Id. 7 ¦ C=Ndqd ¦ N=25/26:14
+1977-00191 ~ A=fld.J ¦ C=Tw ¦ N=6:158-9
+1977-00194 ~ A=Paola L de ¦ T=O tych, co z dala od ojczyzny ¦ R=Tł. ¦ W=K. Osińska ¦ C=LitŚ ¦ N=11:340—3 ¦ Z=jTzwiązki lit. iberoamerykańskiej z EuropąJ
+1977-00197 ~ Z=ffragm. 7 ¦ C=GłL ¦ N=111:5
+1977-00198 ~ A=Jęczmyk L. ¦ A=Koniczek R. ¦ T=Literatura ¦ C=Świat w przekroju ¦ M=Wwa ¦ N=s. 475—87 ¦ Z=Sprzęgi, za r. 1976J
+1977-00200 ~ A=Różycki A. ¦ T=Pod znakiem „Lotosu” ¦ C=QłSg ¦ N=112:4 ¦ Z=/^działalność Stów. Pisarzy Azji i Afryki, m. in. o czas. Lothus i nagr. „Lothus”J
+1977-00203 ~ Q=Spraw. ¦ A=Nesvadba J. ¦ C=Jvorba76 ¦ N=44:14
+1977-00204 ~ A=Salimov A. ¦ C=Litera-turnaja Armenija (ZSRR; ros.) ¦ N=1:57-60 ¦ Z=ClAj
+1977-00206 ~ A=fld.J ¦ C=Tw ¦ N=9:159-60
+1977-00207 ~ A=£ld.J ¦ C=ZiP ¦ N=1:19 ¦ T=Nie dostali paszportów na Biennale 77 ¦ C=TdP ¦ N=46:12 ¦ Z=/"pisarze: S. Barańczak, J. Bocheński, T. Konwicki, E. Margiewicz, W. Woroszylski, W. Ziembiński J
+1977-00212 ~ A=Kurowska M. ¦ C=JLitŚ ¦ N=11:374-5 ¦ Z=fspraw.J
+1977-00213 ~ A=Mooij M. ¦ T=Poeci w pracy ¦ R=Tł. ¦ W=A. Dąbrówka ¦ C=JJtŚ ¦ N=7:327-33 ¦ Z=fwyw. nt. organizacji festiwalu
+1977-00221 ~ A=Asenow D. ¦ C=TrL ¦ N=129:7 ¦ Z=/^wyw.
+1977-00224 ~ A=Kałczew K. ¦ N=20:3 ¦ Z=fwyw. nt. przygot.
+1977-00225 ~ Z=rozm. K. Jagiełło? ¦ C=N.wn ¦ N=86:4 ¦ Z=frozm. L PopowaJ
+1977-00245 ~ A=Machejek W. ¦ C=ŻL ¦ N=41:8-9 ¦ Z=fzkaryk. uczestników, rys. G. LengyelJ
+1977-00246 ~ C=Fk ¦ N=47:8-9 ¦ A=Jovanovics M. ¦ C=Fk ¦ N=47:7 ¦ Z=[przemów, wygł. na spotkaniuJ
+1977-00254 ~ A=£ld.? ¦ C=TdP ¦ N=24:12 ¦ Z=/"spraw, z obsady Kom. Wykonawczego PEN-Clubu z imprezą towarzyszącą o charakterze lit
+1977-00255 ~ Z=nauk. ,,round-table”, Hamburg, V 1977J
+1977-00257-1 ~ A=Melanowicz M. ¦ T=Międzynarodowe spotkanie młodych pisarzy Azji i Afryki ¦ C=PrzO ¦ N=2:143-5 ¦ Z=/"spraw., Taszkient 28 IX -3X 1976J
+1977-00259 ~ A=Partum A. ¦ T=Międzynarodowy Kongres Tekstu Wizualnego ¦ C=Linia ¦ N=z IV/V s. 10 ¦ Z=/^Wwa, 4II 1977
+1977-00266 ~ A=Dwor-czyńska R. ¦ A=Prządka B. ¦ C=RTV ¦ N=6:5 ¦ Z=fwyw. nt. przygot. aud. rad. „Wawrzyny Szwedzkiej Akademii” pośw. Nagr. Nobla w dziedzinie lit.
+1977-00268 ~ A=£Jarnuszkiewicz H.J UJ. ¦ C=NPol ¦ N=1:125-7 ¦ A=Haubrich W. ¦ A=Reich-Ranicki M. ¦ A=Wagener F. ¦ C=Frm ¦ N=41:18 ¦ Z=fwypow. nt. przyzn. nagrodyJ
+1977-00281 ~ Q=£ Spraw. :J ¦ A=Bobrow-nicka M. ¦ C=RL ¦ N=5:411-3
+1977-00284 ~ A=fld.J ¦ C=PmL ¦ N=1:343—8
+1977-00285 ~ Q=Zapow.J ¦ A=Fisiak J. ¦ C=J£ ¦ N=29:11 ¦ Z=[o przygotowaniachJ
+1977-00286 ~ A=/"Rola Z._J (zrl ¦ C=GIWl ¦ N=84:4
+1977-00287 ~ A=Załubski J.j (jaz) ¦ C=ĘxP ¦ N=183:3
+1977-00289 ~ Q=Spraw.J ¦ A=Fisiak J. ¦ C=Td ¦ N=35:3 ¦ Z=£wyw z prezesem IAUPE
+1977-00291 ~ A=Rola Z.J (zr) ¦ C=GłWl ¦ N=190:2. 195:2
+1977-00304 ~ Z=Kultury słowiańskie a Bałkany. Warna 1975 J
+1977-00311 ~ T=Artyści o sztuce. Od van Gogha do Picassa ¦ R=Wybór i oprać. ¦ W=E. Grabska ¦ W=A. Morawska ¦ E=Wyd. 3. ¦ M=Wwa ¦ P=PWN ¦ F=s. 599 ¦ W=G. Apollinaire ¦ W=L. Chwistek ¦ W=W. Majakowski ¦ W=W. Kamieński ¦ W=D. Burluk ¦ W=F. T. Marinętti ¦ W=S. I. Witkiewicz
+1977-00321 ~ R=Tłumacze ¦ W=D. Bieńkowska ¦ W=M. Gero ¦ W=J. Gor-czycka ¦ W=L. Grad Stein ¦ W=N. Gubrynowicz ¦ W=K. Jurasz- Dąmbska ¦ W=J. Karczmarewicz-Fedorowska ¦ W=S. Klonowski ¦ W=E. Krasińska ¦ W=A Kurlandzka ¦ W=J. Lisowski ¦ W=M. Michałowska ¦ W=C. MondraL ¦ W=W. Niepokólczycki ¦ W=A Nowicki ¦ W=H. Olędzka ¦ W=G. Pauszer-Klo-nowska ¦ W=A Piotrowski ¦ W=S. Pollak ¦ W=A Przedpełska-Trzecia-kowska ¦ W=M. Skibniewska ¦ W=R. Stiller ¦ W=A. Szpakowska ¦ W=K. śląska ¦ W=K. Tarnowska ¦ W=K. Wojciechowska ¦ W=S. Wortman ¦ W=L. Woź-nicka ¦ W=Z. Woźnicka ¦ W=B. Zieliński
+1977-00322 ~ T=Odkrywanie planety. Antologia opowiadań pisarzy krajów socjalistycznych ¦ R=Wybór i oprać. ¦ W=A. Wójcik ¦ M=Wwa ¦ P=ZG SZSP - Wydz. Kult. ¦ F=s. 56, powiel. ¦ R=Przedmowa ¦ W=A Wójcik
+1977-00323 ~ Z=/"Utwory autorów: J ¦ W=L. Dilow ¦ W=W.  Kohler ¦ W=J. Nesvadba ¦ W=G Rasch ¦ W=I. Rosochowatski ¦ W=AS Hec kij ¦ W=E. Simon ¦ W=W. Szczerbakow
+1977-00324 ~ R=/TłumaczeJ ¦ W=J. Izworski ¦ W=A Milczarek ¦ W=D. Toruń ¦ W=W. Sal ¦ W=R. Stefanów ¦ W=D. Strong ¦ W=A Wójcik
+1977-00327 ~ A=Marrodan Casas C. ¦ A=Mazur J. ¦ C=NKs ¦ N=16:9-11
+1977-00329 ~ R=TłumaczeJ ¦ W=I. Dole-źaLNowicka ¦ W=T. Evert ¦ W=M. Stefańska-Matuszyn ¦ W=A Szuman ¦ W=S. Wyrzykowski
+1977-00332 ~ R=/Tłumacze:] ¦ W=R. Czekańska-Heymanowa ¦ W=J. Krzysztoń ¦ W=L Piotrowska ¦ W=S. Pollak ¦ W=A Sowiński ¦ W=A. Wat
+1977-00334 ~ R=/Tłumacze :J ¦ W=J. Brzechwa ¦ W=& Dębski ¦ W=A Glinczanka ¦ W=H. Gruszczyń-ska-Dubowa ¦ W=A Słonimski ¦ W=Z. Sroczyńska
+1977-00335 ~ T=Śpiewająca lipka. Bajki Słowian Zachodnich ¦ R=Red. ¦ W=zespół ¦ E=Wyd. 2 ¦ M=Kat. ¦ D=1976
+1977-00337 ~ T=W zaczarowanym zwierciadle. Opowiadania fantastyczne Ameryki Łacińskiej ¦ R=Wybór ¦ W=A. So-bol-Jurczykowski ¦ R=Posł. i not biogr. ¦ W=J. Kiihn ¦ M=Kr. ¦ P=WL ¦ F=s. 353 ¦ Z=/Opowiadania autorów:] ¦ W=J. J. Arreola ¦ W=M. Benedetti ¦ W=A Bioy Casares ¦ W=J. L. Borges ¦ W=H. Bu stos Domecą ¦ Z=fwłaśc.: J. L. Borges, A B. CasaresJ ¦ W=M. del Cabral ¦ W=A Gordona Pena ¦ W=R. Carrillo Meza ¦ W=G. Casaccia ¦ W=L. Chavez Alfaro ¦ W=S. Cobas ¦ W=R. Dario ¦ W=J. Do nosa ¦ W=S. Ehzondo ¦ W=G. Garcia Marąuez ¦ W=C. Guido ¦ W=C. M. Gutierrez ¦ W=F. Hemandez ¦ W=O. Hurtado ¦ W=J. Simoes Lopes Neto ¦ W=C. López ¦ W=R. Marąues ¦ W=A Menen Desleal ¦ W=M. Mujica Lainez ¦ W=H. A Murena ¦ Z=fwłaśc. H. A AharezJ ¦ W=D. Muru a ¦ W=J. E. Pacheco ¦ W=N. Pin on ¦ W=S. Pitol ¦ W=R- R- Beckford ¦ W=M. Rubiao ¦ W=R. Sinah ¦ W=M. A. de la Tonę ¦ W=J. Villafane
+1977-00338 ~ R=[Tłumacze:J ¦ W=R. Kalicki ¦ W=J. Z. Klave ¦ W=J. Kiihn ¦ W=A Sobol-Jurczykowski
+1977-00339 ~ W=J. Kiihn ¦ T=Posłowie
+1977-00340 ~ W=J. Kiihn ¦ T=Noty o autorach
+1977-00341-1 ~ W=R. Alberti ¦ W=J. Amado ¦ W=L Aragon ¦ W=J. R. Becher ¦ W=A Bezymien-ski ¦ W=B. Brecht ¦ W=W. B miso w ¦ W=W. Broniewski ¦ W=B. Cendrars ¦ W=S. R. Dobrowolski ¦ W=K. I. Gałczyński ¦ W=K. Gąsiorowski ¦ W=N. Hikmet ¦ W=T. Hollender ¦ W=A Horak (A Matywiecki) ¦ W=B. Jasieński ¦ W=M.  Jastrun ¦ W=S. Jesienin ¦ W=E. Jewtuszenko ¦ W=A. József ¦ W=T. Kubiak ¦ W=M. Kubicki ¦ W=J. Leszczyński (Leński) ¦ W=W. Majakowski ¦ W=L. Mar-tynow ¦ W=P. Neruda ¦ W=V. Nezval ¦ W=J. Ozga-Michalski ¦ W=L. Pasternak ¦ W=J. Przyboś ¦ W=R. Roźdiestwienski ¦ W=T. Różewicz ¦ W=A. Słonimski ¦ W=A. Słucki ¦ W=M. Swietłow ¦ W=S. R. Stande ¦ W=L. Szenwald ¦ W=E. Szy  mański ¦ W=W. Szymborska ¦ W=M. Tichonow ¦ W=P. Tyczyna ¦ W=W. Wan-durski
+1977-00342 ~ R=/Tłumacze^ ¦ W=Z. Bieńkowski ¦ W=E. Fiszer ¦ W=L. Hanin ¦ W=P. Hertz ¦ W=M. Jastrun ¦ W=IG A. Jaworski ¦ W=W. Karczewski ¦ W=G. Karski ¦ W=L. Pijanowski ¦ W=W. Słobodnik ¦ W=A. Stern ¦ W=L. Szenwald ¦ W=Z. Szleyen ¦ W=J. Tuwim ¦ W=A. Ważyk
+1977-00344 ~ A=fld.J ¦ C=PrzO ¦ N=L64-8 ¦ Z=frec. ks.:\. Klima, K. F. Ruzicka, P. Zima: Black Africa. Literaturę and language. Prague 1976, Ju. K. Seglov: Sovremennaja literatura na jazykach tropiceskoj Afriki. Moskva 1976J
+1977-00350 ~ T=Eposy Czarnej Afryki. Sundżata albo Epopeja Mandingu ¦ R=Z ustnej relacji spisał i na franc. tł. ¦ W=D. T. Niane ¦ R=Tł. ¦ W=Z. Stolarek ¦ R=Wybór, wstęp i przyp. ¦ W=W. Leopold ¦ M=Wwa ¦ P=LSW ¦ F=s. 298, 6 nlb. ¦ Z=/ Współwyd.: T. Mofolo: Zulus Czaka J
+1977-00351 ~ T=Opowieść nadejdzie ¦ T=Wszystko żyje, wszystko tańczy... ¦ R=Tł. z przekł. szwedz. ¦ W=J. B. Rosz-kowski ¦ C=MczL ¦ N=8:50—1
+1977-00352 ~ T=Antologia poezji afrykańskiej ¦ R=Oprać. ¦ W=W.  Leopold ¦ W=Z. Stolarek ¦ M=Wwa ¦ D=1974
+1977-00354-1 ~ T=Nho Chic’ Ana ¦ R=Tł. ¦ W=K. i W. Chabasiriscy ¦ C=LitŚ ¦ N=1:120-7
+1977-00356 ~ T=Pół anioła w tonącym statku ¦ T=Z obczyzny list do rzeznika (Dla Baltazara £J. B. VorsteraJ) ¦ R=Tł. z afrikaans ¦ W=A. Dąbrówka ¦ C=Tw ¦ N=8:108-10 ¦ Z=[z art. tł., s. 98-105J
+1977-00357 ~ C=GłSz
+1977-00358 ~ R=Tł. ¦ W=A Różycki ¦ T=Klęska ¦ N=38:5
+1977-00361 ~ T=Będę z Tobą ¦ R=Tł. ¦ W=E. Fiszer ¦ C=Z ¦ N=18-21
+1977-00362 ~ T=Gdy płonie trawa ¦ A=[Rajska I.J Mól. ¦ C=WdWr ¦ N=2:15
+1977-00364 ~ A=Jakubowicz K. ¦ C=ZszT76/77 ¦ N=162:6-7,  10-12
+1977-00367 ~ T=Albarka — znaczy szansa ¦ Z=^L’aventure d’Albarka/ ¦ Z=/ÓpowJ ¦ R=Tł. [z franc./ ¦ W=K. Witwicka ¦ M=Wwa ¦ P=NK ¦ F=s. 167
+1977-00373 ~ T=Zulus Czaka ¦ R=Z soto na ang. tł. ¦ W=F. H. Dutton ¦ R=Przekł. ¦ W=E. Fiszer ¦ T=Eposy Czarnej Afryki. Sundżata albo Epopeja Mandingu ¦ Z=[ Współ wyd.J
+1977-00377 ~ T=Kinaxixi ¦ R=Tł. ¦ W=Z. Kierszys ¦ T=Tworzyć ¦ T=W godzinie odejścia ¦ R=Tł. ¦ W=Z. Stolarek ¦ C=KI ¦ N=18:3 ¦ Z=[z fot.J
+1977-00381 ~ Z=homme de culture. Paris 1976J
+1977-00384 ~ T=Opowiastka o kurze i jajku ¦ R=Tł. ¦ W=K. i W. Chabasiri-scy ¦ C=LitŚ ¦ N=1:128-49
+1977-00385 ~ T=Dlaczego ludzie mogą parzyć się ze sobą... ¦ R=Tł. z szwedz. ¦ W=J. B. Roszkowski ¦ C=MczL ¦ N=8:53
+1977-00387 ~ A=Główczyńska E. ¦ C=AfrBull76 ¦ N=25:161-2 ¦ Z=la merj ¦ Z=^Pow.J ¦ R=Tł. /zfranc.J ¦ W=W. Bieńkowska ¦ M=Wwa ¦ P=Pax ¦ F=s. 163
+1977-00391-1 ~ T=Kto pamięta o morzu ¦ Z=[Qui se souvient de
+1977-00402 ~ -
+1977-00403 ~ A=^Baranowska A.J at. ¦ C=Tw ¦ N=nr 1-6, 10, 12 ¦ Z=Sprzęgi, zawartości czasopism lit.J
+1977-00404 ~ A=Berezowski M. ¦ C=TrL ¦ N=87:7 ¦ Z=//fel. o więźniach pisarzachJ
+1977-00405 ~ A=/~Id. / ¦ C=TrL ¦ N=147:8 ¦ Z=/ks. nt. wojny w Wietnamie/
+1977-00409 ~ A=Hassan L ¦ A=Hassan S. ¦ C=Ąm* ¦ N=199:27-9 ¦ Z=//recepcja w PolsceJ
+1977-00410 ~ A=//Karpiński ' Wj wk. ¦ C=Tw ¦ N=8:149-52, 9:148-51 ¦ Z=Sprzęgi, zawartości czasopism lit.J
+1977-00412 ~ A=fld.J ¦ T=Renesans powieści w obrazkach ¦ C=Wd ¦ N=14/15:10
+1977-00416 ~ A=/^Międzyrzecki A.J r.i. ¦ T=„Mr Co git o” ¦ C=Tw ¦ N=10:161 ¦ Z=//o czas, wyd. przez R. A. Daviesa i J. M. GogolaJ
+1977-00417-1 ~ A=Morawski S. ¦ T=Kuda ide americka avangarda? ¦ R=Tł. ¦ W=P. Vujicić ¦ C=Tre^i.JProgrjffl-Radio Beogrąda (Jugosł.) ¦ N=33:547-81 ¦ Z=//CUJ
+1977-00418 ~ A=Nowicki P. ¦ T=Beat generation ¦ C=TgKl ¦ N=8:6 ¦ A=Gorzelski R. ¦ N=14:10 ¦ Z=£ uzupełnienie nazw, tłumaczy przy cytowanych wierszach?
+1977-00419 ~ T=Sami siebie ¦ C=LitŚ ¦ N=3:288—97 ¦ Z=Fauto-portrety: J. Ashbery, M. Atwood, J. Barth, W. Gaddis, L Gould, S. Kunitz, M. Sendak, J. Updike, K. Vonnegut
+1977-00421 ~ A=Sprusiński M. ¦ N=18:11 ¦ Z=//rec. spraw, z ks. pośw. kalifornijskim scenarzystom film.: T. Dardis: Some time in the sun. New York 1976J
+1977-00422 ~ T=No tak, ale... Wybór satyry amerykańskiej ¦ R=Wybór i przedm. ¦ W=A. Marianowicz ¦ R=II. ¦ W=J. Młodożeniec ¦ M=Wwa ¦ P=WAF ¦ F=s. 218 ¦ Z=/Wiersze autorów:J ¦ W=E. E. Cummings ¦ W=Don Marąuis D. Ro P.J ¦ W=E. Y. Harburg ¦ W=O. W. Holmes ¦ W=E. Meniam ¦ W=O. Nash ¦ W=D. Parker ¦ W=C. Wells
+1977-00423 ~ Z=/Proza autorów:J ¦ W=R. Baker ¦ W=L Bemel-mans ¦ W=R. Benchley ¦ W=R. Bendiner ¦ W=A. Bierce ¦ W=J. Billings ¦ W=M. Bishop ¦ W=A. Buchwald ¦ W=Don / Marquis D. R. P.J ¦ W=J. Douglas ¦ W=F. P. Dunne ¦ W=W. C Fields ¦ W=C. Ford ¦ W=O. Henry ¦ W=E. Kelen ¦ W=R. Lardner ¦ W=T. Lehrer ¦ W=H. L Mencken ¦ W=G. J. Nathan ¦ W=B. Nye ¦ W=J. 0’Hara ¦ W=D. Parker ¦ W=S. J. Perelman ¦ W=E. A. Poe ¦ W=M. Reynolds ¦ W=W. Rogers ¦ W=D. Runyon ¦ W=W. Saroyan ¦ W=D. Sharp ¦ W=F. Sulivan ¦ W=J.  Thurber ¦ W=M. Twain
+1977-00424 ~ R=£Tłumacze:J ¦ W=J. Brodź ki ¦ W=B. Cendrow-ska ¦ W=E. Fiszer ¦ W=L. Górski ¦ W=I. Kalecka ¦ W=E. Kassel-Goldkraut ¦ W=L. J. Kem ¦ W=A. Marianowicz ¦ W=M. Michałowska ¦ W=A. Mostowicz ¦ W=A. Nowicki ¦ W=J. Rutkowska ¦ W=Z. Sala ¦ W=A. Słonimski ¦ W=K. Tarnowska ¦ W=J. Wyszkowska ¦ W=H, Zdanowski
+1977-00429 ~ A=//Wilmański J.j Widok ¦ C=Odgł ¦ N=37:12
+1977-00439 ~ T=Pułapka ¦ R=Tł. ¦ W=Z. Soł ty ńska ¦ C=2. ¦ N=25:12-3
+1977-00447 ~ R=Tł. ¦ W=[D. FreyJ D.F. ¦ C=TgD ¦ N=41:20
+1977-00454 ~ T=Życie bez paliw ¦ R=Tł. ¦ W=(et) ¦ C=P ¦ N=1702?17
+1977-00455 ~ C=Fnn ¦ T=Człowiek pracy ¦ N=25:24
+1977-00459 ~ T=Troski „Ojca chrzestnego” ¦ R=Tł. ¦ W=B. Piątkowski^ (B.A.) ¦ C=JCar ¦ N=9:10
+1977-00460 ~ T=Gdyby ulica Beale umiała mówić ¦ Z=£lf Beale Street could talkj ¦ Z=[Pow.J ¦ R=Tł. ¦ W=M. Zborowska ¦ M=Wwa ¦ P=KiW ¦ F=s. 271
+1977-00470 ~ T=Czarnoksiężnik ¦ Z=£The shape of ilusionj ¦ Z=Pow.J ¦ R=Tł. ¦ W=Z. Kierszys ¦ M=Wwa ¦ P=Pax ¦ F=s. 160
+1977-00476 ~ R=Tł. ¦ W=W. Godziemski ¦ C=Nwc ¦ N=nr 1-91 ¦ Z=fcd. z 1976J
+1977-00477 ~ C=Wcz ¦ N=nr 1-75 ¦ Z=fcd. z 1976J
+1977-00480 ~ T=Wywiad z samym sobą ¦ Z=/"fragm.J ¦ R=Tł.
+1977-00486 ~ A=Epstein J. ¦ R=Tł.
+1977-00489 ~ T=Humboldfs gift ¦ A=Shechner M. ¦ R=Tł.
+1977-00492 ~ T=Głębia ¦ Z=£pow., fragm.J ¦ R=Tł. ¦ W=[E. Taba-kowskaj ET. ¦ C=^P ¦ N=1682:15-6
+1977-00493 ~ T=Noc ¦ R=Tł. ¦ W=B. Przy łuski ¦ C=Wd ¦ N=14/15:3
+1977-00495 ~ T=Do Wang Wei ¦ T=Henry nocą ¦ T=On się pod-daje ¦ T=Piosenki snu ¦ Z=[z tego cyklu:] ¦ T=154. Jego męska młodość... ¦ T=155. Nie mogę, nie mogę... ¦ T=156. Poddaję się... ¦ T=283. W całunie wielkie gwiazdy... ¦ R=Tł. ¦ W=P. Sommer ¦ C=bIWz ¦ N=12:87—90 ¦ Z=[z wstępem tł., s. 86J
+1977-00496 ~ T=Okno zabite deskami ¦ R=Tł. ¦ W=£H. Bykow-skaj h.b. ¦ C=DzB ¦ N=40:5
+1977-00497 ~ T=Charlie Chan prowadzi śledztwo ¦ R=Tł. ¦ W=M. Zakrzewski ¦ E=Wyd. 2 dodruk. ¦ M=Wwa ¦ P=Iskry ¦ F=s. 270
+1977-00500 ~ T=Jutro ¦ R=Tł. ¦ W=M. Mazur ¦ C=KI ¦ N=12:15 ¦ Z=wiersz Indianina
+1977-00507 ~ T=Teoria ¦ R=Tł. ¦ W=D. FreyJ D.F. ¦ C=TgD ¦ N=44:19
+1977-00510 ~ Z=[Utwory satyrycznej ¦ C=Frm ¦ N=nr 1, 12, 15, 23, 28, 32, 34, 36, 38, 40, 44
+1977-00511 ~ R=Tł. ¦ W=W. DrygasJ W.D. ¦ C=Kar ¦ N=nr 13
+1977-00512 ~ R=Tł. ¦ W=hel. ¦ C=TdPol ¦ N=nr 309
+1977-00513 ~ R=Tł. ¦ W=[B. Piątkowski J ¦ C=Kar ¦ N=nr 1, 5, 18, nr 8 ¦ Z=/~tł. podp. H.O.J ¦ N=nr 17 ¦ Z=ftł. podp. A.S.J
+1977-00514 ~ T=Malarz niedzielny ¦ R=Tł. ¦ W=T. Rybowski ¦ C=^Z ¦ N=48:21
+1977-00519 ~ A=//Hołub G.J G.H. ¦ C=NW ¦ N=39:9
+1977-00520 ~ C=DzB ¦ R=Tł. ¦ W=/H. BykowskaJ ¦ T=Dziewczyna na drodze ¦ N=120:5 ¦ Z=ftł. podp. (halb)J
+1977-00526 ~ A=//Błońska W.J (bł> ¦ C=P ¦ N=1665:12
+1977-00527 ~ A=Coindreau M
+1977-00531 ~ T=Drzewo białej morwy ¦ Z=[O pioneersj ¦ Z=/Pow.J ¦ R=Tł. ¦ W=A. Demkowska-Bohdziewicz ¦ M=Wwa ¦ P=KiW ¦ F=s. 228
+1977-00534 ~ A=Sprusiński M. ¦ C=JL ¦ N=24:16 ¦ A=/ Sadkowski W.J Pedant ¦ C=ŁjtŚ ¦ N=11:376 ¦ Z=£sprost do noty red. na okł. ks.J
+1977-00546 ~ A=Kwast W. ¦ T=Zawiedziona miłość do Polski ¦ C=18? ¦ N=23:8
+1977-00547 ~ T=Joumey into another worłd ¦ M=Cheshire, Conn. ¦ D=1974
+1977-00550 ~ T=Moja przyjaźń z Chaplinem ¦ C=ŻL ¦ N=52:2 ¦ Z=fcd. w 1978J
+1977-00552 ~ T=Publiczne spalenie Juliusza i Ethel Rosenbergów: powieść historyczna ¦ Z=flragm.J ¦ R=Tł. ¦ W=Ti Mirkowicz ¦ C=ŁitŚ ¦ N=7:4-75 ¦ Z=fz not. o aut 7
+1977-00555 ~ T=Ale przed paru... ¦ T=Ależ. Chryste jakże ich wszystkich ¦ T=Dlaczego ¦ T=Gdybym był ¦ T=Godziny wznoszą się zdejmując gwiazdy i jest ¦ T=Jak mawia Joe Gould na ten ¦ T=Kim jesteś małe ja ¦ T=Kochana ¦ T=Miłość to  pełniej niż zapomnieć ¦ T=Mówiłem do ciebie uśmiechem ¦ T=Najpierw zginął Jock taki ¦ T=No i gdzie jest Madge ¦ T=Pokornego serca (obdarowany) ¦ T=Słuchaj ¦ T=Ta mała ¦ T=To jest mała mysz) i ¦ T=Uśmiech bez ¦ T=Wielki ¦ T=Wiosna jest jak może tylko ręka ¦ R=Tł. ¦ W=P. Sommer ¦ C=LiJ$ ¦ N=353—71
+1977-00557 ~ A=Głowacz A. ¦ C=&P ¦ N=6:4 ¦ Z=[z fotj
+1977-00558 ~ T=Najdziksze serca ¦ R=Tł. ¦ W=J. Marlicz ¦ R=II. ¦ W=A. Jurkiewicz ¦ E=Wyd. 6. ¦ M=Wwa ¦ P=Iskry ¦ F=s. 197
+1977-00562 ~ R=Tł. ¦ W=J. Nogaj ¦ T=Bessie ¦ C=Nwc ¦ N=256:6
+1977-00565 ~ C=£ul ¦ N=7:4

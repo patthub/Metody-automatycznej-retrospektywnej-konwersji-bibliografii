@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+.env*
+*venv/
+
+# generowane przez kod_programistyczny/pelny_przeplyw (graf jest też spakowany w docs/biblioteka/dane)
+dane/trzy_roczniki/*
+!dane/trzy_roczniki/instrukcja_odczytu.md
+!dane/trzy_roczniki/gramatyka_*.json
+!dane/trzy_roczniki/trudne/
+!dane/trzy_roczniki/odczyty/

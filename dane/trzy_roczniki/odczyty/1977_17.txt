@@ -1,0 +1,225 @@
+1977-10592 ~ C=Widn ¦ N=nr 1-12 ¦ Z=ffel.J
+1977-10595 ~ A=fld.J ¦ C=GPm ¦ N=269:5 ¦ Z=/"wyw. nt. roli teatru w Pol.
+1977-10597 ~ A=Itzin C. ¦ C=PlaPl ¦ N=nr 9 ¦ Z=/\ep. z podróży teatr, po Polsce w maju 1977J
+1977-10598 ~ T=Jaki teatr jest potrzebny — jaki możliwy? ¦ C=T ¦ Z=^dysk.
+1977-10599 ~ Z=art. wstępny:J ¦ A=Bieniewski H. ¦ N=1:3
+1977-10600 ~ Q=/"wypow.:J ¦ A=Gawlik J. P. ¦ N=1:4—5 ¦ Z=£wyw. nt repert
+1977-10602 ~ A=Natanson W. ¦ N=2:3
+1977-10603 ~ A=Łapicki A. ¦ N=2:3—4 ¦ Z=/wyw., rozm. Z. Sieradzka J
+1977-10604 ~ A=Hebanowski S. ¦ N=3:3-5 ¦ Z=fwyw., rozm. A. Żurowski J
+1977-10605 ~ A=Kurowicki J. ¦ N=3:4—5
+1977-10606 ~ A=Wajda A. ¦ N=4:3 ¦ Z=fwyw., rozm. B. OsterlofJ
+1977-10608 ~ A=Zanussi K. ¦ N=5:3 ¦ Z=/"wyw., rozm. Z. SieradzkaJ
+1977-10609 ~ A=Kuśnie-wicz A. ¦ N=5:4 ¦ Z=/"not B. KazimierczykJ
+1977-10610 ~ A=Herdegen L. ¦ N=6:3—4 ¦ Z=/"wyw., rozm. Z. SzczygielskaJ
+1977-10611 ~ A=Krasowski J. ¦ N=7:3—4
+1977-10612 ~ A=Cywińska 1. ¦ N=7:4—5 ¦ Z=fwyw., rozm. B. Ciecier-skaj
+1977-10613 ~ A=Loranc W. ¦ N=8:3—4
+1977-10614 ~ A=Holoubek G. ¦ N=8:4—5 ¦ Z=£wyw., rozm. A. Sobańska J
+1977-10615 ~ A=Kulczyński J. ¦ N=9:3—4 ¦ Z=/"wyw., rozm. B. OsterlofJ
+1977-10616 ~ A=Pawluczuk W. ¦ N=9:4—5
+1977-10617 ~ A=Szczepkowski A. ¦ N=11:18—9 ¦ Z=fwyw., rozm. E. Żmudzka właśc. J. Lii ej ko J
+1977-10618 ~ A=Kurz A. ¦ N=11:19—20
+1977-10619 ~ A=Krakowski W. ¦ N=12:21 ¦ Z=/"wyw., rozm. B. OsterlofJ
+1977-10620 ~ A=Hussakowski B. ¦ N=12:21
+1977-10621 ~ A=Hiibner Z. ¦ N=13:17—8 ¦ Z=/"wyw., rozm. Z. SzczygielskaJ
+1977-10622 ~ A=Jankowski B. ¦ N=13:18—9
+1977-10623 ~ A=Sokorski W. ¦ N=14:11-2
+1977-10624 ~ A=Starowieyska E. ¦ N=14:12-3 ¦ Z=[ wy w., rozm. M. BardiniJ
+1977-10625 ~ A=Biliczak A. ¦ N=15:18—9
+1977-10626 ~ A=Jurkowski H. ¦ N=15:20—1 ¦ Z=fdot. teatru lalekJ
+1977-10627 ~ A=Żurowski A. ¦ N=16:11—2
+1977-10628 ~ A=Bojar J. ¦ N=16:12—3
+1977-10629 ~ A=Czerny A. ¦ N=17:16-7
+1977-10630 ~ A=Mackiewicz A. ¦ N=17:17
+1977-10631 ~ A=Frankowska B. ¦ N=18:18—20
+1977-10632 ~ A=Caputa R. ¦ N=20:18—9
+1977-10633 ~ A=Piątkowski F. ¦ N=21:18—9
+1977-10634 ~ A=Misiorny M. ¦ N=22:9—10
+1977-10635 ~ A=Łomnicki T. ¦ N=24:19 ¦ Z=/"not MBŁ właśc. M. Bojarska J
+1977-10636 ~ A=Ratajczak J. ¦ N=25:18—9
+1977-10637 ~ A=Greń Z. ¦ N=26:17-9 ¦ Z=fcd. w 1978J
+1977-10638 ~ A=Kusztelski B. ¦ C=GZch ¦ N=69:3 ¦ Z=ffel. na marg. dysk.J
+1977-10645 ~ T=Kronika województwa jeleniogórskiego za rok 1976 ¦ C=RgJ& ¦ N=s. 219-36 ¦ Z=fm. in. życie lit. i teatr.J
+1977-10646 ~ A=Lewandowski A. ¦ C=T ¦ N=9:20 ¦ Z=ffel. nt. upowsz. teatru w małych miastachJ
+1977-10647 ~ A=/"Łapicki A. J Kolega. ¦ C=T^ ¦ N=nr 7, 9, 11, 13, 15, 17, 20, 22, 25 ¦ Z=[cykl fel. nt. codziennych problemów teatruJ
+1977-10649 ~ A=Makarewicz Z. ¦ C=Ndod ¦ N=17:5 ¦ Z=fel.J
+1977-10650 ~ A=tófarczak-Oborski S. ¦ T=Teatr polski w nurcie odnowy teatru europejskiego ¦ C=Scena ¦ N=10:2—6
+1977-10652 ~ A=Morawski Z. ¦ C=Ndod ¦ N=2:12 ¦ Z=/"feLj
+1977-10655 ~ T=Oni też robią teatr ¦ Q=/Wypow.:J ¦ A=Albinow-ski H. ¦ A=Chmielińska J. ¦ A=Friedmanowa H. ¦ A=Kanabusowa I. ¦ A=Kołosowski S. ¦ A=Lendzion M. ¦ A=Nowak E. ¦ A=Ostaszewska C. ¦ A=Rączka A. ¦ A=Rebkiewicz W. ¦ A=Wichliński A. ¦ A=Wtulich W. ¦ A=Zaremba M. ¦ C=Płt ¦ N=53:8—9 ¦ Z=/"cykl wypow. pracowników technicznych nt. pracy w teatrze
+1977-10659 ~ Q=nawiąz.:J ¦ A=Pietrzak J. ¦ N=36:12 ¦ Z=fdot. kabaretu „Pod Egidą - w WwieJ
+1977-10660 ~ A=Popkin H. ¦ T=Teatr Europy wschodniej - pełen świetności, blasku i rozpaczy ¦ R=Tł. ¦ W=hel. ¦ C=TdPol ¦ N=336:1, 11 ¦ Z=£fragm. dot. teatru pol.J
+1977-10665 ~ A=Skołuda C. ¦ C=GLb ¦ N=136:4 ¦ Z=fsytuacja w teatrze pol.J
+1977-10667 ~ A=Sokołowski J. ¦ C=WMł ¦ N=36:8 ¦ Z=/?wyw. z wicedyr. Departamentu Teatru Min. Kult, i Szt nt ogólnej sytuacji teatru w Pol.
+1977-10671 ~ Z=[wstęp red. do cyklu J ¦ N=s. 3 ¦ A=Wesołowska M. ¦ N=s. 3—5 ¦ Z=/^Kolno, Łomża, Ostrołęka, Suwał kij ¦ A=Banie wicz E. ¦ N=s. 5—6 ¦ Z=Ciechanów, Łomża, Ostrołęka, Siedlce, SuwałkiJ ¦ A=Raszewska M. ¦ N=s. 6—7 ¦ Z=[Konin, Legnica, Leszno, Piła, WłocławekJ ¦ N=s. 25 ¦ Z=/Tist Wydz. Kult, i Szt Urzędu Woj. w Łomży dot inicjatyw teatr, na terenie miasta
+1977-10675 ~ A=Szydłowski R. ¦ C=RkPiG ¦ N=s. 621—43 ¦ Z=/^charakt. życia teatr, w Pol. w .1976J
+1977-10676 ~ A=fldj ¦ C=TeP ¦ N=7:14-8 ¦ Z=fart. inf. o poi. teatrze współcz.J
+1977-10679 ~ A=Śóerba-kov K. ¦ C=Teatr^Mj ¦ N=10:116—21 ¦ Z=/^współcz. teatr pol.J
+1977-10680 ~ T=Teatr ¦ C=ŻL ¦ N=nr 1—31, 36—52 ¦ Z=/"not dot teatru pol.J
+1977-10681 ~ A=Tetter J. ¦ C=Raz ¦ N=51:36-7 ¦ Z=ffel.J
+1977-10688 ~ T=Narada pośw. aktualnym problemom polskiej sceny (Wwa, 23 V 1977; org. Min. Kult, i  Szt.) ¦ A=Syczewski A. ¦ T=Dziś i jutro polskiego teatru ¦ C=ŻL ¦ N=22:1, 4 ¦ Z=[przemów.J
+1977-10691 ~ T=Narada środowiska teatralnego (Wwa, 17 X 1977) ¦ Q=Spraw. ¦ A=Bajdor J. ¦ T=Współczesność i tradycja ¦ C=TrL ¦ N=259:6
+1977-10693 ~ T=Sesja teatrologiczna pośw. badaniom nad teatrem (Jelenia Góra, 23-28 IV 1977; org. Teatr im. C. Norwida) ¦ Q=Spraw. ¦ A=/Kielak E.} (e. k.) ¦ C=TrL ¦ N=105:6
+1977-10701 ~ A=/'Wilczewski Z.] (zet) ¦ T=Działalność Klubów: Publicystów Polityki Kulturalnej oraz Krytyki Teatralnej ¦ C=PP ¦ N=11:31—2
+1977-10703 ~ Q=/Spraw.:} ¦ A=/Bober J.J (BOB) ¦ C=GPł ¦ N=581—2 ¦ Z=fsprost. aut., 60:2}
+1977-10706 ~ -
+1977-10707 ~ Q=/Spraw.:} ¦ A=Kolińska K. ¦ C=Stoi ¦ N=22:7
+1977-10710 ~ A=Szydłowski R. ¦ C=Pol ¦ N=7:16-7, 55-6 ¦ Z=/wypow. prezesa}
+1977-10711 ~ A=/Id.} ¦ C=PP ¦ N=8:28-30
+1977-10712 ~ C=MjNESCQ ¦ N=4:13 ¦ Z=/not. zapow. wyd. w Wwie Mię dzynarojowego Rocznika Teatralnego przez Międzynar.Stów. Krytyków Teatr.). ¦ C=D ¦ N='?-l75 ¦ Z=/not. o V Kongresie Międzynar. Stów. Krytyków Teatr
+1977-10713 ~ Z=AICT (Ateny, 4—10 VII 1975) i wyborze nowych władz stów.} ¦ T=Międzynarodowy Dzień Teatru pod hasłem „Teatr zbliża narody”
+1977-10715 ~ A=Bober J. ¦ C=GPł_ ¦ N=69:5
+1977-10718 ~ A=Filier W. ¦ C=Pan ¦ N=13:4 ¦ A=Henkel B. ¦ C=DzB ¦ N=67:3
+1977-10719 ~ C=WczWr ¦ N=68:3
+1977-10723 ~ A=/Szcza wińsk? J.J (ES) ¦ C=SłP ¦ N=69:2
+1977-10725 ~ A=/Zielińska-Paprocka A._J az. ¦ C=DzB ¦ N=67:2 ¦ Z=/progr.J
+1977-10733 ~ A=/Zielińska-Paprocka A._} az. ¦ C=t)zB* ¦ N=69:2 ¦ Z=/progr.J
+1977-10736 ~ -
+1977-10751 ~ -
+1977-10755 ~ A=/Sachanbiń-ska A.} (sach) ¦ C=WczWr ¦ N=70:8 ¦ Z=[spotk. środowiska teatr, z władzami miasta'} ¦ C=GR ¦ N=70:1
+1977-10779 ~ -
+1977-10782 ~ A=Vaćinskaja M. ¦ T=Sovremennyj teatr i molodeź’ (Na materiałach PNR) ¦ C=lsskusstvo i ideologićeskaja rabota partii ¦ M=Moskva ¦ D=1976 ¦ Z=/SovSlav 1:136j
+1977-10787 ~ Q=/polem.:/ ¦ A=Bielański S. ¦ N=23:7
+1977-10790 ~ T=Dlaczego do teatru? ¦ Q=/Wypow.:/ ¦ A=Pałka J. ¦ A=Resiłło Z. ¦ A=Stachowiak A. ¦ A=Wirten J. ¦ C=TrL ¦ N=283:5
+1977-10799 ~ A=Świerkowska M. ¦ T=Zwierzenia zdymi-sjowanego organizatora widowni ¦ C=1/ ¦ N=5:127—9
+1977-10809 ~ T=Młodzi miłośnikami Melpome-ny (V: Szczec., 30 IX 1976 - 30 IV 1977; org. GłSz oraz Teatr Pol. i Teatr Współcz. w Szczec.) ¦ Z=/Przebieg konkursu/ ¦ A=/Waissmann J./ (wan), (WAN) ¦ C=QłSz ¦ N=nr 9, 15, 27, 44, 50, 67, 95
+1977-10810 ~ C=GłSz ¦ N=nr 32, 38, 61, 78 ¦ Z=[not. spraw./
+1977-10811 ~ C=GłSz ¦ N=nr 4, 21, 56, 73, 78 ¦ Z=[wypow. uczniów/
+1977-10819 ~ W=H. Bieniewski ¦ T=Nowy układ sił ¦ Z=/przegL repert. poLj
+1977-10820 ~ W=I. Kellner ¦ T=Plany a realizacja
+1977-10821 ~ W=A. Władysław ¦ T=Dokonania reżyserów
+1977-10822 ~ W=B. Osterloff ¦ T=Nic nowego? ¦ W=/J. LilejkoJ E. Żmudzka ¦ T=Sztuka najtrudniejsza, sztuka najłatwiejsza... ¦ Z=/kreacje aktorskiej
+1977-10823 ~ W=R. Szydłowski ¦ T=Obraz współczesnego świata ¦ Z=/przegL repert obcegoJ
+1977-10824 ~ W=H. Jurkowski ¦ T=Lalki ¦ Z=[o teatrach lalkowychj
+1977-10829 ~ A=/Id-J ¦ C=Tw ¦ N=10:139—42 ¦ Z=/refleksje na marg. sez. 1976/77J
+1977-10830 ~ A=/Id.J ¦ C=Tw ¦ N=12:136—9 ¦ Z=/probl. poi. sztuk współcz. na scenach pol.J
+1977-10836 ~ -
+1977-10846 ~ A=/Szczepański J. A.J JASZCZ. ¦ C=Per ¦ N=20:29 ¦ Z=/nt ostatnich premier i prapremier sztuk autorów pol.J
+1977-10849 ~ A=Szydłowski R. ¦ C=KłŹit ¦ N=z 17 IV ¦ Z=/dramat poi. i radź, na scenach pol.J
+1977-10850 ~ A=/Id.J ¦ C=ND ¦ N=2:153—9 ¦ Z=/poi. dramat współcz. na scenach pol.J
+1977-10851 ~ A=/Id.J ¦ C=TeP ¦ N=9/10:28—30 ¦ Z=/dramat radź, na scenach poi. w sez. 1976/77J
+1977-10852 ~ A=Wysińska E. ¦ R=Tł. ¦ W=P. Vujićić ¦ C=Scena (Jugosł.) ¦ N=1:83—8 ¦ Z=/repert. w 1976
+1977-10853 ~ Z=ĆLJJ
+1977-10856 ~ A=/ld.J ¦ C=P[ ¦ N=42:6 ¦ Z=/dramat radź, na scenach poi. w sez. 1976/77J
+1977-10866 ~ Q=Spraw. ¦ A=Babaćeva K. ¦ C=Teatr”r76 ¦ N=12:38-9
+1977-10869 ~ Z=/Fragm.J ¦ C=TeP ¦ N=5/6:51—2
+1977-10870 ~ A=Itzin C. ¦ C=Plays jmd Players (Londyn) ¦ N=nr z IX ¦ Z=/Wd 45:4J
+1977-10871 ~ A=Janzon A. ¦ C=Syenska Dagbladęt (Szwecja) ¦ N=1976 z 11 VI ¦ Z=/TeP 5/6:5lJ
+1977-10872 ~ Z=/Fragm.J ¦ C=TeP ¦ N=5/6:50-1 ¦ T=XVIII Festiwal Polskich Sztuk Współczesnych. Wrocław, 29 maja — 4 czerwca 1977 ¦ R=Red. ¦ W=H. Sarnecka-Partyka ¦ M=Wr. ¦ P=Teatr Polski ¦ F=s. 106
+1977-10873 ~ -
+1977-10874 ~ -
+1977-10875 ~ -
+1977-10880 ~ A=Buski T. ¦ C=GR ¦ N=nr 121—124, 126 ¦ Z=/w nr 123 aut spraw.: K. KucharskiJ
+1977-10882 ~ A=/Id.J ¦ C=WczWr ¦ N=nr 121-126
+1977-10884 ~ A=/Kłem K.J (kk) ¦ C=WczWr ¦ N=126:1, & ¦ C=KI ¦ N=24:2
+1977-10901 ~ A=/Id.J ¦ C=WdWr ¦ N=24:10
+1977-10910 ~ A=/Id.J (gi) ¦ C=Nyc ¦ N=134:1—2 ¦ Z=/progr., skład juryj
+1977-10911 ~ A=/Id.J. (gj) ¦ C=Nwc ¦ N=136:1-2
+1977-10916 ~ A=/Id.J (js) ¦ C=GO ¦ N=125:4
+1977-10919 ~ C=DjW ¦ N=136:1 ¦ Z=/skład juryj
+1977-10925 ~ A=/Td.J (gi) ¦ C=Nwc ¦ N=147:1-2 ¦ Z=/spraw, ze spotk. wojewody tor. z działaczami i org.J
+1977-10934 ~ A=/ld.J an. ¦ C=IKP ¦ N=142:2 ¦ Z=/werdykt juryj
+1977-10935 ~ A=/Oleradzka J.J (gi) ¦ C=Nwc ¦ N=144:1—2 ¦ A=/Zielińska-Paprocka A.J AZ ¦ T=Sukces teatrów z Gdańska i Elbląga ¦ C=DzB ¦ N=145:1—2
+1977-10938 ~ Q=sprost. ¦ N=22:25
+1977-10946 ~ A=Niesiobędzki J. ¦ C=fjc ¦ N=28:1, 10
+1977-10952 ~ A=Starczak-Kozłowska K. ¦ C=(jPin ¦ N=148:5
+1977-10955 ~ A=Zagórski J. ¦ C=jCP ¦ N=146:4
+1977-10960 ~ C=X ¦ N=13:24 ¦ Z=fprogr.j ¦ Q=Spraw. ¦ A=Adamczuk I. ¦ C=GLb ¦ N=125:4
+1977-10961 ~ A=£ld.J ¦ C=Ndod ¦ N=13:8
+1977-10965 ~ C=JeP ¦ N=2:38 ¦ T=(VIII: Jelenia Góra, 17-25 IX 1977) ¦ A=£thynowski P.J (pa) ¦ C=ŻW ¦ N=212:7
+1977-10966 ~ A=(ek) ¦ C=TrL ¦ N=218:6 ¦ Z=/^progr.J
+1977-10967 ~ A=^Pietrusiński P.J (P. ?•) ¦ C=WczWr ¦ N=210:1, 8
+1977-10968 ~ Q=Spraw. ¦ A=Bechczyc-Rudni-cka M. ¦ C=Km ¦ N=21:10 ¦ Z=fsprost., 22:15
+1977-10977 ~ -
+1977-10978 ~ -
+1977-10979 ~ A=/.Braniecki W.J (bran) ¦ C=GłW ¦ N=19Q:4
+1977-10983 ~ A=Adamczak B.J (b. a.) ¦ C=GZch ¦ N=nr 99-102, 105, 108
+1977-10985 ~ A=Chynowski P.J (pa) ¦ C=ŻW ¦ N=104:7 ¦ Z=finaug.J
+1977-10987 ~ A=Pardus B.J (par) ¦ C=GłWl ¦ N=nr 99, 101-107
+1977-11000 ~ A=fld.J ¦ C=Td ¦ N=23:14—5
+1977-11017 ~ A=Sławińska I. T.J (is) ¦ C=TrR ¦ N=243:1-2 ¦ C=TrR ¦ N=252:7
+1977-11024 ~ A=Chynowski P. ¦ C=ŻW ¦ N=262:4 ¦ Z=finaug.J
+1977-11025 ~ A=/ld.J (PA) ¦ C=ŻW ¦ N=269:7
+1977-11029 ~ A=/^Poniatowski W.J (j), (jot) ¦ C=Wcz ¦ N=nr 250-259
+1977-11036 ~ C=ŻW ¦ N=nr 266, 267, 269, 270 ¦ Z=/~not.J
+1977-11039 ~ T=Festiwal wielu przeżyć ¦ Q=£Wypow..J ¦ A=Dziubińska O. ¦ A=Misiorny M. ¦ A=Paźniewski W. ¦ A=Podolska M. ¦ A=Szczer-bakow K. ¦ A=Zinowiec M. ¦ C=TrR ¦ N=263:6—7 ¦ Z=£dysk. z gośćmi Festiwalu
+1977-11041 ~ A=Grajek H. ¦ C=D^Z ¦ N=242:1—3 ¦ Z=/^wyw. z dyr. Wydz. Kult, i SzL Urz. Woj. w Kat.
+1977-11046 ~ A=Rościszewski K. ¦ C=DzZ ¦ N=251:2 ¦ Z=fwyw. z dyr. Teatru Śl. im. S. Wyspiańskiego w Kat.
+1977-11059 ~ A=^Misiorny M. ¦ A=Szydłowski R.J (M. M
+1977-11067 ~ A=(s) ¦ C=£ ¦ N=1703:9
+1977-11077 ~ A=fld.j ¦ C=Pj ¦ N=51:6-7
+1977-11084 ~ A=Skałecka K.J (ks) ¦ C=GPm ¦ N=271:1
+1977-11087 ~ A=Ryczkowski J.j (x) ¦ C=IKP ¦ N=260:2
+1977-11088 ~ A=Skałecka K.J (KS) ¦ C=GPm ¦ N=274:2
+1977-11089 ~ A=//Świątek S.J (s) ¦ C=Nwc ¦ N=271:1
+1977-11090-1 ~ A=Ryczkowski J.j (x) ¦ C=IKP ¦ N=261:3 ¦ Z=[werdykt jury J
+1977-11091 ~ A=Skałecka KJ (ks) ¦ C=QPm ¦ N=275:2 ¦ C=Nwc ¦ N=273:1-2 ¦ Q=Spraw. ¦ A=Bajdor J. ¦ C=TrL ¦ N=301:5
+1977-11094 ~ A=Henkel B. ¦ C=g^M ¦ N=297:2
+1977-11097 ~ A=Oleradzka J. ¦ C=,$wc ¦ N=273:2 ¦ A=flij ¦ C=Nwc ¦ N=278:4
+1977-11099 ~ T=Ogólnopolski Przegląd Teatrów Zawodowych Małych Form w ramach Szczecińskiego Tygodnia Teatralnego (XII: Szczecin, 3-7 IV 1977) ¦ A=Frydrykiewicz J.j (jf) ¦ C=KSz ¦ N=56:1—2 ¦ Z=fprogr.J
+1977-11100 ~ A=£I(LJ (jf) ¦ C=KSz ¦ N=74:1—2 ¦ Z=fkalendarz imprezyj
+1977-11102 ~ A=Łapicki A ¦ C=TrL ¦ N=88:8 ¦ Z=fwyw., rozm. L. WięckowskaJ
+1977-11103 ~ A=(wan) ¦ C=GIS? ¦ N=nr 74—78 ¦ Z=fnot.J
+1977-11116 ~ T=Opolskie Konfrontacje Teatralne ,Klasyka Polska” (III: Opole, 27 III - 3 IV 1977) ¦ A=Konieczna Rj (rok) ¦ C=TrOd ¦ N=57:3 ¦ N=66:2 ¦ Z=fprogr., zapow.J
+1977-11117 ~ A=/Konieczna Rj (rok) ¦ C=TrOd ¦ N=nr 70, 73-75
+1977-11118 ~ A=Markusz J.J M. ¦ C=TrOd ¦ N=nr 69-71, 75
+1977-11119 ~ A=//Skowrońska JJ (ska) ¦ C=TrOd ¦ N=70:2 ¦ Z=fnot o otwarciu wystawy ze zbiorów Bibl. Zakł. Nar. Ossol. pt. „Aleksander Fredro - Życie i twórczość”J
+1977-11120 ~ C=TjOd ¦ N=72:1-2 ¦ A=Bąbol Jj (jb) ¦ C=DzPop ¦ N=76:2 ¦ C=X ¦ N=9:25
+1977-11121 ~ C=JeP ¦ N=9/10:47 ¦ Z=wykaz nagr.J
+1977-11122 ~ C=TrOd ¦ N=75:3 ¦ Z=fwerdykt juryj
+1977-11130 ~ Q=nawiąz.: ¦ A=id.J ¦ N=20:15 ¦ Z=flist przepraszający Teatr Ateneum w Wwie za określenia użyte w art.,z not. od red. podp. J. Kł. właśc. Jan KłossowiczJ
+1977-11133 ~ A=Schiller A ¦ C=KI ¦ N=18:12 ¦ Q=fuzup.: ¦ A=id.J ¦ N=19:15
+1977-11134 ~ T=Polskie Targi Estradowe (III: Łódź, 1976) ¦ A=Drabarek S. ¦ C=KP ¦ N=3:4 ¦ Z=spraw. J ¦ T=(IV: Łódź, grudzień 1977) ¦ A=Gorzelski R. ¦ C=Szp ¦ N=50:17
+1977-11141 ~ C=ŻPrz ¦ N=19:7 ¦ N=20:7 ¦ N=21:7 ¦ Z=fprogr.J
+1977-11141-1 ~ A=Władyczyn W. ¦ C=Nwn ¦ N=115:4 ¦ Z=//wyw.
+1977-11143 ~ A=//Woś J.j JUST., (Just), Just. ¦ C=Nwn ¦ N=nr 120—126
+1977-11147 ~ A=Rakuś Aj (ar) ¦ C=Nwn. ¦ N=224:4 ¦ Z=fprogr.J
+1977-11149 ~ A=fld-J J. G. ¦ C=Nwn ¦ N=251:4
+1977-11150 ~ A=Wawszczak Z.J (zb. w.) ¦ C=Nwn ¦ N=253:6
+1977-11151 ~ T=Rzeszowskie Spotkania Teatralne (XVI: Rzeszów, 16—28 IV 1977) ¦ A=Świerczewska K.J K. Ś. ¦ C=Nwn ¦ N=75:4
+1977-11152 ~ C=T ¦ N=11:25 ¦ Z=frepertj
+1977-11153 ~ A=Świerczewska Kj K. Ś. ¦ C=Nwn ¦ N=nr 85, 86, 88, 90, 91, 94 ¦ Z=//not spraw, z przebieguj
+1977-11154 ~ A=Błońska C.J C. Bł. ¦ C=Prof ¦ N=7:29—30 ¦ Z=fspraw.J
+1977-11155 ~ T=Słup&i Tydzień Teatralny (II: Słupsk, 1977) ¦ A=Trzcińska W.J (wmt) ¦ C=GłPm ¦ N=66:5 ¦ Z=fprogr.J
+1977-11156 ~ A=fldj (wmt) ¦ C=QłPqi ¦ N=nr 71, 73, 74 ¦ Z=spraw. z prze-bieguj
+1977-11158 ~ T=Śląska Wiosia Teatralna pod hasłem „Sojua świata pracy z kulturą”(X: Katowice, 10—15 V 1977) ¦ A=Prynda Kj (Kp) ¦ C=Węz ¦ N=95:2 ¦ C=T ¦ N=13:24
+1977-11159 ~ C=TrR ¦ N=85:7 ¦ Z=fprogrJ
+1977-11160 ~ A=//Jałowiecka H.J (han) ¦ C=E>z_Z ¦ N=102:1—2
+1977-11161 ~ A=flij (HAN) ¦ C=DzZ ¦ N=105:1
+1977-11164 ~ C=Węz ¦ N=105:1 ¦ N=106:2 ¦ Z=//hot.J
+1977-11171 ~ T=Theatre des Nations. Varsovie 1975 ¦ R=Red. ¦ W=A. Grodzicki ¦ M=Wwa ¦ P=WAF ¦ D=1976 ¦ F=k. 68, il., portr. ¦ A=Gakkebys V. ¦ C=Vst76 ¦ N=nr 4
+1977-11177 ~ A=Grodzicki A. ¦ C=Stoi ¦ N=4:5
+1977-11178 ~ A=/Id.J ¦ C=TęP ¦ N=5/6:26-8
+1977-11182 ~ A=Rajchert G. ¦ C=Sceną ¦ N=3:4-5
+1977-11183 ~ A=Sielicki IC ¦ C=NWz ¦ N=4:131-3
+1977-11185 ~ A=/Szczepański J. A.J JASZCZ. ¦ C=Per ¦ N=1:7
+1977-11186 ~ A=Wysińska E. ¦ C=KI ¦ N=2:12 ¦ T=(XIII: Warszawa, 6-15 XII 1977) ¦ A=[Braniecki W.J (bran) ¦ C=GłWl ¦ N=269:2
+1977-11188 ~ A=/Sowińska B.J (be) ¦ C=2.W. ¦ N=285:1-2
+1977-11193 ~ A=Henkel B. ¦ C=S^M ¦ N=298:6
+1977-11198 ~ A=/Jd.J ¦ C=KP ¦ N=267:4
+1977-11208 ~ A=/Id.J ¦ C=WdWr ¦ N=2:12
+1977-11209 ~ C=£ ¦ N=3:25 ¦ T=(XII? Wrocław, 19-22 XII 1977) ¦ A=/Kłem Kj (kk) ¦ C=WczWr ¦ N=287:5 ¦ N=288:5 ¦ Z=/spraw. z prze bieguJ
+1977-11214 ~ A=/Id.J ¦ C=£ ¦ N=21:5-6
+1977-11217 ~ A=Szydłowski R. ¦ C=TrL ¦ N=111:6 ¦ Z=/7° dyrekcji A. WitkowskiegoJ
+1977-11220 ~ C=T ¦ N=nr 2, 11, 14 ¦ Z=/obsady przedst.J
+1977-11225 ~ A=Słowacki J. ¦ T=Samuel Zborowski ¦ R=Adapt. i reż. ¦ W=A. Witkowski ¦ Q=Rec,: ¦ A=Frankowska B. ¦ C=GWsp ¦ N=97:6
+1977-11230 ~ C=T ¦ N=16:5 ¦ Z=£fot. tj
+1977-11231 ~ A=Kochanowski J, ¦ T=Odprawa posłów greckich
+1977-11233 ~ Q=nawiąz.:J ¦ A=Choroszczuk J. ¦ N=3:64 ¦ A=Dziurdzikowski A. G. ¦ N=3:64
+1977-11242 ~ A=Moliere ¦ T=Grzegorz Dyndała ¦ R=Tł. ¦ W=T. Boy-Żeleń  ski ¦ R=Reż. ¦ W=Z. Bessert
+1977-11249 ~ A=/Id.J ¦ C=TrR ¦ N=205:7 ¦ Z=/wyw. nt. repert.
+1977-11251 ~ A=Poni-tycki J. ¦ C=Węz ¦ N=154:6 ¦ Z=/^podsumowanie sez.J
+1977-11257 ~ C=I ¦ N=nr 7, 10,15, 18, 26 ¦ Z=£ obsady przedst.J
+1977-11258 ~ A=Beolco A. ¦ T=Miłość pod Padwą ¦ R=Adapt ¦ W=A. Gile ¦ R=Tł. i oprać. ¦ W=J. Adamski ¦ R=Reż. ¦ W=T. Ringwelski
+1977-11263 ~ A=Dembowski M. ¦ T=Bolek i Lolek na Wyspie Zaginionych Okrętów ¦ R=Reż. ¦ W=aut
+1977-11271 ~ A=GeFman A. ¦ T=Szansa (Protokół z pewnego zebrania)
+1977-11274 ~ A=Szczawiński J. ¦ C=§łP ¦ N=118:4
+1977-11293 ~ A=Witkiewicz S. 1. ¦ T=Gyubal Wahazar ¦ R=Reż. ¦ W=A. Markiewicz
+1977-11299 ~ C=X ¦ N=13:27 ¦ Z=fot. tj
+1977-11300 ~ A=Zelenka O. ¦ T=Koszulka ¦ R=Tł. ¦ W=M. Gronowska-Erhardt ¦ R=Reż. ¦ W=M. Dembowski ¦ A=K. O. ¦ T=Rozmowa z reżyserem ¦ C=PgTPol(Biel
+1977-11308 ~ A=£ld.J ¦ C=DzW ¦ N=239:4 ¦ Z=£ plany repert. na sez. 1977/78J
+1977-11309 ~ A=£Id.J ¦ C=PgTPol(Bydg) ¦ N=z 19 III s. 19—22 ¦ Z=£ wy po w. red. nacz. DzW, Z. Gapińskiego i dyr. Teatru, J. Błeszyńskiego nL współdziałania red. DzW z TeatremJ
+1977-11311 ~ A=Niesiobędzki J. ¦ C=Fk ¦ N=36:10 ¦ Z=//omów. sez. 1976/77J
+1977-11312 ~ A=[id.J ¦ C=ŻL ¦ N=29:11 ¦ Z=//ogólna charakt. dorobkuJ
+1977-11317 ~ C=T ¦ N=nr 5, 10, 11, 18, 22,26 ¦ Z=//obsady przedst.J
+1977-11318 ~ A=Jastrzębski Z.J (z. j.), (Z. J.) ¦ C=DzW ¦ N=nr 9, 14, 18, 52, 58, 68, 84, 92

@@ -1,0 +1,195 @@
+1959-00771 ~ Q=[Dysk, o Przekr*-.} ¦ A=Łukasiewicz J. ¦ C=Wspólcz. ¦ N=20:1,8 ¦ Q=Sprost. ¦ N=21:8 ¦ A=Chąciński A. ¦ A=Korewa A.t ¦ A=Wieczorkowski A.J. ¦ N=22:3—4r ¦ A=Kolasiński A. ¦ A=Wojciechowski G. ¦ N=23:9
+1959-00773 ~ A=Jarocki R. ¦ C=Prasa poi. ¦ N=3:7—10 ¦ C=SzpiZ. ¦ N=[13] ¦ Z=[parodia nru Przekroju]
+1959-00778 ~ A=Hipocentaurus ¦ T=Szczecin literacki ¦ C=Gl*szczec* ¦ N=200 Dod.lit
+1959-00788 ~ A=Petrov S. ¦ T=„Literatumaja tribuna” v borbe s revizionizmom ¦ C=Nauc* doklady  vyss* Skoly Hol. nauki ¦ N=2:15—22 ¦ Z=[Pol*ZSRR\
+1959-00792 ~ A=Grzegorczyk A. ¦ T=Tygodnikowe grzechy główne ¦ C=Tyg.powsz. ¦ N=34:7 ¦ Q=[polem.:] ¦ A=Wojdyła A. ¦ N=36:6
+1959-00796 ~ A=[Lehr-Spławiński T. ¦ A=Dobraczyński J. ¦ A=Kurzyna M. ¦ A=Wnuk W. ¦ T=List otwarty do redakcji tygodnika „The Tablet” w Londynie ¦ C=Sl.powsz* ¦ N=1958 nr 301 ¦ Q=polem.:] ¦ A=Myślik T. ¦ A=Turowicz J. ¦ C=Tyg.powsz. ¦ N=4:3 ¦ A=Wnuk W. ¦ C=Sł*powsz* ¦ N=34:4—5 ¦ C=Biul*inf.Pa% ¦ N=3:107—10 ¦ Z=[skrócony przedr.J ¦ A=Mi-cewski A. ¦ C=Tyg* powsz. ¦ N=6:3 ¦ Z=[polem, dot. Tyg* powsz* z 1953—1956, wyd. przez PAX)
+1959-00799 ~ T=Czytelnicy o „Wiadomościach” ¦ C=Wiad. ¦ N=4,6,10,19,23,25,41,48 [43], 47
+1959-00803 ~ A=Surynowa-Wy-cŻółkowska J. ¦ C=Wiad* ¦ N=38:6
+1959-00806 ~ T=Gra na jednym fortepianie ¦ C=Wiad* ¦ N=8:6 ¦ A=Nowakowski T. ¦ N=10:6 ¦ Z=[sprost.]
+1959-00818 ~ C=Wspóicz* ¦ N=20:5 ¦ Z=[przedr.] ¦ N=21:8 ¦ Z=[sprost.]
+1959-00823 ~ A=[Szewczyk W.] Wisz ¦ T=,,Zarania Śląskiego” ciąg dalszy ¦ C=Tryb.
+1959-00824 ~ A=Bagiński P. ¦ A=Hajdrych W. ¦ T=Wypisy. Dla kl.8 ¦ E=Wyd. 3. ¦ M=W-wa ¦ D=1960 ¦ Z=[wMc.] 1959 ¦ P=PZWS ¦ F=ss. 288
+1959-00829 ~ A=Bogusławska Z. ¦ T=Wypisy z literatury okresu Romantyzmu. Dla kl. 10 ¦ E=Wyd. 2 i 3. ¦ Z=[antedat. 1960] ¦ M=W-wa ¦ P=PZWS ¦ F=ss. 304
+1959-00831 ~ A=Budzyk K. ¦ A=Libera Z. ¦ A=Pietrusiewiczowa J. ¦ A=Szyszkowski W. ¦ T=Historia literatury polskiej. Dla kl.9. Od początków piśmiennictwa do końca XVIII w. ¦ E=Wyd.9 i 10. ¦ T=Kilka uwag o sztuce ¦ R=oprać. ¦ W=S. Wiliński ¦ M=W-wa ¦ P=PZWS ¦ F=ss. 347, tabl. 32, ilustr., portr.
+1959-00832 ~ A=Budzyk K. ¦ A=Libera Z. ¦ A=Pietrusiewiczowa J. ¦ T=Wypisy z literatury polskiej. Dla kl. 9 ¦ E=Wyd. 9. ¦ R=Informacje historycznojęzykowe oprać. ¦ W=F. Przyłubski ¦ M=W-wa ¦ D=1960 ¦ Z=[właśc.l 1959 ¦ P=PZWS ¦ F=ss. 351
+1959-00835 ~ A=Świer-czyńska A. ¦ C=Polon. ¦ N=4:62—3 ¦ C=rob. ¦ N=206:4
+1959-00845 ~ A=Knothe M. ¦ T=Literatura Młodej Polski. Opracowanie metodyczne ¦ E=Wyd.2 zmień. ¦ M=W-wa ¦ P=PZWS ¦ F=ss. 145, ilustr.
+1959-00846 ~ A=Matuszewski R. ¦ T=Literatura polska lat 1918—1956 ¦ M=W-wa ¦ D=1957 ¦ Q=Rec. : ¦ A=Koprowski J ¦ A=Miller J. N. ¦ C=Ź. lit. ¦ N=38:3—4
+1959-00848 ~ A=Wyka K. ¦ C=Z. lit. ¦ N=40:4 ¦ A=Matuszewski R . ¦ N=41:4, 9
+1959-00850 ~ A=Obolevic V. B. ¦ T=PoPskaja literatura. Posobie dlja zaocnikoy ¦ R=Pod red. ¦ W=S. S. So-vetova ¦ M=Leningrad ¦ P=Izdat. Leningrad-skogo |uni versi teta ¦ F=ss . 55-[/5J
+1959-00860 ~ A=Bere-zecki W. ¦ T=Poloniści szkół zawodowych u progu Tysiąclecia ¦ C=6/. naucz. ¦ N=35:3
+1959-00863 ~ A=Gałecki W. ¦ T=Z zagadnień korelacji języka rosyjskiego z językiem polskim ¦ C=Zęz. ros. ¦ N=1:22—7 ¦ Z=[w kl . 11] ¦ A=Gawroński J. ¦ T=Humanistyka w szkole ¦ C=Kier. ¦ N=7:3
+1959-00870-1 ~ A=Kraszewski H. ¦ T=Czy zaczynaj od nauki o literaturze ? ¦ C=Ośw. Dorosłych ¦ N=4:236—7 ¦ Z=[na uniw. ludowych] ¦ A=Księski J. ¦ T=Język polski czy historia literatury ¦ C=Polit. ¦ N=19:3
+1959-00891 ~ A=Markiewicz H.t ¦ T=Polonica w zagranicznych encyklopediach literackich ¦ C=Pam. lit. ¦ N=3/4:699—711
+1959-00902 ~ A=[Reychman J .] (jr) ¦ T=Wystawa „Stosunki kulturalne Polski z krajami muzułmańskiego wschodu” w Kabulu ¦ C=Przegl. orient. ¦ N=1:95—6
+1959-00903 ~ A=Fol-kierski W. ¦ T=Les reflets des deux Amóriąues dans les lettres polonaises ¦ C=Proceedings of the Second Congress ¦ N=s. 414—28 ¦ Z=[Rev. Lit. comp.]
+1959-00905 ~ A=Stawiński J. ¦ T=Bilans roku: literatura amerykańska w przekładach ¦ C=Polit. ¦ N=1:11 ¦ A=Ostrowski A. ¦ T=PIW prostuje ¦ N=9:2
+1959-00910 ~ A=Smo-chowska-Petrowa W. ¦ T=Książka polska w Bułgarii ¦ C=Twórcz. ¦ N=12:132-4 ¦ A=[Śpiewak J.] jsp ¦ T=Polonica w Bułgarii ¦ C=Twórcz. ¦ N=5:175—6
+1959-00914 ~ A=[Reychman J .] jr ¦ T=Wieczór poezji i muzyki chińskiej w Warszawie ¦ C=Przegl. orient. ¦ N=4:435
+1959-00916 ~ A=Ciepieńko-Zielińska D. ¦ T=Klucz do literatury nieznanej ¦ C=Twórcz. ¦ N=9:177—9 ¦ Z=1 przegl. przekł. z lit. czes.]
+1959-00934 ~ A=Strzałkowa M. ¦ T=Les dóbuts des etudes hispaniąues en Pologne ¦ C=Les langues neolatines ¦ N=z IV s. 59—60
+1959-00941 ~ A=Krakar A. ¦ T=Literatura polska w Słowenii ¦ R=Tłum, z jęz. słoweńskiego ¦ W=H . Kalita ¦ C=Nowa Kult. ¦ N=33:8
+1959-00944 ~ A=Petro-vić Ć. ¦ T=Rijec-dvije o prevodima jugosloven-skih djela u Poljskoj ¦ C=Korijen (jugosł.) ¦ N=1/2: 72—4 ¦ Z=[przekł. O. Davica, M. Krlezy, M. Pa-nić-Surepa
+1959-00946 ~ A=StoviĆek M. ¦ T=Poljsko sre-  canje ¦ C=Delo (jugosł.) ¦ N=z 6 XI ¦ Z=[rozmowa z R. Matuszewskim…i przekł. z lit. jugosł.
+1959-00947 ~ Z=IB] ¦ A=Heidicke M. ¦ T=Polski Ośrodek Kultury w Berlinie.. ¦ C=67 • szczec. ¦ N=nr 116 Dod. lit
+1959-00951 ~ A=Kamiński I. G. ¦ T=U pisarzy za Odrę ¦ C=Gl• szczec. ¦ N=152 Dod. lit. ¦ Z=[przekł., życie lit. w Ro-stocku] ¦ Q=Sprost. ¦ N=181 Dod.lit
+1959-00961 ~ A=Kovńcs E.t ¦ T=A lengyel kerdes a reformkori Magyarorszagon (Sprawa polska na Węgrzech w okresie reform) ¦ M=Budapeszt ¦ D=1959
+1959-00977 ~ T=Dni Kultury Gruzińskiej w Polsce ¦ A=[Warneńska M.] M.W. ¦ C=Tryb.L. ¦ N=260:7 ¦ A=Czchikwiszwili D.I. ¦ N=269:4 ¦ Z=[przemów.] ¦ Z=[spraw.anonimowę] ¦ N=270:1 ¦ N=275:1 ¦ N=277:6
+1959-00979 ~ T=Dni Kultury Polskiej w Gruzji ¦ C=Tryb.L. ¦ N=290:1 ¦ A=[Warneńska M.] M.W. ¦ N=291:1 ¦ N=292:2 ¦ N=297:2 ¦ N=298’2 ¦ Z=[spraw, i not.] ¦ N=313:4
+1959-00984 ~ A=Słońska I. ¦ T=Dzieci i książki ¦ E=Wyd. 2 rozszerz. ¦ M=W-wa ¦ P=PZWS ¦ F=ss. 333, ilustr., bibliogr.
+1959-00989 ~ A=Bartoś O. ¦ T=Polskś rozprayy o d&-tske literaturę ¦ C=Zlaty maj (czes.) ¦ N=9:414—5 ¦ Z=[/fi]
+1959-00991 ~ A=Brzechwa J. ¦ T=0 poezii pro d£ti ¦ R=Tłum. ¦ W=H. Zi-  kanovń ¦ C=Zlaty maj (czes.) ¦ N=7/8:304—7
+1959-00994 ~ A=Kuliczkowska K. ¦ T=Vedecky vyzkum literatury pro d&ti v lidovćm Polsku ¦ R=Tłum. ¦ W=H. Zi-kanova ¦ C=Zlaty mdj (czes.) ¦ N=6:262—3 ¦ Z=[/B]
+1959-00995 ~ T=Me-zinarodni anketa Zlatśho maje ¦ C=Zlaty maj (czes.) ¦ N=3:130-1 ¦ N=6:241-9 ¦ N=7/8:289-96 ¦ N=10:433-40 ¦ Z=[m.in. wypow. J. Brzechwy, M. Kann, J. Pora-zińskiej
+1959-00999 ~ T=nie czarów czyli o literaturze dla dzieci ¦ C=Gl. Wybrz. ¦ N=306:3
+1959-01001 ~ A=iToeplitz K. T.] KTT ¦ T=Literatura podróżnika w kosmos ¦ C=Nowa Kult. ¦ N=9:6 ¦ Z=[o wartości tradycyjnych lektur]
+1959-01003 ~ A=Zwoź niakowa R. ¦ T=Dwunastolatki szukają swych bohaterów ¦ C=7 ryb. rob. ¦ N=200: 7
+1959-01012 ~ A=Rop-pel L. ¦ T=Stara kaszubska modlitwa do św. Mikołaja ¦ C=Kaszebe ¦ N=14 dod. Pomorania
+1959-01013 ~ A=Rop-pel J. ¦ T=Trzej regionaliści kaszubsko-kociew-scy : 1. F. Szornak . 2. O dziele J. Patocka. 3. O W. Rogali z Wiela ¦ C=Lit. I. ¦ N=1/2:30-8
+1959-01017 ~ T=Mazury i Warmia 1800—1870. Wybór źródeł ¦ R=Oprać. ¦ W=W. Chojnacki ¦ E=Wyd. 1. ¦ M=Wrocł. ¦ P=Ossol. ¦ F=ss. LXIV, 745, mapy 2, tabl .
+1959-01019 ~ -
+1959-01032 ~ A=Okopień J . ¦ T=Czy za dużo klasyków? ¦ C=Polit. ¦ N=17:4 ¦ A=[Okopień J.] J. 0. ¦ T=Jeszcze o klasykach ¦ N=19:11
+1959-01044 ~ Q=[omów.: ¦ A=Wieczorkowski A. J.] Chochoł ¦ C=Współcz. ¦ N=16: 8
+1959-01057 ~ A=Okopień J. ¦ T=W piętnastolecie.. ¦ C=Po-lit. ¦ N=45:6
+1959-01103 ~ C=Gl. szczec. ¦ N=152 Dod. lit.
+1959-01105 ~ C=K. szczec. ¦ N=196 [195]:3
+1959-01107 ~ A=Pertek J. ¦ T=Prekursorzy literatury marynistycznej ¦ C=Gl. szczec. ¦ N=230 Dod. lit
+1959-01111 ~ A=Łukasie-wicz J. ¦ T=Dwaj czy czterej? ¦ C=Tyg. powsz. ¦ N=38:3 ¦ Q=[polem.:] ¦ A=St aro wieyska-Morsti nowa Z» ¦ N=39:2
+1959-01114 ~ A=[Ajnenkiel E. ¦ T=Piosenki i wiersze robotniczej Łodzi w latach 1882—1939 ¦ C=Pr. polon. ¦ N=1958 ser. 14
+1959-01115 ~ Q=rec. :j ¦ A=Koprowski J. ¦ C=Dz. lódz• ¦ N=102:3
+1959-01116 ~ A=Bujni cki T.
+1959-01119 ~ A=Gołębiowski J. ¦ T=PoFskaja literatura, yysed&aja k so-rokaletiju KPP ¦ C=Yoprosy istorii KPSS (ros.) ¦ N=4:185—8 ¦ Z=[IB]
+1959-01120 ~ A=[Jakubowski J . Z.] J . Z . J . ¦ T=„Czerpali tę siłę z umiłowania ludu polskiego...” ¦ C=Polon ¦ N=1:70—1 ¦ Z=[temat KPP]
+1959-01126 ~ A=Dęga J. ¦ T=Nie wstydzić się kryminałów ¦ C=Kam. ¦ N=8/9:14 ¦ Z=[pseud. autorów] ¦ A=[Gluck L .] Konrad ¦ T=Kłamstwo i kryminał ¦ C=SI. powsz. ¦ N=256:3
+1959-01139 ~ A=Saloni J. ¦ T=Najstarszy tekst przepowiedni Wernyhory ¦ M=[Łódź] ¦ F=ss. 5 ¦ Z=[Praca zajmuje cały nr]
+1959-01140 ~ A=.Sivek A. ¦ T=Zbójnik OndraŚ a ondrśśovska tradice v slo-vesnosti slezske oblasti ¦ R=[Ilustr.] ¦ W=F. DuŚa ¦ E=Vyd. I. ¦ M=Praha ¦ P=NaSe vojsko ¦ F=ss. 173, tabl. 8 ¦ Z=[Na s. 112—23: Ondrśś v literaturę…P. Kubisz, G. Morcinek, E. Grim
+1959-01149 ~ A=Jarecki A. ¦ T=Pawiany i trubadurzy ¦ C=Nowa Kult. ¦ N=2:10 ¦ Z=[o niskim poziomie tekstów do współcz. poi. piosenek] ¦ Q=[polem.: ¦ A=Toeplitz K. T.J KIT ¦ N=3:6
+1959-01150 ~ A=Karwot E. ¦ T=Sobótki w źródłach historycznych i literackich ¦ C=Progr. T. Powsz. (Łódź , H. Suder-mann : Sobótka)
+1959-01151 ~ A=Kijowski A. ¦ T=Drwina — i powaga ¦ C=Przęśl. kult. ¦ N=^2>2—3 ¦ A=Kijowski A. ¦ T=Naśladownictwo i umowność ¦ C=Przegl. kult. ¦ N=22:8
+1959-01162 ~ A=Olbrycht J. ¦ T=Patriotićeskaja tema v tvorĆestve poFskich pisatelej ¦ R=Tłum, z poi. ¦ W=I. Fakova ¦ C=Znamja (ros .) ¦ N=1:229—36 ¦ Z=[IB]
+1959-01192 ~ A=Pędziński Z. ¦ C=Kam. ¦ N=12:1—2 ¦ Z=[o ogniska kult.lit. dla początkujących pisarzy] ¦ Q=[polem.:] ¦ A=Martu-szewski E. ¦ N=15/16:15
+1959-01208 ~ A=Grzybowski K. ¦ C=Z.lit. ¦ N=7:1—3 ¦ Q=[polem.:] ¦ A=Maciąg W. ¦ N=8:3
+1959-01210 ~ A=Lastik S. ¦ C=Spójrz. ¦ N=52 [54]:3
+1959-01212 ~ Q=[polem.:] ¦ A=Galiński T. ¦ C=Tryb.lit. ¦ N=13:1,5 ¦ A=Krasucki L. ¦ N=15:1,3
+1959-01215 ~ Q=polem-: 1 ¦ A=Żółkiewski S. ¦ C=Polit. ¦ N=1:5
+1959-01220 ~ Q=[polem.: ¦ A=Guranowski J.] J.G. ¦ C=Arg. ¦ N=11:2-3
+1959-01221 ~ T=Ankieta nt. upowszechnienia kultury ¦ C=Pr.Awietl. ¦ Q=[odpow.:] ¦ W=Cz. Wycech ¦ W=S. Wygodzki ¦ W=J. Wiktor ¦ W=J. Brzechwa ¦ N=9:10—7 ¦ W=M. Dąbrowska ¦ W=J. Ozga-Michalski ¦ W=H. Syska ¦ N=ll[10]:12-7 ¦ W=M. Wańkowicz ¦ W=S. Iłowski ¦ N=11:9—13 ¦ W=H. Auderska ¦ W=M. Rusinek ¦ N=12:8—10
+1959-01239 ~ A=Żółkiewski S
+1959-01241 ~ T=Aytorskoe pravo ¦ R=[Tłum.] ¦ A=Drabenko [Drabienko] E. ¦ T=Vvedenie ¦ M=Varsava ¦ F=ss. 159, tab. ¦ Z=[Oryg. druk, w poi. czas, urzędowych]
+1959-01246 ~ A=Wolicki K. ¦ T=Komu się z literatury dobrze żyje ¦ C=Nowa Kult. ¦ N=46:1,4 ¦ Q=Sprost. ¦ N=47:6
+1959-01256 ~ T=II. Konkurs Dodatku Literackiego Ciosu Szczecińskiego („Szukamy talentów”) ¦ C=Gl.szczec. ¦ N=97 Dod. lit. ¦ N=116 Dod. lit. ¦ Z=[ogł.] ¦ N=230 Dod.lit. ¦ Z=[nagr.: E. Balcerzan, J. Andrzejewska, A. Frajlichl ¦ A=[Liskowacki R.l R. Lisk ¦ T=Po konkursie... ¦ N=230 Dod.lit
+1959-01264-1 ~ Z=Mańkowski, I. Sze  liga, B. Rutha, L. Cagara, D. Kamińska, Z. Węgrzyn, T. Maszewski] ¦ A=Bystrzycki P. ¦ T=Meta konkursu ¦ N=73:2
+1959-01276 ~ T=]X. Konkurs Komitetu do Spraw Radiofonii i ZLP (na widowisko teatru tel.) ¦ C=i.^-wy ¦ N=100:2
+1959-01295 ~ T=IV. Konkurs Ministerstwa Spraw Wewnętrznych i Wydawnictwa MON (na utwór prozaiczny o MO) ¦ C=Przegl. kult. ¦ N=2:7 ¦ Q=Sprost. ¦ N=3:11
+1959-01299 ~ C=Kam. ¦ N=18:2 ¦ C=KuZt. ¦ N=5:3—4 ¦ N=7/8:117 ¦ Z=[ogł.]
+1959-01299-1 ~ T=V. Konkurs Naczelnego Zarządu Kinematografii i Ministerstwa Kultury i Sztuki (na scenariusz filmu o tematyce współcz.) ¦ C=Z.lit. ¦ N=3:11
+1959-01307 ~ C=Gl*naucz* ¦ N=27:3 ¦ Z=[wyniki] ¦ N=46:5,6 ¦ N=47:7 ¦ Z=[druk nagr. tekstów: I.Rud-nickiej, Z. Ciszak]
+1959-01308 ~ T=VII. Konkurs Nowej Kultury (na wspomn., opow. lub dane dokumentalne nt. ,,Wrzesień po 20 latach”) ¦ C=Nowa Kult* ¦ N=25:1 ¦ N=26:3 ¦ Z=[ogł.l ¦ N=36:1 ¦ Z=[nagr.: W. Paszkowski, A. Uhmas, T. Jaszczyk] ¦ N=38:4,5,7 ¦ Z=[fragm. prac konk.]
+1959-01311 ~ T=IX. Konkurs Prze-glądu Kulturalnego (,,Najtrudniejsza decyzja w moim życiu”) ¦ C=P rzegLkull* ¦ N=9:1 ¦ Z=[ogł.] ¦ N=36:11 ¦ Z=[nagr.: M. Rutkiewicz, W. Oliwa…A. Dudierowa, B. Bojarska]
+1959-01315 ~ T=III. Konkurs Świata Młodych (na teksty estradowe dla drużyn harcerskich) ¦ C=Świat Ml* ¦ N=15-'l
+1959-01339 ~ T=VI. Konkurs TRZZ i ZLP (na widowisko regionalne dla Polonii Zagr.) ¦ C=Nowa Kult* ¦ N=32:6 ¦ C=Z*lit* ¦ N=32:11 ¦ C=Gl*naucz* ¦ N=34-*4 ¦ C=Orka ¦ N=35:2 ¦ C=Pr*świetl* ¦ N=9:32 ¦ C=Twórcz* ¦ N=10:157 ¦ C=Dz*bałt* ¦ N=273:5 ¦ Z=[ogł.)
+1959-01339-1 ~ T=VII. K o n-kurs Turysty (na nowelę; ogł. 1958) ¦ T=Wy-brzeżowi laureaci ,,Turysty” ¦ C=Dz*balt* ¦ N=9:5 ¦ T=VIII. Konkurs Wiatraków (na opow. i rep.) ¦ C=Wiatr* ¦ N=3:5 ¦ N=4:3 ¦ N=6:2
+1959-01341 ~ T=IX. Konkurs WRN w Koszalinie (na poezję i prozę) ¦ C=Odra ¦ N=12-*10 ¦ Z=[ogł.]
+1959-01354 ~ C=6/. Tyg* ¦ N=37:2
+1959-01386 ~ C=Ż. !F-wy ¦ N=79:4 ¦ Z=[ogł.]
+1959-01394 ~ T=VIII. Kon-  kursy Gorzowskiego Towarzystwa…hasłem „Szukamy talentów’*) ¦ C=G. ziel
+1959-01400 ~ T=Laureaci Konkursu Literackiego w Radomsku ¦ C=Nad Wartą ¦ N=8:7 ¦ Z=IR- Cielecki, Cz. Kałkusiński]
+1959-01402 ~ T=Rozwiązanie konkursu poetyckiego „Pomoranii” ¦ C=Kasze-be ¦ N=nr 18 dod. Pomorania
+1959-01419 ~ Z=na utwór o tematyce morskiej] ¦ C=Wspdlcz ¦ N=21:1 ¦ Z=[org. red. Wspótcz.
+1959-01421 ~ A=[Sadkowski W.] (s) ¦ T=Brazylijski pisarz w Warszawie ¦ C=Tryb.L. ¦ N=330:6 ¦ Z=[G. Figueiredo]
+1959-01435 ~ T=N. Rost... ¦ C=Ż.liU ¦ N=20:11 ¦ Z=[w Pol.]
+1959-01437 ~ A=[Reychman J.] (jr) ¦ T=Z pobytu indyjskiej delegacji kulturalnej ¦ C=PrzegLorient. ¦ N=1:94
+1959-01443 ~ T=Literaci wiet   namscy w Ministerstwie Kultury ¦ C=Tryb.L. ¦ N=132:3
+1959-01444 ~ A=[Lutogniewski T.] (1) ¦ C=Odra ¦ N=19:10 ¦ Z=[o pobycie literatów wietn. we Wrocł.]
+1959-01448 ~ A=Iwaszkiewicz J. ¦ T=O dobrej woli ¦ C=Twórcz. ¦ N=10: 124-5 ¦ A=Klonowski S. ¦ T=Tłumacz Słowackiego Albinas Żukauskas w Warszawie ¦ C=Przyjaźń ¦ N=36: 14—5 ¦ Z=[wywiad
+1959-01457 ~ C=Ż.W-ury ¦ N=278:2 ¦ Z=[M.Rylski — przewodniczący, A. Diemientiew, S.Orłów, E. Truszczenko, M. Żiwow] ¦ N=280:1 ¦ Z=[spotkanie w W-wie, z fot.]
+1959-01458 ~ C=Tryb.L. ¦ N=326:1 ¦ Z=[w Domu Lit. w W-wie] ¦ A=[Garztecka E.] (ega) ¦ N=329:5 ¦ Z=[spotkanie w ZLP w W-wie] ¦ A=[Szydłowski R.] R.S. ¦ N=335:4 ¦ Z=[spotkanie z dziennikarzami]
+1959-01462 ~ Z=Radz.]
+1959-01465 ~ T=I.Nagroda E. Hemingway’a (A. Kowalska, J.J. Szczepański) ¦ A=(k) ¦ C=Ż.W-wy ¦ N=277:5
+1959-01470 ~ C=Ź.lit. ¦ N=51:11 ¦ T=U- Nagroda im. K. Irzykowskiego (B. Michałek) ¦ C=Ż.W-wy ¦ N=87:2
+1959-01476 ~ C=Kier. ¦ N=27:12 ¦ T=IV. Nagroda krytyki teatralnej (J. Woszczerowicz) ¦ C=Tryb*L. ¦ N=46:8
+1959-01482 ~ T=V. Nagroda Młodych Ś1 ą-skiego Funduszu Literackiego w Katowicach (L. Drzewiecki) ¦ T=Kronika katowi-  cka ¦ C=Odra ¦ N=8:4
+1959-01484 ~ T=VI. N agro-da PEN-Clubu (I. Meszaros) ¦ C=Ź«lii« ¦ N=44:ll ¦ T=VII. Nagroda Polskiego Klubu Publicystów Międzynarodowych ¦ C=Nowa Kult. ¦ N=43:15 ¦ Z=[apel o zgłaszanie kandydatów]
+1959-01487 ~ T=IX. Nagrody Centralnej Komisji…A. Wydrzyński, T. Żeromski) ¦ C=Pr.swietl. ¦ N=11[1O]:52
+1959-01494 ~ T=Nagrody Gdańskiej „Szkoły Grafomanów”…B. Kobiela, J.A. Kossowski) ¦ A=Grań J. ¦ C=GŁWybrz. ¦ N=21:3 ¦ T=II- Nagrody i m. W. P i e t r z a k a (Sz. Balicki, A. Górski, A. Kowalska; zagr. B. Marshall) ¦ C=Kier. ¦ N=43:2
+1959-01506 ~ C=Biul* inf. Pax ¦ N=12:6—10 ¦ Z=[przegl. składu jury i laureatów za 1. 1948—1959] ¦ N=12: 16—8 ¦ Z=[spraw, z wręczenia nagr.]
+1959-01508 ~ C=Kier. ¦ N=5:2 ¦ T=IV. N a-grody m. Gdańska ¦ A=[Kowalski J.] Ko ¦ T=Projekt nowego statutu nagród ¦ C=Dz.balt* ¦ N=57:5 ¦ A=[Kowalski J.] Ko ¦ T=Zanim nowy statut... ¦ C=Dz.Balt. ¦ N=76:6 ¦ T=V. Nagrody m. Gdyni (teatr. T. Gwiazdowski) ¦ A=Ziegenhirte J. ¦ C=Dz.balt* ¦ N=97:3 ¦ T=VI. Nagrody m. Krakowa (lit. T. Różewicz ¦ C=Tryb.L. ¦ N=145:3
+1959-01517 ~ A=(m.f.) ¦ C=Ż.W-wy ¦ N=41:5 ¦ Q=Sprost. ¦ N=43:4
+1959-01519 ~ T=IX. Nagrody m. Szczecina (teatr. J. Maciejowski) ¦ A=K. Tyszk. ¦ C=Gl.szczec* ¦ N=98:5
+1959-01528 ~ A=[Godlewska K .] K. G. ¦ T=I. Przegrodzki ¦ C=Sł* poi* ¦ N=114:4 ¦ Z=[wywiad]
+1959-01536 ~ -
+1959-01540 ~ T=X . N a-grody Przeglądu Kulturalnego (A. Rudnicki) ¦ C=Ź. W-wy ¦ N=1959/60 313/1:2
+1959-01548 ~ A=Schmidt A. ¦ T=Z okazji wręczenia nagród ¦ C=Pom. ¦ N=7:1,4 ¦ T=IV. NagrodyWRN wOlsztynie(lit. L. Turkowski, teatr. J. Zboromirski) ¦ C=Gł* olszt* ¦ N=169:1
+1959-01548-1 ~ T=V. Nagrody WRN w Opolu (1958, lit. K. Kowalski, A. Niedworok, teatr. F. Bay-Rydzewski) ¦ T=Raptularz opolski ¦ C=Odra ¦ N=3:4 ¦ Z=[mylnie Adam zamiast Adolf Niedworok]
+1959-01565 ~ A=Ire-dyński I. ¦ C=IFspó/cz. ¦ N=23:8 ¦ Z=[podpis, mylnie: U. Kozioł] ¦ Q=Sprost. ¦ N=24:12
+1959-01569 ~ A=Kryska S. ¦ C=Szt. ¦ N=279:4 ¦ A=Kryska S. ¦ C=Wspólcz* ¦ N=23:8
+1959-01576 ~ A=[Smiełowski T.] (ts) ¦ C=Expr* pozn. ¦ N=262:5 ¦ Z=[zapow.] ¦ N=266:3 ¦ Z=[wywiad z M. Jastrunem]
+1959-01581 ~ C=Ż. lit. ¦ N=48.11
+1959-01587 ~ A=Ratajczak J. ¦ C=Tyg. zach. ¦ N=45:8 ¦ A=Rychlewski I. ¦ C=Kier. ¦ N=48:3
+1959-01591 ~ C=Ź. !F-wy ¦ N=201:4
+1959-01600 ~ A=Hierowski Z .1 ¦ T=Literatura współczesna wobec problematyki Ziem Zachodnich ¦ C=Odra ¦ N=21:1—2 ¦ Z=[fragm. ref.]
+1959-01603 ~ A=dureń A. ¦ C=Gl. koszal. ¦ N=121:3
+1959-01609 ~ A=[Markiewi-czowa H.] (hm) ¦ C=Dz. zach. ¦ N=118:1 ¦ Z=[z fot.] ¦ N=110:1—2
+1959-01610-1 ~ Z=Pierzchały i R. Urbana, rys. T. Dyniewski] ¦ Q=[polem ,:] ¦ A=Hierowski Z . ¦ N=24:3, 6
+1959-01611 ~ A=Markowski M . ¦ C=5#. poi. ¦ N=122:3
+1959-01615 ~ A=Paukszta E. ¦ C=Gl. szczec. ¦ N=116 Dod. lit
+1959-01625 ~ C=Dz. zach. ¦ N=115:1 ¦ Z=[wypow. L. Kruczkowskiego i Z. Bed-norza] ¦ N=117:1-2 ¦ Z=[z fot.] ¦ N=118:1-2
+1959-01626 ~ C=Gl. olszt. ¦ N=108:1 ¦ N=116:4 ¦ Z=[wypow. S. R. Dobrowolskiego…Biedrawiny, W. Szewczyka] ¦ N=122:4 ¦ N=302:5
+1959-01627 ~ C=Gl. szczec. ¦ N=116 Dod. lit. ¦ Z=[wypow. M. Bonieckiej, F. Fenikowskiego, T. Karpowicza]
+1959-01634 ~ T=P. E. N. Bulletin du Centre polonais [2] ¦ R=Red. ¦ W=M. Rusinek ¦ M=Var-sovie ¦ T=Premiire rencontre intemationale des traducteurs litteraires d Varsovie ¦ F=ss. 351, z fot . ¦ Z=[zawiera: Rencontre Intemationale…Traducteurs. P. E. N. Charter]
+1959-01635 ~ A=Ilek B. ¦ C=Ćeskoslovenska rusi-stika ¦ N=1:61—2 ¦ Z=[/B]
+1959-01638 ~ A=[Toeplitz K.T.] KTT ¦ T=Instytucja zwyczajna ¦ C=Nowa Kult. ¦ N=23:6 ¦ Q=[polem.:] ¦ A=Braun A. ¦ N=29:13 ¦ A=Brzechwa J. ¦ N=33:7
+1959-01649 ~ C=Tryb. L. ¦ N=163=3
+1959-01653 ~ T=Uchwały Zw. Literatów ¦ C=Ż. !F-wy ¦ N=41:5
+1959-01654 ~ A=[Hotzel CJ C. H. ¦ T=Literatur — frei wozu? ¦ C=Dt. poln. Hef-te ¦ N=2:27—30
+1959-01661 ~ A=Hołuj T. ¦ T=Granice literatury socjalistycznej ¦ C=Z. litu ¦ N=50:3 ¦ Z=[z poru. T.H.]
+1959-01669 ~ A=Kurcz ab J. ¦ C=Dz. poL ¦ N=296:6
+1959-01670 ~ A=Macbejek W. ¦ T=Partia i pisarz ¦ C=Zulitu ¦ N=50:3
+1959-01671 ~ A=[Maciąg W.] W.M. ¦ T=Zjazd i pytania praktyczne ¦ C=Żuli U ¦ N=50:1,10
+1959-01676 ~ A=[Szczepański J.A.] J.A.S. ¦ T=O rozwój literatury socjalistycznej ¦ C=IrybuLu ¦ N=349:3
+1959-01678 ~ T=Z dyskusji na zjeździe ¦ W=1. Hołuj ¦ W=H. Vogler ¦ W=B. Barn era ¦ W=J.T. Dybowski ¦ C=Orka ¦ N=51/52:4
+1959-01681 ~ C=Spojrzu ¦ N=94[96]:1,3
+1959-01684 ~ A=Żukrowski W.* ¦ T=Wydaje mi się • • • ¦ C=Orka ¦ N=49:5
+1959-01693 ~ T=Młodzi na mapie ¦ C=Uspd/cz. ¦ N=14:2—3 ¦ Z=[mapa lit
+1959-01694 ~ Z=teatr. Polski] ¦ Q=[polem.:] ¦ A=Ratajczak J. ¦ T=W sprawie ,,Wierzbaka” ¦ A=Zegalski W. ¦ T=,,Swantewit” ¦ N=16:11
+1959-01695 ~ A=Danecki R. ¦ C=lyfazach* ¦ N=33:12
+1959-01700 ~ A=Pędziński Z. ¦ T=Młoda prowincja literacka ¦ C=II spółcz* ¦ N=11:1,11
+1959-01701 ~ A=[Toeplitz K.T.] KTT ¦ T=„Lafcadio” ¦ C=Nowa Kult* ¦ N=46:6 ¦ Z=I sprawa wiecz. aut.] ¦ Q=[polem.:] ¦ A=Pasternak L. ¦ N=47:6
+1959-01704 ~ T=Z działalności kulturalnej ¦ C=8iul*inf*Pax ¦ N=1/2—12 ¦ Z=[odczyty, wiecz. lit. i aut. org. przez Pax]
+1959-01705 ~ A=[Dubówik Hj (hd) ¦ T=Notatnik bydgoski ¦ C=Pom. ¦ N=1—2
+1959-01707 ~ A=[Makowski J.] (Mak) ¦ T=Notatnik bydgoski ¦ C=Pom. ¦ N=3-24
+1959-01711 ~ A=Hierowski Z. ¦ T=500 metrów za Olzą ¦ C=Odra ¦ N=1:5
+1959-01714 ~ Z=Art. przy PZKO]
+1959-01717 ~ T=Kronika ¦ C=Zwrot ¦ N=1-12
+1959-01719 ~ A=Gajos S. ¦ T=O inwazję kulturalną (Obrachunki XV-lecia) ¦ C=Nad Wartą ¦ N=10:1
+1959-01722 ~ T=Raptularz kulturalny ¦ C=Nad Wartą ¦ N=5—9
+1959-01725 ~ -
+1959-01732 ~ Q=[polem.: ¦ A=Natanson U.] W.N. ¦ C=lwórcz* ¦ N=4:169—70
+1959-01736 ~ Q=[polem.:] ¦ A=Hierowski Z. ¦ C=Tryb*rob> ¦ N=9[14]:6
+1959-01743 ~ A=Babinicz W. ¦ T=Klimat ¦ C=Sł*ly& ¦ N=3:1
+1959-01746 ~ A=[Grudniewska M.J (mg) ¦ T=Tydzień Koszalina ¦ C=Odra ¦ N=14:10 ¦ N=29:10
+1959-01749 ~ A=Pre-kor J.A. ¦ T=,,Wyłapywanie” talentów ¦ C=Gł*lyg* ¦ N=3:1
+1959-01754 ~ A=[Grześczak M.] M.G. ¦ C=Od nona ¦ N=20:3 ¦ Z=[o Festiwalu Studentów]
+1959-01756 ~ A=[Zbijewska K.] KR.ZB. ¦ T=Obecnie piszą. • • ¦ C=Dz*pol* ¦ N=287:3 ¦ Z=[wypow.: T. Kwiatkowskiego…Szczepańskiego, 11. Voglera]
+1959-01759 ~ A=Jakubik Z. ¦ C=Kult* i Ź* ¦ N=32, 34, 35, 43 ¦ Z=[o sytuacji młodych lit.]
+1959-01760 ~ A=[Okopień J.] Jok. ¦ C=PoliL ¦ N=41:6
+1959-01761 ~ -
+1959-01767 ~ A=Borowik A. ¦ T=Z życia olsztyńskich literatów ¦ C=SŁ na Warmii ¦ N=45:1
+1959-01772 ~ A=Kiewl ic z R. ¦ T=W Olsztynie pytają: dlaczego schną „Malwy” ¦ C=Orka ¦ N=9:4,10
+1959-01773 ~ A=Martu-szewski E. ¦ T=„Pojezierze” ¦ C=Z+Ul ¦ N=16:9
+1959-01785 ~ A=[Grześczak M.] (marg) ¦ T=Studencka kronika kulturalna ¦ C=Od nowa ¦ N=22:7 ¦ Z=[o klubie „Od Nowa]
+1959-01797 ~ T=Kronika kulturalna ¦ C=Now* Tyg. ¦ N=4—6, 9—11, 14—22, 24
+1959-01799 ~ A=Bursewicz J. ¦ A=Liskowacki R. ¦ T=U sprawie literackiego Szczecina ¦ C=GŁszczec. ¦ N=273 Dod.lit
+1959-01801 ~ A=Fomalczyk F. ¦ C=l*lit* ¦ N=4:9 ¦ A=Henkel B. ¦ C=Szt*Mł* ¦ N=108:2 ¦ Z=lo oddz. ZLP]
+1959-01803 ~ A=Jordan F. ¦ T=Kronika życia kulturalnego w Szczecinie w IV kwartale 1958 r. ¦ C=Szczec* ¦ N=3:116 ¦ T=... w I kwartale 1959 r. ¦ N=6/7:148 ¦ T=... w II kwartale 1959 r. ¦ N=10:75j ¦ T=... w III kwartale 1959 r. ¦ N=11/12:121
+1959-01804 ~ A=[Jordan F.] (j), (jer) ¦ C=Odra ¦ N=18:10 ¦ N=19:10 ¦ N=21:10
+1959-01805 ~ A=Pomeranus ¦ T=0 sprawach twórczych z ukosa ¦ C=Gł*szczec* ¦ N=75 Dod. lit
+1959-01809 ~ A=korono I. ¦ C=Pom* ¦ N=22:4
+1959-01810 ~ A=Bursewicz J. ¦ C=Grł* szczec* ¦ N=273 Dod.lit.
+1959-01811 ~ A=[Jędrzyński Z.] (zj),(ZJ) ¦ T=Kronika toruńska ¦ C=Pom* ¦ N=1—24
+1959-01815 ~ A=Bieńkowski Z. ¦ T=Słowniczek warszawski ¦ C=Z. ZzT. ¦ N=6:2 ¦ N=8:5
+1959-01816 ~ T=J. Andrzejewski prezesem Oddziału ZLP ¦ C=Z. Jł-ity ¦ N=27:5
+1959-01821 ~ A=Chudy T. ¦ C=Nou a K/es (Dod.) ¦ N=4:3
+1959-01825 ~ A=[Czajkowski JiJ (js) ¦ T=Almanach „Largaktilu” ¦ C=Wiatr* ¦ N=7:5 ¦ Q=[polem..:] ¦ A=Wieczorkowski A. J. ¦ N=9:6
+1959-01828 ~ A=Dan S. ¦ T=Na bezrybiu... ¦ C=IPspó/cz. ¦ N=20:4 ¦ Q=[polem.:] ¦ A=Kozioł U. ¦ N=22:11

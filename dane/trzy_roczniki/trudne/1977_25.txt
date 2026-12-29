@@ -1,0 +1,460 @@
+1977-16274 ~ TeP 1 l:37£fragm. 4 recenzji z prasy USAj
+   T=TeP 1 l:37£fragm. 4 recenzji z prasy USAj
+1977-16280 ~ EI£49:1
+   T=EI£ ¦ N=49:1
+1977-16290 ~ Repert. Babilon.
+   T=Repert. Babilon
+1977-16293 ~ Budapeszt. Madach Szinhaz — wyst. w Pol. Repert. Shakespeare W.: Otello. Insc. ó. Ad4m.
+   T=Budapeszt. Madach Szinhaz…tello. Insc. ó. Ad4m
+1977-16298 ~ ; TeP 7:37 fnoLj.
+   C=TeP ¦ N=7:37
+1977-16300 ~ ; TeP 4:43 JnoL o wyst w listopadzie 19767.
+   C=TeP ¦ N=4:43
+1977-16301 ~ Londyn. Eclipse Theatre — wyst w Pol. Repert. Różewicz T.: Śmieszny staruszek. Tł. A. Czerniawski. Reż. H. Kajzar.
+   T=Londyn. Eclipse Theatre —…: Śmieszny staruszek ¦ R=Tł. ¦ W=A. Czerniawski ¦ R=Reż. ¦ W=H. Kajzar
+1977-16304 ~ Londyn. The People Show Theatre —  wyst. w PoL Ptech 22:2 /~wyst. w Pozn.J
+   T=Londyn. The People Show Theatre —  wyst. w PoL Ptech ¦ N=22:2 ¦ Z=/~wyst. w Pozn.J
+1977-16311 ~ Rzym. La Compagnia i Gesti — wyst. w Pol. Repert. Bertsch E.: Ptak w lodówce. GPł 37:2 /jiot.
+   T=Rzym. La Compagnia i Gest…h E.: Ptak w lodówce ¦ C=GPł ¦ N=37:2 ¦ Z=/jiot.
+1977-16313 ~ Mrożek S.: Policja. Na pełnym morzu. Rzym. Teatro di Roma. D 10:183
+   A=Mrożek S. ¦ T=Policja. Na pełnym morzu. Rzym. Teatro di Roma ¦ C=D ¦ N=10:183
+1977-16314 ~ Witkiewicz S. L: Mątwa. Rzym. Accademia Nazionale d’Arte Dramma-tica. Tł., reż. i scenogr. G. Pampiglione. 11:175 '[ wystaw, jako pokaz dyplomowyj.
+   T=Witkiewicz S. L: Mątwa. R…e d’Arte Dramma-tica ¦ R=Tł., reż. i scenogr. ¦ W=G. Pampiglione ¦ N=11:175
+1977-16316 ~ Galkin I. SoyKl z 15 VII
+   T=Galkin I. SoyKl z 15 VII
+1977-16319 ~ Smirnow W. KR 32:26 fwyw. nt. kont, teatr, białorus
+   A=Smirnow W. ¦ C=KR ¦ N=32:26
+1977-16320 ~ poi.
+   T=poi
+1977-16321 ~ ; rozm. A. Stuk7« — Sudaruszkin W. GłWb 73:5 /wy w., rozm. L Kosy-caizowaj
+   T=rozm. A. Stuk7« — Sudaruszkin W. ¦ C=GłWb ¦ N=73:5 ¦ Z=/wy w., rozm. L Kosy-caizowaj
+1977-16322 ~ Tbilisi-Krakov: teatraFnye svjazi. Sovet-skaja Adźarija (ZSRR; ros.) z 6 IV /TLIJ
+   T=Tbilisi-Krakov: teatraFny…; ros.) z 6 IV /TLIJ
+1977-16323 ~ Uźvij L Pd U z 19 IV /kont. teatr, ukr
+   T=Uźvij L Pd U z 19 IV /kont. teatr, ukr
+1977-16324 ~ pol//
+   T=pol//
+1977-16331 ~ /Skoczkowska A// (as). 1^236:4.
+   T=/Skoczkowska A// (as) ¦ C=1^ ¦ N=236:4
+1977-16334 ~ Repert. Bryll E.: Na szkle malowane.
+   A=Bryll E. ¦ T=Na szkle malowane
+1977-16343 ~ /7d.7» JjL 272:9 wypow. kier. artyst._7
+   T=/7d.7» JjL ¦ N=272:9
+1977-16346 ~ Repert. Coster Ch. de: Dyl Sowizdrzał. Adapt G. Gorin. Cechoy A.: Iwanow. Vasirev B.: W spisach nie figuruje. Adapt. J. Vizbor, M. Zacharov.
+   T=Repert. Coster Ch. de: Dyl Sowizdrzał ¦ R=Adapt ¦ W=G. Gorin ¦ R=Adapt. ¦ W=J. Vizbor ¦ W=M. Zacharov
+1977-16353 ~ /“Poniatowski W// (jot). Wcz 251:1-2
+   T=/“Poniatowski W// (jot) ¦ C=Wcz ¦ N=251:1-2
+1977-16359 ~ Tallin. Teatr Młodych Estoń&iej SRR — wyst. w Pol. Repert. Proces. Wg sc. f. A. Manny „Sąd w Norymberdze”. Reż. K. Komissarov.
+   T=Tallin. Teatr Młodych Est… „Sąd w Norymberdze” ¦ R=Reż. ¦ W=K. Komissarov
+1977-16360 ~ Unt M. Sirgja Vazar (ZSRR; est.) z 14 V s. 13 [U].  Realizacje dramatu polskiego
+   T=Unt M. Sirgja Vazar (ZSRR; est.) ¦ N=z 14 V s. 13
+1977-16364 ~ Mirrskij V. Moskoyskaja Pravda (ZSRR; ros.) z 2 II £LJJ
+   T=Mirrskij V. Moskoyskaja Pravda (ZSRR; ros.) z 2 II £LJJ
+1977-16367 ~ Po festiwalu — przed festiwalami. £Wypow.:_7 Bieniewski H., Puzyna K., Sokołowski J., Szydłowski R., Zinowiec M. P| 1:15, 17 £dysk. w red. PjJ
+   T=Po festiwalu — przed fest…wski R., Zinowiec M. ¦ C=P| ¦ N=1:15, 17 ¦ Z=£dysk. w red. PjJ
+1977-16371 ~ Sulimen-ko A. Ukrains’kii Teatr (ZSRR; ukr.) 1:18—22 /^BjblKijJ
+   T=Sulimen-ko A. Ukrains’kii Teatr (ZSRR ¦ C=ukr.) ¦ N=1:18—22
+1977-16374 ~ Współczesność na scenie teatrów ZSRR i PRL — sympozjum (Moskwa, 17—18 XI 1976). Łomnicki T.: Z okazji Festiwalu Dramaturgii Polskiej w ZSRR. D 2:109—3 fref- wstępny ze strony pol._J
+   T=Współczesność na scenie t…gii Polskiej w ZSRR. ¦ C=D ¦ N=2:109—3
+1977-16377 ~ Teatr(M) 5*8-18 £spraw.J.
+   T=Teatr(M) 5*8-18 £spraw.J.
+1977-16379 ~ Bogusławski W.: Krakowiacy i górale. Kijów. Państwowy Akademicki Teatr im. I. Franki. Reż. J. Krasowski.
+   A=Bogusławski W. ¦ T=Krakowiacy i górale. Kijó… Teatr im. I. Franki ¦ R=Reż. ¦ W=J. Krasowski
+1977-16381 ~ Cenglowa M. 20:6
+   A=Cenglowa M. ¦ N=20:6
+1977-16382 ~ Gołota V. VeĆirniąja Odessa (ZSRR; ukr.) 1976 z 15 VII T 7:20j
+   T=Gołota V. VeĆirniąja Odessa (ZSRR; ukr.) 1976 z 15 VII T ¦ N=7:20j
+1977-16383 ~ ;7Tra^n.J.'Tł. K. Białek. T 7:20
+   T=7Tra^n.J.' ¦ R=Tł. ¦ W=K. Białek ¦ C=T ¦ N=7:20
+1977-16384 ~ Kozak S. KlŻit76 z 29 I
+   T=Kozak S. KlŻit76 z 29 I
+1977-16385 ~ ; Q 7:20j, FragmjTł. K.Białek.T 7:20
+   T=Q 7:20j, FragmjTł. K.Białek ¦ C=T ¦ N=7:20
+1977-16386 ~ Skuratov M. VeCir-nij Kify (ZSRR;ukr.) 1976 z 29 I L7:20j
+   T=Skuratov M. VeCir-nij Kify (ZSRR;ukr.) 1976 z 29 I L7:20j
+1977-16387 ~ ;Fragm.J. K. Białek. T 7:20
+   T=Fragm.J. K. Białek ¦ C=T ¦ N=7:20
+1977-16394 ~ Jankauskas S. Sovetskaia Litya (ZSRR; ros.) z 14 VI £wyst. w Wilnie
+   T=Jankauskas S. Sovetskaia …4 VI £wyst. w Wilnie
+1977-16396 ~ Choiński K: Nocna opowieść. TaszkenL Teatr Młodego Widza im. Achumbabajewa.
+   T=Choiński K: Nocna opowieś…za im. Achumbabajewa
+1977-16397 ~ Sternik I., Irkachodżaey K. KomsomolecJUzbekistana (ZSRR; ros.) z 8 IV [UJ-  - Wielkie Łuki. Teatr Dramatyczny. Reż. W. Bindsztejn.
+   T=Sternik I., Irkachodżaey … (ZSRR; ros.) z 8 IV ¦ Z=[UJ-  - Wielkie Łuki. Teatr Dramatyczny. Reż. W. Bindsztejn.
+1977-16399 ~ Grocho-wiak S.: Szachy. Witebsk. Teatr im. J. Kolasa.
+   A=Grocho-wiak S. ¦ T=Szachy. Witebsk. Teatr im. J. Kolasa
+1977-16401 ~ Iwaszkiewicz J.: Lato w Nohant. Moskwa. Akademićeskij Teatr im. E. Vachtangova. Reż. A. Kowalczyk.
+   A=Iwaszkiewicz J. ¦ T=Lato w Nohant. Moskwa. Ak…r im. E. Vachtangova ¦ R=Reż. ¦ W=A. Kowalczyk
+1977-16404 ~ Jasieński B.: Bal manekinów. Czelabińsk. Teatr Dramatyczny im. Cwillinga. Reż. J. Jarocki.
+   A=Jasieński B. ¦ T=Bal manekinów. Czelabińsk. Teatr Dramatyczny im. Cwillinga ¦ R=Reż. ¦ W=J. Jarocki
+1977-16406 ~ Bogdanova P. TeatrM) 5:29-^37
+   A=Bogdanova P. ¦ C=TeatrM) ¦ N=5:29
+1977-16407 ~ Chodunowa J. Tł. i oprać. B. Osterioff. T 7:21-2
+   T=Chodunowa J. Tł. i oprać. B. Osterioff ¦ C=T ¦ N=7:21-2
+1977-16408 ~ Kruczkowski L.: Niemcy. Magnitogorsk. Teatr Dramatyczny im. A. Puszkina. Reż. Ju. Tamefjan.
+   A=Kruczkowski L. ¦ T=Niemcy. Magnitogorsk. Teatr Dramatyczny im. A. Puszkina ¦ R=Reż. ¦ W=Ju. Tamefjan
+1977-16410 ~ Kruczkowski L.: Śmierć gubernatora. Tallin. Teatr im. V, Kingiseppa.
+   A=Kruczkowski L. ¦ T=Śmierć gubernatora. Tallin. Teatr im. V, Kingiseppa
+1977-16411 ~ BaŚindzagjan N. TeaU^M) 5:38—45
+   T=BaŚindzagjan N. TeaU^M) ¦ N=5:38—45
+1977-16412 ~ Nałkowska Z.: Dom kobiet. Ryga, Łotewski Studencki Teatr Artystyczny im. J. Rajnisa.
+   A=Nałkowska Z. ¦ T=Dom kobiet. Ryga, Łotewsk…yczny im. J. Rajnisa
+1977-16416 ~ Nowak T.: A jak królem, a jak katem będziesz. Kazań. BofŚoj DramatiĆeskij Teatr im. Kaćalova. Reż. J. Nyczak, W. Portnow. Nowak T., Portnow W. CzSz 146:4 fwyw.,rozm. A. RolskaJ
+   A=Nowak T. ¦ T=A jak królem, a jak katem…j Teatr im. Kaćalova ¦ R=Reż. ¦ W=J. Nyczak ¦ W=W. Portnow ¦ A=Nowak T. ¦ A=Portnow W. ¦ C=CzSz ¦ N=146:4
+1977-16419 ~ Chodunowa J. Tł. i oprać. B. Osterioff. T^ 7:22—3
+   T=Chodunowa J. Tł. i oprać. B. Osterioff ¦ C=T^ ¦ N=7:22—3
+1977-16420 ~ Osiecka A.: Apetyt na czereśnie. Kiszyniów.
+   A=Osiecka A. ¦ T=Apetyt na czereśnie. Kiszyniów
+1977-16421 ~ Ćervinskaja A. Soyetekaja^Moldayiia (ZSRR; ros.) z 16 X -Tuła. Oblastnoj Teatr im. M. Gofkogo. Reż. R. Rachlin.
+   T=Ćervinskaja A. Soyetekaja…Teatr im. M. Gofkogo ¦ R=Reż. ¦ W=R. Rachlin
+1977-16424 ~ Kuliś A. Lenm-gradskaja^ Pravda (ZSRR; ros.) z 13 IV [\AJ.~ Łeonidoy M. SovKl z 28 I
+   T=Kuliś A. Lenm-gradskaja^ Pravda (ZSRR; ros.) z 13 IV ¦ Z=[\AJ.~ Łeonidoy M. SovKl z 28 I
+1977-16425 ~ Solnceva L. MoskKoms z 1 Ili Ll7.'^Tderbakov K. TęatrM) 5:21-8
+   T=Solnceva L. MoskKoms z 1 Ili Ll7.'^Tderbakov K. ¦ C=TęatrM) ¦ N=5:21-8
+1977-16427 ~ Zapolska G.: Ich czworo. Moskwa. Moskoyskij DramatiĆeskij Teatr na Mai oj Bronnoj. Reż. L Krugłoj.
+   A=Zapolska G. ¦ T=Ich czworo. Moskwa. Mosko…nnoj. Reż. L Krugłoj
+1977-16428 ~ Tumanova R. MoskKoms z 20 1 UJ
+   T=Tumanova R. MoskKoms z 20 1 UJ
+1977-16429 ~ TjrL 82:7 fhot.J
+   T=TjrL ¦ N=82:7
+1977-16430 ~ Ufa. Baszkirski Teatr Dramatyczny im. M. Gafuri. Reż. I. Cywińska.
+   T=Ufa. Baszkirski Teatr Dramatyczny im. M. Gafuri ¦ R=Reż. ¦ W=I. Cywińska
+1977-16436 ~ Główne nurty czeskiego teatru w okresie dwudziestolecia międzywojennego. Debiut drama-topisarski J. Voskovca i J. Wericha G,Vest Posket Renie”). W poszukiwaniu nowych form sztuki scenicznej (Twórczość J. Voskovca i J. Wericha w latach 1927-1929). Rozkwit rewii J. Voskovca i J. Wericha (1930-1931). Ku współczesności -dramaty satyryczne (1932-1934). Walka o byt Teatru Wyzwolonego. W kręgu aktualnej problematyki (1936—1938). Zakończenie. Wykaz inscenizacji sztuk J. Voskovca i J. Wericha £w Czechosł.J.
+   T=Główne nurty czeskiego te…richa £w Czechosł.J.
+1977-16438 ~ Majewski S. Zw 330:9—11 l^zarys dziejów Teatru Nar. w PradzeJ
+   A=Majewski S. ¦ C=Zw ¦ N=330:9—11
+1977-16443 ~ jGroński R. M.J F. Z. IG Sz£ 48:18-9
+   T=jGroński R. M.J F. Z. IG Sz£ ¦ N=48:18-9
+1977-16446 ~ jMiśniakiewicz J.j Jowit A. Jnt 51/52:20?  Niemcy
+   T=jMiśniakiewicz J.j Jowit A. ¦ C=Jnt ¦ N=51/52:20
+1977-16447 ~ Gajek IG: Z tradycji niemieckiego teatru faktu. AUWr 373:77-98.
+   T=Gajek IG: Z tradycji niemieckiego teatru faktu ¦ C=AUWr ¦ N=373:77-98
+1977-16449 ~ Pietzsch 1.: B. Brecht i jego Berliner Ensemble. PgM9:13 Jz foL B. Brechta?
+   T=Pietzsch 1.: B. Brecht i …3 Jz foL B. Brechta?
+1977-16451 ~ Findlay H., Findlay R. R.: Czarny teatr w USA. D 6:145-57 Jteatr murzyński i jego hist. od r. 1821??  Wielka Brytania
+   A=Findlay H. ¦ A=Findlay R. R. ¦ T=Czarny teatr w USA. ¦ C=D ¦ N=6:145-57
+1977-16458 ~ KI 9:13 fnoL?.
+   C=KI ¦ N=9:13
+1977-16460 ~ ; L. M. Newman: Gordon Craig archives. International survey. London 19767-  Włochy
+   T=L. M. Newman: Gordon Crai…ondon 19767-  Włochy
+1977-16471 ~ Polakow W.: Mój przyjaciel śmiech Jfragm.J. Tł. A. Sarachanowa.^P nr 1687, 1688, 1690, 1693, 19697 Jwspomn.J -jProtokół zebrania TEO (Wydz. Teatr. Lud. Komisariatu Oświaty). Fragm.J. Tł. J. Koenig. D 10:104-9 fz 10 i 12 XII 1918
+   A=Polakow W. ¦ T=Mój przyjaciel śmiech Jfragm.J. ¦ R=Tł. ¦ W=A. Sarachanowa ¦ R=Tł. ¦ W=J. Koenig ¦ C=D ¦ N=10:104-9 ¦ Z=fz 10 i 12 XII 1918
+1977-16473 ~ Zołotnicki D.: Początek teatralnego Października Jfragm.J. Tł. E. Rojewska-Olejarczuk. D 10:81-96lata 1919-207-
+   A=Zołotnicki D. ¦ T=Początek teatralnego Października Jfragm.J. ¦ R=Tł. ¦ W=E. Rojewska-Olejarczuk ¦ C=D ¦ N=10:81
+1977-16475 ~ Miłkowski T. Raz 50:31—2 Jteatr. ros. od końca XIX w. do 19177- - Żob. 9970.   Ogólne
+   A=Miłkowski T. ¦ C=Raz ¦ N=50:31—2
+1977-16476 ~ Dort B.: Teatr 1976: wielkie machiny i poszukiwania po omacku. Tł. P. Kamiński. D 9:95—100 Jart. dla przygot. Międzynar. Rocznika Te a .J
+   A=Dort B. ¦ T=Teatr 1976: wielkie machiny i poszukiwania po omacku ¦ R=Tł. ¦ W=P. Kamiński ¦ C=D ¦ N=9:95—100
+1977-16478 ~ Shank T.: Teatr zmiany społecznej. Tł. M. Kubicki. D 3:110—8 Jtekst odczytu o współcz. teatrze społ. i polit. wygł. w Institute of Contem-porary Art w LondynieJ
+   A=Shank T. ¦ T=Teatr zmiany społecznej ¦ R=Tł. ¦ W=M. Kubicki ¦ C=D ¦ N=3:110—8
+1977-16479 ~ Teatr na świecie (Kronika). J nr 6, 8, 13, 22 Jnoty inf. dot wydarzeń teatr, za granicą7- — 3:21 Jnota spraw, z narady dyrekto  rów departamentów teatru krajów soc., Budapeszt, 21-25 II 1977J.  Festiwale. Przeglądy
+   T=Teatr na świecie (Kronika… teatr, za granicą7- ¦ N=3:21 ¦ Z=Jnota spraw, z narady dyr…eszt, 21-25 II 1977J
+1977-16485 ~ ^Taborski B. ŻL76 nr 42
+   T=^Taborski B. ¦ C=ŻL76 ¦ N=nr 42
+1977-16486 ~ ; sprostjJ Ziarski T. ŻŁ 43:13, fodp.:J faborski B., 43:13. * (XXXI: Edynburg, 21 VIII - 10 IX 1977). Taborski B. ŻŁ 39:3, 11 fspraw.J.
+   T=sprostjJ Ziarski T. ŻŁ 43…1 VIII - 10 IX 1977) ¦ A=Taborski B. ¦ C=ŻŁ ¦ N=39:3, 11 ¦ Z=fspraw.J
+1977-16487 ~ Festiwal ,,Nowego Teatru” (II: Baltimore, 11-19 VI 1977). MerinJ. Dl 1:164-7 fspraw.J.
+   T=Festiwal ,,Nowego Teatru”…19 VI 1977). MerinJ. ¦ C=Dl ¦ N=1:164-7 ¦ Z=fspraw.J
+1977-16493 ~ Sezon Teatru Narodów (II: Belgrad, 1976). Warsztaty teatralne UNESCO. BUNESCO 1:34 £ht. nowych form i technik teatr., w ramach Sez. Teatru Nar.
+   T=Sezon Teatru Narodów (II:…ty teatralne UNESCO. ¦ C=BUNESCO ¦ N=1:34 ¦ Z=£ht. nowych form i technik teatr., w ramach Sez. Teatru Nar.
+1977-16503 ~ Światowy Festiwal Murzyńskiej i Afrykańskiej Sztuki i Kultury (II: Lagos, 15 I - 1211 1977). Jakubowicz IG D 11:129—38 £spraw.J.
+   T=Światowy Festiwal Murzyńs…77). Jakubowicz IG D ¦ N=11:129—38 ¦ Z=£spraw.J
+1977-16506 ~ Spraw. Chudziński E.^P 1678:9
+   T=Spraw. Chudziński E.^P ¦ N=1678:9
+1977-16510 ~ Światowy Festiwal Teatru Amatorskiego (Monako, 1977). Śliwonik U TrL 224:7 /“spraw.
+   T=Światowy Festiwal Teatru …977). Śliwonik U TrL ¦ N=224:7 ¦ Z=/“spraw.
+1977-16523 ~ 70. * Czechosłowacja. KakoJ J. ]jrL 171:7 /wy w. z dyr. Teatru Nar. w Bratysławie nt. kont, teatr, z zagr.J
+   T=Czechosłowacja. KakoJ J. ]jrL ¦ N=171:7 ¦ Z=/wy w. z dyr. Teatru Nar.…ont, teatr, z zagr.J
+1977-16525 ~ /Id.J. GłL 125:3, 136:3, 148:3 /omów. repert. Sceny Czeskiej Teatru Cieszyńskiego^
+   T=/Id.J. ¦ C=GłL ¦ N=125:3 ¦ N=136:3 ¦ N=148:3 ¦ Z=/omów. repert. Sceny Czeskiej Teatru Cieszyńskiego^
+1977-16526 ~ UlĆova M.: Divadlo ,,Na Zabradli” — scena nowoczesnej pantomimy czeskiej.T 13:21—2 £w Pradze J
+   T=UlĆova M.: Divadlo ,,Na Z…j pantomimy czeskiej ¦ C=T ¦ N=13:21—2 ¦ Z=£w Pradze J
+1977-16529 ~ Machut-Mendecka E.: Ćwierć wieku w teatrze egipskim. D 11:121 — 8. * Finlandia. Kuchtówna L.: Teatrologia w Finlandii. PmT 4:606
+   A=Machut-Mendecka E. ¦ T=Ćwierć wieku w teatrze eg…trologia w Finlandii ¦ C=PmT ¦ N=4:606
+1977-16530 ~ /Id.J. Scena 12:22-4 Sprzęgi, scen w Helsinkach, Turku i TampereJ
+   T=/Id.J. ¦ C=Scena ¦ N=12:22-4
+1977-16531 ~ /^Szymanowski P._J ps. D 8:159—61 £spraw. z wyw. z R. Llngbacha, dyr. teatru w Turku, druk w szwedz. czas. EntreJ. * Francja. Barrault J
+   T=/^Szymanowski P._J ps ¦ C=D ¦ N=8:159—61 ¦ Z=£spraw. z wyw. z R. Llngb… Francja. Barrault J
+1977-16532 ~ L. TrL 64:7 /}wyw., rozm. R Szydłowski}
+   A=L. ¦ C=TrL ¦ N=64:7
+1977-16535 ~ £ld.}. Ok 1:62—4 £rec. przedst. „Końcówki” S. Becketta
+   T=£ld.} ¦ C=Ok ¦ N=1:62—4 ¦ Z=£rec. przedst. „Końcówki” S. Becketta
+1977-16536 ~ ; Paryż, Palais des Congres, 197627- /"Feliksiak EJ ef. D  10:168—9 Jo spektaklu „Courache” wg sc. K. Schdlike w Grand Magie Circus w Paryżu}
+   T=Paryż, Palais des Congres, 197627- /"Feliksiak EJ ef ¦ C=D ¦ N=10:168—9 ¦ Z=Jo spektaklu „Courache” w…gie Circus w Paryżu}
+1977-16539 ~ Kuchtówna L. §cęną 3:28-30 fprzegl. scen paryskich
+   T=Kuchtówna L. §cęną ¦ N=3:28-30
+1977-16551 ~ /ld.J. TrL 306:7 /"przegl. repert. scen Paryża}
+   T=/ld.J. ¦ C=TrL ¦ N=306:7 ¦ Z=/"przegl. repert. scen Paryża}
+1977-16552 ~ ^Szymanowski P7 ps: Paryskie nowości. D 1:176^9
+   A=^Szymanowski P7 ps ¦ T=Paryskie nowości ¦ C=D ¦ N=1:176
+1977-16553 ~ /Id/} ps. D 7:163—5 sprzęgi, rec. z wystaw, sztuki J. P? Wenzla „Daleko od Hagondange” przez P. Chereau w Thćatre National Populaire w Paryżu}.
+   T=/Id/} ps ¦ C=D ¦ N=7:163—5
+1977-16555 ~ Grodzicki A.: W amfiteatrach Aten i Epidauru. KI 37:12, /}polem.:J Ostrowski J., 39:15, Grodzicki’ A., 41:15
+   A=Grodzicki A. ¦ T=W amfiteatrach Aten i Epi…39:15, Grodzicki’ A. ¦ N=41:15
+1977-16557 ~ Buero V. A. T 9:20—1 /}wyw. nt. współcz. teatru hiszp.
+   A=Buero V. A. ¦ C=T ¦ N=9:20—1
+1977-16560 ~ Narodziny Narodowego Teatru Basków. Scena 8:41. * Irlandia. Arcy M. d’, Arden J.: Kilka uwag o teatrze irlandzkim. Tł. E. Bugajska. D 2:99—108 /jównież o dramaturgii irlandzkiej
+   T=Narodziny Narodowego Teat…o teatrze irlandzkim ¦ R=Tł. ¦ W=E. Bugajska ¦ C=D ¦ N=2:99—108 ¦ Z=/jównież o dramaturgii irlandzkiej
+1977-16562 ~ /^Kubicki M.J}  mk. D 2:162-7 spraw, z art. P. Marsha w Theatre guartely pośw. omów, wystaw, w Dublinie sztuki J. Ardena „The Non-Stop Connolly Show”J. * Islandia. Szymanowski P.: Teatr w Islandii. D 3:145—7. * Japonia. Karpiński M. L 35:14-5 /}spraw. ze spektaklu „Trojanek” wg Eurypidesa wystaw, przez Teatr Waseda na Sezonie Teatru Narodów w Paryżu}. * Jugosławia. Adamski J. DzP 11:11 £~wspomn. pośm. pośw. M. Fotezowi
+   T=/^Kubicki M.J}  mk. D 2:1…aryżu}. * Jugosławia ¦ A=Adamski J. ¦ C=DzP ¦ N=11:11 ¦ Z=£~wspomn. pośm. pośw. M. Fotezowi
+1977-16564 ~ /Tirlić D._} dć. EM:165—6 fspraw. z art S. M. Francicia w Izraz nt tendencji rozwojowych teatru jugosł.J. * Kanada. Canadian Theatre Review. Scena 12:37 Jomów. nru kwartalnika z wiosny 1977 pośw. sprawom teatru}
+   T=/Tirlić D._} dć. EM:165—6…adian Theatre Review ¦ C=Scena ¦ N=12:37 ¦ Z=Jomów. nru kwartalnika z wiosny 1977 pośw. sprawom teatru}
+1977-16565 ~ Sławińska I. ZszNKUL 3/4:175—7 /}rec. ks.: Le thćatre canadien — franęais Evolution. Tćmoignages. Bibliographie. Red.: P. Wyczyński, B. Julien, H. Beauchamp-Rank. Montreal 1976J. * Kostaryka. Gutierrez A.: Teatr w Kostaryce. D 5:164—6. * Kuba. Leal R.: Dziennik z Escam-bray. Tł. D. Rycerz. D 7:114-23 Jo Grupo Teatro EscambrayJ
+   T=Sławińska I. ZszNKUL 3/4:…nages. Bibliographie ¦ R=Red. ¦ W=P. Wyczyński ¦ W=B. Julien ¦ W=H. Beauchamp-Rank ¦ R=Tł. ¦ W=D. Rycerz ¦ C=D ¦ N=7:114-23
+1977-16568 ~ JldJ: Teatry NRD po sezonie 1976/77. Tł. JL Kellner} KI. T 26:22
+   T=JldJ: Teatry NRD po sezonie 1976/77. Tł. JL Kellner} KI. ¦ C=T ¦ N=26:22
+1977-16570 ~ Tetter J. Raz 7:37 /^charakt. życia teatr, w Weimarze, Berlinie i Poczdamie7
+   A=Tetter J. ¦ C=Raz ¦ N=7:37
+1977-16571 ~ Wekwerth M. Tł. J. Janicka. P 1681:8-9 /”fragm. wyw. z dyr. „Berliner Ensemble”J
+   T=Wekwerth M. ¦ R=Tł. ¦ W=J. Janicka ¦ C=P ¦ N=1681:8-9 ¦ Z=/”fragm. wyw. z dyr. „Berliner Ensemble”J
+1977-16575 ~ /."Szymanowski P.J ps. D 9:164—5 /}działaln. teatr. A. Boalą}. * Republika Federalna Niemiec. Feliksiak E.7 ef. D 10:167—8 £głosy kryt. niem. o wystaw, sztuki ,/Trilogie des Wiedersehens” B. Straussa w Schauspielhaus w Ham-burguj
+   T=/."Szymanowski P.J ps. D …ec. Feliksiak E.7 ef ¦ C=D ¦ N=10:167—8 ¦ Z=£głosy kryt. niem. o wyst…ielhaus w Ham-burguj
+1977-16576 ~ IdenP. Tł.E. Feliksiak} ef. D 2:169-72 /Tragm. art. o Bochumer Theater w Bochum połączone streszcz. tłumaczta}. * Rumunia. Frankowska B. T. 4:18—20 sprzęgi, scen BukaresztuJ
+   T=IdenP. Tł.E. Feliksiak} e…łumaczta}. * Rumunia ¦ A=Frankowska B. ¦ C=T. ¦ N=4:18—20
+1977-16584 ~ KI 12:57^01.3 * Beck J., Malina J. D. 4:100-4 /Jzapis rozm. z A. Bonarskim w 1976
+   T=KI 12:57^01.3 * Beck J., Malina J. ¦ C=D. ¦ N=4:100-4 ¦ Z=/Jzapis rozm. z A. Bonarskim w 1976
+1977-16587 ~ JFeliksiak E.J ef. £ 2:172—3 Jspraw. z rec. H. Rischbietera w Theater heute z wystaw, w Berlinie Zach. „Dobrego człowieka z Seczuanu” B. Brechta przez amer. zespół La Mama ETC z Nowego Jorku}
+   T=JFeliksiak E.J ef. £ ¦ N=2:172—3 ¦ Z=Jspraw. z rec. H. Rischbi… ETC z Nowego Jorku}
+1977-16592 ~ /Koliński G.J gk: Teatr w Portoryko. £ 6:161-4
+   A=/Koliński G.J gk ¦ T=Teatr w Portoryko. £ ¦ N=6:161-4
+1977-16593 ~ Kydryński L. £ nr 1686, 1688, 1690? 1697, 1698 Jżycie teatr. Nowego Jorku}
+   A=Kydryński L. ¦ C=£ ¦ N=nr 1686
+1977-16596 ~ ; La Mama Repertory Company}
+   T=La Mama Repertory Company}
+1977-16597 ~ Morawski S.: Dubuffet, Cage, Beck: Światopoglądy. D 4:105—15 pragm. większej pracy}
+   A=Morawski S. ¦ T=Dubuffet, Cage, Beck: Światopoglądy ¦ C=D ¦ N=4:105—15
+1977-16598 ~ Semil M. D nr 1, 2, 5, 8 Jfel. o amer. życiu teatr.J
+   A=Semil M. ¦ C=D ¦ N=nr 1
+1977-16600 ~ — Wolicki K.: Przeświadczenia teatru kontrkultury. D 1:164-71. * Szwajcaria. JFeliksiak E.J ef. £4:157—8 Sprzęgi, rec. spektaklu adapt „Buddenbroków” T. Manna w Teatrze Miejskim w Bazylei}
+   A=Wolicki K. ¦ T=Przeświadczenia teatru ko…JFeliksiak E.J ef. £ ¦ N=4:157—8
+1977-16601 ~ JId.J ef. D 10:170—2 Jgłosy prasy o wystaw. „Gwiazdy na czole” R. Roussela w Bazylei}
+   T=JId.J ef ¦ C=D ¦ N=10:170—2
+1977-16602 ~ Steiger A.: Teatralna grupa T’Act TrL 28:7. "
+   A=Steiger A. ¦ T=Teatralna grupa T’Act TrL ¦ N=28:7
+1977-16606 ~ ; rozm. M. Wróblewska.}. * Węgry. Kowalski M. A. TgKl 42:7
+   T=rozm. M. Wróblewska.}. * Węgry ¦ A=Kowalski M. A. ¦ C=TgKl ¦ N=42:7
+1977-16609 ~ Wysińska E.: W Budapeszcie, Pecs i Kaposvar. D 3:143—5. * Wielka Brytania. Gourlay J. L: Olivier. Tł. I. Tarłowska. Wwa, PIW, s. 179, portr. J17J. Artyści
+   A=Wysińska E. ¦ T=W Budapeszcie, Pecs i Kap…ourlay J. L: Olivier ¦ R=Tł. ¦ W=I. Tarłowska ¦ M=Wwa ¦ P=PIW ¦ F=s. 179, portr.
+1977-16613 ~ jGroński R. Mj F. Z. K. Szp 50:18-9
+   T=jGroński R. ¦ A=Mj F. Z. K. ¦ C=Szp ¦ N=50:18-9
+1977-16616 ~ Sowińska B. ŻW 283:3. * jBaltyn HJ hb. D 12:171-4 Jo dział aln. czterech scen Royal Shakespeare Company}
+   T=Sowińska B. ŻW 283:3. * jBaltyn HJ hb ¦ C=D ¦ N=12:171-4
+1977-16622 ~ Czaplikowska B.: Amerykańskie tematy w Londynie. D 3:150-3 Jprzegląd repertj.  - JFeliksiak E.J ef. £4:158-60 /art. inf. o rewii K. Tynana „Carte blanche”J
+   A=Czaplikowska B. ¦ T=Amerykańskie tematy w Lon…JFeliksiak E.J ef. £ ¦ N=4:158-60 ¦ Z=/art. inf. o rewii K. Tynana „Carte blanche”J
+1977-16623 ~ /Kalinowski W.J wk: Angielskie nowości. £ 12:166—8
+   A=/Kalinowski W.J wk ¦ T=Angielskie nowości. £ ¦ N=12:166—8
+1977-16624 ~ JId.J wk: Londyńskie premiery. £1:174-5
+   T=JId.J wk: Londyńskie premiery. £ ¦ N=1:174-5
+1977-16625 ~ JId.J wk £ 1:179—81 Jspraw. z art. T. Coulta w Plays and Pla^ers o spektaklu „Wyspa Utraconego Świata + Ekspozycja towarzysząca” wystaw, przez zespół Welfare State}
+   T=JId.J wk £ ¦ N=1:179—81 ¦ Z=Jspraw. z art. T. Coulta …espół Welfare State}
+1977-16626 ~ JKamiński P.J pk £4:154—7 Jo londyńskich premierachj
+   T=JKamiński P.J pk £ ¦ N=4:154—7
+1977-16627 ~ JKaźmierska M.J mak £ 5:163—4 Jo spektaklu „The John Curry Theatre of Skating” w Cambridge Theatre w LondynieJ
+   T=JKaźmierska M.J mak £ ¦ N=5:163—4 ¦ Z=Jo spektaklu „The John Cu… Theatre w LondynieJ
+1977-16630 ~ Tkubicki M.J mk: Angielskie premiery. D 7:165—9
+   T=Tkubicki M.J mk: Angielskie premiery ¦ C=D ¦ N=7:165—9
+1977-16631 ~ /Id.J mk: Co słychać w Walii? £6:164-6
+   T=/Id.J mk: Co słychać w Walii? £ ¦ N=6:164-6
+1977-16632 ~ JId.J mk: Royal Court: po kryzysie. £9:170-3 Jprzegl. ostatnich prem.J
+   T=JId.J mk: Royal Court: po kryzysie. £ ¦ N=9:170-3
+1977-16633 ~ /Id.J mk £4:162—3 Jprzegl. rec. wystaw. „Counting the Ways” E. Albee’ego w National Theatre w LondynieJ
+   T=/Id.J mk £ ¦ N=4:162—3
+1977-16644 ~ Spencer Ch.: Peter Hall i angielski Teatr Narodowy. Tł. Jj. Janicką} (jj). £1668:9, 22. * Wietnam. Wiśniewski R. TrL 10:7 Jkoresp. nt. teatr.J. * Włochy. Kedaj A.: Teatr rzymskiego Zatybrza. DzPop 291:4
+   A=Spencer Ch. ¦ T=Peter Hall i angielski Te… rzymskiego Zatybrza ¦ C=DzPop ¦ N=291:4
+1977-16645 ~ Strehler G.: „Piccolo Teatro” ma 30 lat. £L 283:7 Jfragm. wy w. dla czas. Ouotidien de ParisJ
+   A=Strehler G. ¦ T=„Piccolo Teatro” ma 30 lat. £L ¦ N=283:7
+1977-16649 ~ Bałaszowa N. ^W 15:7 Jo repert. teatrów Moskwy}
+   T=Bałaszowa N. ^W ¦ N=15:7
+1977-16650 ~ jBiałek K.J kb: Nowe sztuki współczesne na scenach moskiewskich. D  5:155 6
+   T=jBiałek K.J kb: Nowe sztu…scenach moskiewskich ¦ C=D ¦ N=5:155
+1977-16651 ~ Jld.J: Teatry radzieckie w przededniu rocznicy Rewolucji Październikowej. Scena 11:2 7
+   T=Jld.J: Teatry radzieckie …ucji Październikowej ¦ C=Scena ¦ N=11:2
+1977-16652 ~ Jld.J kb. D U 72—4 Jspraw. z art. E. Biełajej, druk. Lenin^a^LH^ay^ nt teatrów LcmiigraduJ
+   T=Jld.J kb. D U 72—4 Jspraw… teatrów LcmiigraduJ
+1977-16653 ~ I_ldj kb. D 6:158-60 Jsztuki pośw. probl. młodzieży radź, na scenach Moskwy i i LeningraduJ
+   T=I_ldj kb ¦ C=D ¦ N=6:158-60
+1977-16655 ~ fld.J kb. D 10:165—6 Jspraw. z art. A. Smielian-skiego w LitG nt. sukcesu teatr.J
+   T=fld.J kb ¦ C=D ¦ N=10:165—6
+1977-16657 ~ Bork M. Tł. D. Tomczyk-Baszkiewicz. Scena 11:14—6 Jaktorstwo W. WysockiegoJ
+   T=Bork M. ¦ R=Tł. ¦ W=D. Tomczyk-Baszkiewicz ¦ C=Scena ¦ N=11:14—6
+1977-16661 ~ Czirkow B., Iljiński L: Teatr radziecki — wczoraj i dziś (Dwugłos wybitnych aktorów). SłP 247:5
+   T=Czirkow B., Iljiński L: T…s wybitnych aktorów) ¦ C=SłP ¦ N=247:5
+1977-16662 ~ Demin W. Tł. JK. BiałekJ.kb. D 7:160-3 Jprobl. młodych reż. teatr. wZSRRj
+   T=Demin W. Tł. JK. BiałekJ.kb ¦ C=D ¦ N=7:160-3
+1977-16666 ~ JliJ, Tł. B. Osterloff. T 8:19—20 Jprzegl. wydarzeń sez. 1975/76J
+   T=JliJ ¦ R=Tł. ¦ W=B. Osterloff ¦ C=T ¦ N=8:19—20
+1977-16669 ~ Ird K. Tł. D. Tomczyk-Baszkiewicz. Scena 11:20—1 Jwyw., rozm. W. Siemionowski, wg czas. Teatr(M)J
+   T=Ird K. ¦ R=Tł. ¦ W=D. Tomczyk-Baszkiewicz ¦ C=Scena ¦ N=11:20—1
+1977-16679 ~ Kral W. A.: W teatrach Ukrainy (Kijów, Charków, Odessa). TJ3:16-8
+   A=Kral W. A. ¦ T=W teatrach Ukrainy (Kijów, Charków, Odessa). TJ3:16-8
+1977-16682 ~ jLilejko J.j Żmudźka E.: Leningrad w końcu września. £23:12—4 Jprzegl. spektakliJ
+   T=jLilejko J.j Żmudźka E.: Leningrad w końcu września. £ ¦ N=23:12—4
+1977-16683 ~ Łomnicki T. Scena 11:8-9 Jwrażenia, refleksje z podróży teatr.J.  1P25. Miagkowa 1. D 4:152 -5 Jomów. wystaw. „Don Juana” A. Efrosa w Teatrze na Małej Bronnej w MoskwieJ
+   T=Łomnicki T. Scena 11:8-9 …J.  1P25. Miagkowa 1 ¦ C=D ¦ N=4:152 -5 ¦ Z=Jomów. wystaw. „Don Juana…j Bronnej w MoskwieJ
+1977-16687 ~ jOsterloff B.J BOFF: Na łamach „Tieatralnej żizni”. T 23:25-6 Jomów. nr!8j
+   T=jOsterloff B.J BOFF: Na łamach „Tieatralnej żizni” ¦ C=T ¦ N=23:25-6 ¦ Z=Jomów. nr!8j
+1977-16689 ~ Piotrowski W. TrR 5:7 fprzegl. repcrt. scen Moskwy w sez. 1976/77J
+   A=Piotrowski W. ¦ C=TrR ¦ N=5:7
+1977-16691 ~ Rajkin A. Pj 22:16; T 23:21—2 Jwyw., rozm. K. KnapikJ
+   T=Rajkin A. Pj 22:16 ¦ C=T ¦ N=23:21—2
+1977-16696 ~ [Id.J. TgK[ 31:8 Jo teatrze w Tartu}
+   T=[Id.J. TgK[ ¦ N=31:8
+1977-16697 ~ Sałynski A. Tł. B. Osterloff. T 23:24-5. Jdramat ros. i radź, na scenach ZSRRj
+   T=Sałynski A. ¦ R=Tł. ¦ W=B. Osterloff ¦ C=T ¦ N=23:24-5
+1977-16698 ~ SamuleviĆius R. TrL 10:7 Jwyw. nt. teatru litew.; rozm. R. Szydłowski}
+   T=SamuleviĆius R. ¦ C=TrL ¦ N=10:7
+1977-16702 ~ Szczepański J. A. Per 2:26—7 Rżycie teatr, w republikach estońskiej, litew., łotewskiej i ros.J
+   A=Szczepański J. A. ¦ C=Per ¦ N=2:26—7
+1977-16703 ~ Szczerbakow K.: Na granicy sezonów. Tł. JB. Osterloff} BOFF. T 23:22-3 Jw MoskwieJ
+   A=Szczerbakow K. ¦ T=Na granicy sezonów. Tł. JB. Osterloff} BOFF. ¦ C=T ¦ N=23:22-3
+1977-16706 ~ Jld.J. GPm 108:5; Pj 34:6; SzL 1203 Jcharakt. teatru radź, od 1945 r.J
+   T=Jld.J. GPm 108:5 ¦ C=Pj ¦ N=34:6
+1977-16707 ~ Lld.J. ZWL 45:14 /^powszechność teatru radz.J
+   T=Lld.J. ¦ C=ZWL ¦ N=45:14
+1977-16708 ~ Teatr Sowriemiennik JWypow.J Demidowa A., Smoktunowski I., Towsto-nogow G., Żarów M. £ 1676:9 Jfragm. dysk.; przedr. z czas. Teatr^M)
+   T=Teatr Sowriemiennik JWypo…nogow G., Żarów M. £ ¦ N=1676:9 ¦ Z=Jfragm. dysk.; przedr. z czas. Teatr^M)
+1977-16713 ~ Zajcew J. W. Tł. JłC BiałekJ kb. D 4:150-2 Jfragm. wy w. nt. nowych zasad formowania zespołów artyst. w ZSRRj
+   T=Zajcew J. W. Tł. JłC BiałekJ kb ¦ C=D ¦ N=4:150-2 ¦ Z=Jfragm. wy w. nt. nowych …ołów artyst. w ZSRRj
+1977-16718 ~ ; IS
+   T=IS
+1977-16719 ~ ; Zakład llist. i Teorii Filmu i TV
+   T=Zakład llist. i Teorii Filmu i TV
+1977-16720 ~ ; Studia z Teorii Filmu i TV, 6.
+   T=Studia z Teorii Filmu i TV, 6
+1977-16725 ~ Irzykowski K.: X muza. Zagadnienia estetyczne kina. Wstęp i przyp.: J. Bocheńska. Wyd. 4. Wwa, WAF, s. 297
+   A=Irzykowski K. ¦ T=X muza. Zagadnienia estet…przyp.: J. Bocheńska ¦ E=Wyd. 4. ¦ M=Wwa ¦ P=WAF ¦ F=s. 297
+1977-16731 ~ ; Lewicki: Filmoznawstwo - nauka i kierunek kształcenia
+   T=Lewicki: Filmoznawstwo - nauka i kierunek kształcenia
+1977-16732 ~ P. Wert: Kino i telewizja w kulturze współczesnej
+   T=P. Wert: Kino i telewizja w kulturze współczesnej
+1977-16733 ~ B. W.' Lewicki: Kino i telewizja w rozwoju historycznym
+   T=B. W.' Lewicki: Kino i telewizja w rozwoju historycznym
+1977-16734 ~ T. Szczepański: Wybrane dzieła klasyki filmowej
+   T=T. Szczepański: Wybrane dzieła klasyki filmowej
+1977-16735 ~ B. W. Lewicki, J. Rek: Język filmu
+   T=B. W. Lewicki, J. Rek: Język filmu
+1977-16736 ~ E. Nurczyriska: Rodzaje i gatunki filmowe
+   T=E. Nurczyriska: Rodzaje i gatunki filmowe
+1977-16737 ~ B. W. Lewicki: Warsztat twórczy kina i telewizji - P. Wert: Program telewizyjny. Jego funkcje i formy
+   T=B. W. Lewicki: Warsztat t…Jego funkcje i formy
+1977-16738 ~ P. Wert: Kino i telewizja w kulturze literackiej (Uwagi o filmowej i telewizyjnej adaptacji utworów literackich. Nowe role pisarskie, nowe formy gatunkowe i nowe związki filmu i literatury)
+   T=P. Wert: Kino i telewizja… filmu i literatury)
+1977-16739 ~ E. Nurczyńska: Kino i telewizja w praktyce szkolnej szerzej o filmie „Popiół i diamentj
+   T=E. Nurczyńska: Kino i tel…e „Popiół i diamentj
+1977-16740 ~ T. Szczepański: Słownik terminów filmowych i telewizyjnych
+   T=T. Szczepański: Słownik terminów filmowych i telewizyjnych
+1977-16741 ~ B. W. Lewicki: Wybór bibliograficzny.
+   T=B. W. Lewicki: Wybór bibliograficzny
+1977-16745 ~ Baranowska 3:49-53
+   T=Baranowska ¦ N=3:49-53
+1977-16748 ~ Z zagadnień semiotyki sztuk masowych. Zespół red.: A. Helman, M. Hopfinger, H. Książek--Konicka. PAN, IS, Zakł. Współcz. Kult. Artyst. Wr., OssoL, s. 259, il., nuty. Studia z Teorii Filmu i TV, 5. H. Książek-Konicka: O psychologicznych podstawach ikonicznych kodów rozpoznawczych
+   T=Z zagadnień semiotyki szt…spółcz. Kult. Artyst ¦ M=Wr. ¦ P=OssoL ¦ F=s. 259, il., nuty.
+1977-16749 ~ A. Helman: Funkcja  znakowa muzyki i słowa w przekazie filmowym
+   T=A. Helman: Funkcja  znako…w przekazie filmowym
+1977-16750 ~ W. Chyła: Kod elektrycznego przekazu dźwięku w filmie- - S. Bardijewska: O znakach radiowych
+   T=W. Chyła: Kod elektryczne… O znakach radiowych
+1977-16751 ~ M. Hopfinger: Okoliczności formowania się znaczeń utworów filmowych
+   T=M. Hopfinger: Okolicznośc…eń utworów filmowych
+1977-16752 ~ G. Sztabiński: O roli aspektu pragmatycznego w serniotycznej analizie filmu
+   T=G. Sztabiński: O roli asp…cznej analizie filmu
+1977-16753 ~ /V Bątkicwicz: Scmiotycznc uwarunkowania transmisji telewizyjnej. M. Kominek: Niektóre cechy symbolicznego idiolektu „Bariery” Skolimowskiego - J. Hanowski: Analiza filmu animowanego „Magnolia” jako komunikatu o funkcji estetycznej,.
+   T=/V Bątkicwicz: Scmiotyczn… funkcji estetycznej
+1977-16755 ~ /IdJ: Rebelianckie początki teorii filmu w USA: V. Lindsay. Kino 1:28—30
+   T=/IdJ: Rebelianckie początki teorii filmu w USA: V. Lindsay ¦ C=Kino ¦ N=1:28—30
+1977-16759 ~ /IdJ: Teatr i film: nieszczęsne porównania. Tł. J. S. Buras. D 12:127-33 fzag. odrębności filmu jako sztukij — Helman A.: Refleksje teoretyczne. JCino^fcykl art.J Świadomość filmowa, 1:31—2 fpróba uściślenia terminuj
+   T=/IdJ: Teatr i film: nieszczęsne porównania ¦ R=Tł. ¦ W=J. S. Buras ¦ N=1:31—2
+1977-16767 ~ Jackiewicz A.: Teoria kina ffragm. J Film jako kultura. Kino, nr 7—8, 11—12 ffragm. przygot. pracyj — Jutkiewicz S.: Collage: fenomen na pograniczu sztuk. Tł. D. Stam-bórskaj D. S. Kino, 5:41-7
+   A=Jackiewicz A. ¦ T=Teoria kina ffragm. J Fil…aniczu sztuk. Tł. D. ¦ A=Stam-bórskaj D. S. ¦ C=Kino ¦ N=5:41-7
+1977-16768 ~ Królikiewicz G. 12:1, 25—9 fwyw. nt. roli obrazu i zdjęć w filmie
+   A=Królikiewicz G. ¦ N=12:1, 25—9
+1977-16770 ~ ; z fot. G. Królikie wieżaJ — Mach J.: Homo videns (Antropologiczne aspekty R. Arnheima). Kino 5:28—30
+   T=z fot. G. Królikie wieżaJ…aspekty R. Arnheima) ¦ C=Kino ¦ N=5:28—30
+1977-16771 ~ Malraux A.: Zarys psychologii kina. Tł. A. Ledóchowski. £^,6:98—103
+   A=Malraux A. ¦ T=Zarys psychologii kina ¦ R=Tł. ¦ W=A. Ledóchowski ¦ N=6:98—103
+1977-16774 ~ Wertenstein W.: Książki o filmie (Przegląd wydawnictw zagranicznych). Kino nr 1, 3—12 fbibliogr. adnotowanaj
+   A=Wertenstein W. ¦ T=Książki o filmie (Przegląd wydawnictw zagranicznych) ¦ C=Kino ¦ N=nr 1
+1977-16776 ~ ; fel. J7— Worth S.: Poznawcze aspekty sekwencji w komunikacji wizualnej. Tł. L. i W. Kalaga. Kino  4:26-30 wstęp: J. Rek: Psychosemiotyka S.  Wortha, s. 25j. '
+   T=fel. J7— Worth S.: Poznaw…: Psychosemiotyka S. ¦ C=Wortha ¦ N=s. 25j
+1977-16777 ~ Ankieta. Film a światopogląd. fcd. ank. z 1976
+   T=Ankieta. Film a światopogląd. fcd. ank. z 1976
+1977-16778 ~ ; wypow.:J Topolski J., 3:3-5 fo filmie hist._7
+   T=wypow. ¦ C=J Topolski J. ¦ N=3:3-5 ¦ Z=fo filmie hist._7
+1977-16779 ~ ; Ładyka J., 6:3—5 Jwyw., rozm. J. Olszew-skij
+   T=Ładyka J. ¦ N=6:3—5
+1977-16780 ~ ; Muszyński H., 11:3-5 £wyw., rozm. Cz. DondziłłoJ
+   T=Muszyński H. ¦ N=11:3-5 ¦ Z=£wyw., rozm. Cz. DondziłłoJ
+1977-16781 ~ ; Kossak J., 12:3—5 £wyw., rozm. J. OlszewskiJ
+   T=Kossak J. ¦ N=12:3—5 ¦ Z=£wyw., rozm. J. OlszewskiJ
+1977-16782 ~ ; Wapiński R., 35:3—5 £wyw., rozm. J. OlszewskiJ
+   T=Wapiński R. ¦ N=35:3—5 ¦ Z=£wyw., rozm. J. OlszewskiJ
+1977-16783 ~ ; Kostyrko K., 42:3—5 /jvyw., rozm. Cz. DondziłłoJ
+   T=Kostyrko K. ¦ N=42:3—5 ¦ Z=/jvyw., rozm. Cz. DondziłłoJ
+1977-16784 ~ ; Krajewski M., 48:3—5.
+   T=Krajewski M. ¦ N=48:3—5
+1977-16787 ~ „Próby nowej interpretacji historii myśli filmowej” — Ogólnopol. Konf. Nauk Filmoznawcza (III: Ustronie, 27 XI - 1 XII 1976; org. Zakł. Filmo-znawstwa Inst. Filol. Pol. UŚ). Spraw. Godzić W. BP 3:37-41.
+   T=„Próby nowej interpretacj…lol. Pol. UŚ). Spraw ¦ A=Godzić W. ¦ C=BP ¦ N=3:37-41
+1977-16790 ~ Współczesne problemy metodologii filmu. Materiały Ogólnopolskiej Sesji Filmoznawczej. Sosnowiec 21—23 kwietnia 1975. Red. nauk.: A. Helman, przy współpr. A. Malczewskiej. Kat., UŚ, s. 104.
+   T=Współczesne problemy meto…łpr. A. Malczewskiej ¦ M=Kat. ¦ P=UŚ ¦ F=s. 104
+1977-16791 ~ B. W. Lewicki: Elementy analityki filmowej (Tezy podstawowe)
+   T=B. W. Lewicki: Elementy analityki filmowej (Tezy podstawowe)
+1977-16792 ~ Ł. Plesnar: Strukturalizm w badaniach filmoznawczych
+   T=Ł. Plesnar: Strukturalizm w badaniach filmoznawczych
+1977-16793 ~ H. Książek-Konicka: O problemie podstawowej jednostki języków wizualnych
+   T=H. Książek-Konicka: O pro…i języków wizualnych
+1977-16794 ~ A. Kumor: Film a telewizja (Wybrane zagadnienia metodologiczne)
+   T=A. Kumor: Film a telewizj…enia metodologiczne)
+1977-16795 ~ A. Habryn: Metoda analizy prasy ikonicznej
+   T=A. Habryn: Metoda analizy prasy ikonicznej
+1977-16796 ~ M. Hendrykowski: Kreacja i reprodukcja w filmie
+   T=M. Hendrykowski: Kreacja i reprodukcja w filmie
+1977-16797 ~ W. Wierzewski: U progu badań nad kulturą filmową.
+   T=W. Wierzewski: U progu badań nad kulturą filmową
+1977-16798 ~ Wierzewski W. FM5:10.
+   T=Wierzewski W. FM5:10.
+1977-16799 ~ Helman A.: W kręgu inspiracji: J. Piaget Kino 12:32—4
+   A=Helman A. ¦ T=W kręgu inspiracji: J. Piaget Kino ¦ N=12:32—4
+1977-16800 ~ fld.J: Współczesne techniki analizy filmu. Kino 7:32—3
+   T=fld.J: Współczesne techniki analizy filmu ¦ C=Kino ¦ N=7:32—3
+1977-16804 ~ Urbaniak J.: Literatura i film: Zagadnienie „przyli-terackości”. N 6:32-3
+   A=Urbaniak J. ¦ T=Literatura i film: Zagadnienie „przyli-terackości” ¦ C=N ¦ N=6:32-3
+1977-16805 ~ Wieczorkowski A. J. FI 10:5 ffel. nt możliwości ingerencji artyst. reź. w fabułę filmuj
+   A=Wieczorkowski A. J. ¦ C=FI ¦ N=10:5
+1977-16807 ~ Ankieta /"doL wątków i utworów lit od Młodej Polski do współcz. zasługujących na adapt. f.J. Kino [wypow.:J Bartelski L. M., Natanson W., Balcerzan E., 7:3—11
+   T=Ankieta /"doL wątków i ut… na adapt. f.J. Kino ¦ Z=[wypow.:J Bartelski L. M., Natanson W., Balcerzan E., 7:3—11
+1977-16808 ~ ; Drewnowski T., Podraza-Kwiatkowska M., Prokop J., 8:6-13
+   T=Drewnowski T., Podraza-Kwiatkowska M., Prokop J. ¦ N=8:6-13
+1977-16809 ~ ; Koźniewski K., Głowiński M., Lichański S., 9:14-23
+   T=Koźniewski K., Głowiński M., Lichański S. ¦ N=9:14-23
+1977-16810 ~ ; Puchalska M., Fik M., Sadkowski W., 11:3-13.  TEORIA KRYTYKI FILMOWEJ
+   T=Puchalska M., Fik M., Sadkowski W. ¦ N=11:3-13
+1977-16817 ~ Ekr 15:2 fnoLj.  Dokumentacja
+   C=Ekr ¦ N=15:2
+1977-16818 ~ Tetter J. Raz^44:45 polonica w zbiorach Muzeum Film. im. A. Nielsen w LundzieJ. Odg| 40:2
+   T=Tetter J. Raz^44:45 polon… Nielsen w LundzieJ. ¦ C=Odg| ¦ N=40:2
+1977-16821-1 ~ 11240. Kamyszew K.: Czy na początku było
+   A=Kamyszew K. ¦ T=Czy na początku było
+1977-16822 ~ Hopfinger M.: Komunikacja filmowa lat XX i XXX-tych w Polsce wobec tradycji kultury literackiej. Sesja naukowa nt. Społeczne uwarunkowania  instytucjonalne życia literackiego, Olsztyn, listopad 1977. Olszt., WSP, s. 21. Ref. wygł. na sesjiJ.
+   A=Hopfinger M. ¦ T=Komunikacja filmowa lat X…sztyn, listopad 1977 ¦ M=Olszt. ¦ P=WSP ¦ F=s. 21
+1977-16829 ~ Z dziejów awangardy filmowej. Materiały z sesji „Awangarda filmowa lat dwudziestych”, Sosnowiec 10—12 marca 1975 roku. Red. nauk. A. Helman. KaL 1976.
+   T=Z dziejów awangardy filmo… A. Helman. KaL 1976
+1977-16833 ~ Małgorzewski J.: Jak dawniej filmy kręcono. Ela 36:16—7 Z~w 1. trzydziestych w Pol.J
+   A=Małgorzewski J. ¦ T=Jak dawniej filmy kręcono ¦ C=Ela ¦ N=36:16—7
+1977-16834 ~ £ld.J: Nie zrealizowany film „Ogniem i mieczem”. SłP 1:6 /"wspomn. o przygoL do real. wg sc. f. A. Bogusławskiego w reż. J. LejtesaJ
+   T=£ld.J: Nie zrealizowany film „Ogniem i mieczem” ¦ C=SłP ¦ N=1:6 ¦ Z=/"wspomn. o przygoL do re…o w reż. J. LejtesaJ
+1977-16835 ~ Toeplitz K. T.2 ktt X 26:13 ffel. o przedwojennym filmie poLj
+   T=Toeplitz K. T.2 ktt X ¦ N=26:13
+1977-16836 ~ Program cykliczny TV „W starym kinie”. Janicki S. Ekjr\ 14:15 /"wyw., rozm. Z. OmatowskiJ'
+   T=Program cykliczny TV „W starym kinie”. Janicki S. Ekjr\ ¦ N=14:15 ¦ Z=/"wyw., rozm. Z. OmatowskiJ'
+1977-16837 ~ /"Id.}. Gł Wl,, 251:4 /"wyw., rozm. B. Słowikowski ]
+   T=/"Id.} ¦ C=Gł Wl ¦ N=251:4 ¦ Z=/"wyw., rozm. B. Słowikowski ]
+1977-16838 ~ Zob. 11277a Lewandowski J. F.  FILM WSPÓŁCZESNY (od r. 1945)  OMÓWIENIA OGÓLNE
+   T=Lewandowski J. F.  FILM W…5)  OMÓWIENIA OGÓLNE
+1977-16839 ~ Film nąjyjęcie. Warszawa. 1977 nr 12, s. 127.  A. Werner: /Wstęp}
+   T=Film nąjyjęcie ¦ M=Warszawa ¦ D=1977
+1977-16840 ~ Miniatury krytyczne £wybór prac kryL K. Eberhardta
+   T=Miniatury krytyczne £wybór prac kryL K. Eberhardta
+1977-16841 ~ ;} fi} Czy krytyka jest hazardem? : Czy krytyka jest hazardem? Nie zawsze są filmy, zawsze są krytycy. Bo jest w filmie taka siła. Czy wychowywać wrogów kina? Widzieć filmy w perspektywie. Poszukiwania intymnego kontaktu
+   T=} fi} Czy krytyka jest ha…a intymnego kontaktu
+1977-16842 ~ [ 2] Gdzie szukać urody kina? : Gdzie szukać potęgi kina? Cisza. Czy obraz jest mądrzejszy od malarza? Co się komu przypomina. Gdzie szukać urody kina? Przejście przez zwierciadło. Czy można skomponować film? Sindbad. Życie w kropli wody fo „Na samym dnie” J. Skolimowskiego}. Widowisko - czy dzieło sztuki? Cudze słowa /ha marg. rozpr. M. Bachtina „Słowo w poezji i słowo w prozie”}. Zbuntowane pejzaże /rola pejzażu w filmie}
+   T=[ 2] Gdzie szukać urody k…la pejzażu w filmie}
+1977-16843 ~ [3] Aktor: bóstwo, świadek, przyjaciel: Bóstwo, świadek, przyjaciel. Aktor nie gra, aktor jest fm. in. zag. bohatera film.}. Greta Garbo. Felicja /B. Krafftówna w filmie „Jak być kochaną”}. Woszczerowicz. Brzydki, mały, ale wspaniały [D. Hoffman}
+   T=[3] Aktor: bóstwo, świade… mały, ale wspaniały ¦ Z=[D. Hoffman}

@@ -1,0 +1,215 @@
+1959-06188 ~ T=Fraszki ¦ C=Nowy Nurt ¦ N=5:10
+1959-06198 ~ -
+1959-06199 ~ -
+1959-06200 ~ T=Niemi łosiem i ¦ Z=[Pow.] ¦ E=Wyd.l. ¦ M=H-wa ¦ P=Ki W ¦ F=ss. 243
+1959-06212 ~ A=Sadkowski W. ¦ C=Jryb.L. ¦ N=145:6
+1959-06213 ~ T=W y w ł a s z c z e n i e ¦ A=[Bagiński P.j P.B. ¦ C=Polon. ¦ N=2:69
+1959-06218 ~ T=Jaśminowe noce ¦ Z=[Poezje] ¦ R=Ilustr* ¦ W=B. Firla ¦ M=Czeski Cieszyn ¦ P=Sekcja Lit
+1959-06219 ~ P=Art. PZKO w Czechosł. ¦ F=ss. 78 ¦ Z=[IB\.
+1959-06220 ~ C=Zwrot ¦ T=Biała kiść ¦ N=4:8
+1959-06228 ~ T=Gwiazdy już schodzą..* ¦ C=Kron.besk. ¦ N=31-5 ¦ T=Jak tenkrśt ¦ R=Tłum. ¦ W=E. Sojka ¦ C=Noua suoboda (czes.) ¦ N=z 9 V ¦ Z=[/B]
+1959-06230 ~ T=Nezapsana basen ¦ T=Zamilovanf ¦ R=Tłum. ¦ W=E. Sojka ¦ C=Cerueny ku£t (czes.) ¦ N=6:154 ¦ Z=[/B]
+1959-06234 ~ T=Skowronek ¦ C=7 ryb. rob. ¦ N=140:6 ¦ T=Śpiewająca wodo... ¦ C=Kai. Zwrotu ¦ N=s.80
+1959-06238 ~ T=Druhy navraL ¦ C=Cerueny kuet (czes.) ¦ N=9:236 ¦ Z=[/fi]
+1959-06240 ~ T=Podarzóny galan ¦ C=Kron.besk. ¦ N=21:5
+1959-06244 ~ A=Hierowski Z. ¦ C=lryb.rob. ¦ N=134:6 ¦ A=[Hierowski Z.] (zh) ¦ C=Odra ¦ N=32:9
+1959-06247 ~ A=Reczek S. ¦ C=St.pol. ¦ N=214:3
+1959-06249 ~ C=Noua Suoboda (czes.) ¦ N=z 6 IX ¦ Z=[/fi]
+1959-06250 ~ T=Jaśminowe noce ¦ A=[Hierowski Z.J (zh) ¦ C=Odra ¦ N=32:9
+1959-06252 ~ C=Noua suoboda (czes.) ¦ N=z 6 IX ¦ Z=[/Sj
+1959-06255 ~ C=Pol. ¦ N=3-12
+1959-06257 ~ T=Dzieje Polski ¦ Z=[Fragm.J ¦ C=Kraj ¦ N=3:19— 20 , 23 ¦ N=4:20—1 ¦ N=6:20-1
+1959-06262 ~ T=Celovek menjaet kozu ¦ M=Kujbysev ¦ P=Kn. izd. ¦ F=ss. 568, ilustr. ¦ Z=[Pol. ZSRR]
+1959-06263 ~ T=[Celovek menjaet kozu] Ljudyna minja-je śkiru ¦ R=Red. ¦ W=A.T.Moroz ¦ M=Kiev ¦ P=Rad.piśmennik ¦ F=ss. 550, ilustr. ¦ Z=[Ind. Trans.]
+1959-06264 ~ T=[Celoyek menjaet kozu] Odam pusti hudro di gar mekunad ¦ M=Stalinabad ¦ P=fadżik-gosizdat ¦ F=ss.693, ilustr. ¦ Z=[Ind. Trans.]
+1959-06265 ~ T=[Celoyek menjaet kożuJ Omul i$i schimba pielea ¦ R=[Tłum-] ¦ W=V. Cogan ¦ M=Bucureąti ¦ P=Cartea ruśa ¦ F=ss. 647 ¦ Z=[Ind. 7 rans.]
+1959-06266 ~ T=[Zagovor raynoduśnychl Zagovorat na raynoduśnite. C. 1 ¦ R=[Tłum.] ¦ W=K.Krastey ¦ M=Sofija ¦ P=Nar.Kultura ¦ F=ss.266 ¦ Z=[Ind. Trans.j
+1959-06269 ~ T=Raróg ¦ Z=[Pow.J ¦ M=W-wa ¦ P=Czyt. ¦ F=ss. 143
+1959-06270 ~ T=Wąwozy ¦ C=^iatr. ¦ N=7:5
+1959-06271 ~ A=Skowroński W. ¦ T=W sprawie pochodzenia generała J.J. ¦ C=Studia i Mat. Wlkp. i Pom. ¦ N=t-5 1:329-34
+1959-06273 ~ -
+1959-06274 ~ -
+1959-06275 ~ C=Nowa Kult. ¦ T=Muza ¦ N=29:1
+1959-06281 ~ C=Z.lit. ¦ T=Już zaczął padać pierwszy śnieg... ¦ N=26:3
+1959-06287 ~ T=Kdo unesl to jaro ¦ R=Tłum. ¦ W=S. Machonin ¦ C=Literami nouiny (czes.) ¦ N=12:8 ¦ Z=[/fi] ¦ T=Nagła wiadomość ¦ C=Chiny ¦ N=7/8:5
+1959-06290 ~ T=[Pieśń chłopca żydowskiego] Lid fun a jidisz jingl ¦ R=Tłum ¦ W=L.Olicki ¦ C=F ołks-sztyme ¦ N=75:4
+1959-06292 ~ T=Syobodni chora ¦ R=Tłum. ¦ W=A. Muratów ¦ C=Lit. front (bułg.) ¦ N=29 ¦ Z=[IB] ¦ T=Sen ¦ C=Przegl.kult* ¦ N=51/52:15
+1959-06293 ~ T=[Szczęście] Sreca ¦ C=Rukooet ¦ N=VII 9/10:452—3 ¦ Z=[Cl.J*]
+1959-06294 ~ T=[Wspomnienie z Poronina] ¦ C=Sovetakau Grakarutjun (ormiański) ¦ N=4:13—5 ¦ Z=[PoLZSRR]
+1959-06300 ~ A=Jastrun M. ¦ C=Nowa Kult* ¦ N=22:4 ¦ Z=[odpow. na ank. ,,Dlaczego piszę?”] ¦ A=[Sakowski J.] Collector ¦ T=Los Żydów polskich ¦ C=Wiad* ¦ N=2:4 ¦ Z=[o liście M.J. druk, w Twentieth…na list R. Ainszteina ]
+1959-06300-1 ~ A=[Nastulanka K.j K.N. ¦ C=Nowa Kult* ¦ N=47:5
+1959-06312 ~ T=Sierpniowe nowinki ¦ C=Swier. ¦ N=49: 776-7
+1959-06315 ~ C=Świer. ¦ Z=[w licznych numerach]
+1959-06318 ~ T=Islandzki mech: Spotkanie. Obłok.  W namiocie ¦ C=Gt. szczec. ¦ N=26 Dod. lit
+1959-06321 ~ T=Z notatnika wrześniowego ¦ C=Kam* ¦ N=17: 1,3
+1959-06322 ~ T=Wisła w Kazimierzu ¦ Z=[Poezje] ¦ M=Lubi. ¦ F=ss . 41
+1959-06323 ~ T=Człowiek i zwierzęta ¦ T=Ojciec ¦ C=Gt. szczec. ¦ N=97 Dod. lit
+1959-06326 ~ T=W świcie wiosny ¦ C=GL szczec. ¦ N=97 Dod. lit
+1959-06328 ~ C=Kam* ¦ T=Jak pisać sonety ¦ N=4/5:11
+1959-06330 ~ T=Wisła w Kazimierzu ¦ A=Liskowac-ki R. ¦ C=GL szczec* ¦ N=97 Dod. lit
+1959-06332 ~ C=Mieści* ¦ T=W mojej wsi ¦ N=24:12
+1959-06335 ~ C=St. Tyg* ¦ T=Godzina czwarta ¦ N=37: 1
+1959-06339 ~ C=^ię£* ¦ T=Klasztor ¦ N=3:81-2
+1959-06343 ~ T=Smagły wiatr ¦ Z=[Wierszel ¦ M=Londyn ¦ P=Oficyna Poetów i Malarzy ¦ F=ss- 166, ilustr.
+1959-06344 ~ -
+1959-06345 ~ -
+1959-06346 ~ -
+1959-06347 ~ -
+1959-06348 ~ C=Merkur. poi, ¦ T=Elegia (Nunie Wierzbickiej) ¦ N=11:13
+1959-06355 ~ C=Nasz Znak ¦ T=Do Aleksandra Błoka ¦ N=5: 20—21
+1959-06360 ~ C=Progr. T. Bałt. (Koszalin)
+1959-06362 ~ C=Szpil. ¦ N=2, 5, 6, 10, 38, 46, 47
+1959-06364 ~ C=Tryb. lit. ¦ N=1/2, 5, 7, 9, 16, 18, 21, 26
+1959-06370 ~ T=Milion ¦ A=Aleksandrowicz T. ¦ C=Progr. T. Bałt. (Koszalin)
+1959-06371 ~ A=Dybowski J. T. ¦ T=Dlaczego gramy Jesionowskie-go ¦ C=Progr. T. Bałt, (Koszalin)
+1959-06372 ~ -
+1959-06373 ~ T=0 mitrę hospodarska. Powieść historyczna z XVI stulecia ¦ R=Przyp. ¦ W=K. Daszkiewicz ¦ R=Oprać. graf. ¦ W=M. Łuszczkiewicz-Ja-strzębska ¦ M=W-wa ¦ P=LSW ¦ E=wyd. 1 ¦ F=ss. 334,  portr. 1
+1959-06375 ~ A=[Ratajczak}.] (j.r-) ¦ C=Tyg. zach. ¦ N=31:7
+1959-06377 ~ T=[W zaraniu] Na rassvete ¦ R=[Tłum.l pod red. ¦ W=I. Bekkera ¦ R=[Wstęp] ¦ W=V. Chorev ¦ R=[Przyp.] ¦ W=A. Ulunjan ¦ M=Moskva ¦ P=Gos ud. izdat. chudo-żestvennoj literatury ¦ F=ss. 285 ¦ Z=[IB , Ind. Trans.\.
+1959-06388 ~ T=Cyganie ¦ T=Kropla ¦ C=Mł. Mysi ¦ N=4 : 45—6
+1959-06396 ~ T=[ Mąż Fołtasiówny] Knokaut ¦ R=[Tłum.] ¦ W=M. Janisova ¦ M=Praha ¦ P=Dilia ¦ F=ss . 69 ¦ Z=[powiel.
+1959-06398 ~ T=[Trzeci dzwonek] Tretij zvonok ¦ R=[Tłum.] ¦ W=M. Litinskoj ¦ R=[Przedni.] ¦ W=M. Turov-skoj ¦ M=Moskva ¦ P=Izdat. inostrannoj literatury ¦ F=ss . 116 ¦ Z=[IB, Ind. Trans.]
+1959-06400-1 ~ T=Tak mało cię znam .. . ¦ C=Mag. tyg. ¦ N=36:7 ¦ Z=[z nut.] ¦ C=Stoi* ¦ N=38:5 ¦ C=Śpieu). i tańcz. ¦ N=18:10—1 ¦ Z=[z nut.]
+1959-06401 ~ C=Progr. 1. Dolnośl. (Jel. Góra) ¦ N=1958/59 ¦ Z=[wypow . o sobie]
+1959-06406 ~ T=Tra ged i a o polskim Scyluru-sie ¦ M=Wrocł ¦ D=1958 ¦ Q=Rec •: ¦ A=[Hernas Cz.] (Cz, H .) ¦ C=Odra ¦ N=nr 23:9
+1959-06407 ~ C=Dz. bałt. ¦ T=Lipiec ¦ N=159:5
+1959-06413 ~ C=Gł. Wybrz. ¦ T=Jastarnia ¦ N=203:3
+1959-06418 ~ T=Lato ¦ C=Tyg* zach • ¦ N=40:7
+1959-06422 ~ T=Za dużo słońca ¦ Z=[Pow.] ¦ E=Wyd. 1. ¦ M=[Lodź] ¦ P=WŁ ¦ F=ss. 166 ¦ Z=[IV nagr. na Ogólnopol. Konk . Lit- WŁ]
+1959-06423 ~ T=Antymolowy worek ¦ C=IHafr. ¦ N=4:4—5
+1959-06439 ~ T=Fałszerz i jego córka ¦ A=Brosz-kiewicz J. ¦ T=Z okazji teatralnego debiutu ¦ C=Progr. T.Sl. (Kat.) ¦ N=1958/59
+1959-06441 ~ T=Murdelio. T. 1—2 ¦ R=Posłowie ¦ W=A. Jopek ¦ M=Kr. ¦ P=WL ¦ F=ss. 223
+1959-06442 ~ F=ss. 327, errata
+1959-06447 ~ T=Z ziemi i deszczu ¦ E=Wyd. I. ¦ M=[Łódź] ¦ P=WŁ ¦ F=ss . 155 ¦ Z=[Wyróżn. na ogólnopol* Konk. Lit. WŁ]
+1959-06451 ~ T=Jedwabny węzeł ¦ R=Oprać. ¦ W=R . Ban-drowska ¦ W=I. Szypowska ¦ C=Twórcz. ¦ N=11:7—76 ¦ Z=[z not- biogr. i omów. pow. przez I. Szypow-ską]
+1959-06456 ~ A=Seckel E. ¦ C=Zeitschrift der Saoigny-Stiftung fur Rechtsgeschichte ¦ N=s. 378—95 ¦ A=Pauli L. ¦ N=s. 396—431 ¦ Z=[omów.
+1959-06471 ~ Q=polem.:] ¦ A=Jasiński J. ¦ A=Oracki T. ¦ C=Warmia i Maz. ¦ N=1:22 ¦ A=Martuszewski E. ¦ N=3:18
+1959-06472 ~ A=Borowik A. ¦ C=Kai. Warmii ¦ N=s. 151-4 ¦ Z=[z fot.]
+1959-06473 ~ A=Gębik W. ¦ C=Lit. I. ¦ N=3/4: 40—2 ¦ Z=[postulaty dot. dalszych prac. ¦ A=[Hryniewicz F .] (Fh) ¦ C=Gł. wlkp. ¦ N=23:1 ¦ Z=[not. spraw, z uroczyst. w Pozn.]
+1959-06482 ~ T=[Rec. filmowe] ¦ C=Film ¦ Z=[w licznych numerach]
+1959-06485 ~ T=Poezje wybrane ¦ E=Wyd. 1. ¦ R=Oprać, graf. ¦ W=J. S. Miklaszewski ¦ M=W-wa ¦ P=Czyt. ¦ F=ss. 222, portr. 1
+1959-06486 ~ C=Nowa Kult* ¦ T=Drzewo jest ruchome... ¦ T=Jabłka ¦ N=18:4
+1959-06492 ~ C=Swier. ¦ T=Baba kaszę warzyła ¦ N=40: 637
+1959-06498 ~ C=Ż. lit. ¦ T=Martwa natura ¦ N=12:9
+1959-06507 ~ T=Pies ¦ T=Romans ¦ T=Rozmowa ¦ C=/Irg. ¦ N=26:6—7
+1959-06510 ~ T=Filozofia ekonomii materialnej…pism filozoficznych ¦ E=Wyd.l. ¦ R=Oprać., wstęp i posł. ¦ W=B. Baczko ¦ M=[W-wa] ¦ P=PWN ¦ F=ss.XVII, 592, portr. 1, ilustr.
+1959-06525 ~ C=Orka ¦ T=Swego nie znacie... ¦ N=33:6
+1959-06528 ~ C=Gł.szc zec. ¦ T=50 kilogramów śmierci ¦ N=75 Dod.lit.
+1959-06529 ~ T=Śmierć ojca Marka ¦ N=234 Dod.lit
+1959-06532 ~ C=Dz.l. ¦ T=Chłopski dom w stolicy ¦ N=45:4
+1959-06540 ~ T=[Wiersze satyr.] ¦ C=Tyg.zach. ¦ Z=[w licznych numerach]
+1959-06542 ~ C=Orka ¦ T=Dzwony z bajki ¦ N=38:6
+1959-06549 ~ T=[0 zaklętym kaczorze] Zaklęty kaćer ¦ R=[Tłum, i oprać.] ¦ W=E.Novakova ¦ R=[Wstęp] ¦ W=K.Niesiołowski ¦ R=[Tłum.] ¦ W=J.Rybarovś ¦ R=Ilustr. ¦ W=J.Fenclova ¦ E=1 vyd. ¦ M=Praha ¦ P=Orbis ¦ F=ss.53 ¦ Z=[/fi]
+1959-06550 ~ T=Złoty kaczor
+1959-06551 ~ C=Księga pam.Szkoły w Żywcu ¦ T=Pocóż się wadzić z Bogiem... ¦ N=s. 418—9
+1959-06552 ~ T=Rapsodia ślemieńska ¦ Z=[Fragm.J ¦ N=s.427
+1959-06555 ~ T=Frachy podhalańskie ¦ C=Świat ¦ N=4—16, 21, 25
+1959-06567 ~ C=Polit* ¦ T=Słoneczny brzeg jeziora ¦ N=32:3
+1959-06571 ~ T=Odejście ¦ E=Wyd.l. ¦ M=[Lódźl ¦ P=WŁ ¦ F=ss.152 ¦ Z=[IV nagr. na ogólnopol. konk. lit. WŁ]
+1959-06573 ~ T=Drzewo zielone ¦ C=Wieści ¦ N=24:6
+1959-06577 ~ Z=Fragm.] ¦ C=1 warcz. ¦ N=4:8-44
+1959-06585 ~ A=Bernstein E. ¦ C=Od nowa ¦ N=31:6 ¦ A=Chrusz-czyński A. ¦ C=Orka ¦ N=30:6
+1959-06587 ~ A=Grześczak M. ¦ C=7yg.zach. ¦ N=35:6 ¦ A=Kowalska A. ¦ C=Kier. ¦ N=28:6
+1959-06591 ~ A=Sadkowski W. ¦ C=Tpyb.L. ¦ N=267:8
+1959-06596 ~ C=Kaszebe ¦ T=Czorlińsczy ¦ Z=[Fragm.] ¦ N=24:1
+1959-06597 ~ T=Do M.K. ¦ N=22 Dod.: Pomorania
+1959-06599 ~ T=Podkórbianie Smętka ¦ N=16
+1959-06600 ~ N=4
+1959-06603 ~ T=Nowotne śpiew e i wiersze ¦ A=Go-stomska A. ¦ C=Pcm. ¦ N=12:4
+1959-06606 ~ C=MLMyśi. ¦ T=Credo ¦ N=4:47
+1959-06609 ~ T=Przeszłam obojętnie.. . ¦ T=Słyszę narastanie... ¦ N=1/2:86—7
+1959-06618 ~ T=Do Jego Xiążęcej Jegomości Miko-łaj a Repnina w dzi eń Jego Imienin ¦ C=Slavjanskij Archiv ¦ N=s.191—4 ¦ Z=[wyd. z rkpsu
+1959-06625 ~ T=[Biały niedźwiedź] Beli medved ¦ T=[Fałszywy alarm] Łaźni alarm ¦ T=[Miłość] Ljubav ¦ T=[Nagroda] Nagrada ¦ T=[Ruchome schody] Pokrętne stepenice ¦ T=[Ryba] Riba ¦ T=[Tchórze] Kukavice ¦ R=Tłum. ¦ W=O.Bakić ¦ C=Knjizevne novine (jugosł.) ¦ N=z 6 XI ¦ Z=[z not.
+1959-06627 ~ T=Kot ¦ C=Odra ¦ N=18:6 ¦ T=[Miłość] Libe ¦ R=Tłum. ¦ W=J.Zonszajn ¦ C=Idisze Szriftn ¦ N=7/8:2
+1959-06628 ~ T=Słonie ¦ C=Progi.7. 13 Rządów (Opole)
+1959-06631 ~ T=Księga puszczy ¦ A=Mai dis A. ¦ C=Krasno e znam ja ¦ N=z 16 VIII
+1959-06636 ~ T=Pani Bovary ¦ C=^iad. ¦ N=18:1
+1959-06637 ~ T=Choinka Agatki. Obrazki sceniczne dla teatru lalek ¦ R=Oprać, insc. i scenogr. ¦ W=M.Kochanowicz ¦ R=Muz. ¦ W=J.Swatoń ¦ M=W-wa ¦ F=ss.71, ilustr. ¦ P=CPARA
+1959-06644 ~ T=Ballada o zielonym wędrowcu ¦ C=Odgl. ¦ N=52:8
+1959-06655 ~ A=[Ratajczak J .] (j . r.) ¦ C=Tyg. zach. ¦ N=19:7
+1959-06660 ~ A=Lichten-baum J. ¦ C=Sofrim ba-amim ¦ M=Tel-Aviv ¦ N=s. 275—7 ¦ Z=[/?. Łów]
+1959-06661 ~ A=Prom-Fiołek M. ¦ T=Poemat K. o Śląsku ¦ C=Za i przeciw ¦ N=39:12 ¦ Z=[ z fot-1 ¦ A=Staszewska M. ¦ C=Wiad. ¦ N=36:2
+1959-06663 ~ T=Dzieła wybrane. T. 1—4 ¦ M=Kr. ¦ D=1958 ¦ A=Kwiatkowski W. ¦ C=Rocz • PTN na Obcz. ¦ N=R. 9 s. 50—2
+1959-06669 ~ A=z. p. ¦ C=Tryb. L . ¦ N=180:3
+1959-06670 ~ T=Dziennik ¦ M=W-wa ¦ D=1958 ¦ A=[Bąk B.] B. R . B. ¦ C=Odra ¦ N=32:9
+1959-06675 ~ T=Kasztelan z kamiennej ławki. Sztuka w 3 aktach ¦ R=Uwagi insc. ¦ W=D. Mądrzycka-Ba-lawender ¦ R=Dekoracje i kostiumy ¦ W=M. Wenzel ¦ M=Wrocł. ¦ P=Ośrodek Metod. Pr. Kult
+1959-06676 ~ P=Oświat. WDK ¦ F=k . 42, nuty ¦ Z=powiel.
+1959-06680 ~ Q=[polem.: ¦ A=Piestrzyński R .] R. P. ¦ C=Orzeł Biały ¦ N=11:4—5
+1959-06683 ~ T=[Blizny] Jizvy ¦ R=Tłum. ¦ W=K. Richter ¦ C=Ceskoslovensky vojak ¦ N=5:9 ¦ Z=[IB]
+1959-06684 ~ T=Śram ¦ R=Tłum. ¦ W=N. Stoi jaro va ¦ C=Sem’ja i śkola (ros.) ¦ N=5:42 ¦ Z=[IB]
+1959-06697 ~ T=Kapitan Ali i jego pies ¦ R=Ilustr* ¦ W=K. Mikulski ¦ M=Kr • ¦ P=WL ¦ F=ss. 85
+1959-06700 ~ C=Now. rzesz. ¦ N=76/77
+1959-06704 ~ C=Płom. ¦ N=13, 16-19, 23
+1959-06706 ~ C=Przekr. ¦ N=717-766/768
+1959-06707 ~ R=Tłum. ¦ W=J. Kastelan ¦ C=Radost (jugosł.) ¦ N=3:3 ¦ Z=[/B]
+1959-06708 ~ C=U iad. ¦ T=Kto wygrał? ¦ N=21:3
+1959-06712 ~ C=Płomyk ¦ T=Z dobra woli ¦ N=14:420—3
+1959-06714 ~ T=Wędrówki Szyszkowego Dziadka ¦ E=Wyd. 6 ¦ R=Ilustr ¦ W=W. Kwiatkowska ¦ M=W-wa ¦ P=NK ¦ F=ss. 50
+1959-06715 ~ C=Płom. ¦ T=A dzieci? ¦ N=11:294—6
+1959-06723 ~ T=[Listy] ¦ C=Rocz. Bibl. PAN w Kr. ¦ N=s. 193 ¦ Z=[z 1924 r. doF. Vondraćka, z koment. J. Du-żyka] ¦ T=Błąd młodości
+1959-06724 ~ C=Wiecz. Wybrz.* ¦ T=Kiermasz gdański ¦ N=184:3
+1959-06730 ~ T=Wiosna ¦ N=67*-1
+1959-06731 ~ C=Tydz. poi* ¦ T=Na prosty rozum ¦ N=41:4
+1959-06739 ~ T=Obrona Ksantypy ¦ C=Meander ¦ N=2: 89 ¦ T=[Wiersze dla dzieci] ¦ C=Płom. ¦ N=21:608 ¦ N=25: 705 ¦ N=27:772—7 ¦ N=30:848
+1959-06741 ~ -
+1959-06742 ~ -
+1959-06743 ~ -
+1959-06747 ~ C=Twórcz. ¦ N=1—12 ¦ Z=[przegl. prasy]
+1959-06748 ~ C=Ziel. Szt. ¦ T=[Fraszki] ¦ N=16:8
+1959-06767 ~ -
+1959-06768 ~ -
+1959-06769 ~ T=Kobiety i telefon (Powieść) ¦ C=Przekr. ¦ N=750— 5
+1959-06771 ~ T=Przygoda w Warszawie (Powieść) ¦ C=Tyg* powsz. ¦ N=25-50
+1959-06772 ~ C=Tyg* powsz. ¦ T=Aby rozładować napięcia ¦ N=8:1, 4 ¦ Z=[fragm. przemów, sejmowego
+1959-06773 ~ Q=polem.: ¦ A=Rosenthal A. M. ¦ N=10:7
+1959-06775 ~ Q=polem-z poszczególnymi fel.: ¦ A=Bocheński A . ¦ C=Sh powsz. ¦ N=29:3
+1959-06805 ~ A=Malanowska Z. ¦ C=Tyg. powsz. ¦ N=45:7 ¦ A=W . ¦ C=Tyg. powsz. ¦ N=47:7
+1959-06806 ~ T=Poranek ¦ Z=[Pow .] ¦ M=W-wa ¦ P=Czyt. ¦ F=ss .  177, portr . 1
+1959-06807 ~ C=Pom. ¦ T=Kauri ¦ N=8:5
+1959-06830 ~ C=Panor. (Dod.) ¦ T=Dobrzy ludzie na wsi ¦ N=12:1-2 ¦ N=13:2-3
+1959-06832 ~ T=Maria na wiosnę 1827 ¦ N=[4] z 25 I s. 1-2
+1959-06832-1 ~ -
+1959-06834 ~ T=Dwa włosy blond ¦ C=/• K. P. ¦ N=284-308 ¦ Z=[cd. w r. 1960]
+1959-06835 ~ C=K. pnl. ¦ N=240 -91
+1959-06855 ~ T=O Bazyliszku Pafnucym i inne baśnie ¦ E=Wyd. 1. ¦ R=Ilustr. autor. ¦ M=W-wa ¦ P=NK ¦ F=ss -108
+1959-06858 ~ T=Odprawa posłów greckich ¦ R=[Wstąp] ¦ W=A. Cieński ¦ R=Przyp. ¦ W=H. Kiernicka ¦ M=Wrocł. ¦ P=Ossol. ¦ E=wyd. 4 ¦ F=ss . 47, portr., bibliogr.
+1959-06859 ~ T=[Szachy] Śachmaty ¦ R=Thim. ¦ W=A. Ar-go ¦ C=Śachmaty v SSSR (ros.) ¦ N=8:250—2 ¦ Z=[IB]
+1959-06860 ~ A=Pelc J. ¦ T=Dzieje sławy J. K. na przełomie wieków XVI i XVII ¦ C=Spraw. IFyJz. N. Spoi • PAN ¦ N=3/4:154—7 ¦ Z=[stres zez. ref.]
+1959-06864 ~ T=Pomnik w Zwoleniu ¦ A=Brandys M. ¦ C=Swftó ¦ N=33:4-5
+1959-06868 ~ A=Małek W. ¦ C=Orka ¦ N=1:1 ¦ A=Raszko J. ¦ C=Dz. poi. ¦ N=20:3 ¦ N=29:4 ¦ Q=[naw iąz . :] ¦ N=29:4 ¦ N=58:3 ¦ N=120:3 ¦ Z=[apel o utworzenie funduszu społ.]
+1959-06874 ~ T=Dialektyka pamięci ¦ T=Do synka — na temat sumienia ¦ T=Monolog odwilżowo-deszczo-wy ¦ Z=[Fragm.] ¦ T=Nie tylko o tradycji (J. Przybosiowi) ¦ T=Poniektórym nauczycielom ¦ C=Nasz Znak ¦ N=9:23—5
+1959-06889 ~ C=Tyg. zach. ¦ Z=[w licznych numerach]
+1959-06902 ~ A=Ozol A. ¦ C=Literatura un maksla (łotewskie) ¦ N=z 19 XII ¦ Z=[o popularyzacji lit. łotewskiej w Pol.
+1959-06916 ~ T=Pisma pedagogiczne ¦ E=Wyd. 1. ¦ R=Przeł. z łac . ¦ W=W. Germain ¦ W=I. Lichońska ¦ W=M. Stokowska ¦ R=Red. ¦ W=B. Suchodolski ¦ R=Wstęp i objaśn. ¦ W=L. Kurdybacha ¦ M=Wrocł. ¦ P=Ossol. ¦ F=ss. XLIX , 725, portr. 1
+1959-06945 ~ T=Twarze: Nieobecna. Augustyna. Marta ¦ C=Wiąz ¦ N=11:80
+1959-06949 ~ T=Złota dzida Bolesława. Z baśni i legend lubuskich ¦ A=Paukszta E. ¦ T=Przedmowa ¦ R=Ilustr. ¦ W=A.Zacharska ¦ M=Ziel.Góra ¦ F=ss.121, tabl.5
+1959-06952 ~ T=Malarz niedzielny ¦ C=G.ziel
+1959-06958 ~ T=Podróż ¦ C=Tyg.zach. ¦ N=37:6 ¦ T=Podwórko ¦ C=Nadodrze ¦ N=4:7
+1959-06963 ~ C=Nowy Nurt ¦ T=Dziesiąty kamyk na różańcu ¦ N=5:1
+1959-06975 ~ T=[Dzieła] Soćinenija ¦ R=[Wstąp] ¦ W=M.RyPskij ¦ R=[Przyp.] ¦ W=E. Gessen ¦ M=Moskva ¦ P=Goslitizdat ¦ Z=[/B, Ind. 7rans.] ¦ T=T.l: Stichotvorenija. Galilej ¦ R=[Tłum.] pod red. ¦ W=D.Sa-mojlova ¦ F=ss. 518
+1959-06976 ~ T=T.2: Pan Balcer w Brazilii ¦ R=[Tłum.] ¦ W=M.Pavlova ¦ F=ss. 340
+1959-06977 ~ T=T.3: Povesti i rasskazy ¦ R=[Tłum.] pod red. ¦ W=I.Saca ¦ F=ss. 518
+1959-06978 ~ T=T.4: Rasskazy. Oćerki. Stat*i. Pis’ma ¦ R=[Tłum.] pod red. ¦ W=I. Saca ¦ F=ss. 530
+1959-06979 ~ T=[Franek] Franzchen ¦ R=[Tłum.] ¦ W=H.Wie-gershausen ¦ R=Ilustr. ¦ W=J.Grabiański ¦ M=W-wa ¦ P=NK ¦ F=k.12 nlb.
+1959-06979-1 ~ T=Golden seeds. A legend of old Poland ¦ R=[Tłum.] ¦ W=M.Sperry ¦ R=[Ilustu.] ¦ W=B.Zieleniec ¦ M=Copen-hagen ¦ P=Golden Mili Press ¦ F=ss. 24
+1959-06980 ~ T=Jak to ze lnem było ¦ E=Wyd.4. ¦ R=Ilustr. ¦ W=B.Zieleniec ¦ M=W-wa ¦ P=NK ¦ F=ss. 23 ¦ Z=[Wg Czytania dla Tadzia i Zosi…Tadzia i Zosi, W-wa 1928]
+1959-06981 ~ T=Miłosierdzie gminy. Kartka z Hottingen ¦ M=W-wa ¦ P=LSW ¦ E=wyd.2 ¦ F=ss. 39 ¦ Z=[Wg Wyboru pism, W-wa 1954]
+1959-06982 ~ T=Na jagody ¦ E=Wyd.6 (12). ¦ R=Ilustr. ¦ W=Z.Fijałkowska ¦ M=W-wa ¦ P=NK ¦ F=k.20 nlb.
+1959-06983 ~ T=O Janku Wądrowniczku. Opowiedziała swoim dzieciom-.. ¦ R=Ilustr. ¦ W=B.Zieleniec ¦ M=W-wa ¦ P=NK ¦ E=wyd.7 ¦ F=k.20 nlb.
+1959-06984 ~ T=0 krasnoludkach i o sierotce Marysi ¦ E=Wyd. 22, [powojenne] 7. ¦ R=Ilustr. ¦ W=J.M.Szancer ¦ M=W-wa ¦ P=NK ¦ F=ss. 201, tabl. 8, portr. 1 ¦ Z=[Tekst i objaśn. wg 17 wyd. (2 powojenne) Wrocł. 19481
+1959-06986 ~ T=[0 krasnoludkach i o sierotce Marysi] Marysia und die Heinzelmannchen ¦ E=[Wyd.] 1. ¦ R=[Tłum.] ¦ W=H.Wiegershausen ¦ R=[Wiersze tłum.] ¦ W=M. Remane ¦ R=Ilustr. ¦ W=J.M.Szancer ¦ M=W-wa ¦ P=NK ¦ F=ss.184. tabl- 4
+1959-06987 ~ T=[0 krasnoludkach i o sierotce Marysi]   Pro karlykiv ta syritku Marysju ¦ R=[Tłum.] ¦ W=I.Derkaif ¦ R=Ilustr. ¦ W=L.Illinić ¦ E=[Wyd.] 2. ¦ M=L’viv
+1959-06988 ~ P=źurn. vyd. ¦ F=ss.216, tabl.4 ¦ Z=[IB Ind.T rans.]
+1959-06990 ~ T=[Szkolne przygody Pimpusia Sadełko] Katinelio mokykla ¦ R=[Tłum.] ¦ W=I.Olśauskaite ¦ M=Vil-nius ¦ P=Valst. Groźines literaturos leidykla ¦ F=k.17 nlb., ilustr. ¦ Z=[/B]
+1959-06991 ~ T=Śpiewnik dla dzieci ¦ R=Muzyka: ¦ W=Z.Noskowski ¦ E=Wyd.l. ¦ R=Ilustr. ¦ W=J.Szancenbach ¦ M=Kr. ¦ P=PWM ¦ F=ss. 58
+1959-06992 ~ T=[Wybór wierszy dla dzieci] Chodit pesenka po svetu ¦ R=[Oprać.] ¦ W=E.Zivova ¦ R=[Tłum-1 ¦ W=l.Vorob’eva ¦ R=pod red.] ¦ W=D.Samojlova ¦ R=[Ilustr.] ¦ W=V.Alfeevskij ¦ M=Moskva ¦ P=Detgiz ¦ F=ss.94 ¦ Z=[IB
+1959-06994 ~ T=[Nasza szkapa] Ha-susa szelanu ¦ R=Tłum. ¦ W=B.Tene ¦ C=Atidot ¦ N=2: 109—25 ¦ Z=[R.Low]
+1959-06995 ~ A=Brodzka A. ¦ T=Maria Konopnicka ¦ A=W.Kier-nik ¦ T=Przedmowa ¦ R=Oprać.graf. ¦ W=C.Nerwiński ¦ M=W-wa ¦ P=LSW ¦ F=ss. 56
+1959-06997 ~ A=Spytkowski J. ¦ C=Pam.Ut. ¦ N=1:263—74
+1959-07001 ~ A=Piotrovskaja A. ¦ T=M.K. i russkaja literatura ¦ C=Iz istorii svjazej slavjan-skich literatur. Sbomik statej ¦ M=Moskva ¦ N=s.78-116 ¦ Z=[/B]
+1959-07002 ~ C=koprosy Literatury (ros.) ¦ N=6:182—95 ¦ Z=[/B]
+1959-07004 ~ A=RyPskij M. ¦ C=Literatura i naród ¦ M=Moskva ¦ N=s.253—67 ¦ Z=[ZB]
+1959-07007 ~ Q=polem.:] ¦ A=świderska A. ¦ N=18:11 ¦ A=Soliński L. ¦ N=19:11 ¦ A=Miciń-ski J. ¦ N=22:11
+1959-07010 ~ A=Spytkowski J. ¦ T=Legenda o współ-autorstwie K. z Gadomskim ¦ C=Zesz.n.UJ ¦ N=21:171 —  87
+1959-07011 ~ A=Spytkowski J. ¦ T=M.K. „Wanderjahre” ¦ C=Spraw. PAN (Kr.) ¦ N=I-VI: 37-40
+1959-07014 ~ T=Dzieła ¦ R=Wyd. ros.: ¦ M=Moskva ¦ D=1959 ¦ A=Ko-rotkiewicz G. ¦ C=Kraj Rad ¦ N=49:30
