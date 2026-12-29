@@ -7,5 +7,8 @@ __pycache__/
 dane/trzy_roczniki/*
 !dane/trzy_roczniki/instrukcja_odczytu.md
 !dane/trzy_roczniki/gramatyka_*.json
+!dane/trzy_roczniki/identyfikatory.json
 !dane/trzy_roczniki/trudne/
 !dane/trzy_roczniki/odczyty/
+# odtwarzalne: konwersja.py reguly ROK
+dane/pelny_zbior/

@@ -2,6 +2,7 @@
 
 python konwersja.py            # gramatyka; rekordy niepewne trafiają do trudne/*.txt
 python konwersja.py sprawdz ODCZYT.txt...   # kontrola poprawek modelu
+python konwersja.py reguly ROK...   # pozostałe roczniki samymi regułami -> dane/pelny_zbior/rekordy_<rocznik>.json
 python konwersja.py scal       # dołącza odczyty modelu z odczyty/*.txt i zapisuje rekordy_<rocznik>.json
 """
 import json
@@ -9,12 +10,99 @@ import re
 import sys
 from collections import Counter
 
+from graf import GATUNEK, relacja
 from poprawki import Poprawki
-from dane_wejsciowe import ROCZNIKI, WYNIKI, abbreviations, load
+from dane_wejsciowe import PELNY, POZOSTALE, ROCZNIKI, WYNIKI, abbreviations, load
 from gramatyka import L, NUM, U, build_lexicon, parse, split_joined
 
 def unclosed(t):
     return t.rfind('[') > max(t.rfind(c) for c in ']}') and len(t) - t.rfind('[') < 200
+
+
+def ciag_dalszy(recs, i, kody):
+    """Ile następnych rekordów dokańcza nawias otwarty w rekordzie `i` („… [Pow” | „Fragm.:] Podniebny egzamin. Wici nr 51”)."""
+    t = recs[i]['text']
+    if not unclosed(t) or kody and re.search(r'[Jj]\W*$', t):  # w skrótowych rocznikach J na końcu to zwykle źle odczytany nawias
+        return 0
+    for k, r in enumerate(recs[i + 1:i + 5], 1):
+        t, p = r['text'], r['text'].find(']')
+        if r['nr'] != recs[i]['nr'] or r['hasla'] or r['calostka'] or r.get('zob'):
+            return 0
+        srodek = t[:p] if p >= 0 else t
+        if len(srodek) > 200 or '[' in srodek or re.search(r'\d\s?:\s?\d|\bnr\s?\d|\s[—–]\s', srodek):  # w środku jest już osobny opis
+            return 0
+        if p >= 0:
+            return k
+    return 0
+
+
+NUMER = re.compile(r'\d\s?:\s?\d|\b(?:nr|z\.|s\.)\s?\d')
+
+
+def nowy_opis(a, b):
+    """Miejsce w `b`, od którego za domkniętym nawiasem stoi już następny opis („; z fot.]. — Grabowski T.: …”); 0 = nie ma go."""
+    t, p = b['text'], b['text'].find(']')
+    if p < 0 or not NUMER.search(a['text'][:a['text'].rfind('[')]):  # opis bez numeru dopiero czeka na swoje źródło
+        return 0
+    m = p + 1 + len(re.match(r'[\s.,;—–~-]*', t[p + 1:])[0])
+    if 'encje' in b:
+        return m if {'AUTOR', 'TYTUL', 'CZASOPISMO'} & {l for x, _, l in b['encje'] if x >= m - 1} else 0
+    return m if re.match(rf'[„\[(]?[{U}]', t[m:]) and NUMER.search(t[m:]) else 0
+
+
+def z_numerem(r):
+    """Czy graf nada temu kawałkowi własny numer opisu."""
+    return bool(r['encje']) and {l for *_, l in r['encje']} != {'ADNOTACJA'}
+
+
+def zlacz(a, b):
+    """Dwa kawałki przecięte w nawiasie -> jeden rekord; treść nawiasu to jedna adnotacja, chyba że wymienia współpracowników."""
+    spoiwo = '' if b['text'].lstrip()[:1] == ';' else '. — '
+    n, od, p = len(a['text'] + spoiwo), a['text'].rfind('['), b['text'].find(']')
+    r = {**a, 'text': a['text'] + spoiwo + b['text'], 'flagi': list(dict.fromkeys([*a['flagi'], *b['flagi']]))}
+    if 'encje' not in a:
+        return r
+    ea, eb = a['encje'], [[x + n, y + n, l] for x, y, l in b['encje']]
+    do = n + p + 1 if p >= 0 else len(r['text'])
+    wsp = {'WSPOLAUTOR', 'OZNACZENIE_RODZAJU_WSPOLPRACY'}
+    if any(l in wsp and x >= od for x, _, l in ea) or any(l in wsp and y <= do for _, y, l in eb):
+        r['encje'] = ea + eb
+    else:
+        przed = [[x, len(r['text'][:min(y, od)].rstrip(' .')) if y > od else y, l] for x, y, l in ea if x < od]
+        po = [[x if x >= do else do + len(r['text'][do:y]) - len(r['text'][do:y].lstrip(' .,')), y, l] for x, y, l in eb if y > do and (x >= do or l != 'ADNOTACJA')]
+        r['encje'] = [e for e in przed + [[od, do, 'ADNOTACJA']] + po if r['text'][e[0]:e[1]].strip(' .,;')]
+    r['powody'] = sorted({*a['powody'], *b['powody']})
+    r['zrodlo'] = next((x['zrodlo'] for x in (a, b) if x['zrodlo'].startswith('model')), 'gramatyka')
+    # dołączony kawałek miał własny numer opisu: zostaje luka, żeby adresy następnych się nie przesunęły
+    r['luka'] = a.get('luka', 0) + z_numerem(a) + z_numerem(b) - z_numerem(r)
+    return r
+
+
+def sklej(recs, kody):
+    recs, out, i = list(recs), [], 0
+    while i < len(recs):
+        r = recs[i]
+        while k := ciag_dalszy([r, *recs[i + 1:i + 5]], 0, kody):
+            for b in recs[i + 1:i + k]:
+                r = zlacz(r, b)
+            b = recs[i + k]
+            m = nowy_opis(r, b)
+            if m:
+                koniec = b['text'].find(']') + 1
+                reszta = {**b, 'text': b['text'][m:]}
+                b = {**b, 'text': b['text'][:koniec], 'flagi': []}
+                if 'encje' in b:
+                    reszta['encje'] = [[max(x - m, 0), y - m, l] for x, y, l in b['encje'] if y > m and reszta['text'][max(x - m, 0):y - m].strip(' .,;')]
+                    b['encje'] = [[x, min(y, koniec), l] for x, y, l in b['encje'] if x < koniec and l == 'ADNOTACJA']
+                recs[i + k] = reszta
+                r = zlacz(r, b)
+                i += k - 1
+                break
+            r = zlacz(r, b)
+            i += k
+        out.append(r)
+        i += 1
+    return out
 
 
 def records(year):
@@ -40,7 +128,10 @@ def records(year):
 
 def convert(year):
     recs = list(records(year))
+    if year in POZOSTALE:  # trzy roczniki skleja dopiero `scal`, bo odczyty modelu odnoszą się do starych kawałków
+        recs = sklej(recs, bool(POZOSTALE[year][3]))
     lex = build_lexicon([r['text'] for r in recs], [a for a, _ in abbreviations(year)])
+    pelne, kody = POZOSTALE[year][2:] if year in POZOSTALE else (ROCZNIKI[year][2], year == '1977')
     verse, nr = False, None
     for r in recs:
         if r['nr'] != nr:
@@ -52,7 +143,7 @@ def convert(year):
         if not re.search(rf'[{U}{L}]{{2}}|\d', r['text']):
             r.update(encje=[], powody=[], zob=None, zrodlo='pusty')
             continue
-        ents, why, see = parse(r['text'], lex, ROCZNIKI[year][2], year == '1977', verse, r['otwarta'])
+        ents, why, see = parse(r['text'], lex, pelne, kody, verse, r['otwarta'])
         r.update(encje=[list(e) for e in ents], powody=sorted(set(why)), zob=see, zrodlo='gramatyka')
     return recs
 
@@ -92,6 +183,74 @@ def split_numbers(text, ents):
     return out
 
 
+def rozetnij_relacje(r):
+    """„Szonert E. Kier. 28:11, [polem.:] Daniłowska J., 37:10” to dwa opisy połączone relacją (reguły podziału z rozdz. 3.3.1)."""
+    out, tresc = [r], {'AUTOR', 'TYTUL', 'CZASOPISMO', 'NUMER_CZASOPISMA'}
+    for a, b, l in list(r['encje']):
+        t, od = out[-1], sum(len(x['text']) for x in out[:-1])
+        a -= od
+        if l != 'RODZAJ_DZIELA_ZALEZNEGO' or not relacja('', [r['text_caly' if 'text_caly' in r else 'text'][a + od:b]]):
+            continue
+        przed, po = [e for e in t['encje'] if e[1] <= a], [e for e in t['encje'] if e[0] >= a]
+        if tresc & {e[2] for e in przed} and tresc & {e[2] for e in po}:
+            r.setdefault('text_caly', r['text'])
+            out.append({**r, 'id': f"{r['id']}r{len(out)}", 'text': t['text'][a:], 'encje': [[x - a, y - a, z] for x, y, z in po], 'hasla': [], 'calostka': None, 'flagi': [], 'zob': None})
+            t['text'], t['encje'] = t['text'][:a], przed
+    for x in out:
+        x.pop('text_caly', None)
+    return out
+
+
+# druga część po kropce to zwykle podtytuł, a nie drugi utwór: „Rudin. Powieść”, „Serca za drutem. Wspomnienia z Sachsenhausen”
+PODTYTUL = re.compile(r'(?:Powie|Opowi|Baj[ek]|Baś|Wspomn|Fragm|Poemat|Humoresk|Szkic|Komedi|Nowel|Sztuk|Dramat|Satyr|Felieton|Reporta|Obraz|Legend|Akt|Cz|Rzecz|Wesoł|Mał[ay]\s|Zes?\s|Tom|Wybór|Studi|Wiersz|Pieśń|Piosenk|Śpiew|Apel|Dalszy|Dokończ)', re.I)
+NIE_CZESC = re.compile(r'(?:[TI]?ł?[łl]um|J[łl]ui?[nm]|Oprac?|Przeł|Przekł|Rys|Ilustr|Muz|Dod|Tyg|Świat Dzieci|Według|Wydawn|Przedm|Wstęp)', re.I)
+
+
+def rozdziel_wyliczenie(text, a, b, gatunek, dalej=False):
+    """„Twarze: Nieobecna. Augustyna. Marta” -> cztery tytuły; [] gdy to jeden tytuł. Nawiasy i cudzysłowy są nietykalne.
+
+    `dalej`: zaraz po tym tytule stoi następny, więc „Fraszki: Dowcip rówieśnik” zaczyna się nazwą cyklu."""
+    s = text[a:b]
+    if re.search(r'(?:^|\s)[IVX]+\.\s', s) or s.count('(') != s.count(')') or s.count('[') != s.count(']'):
+        return []
+    maska = re.sub(r'\([^()]*\)|\[[^\[\]]*\]|„[^„”]*”', lambda m: 'x' * len(m[0]), s)
+    ciecia = [(m.start() if m[0][0] == '.' and m[0][:2] != '..' else m.end(1), m.end())
+              for m in re.finditer(rf'((?<=[^\W\d_]{{3}})\.(?!\.)|\.\.\.|[?!…]+)\s+(?=[{U}„x\d])', maska)
+              if not re.fullmatch(r'(?:\[[^\]:]*\]|\([^)]*\))[\s.]*', s[m.end():])]  # „[Fragm.]” i dedykacja należą do tytułu
+    kropki = any(maska[x] == '.' and maska[x:x + 2] != '..' for x, _ in ciecia)
+    cz = list(zip([0] + [y for _, y in ciecia], [x for x, _ in ciecia] + [len(s)]))
+    naglowek = re.match(rf'[^:.]{{3,70}}:\s+(?=[{U}„x\d])', maska[:cz[0][1]])
+    if naglowek and not re.search(r'[^\W\d_]{3}', s[:naglowek.end()].split('[')[0]):  # samo „[Z tego cyklu:]”
+        naglowek = None
+    if not ciecia and not (dalej and naglowek):
+        return []
+    teksty = [s[x:y] for x, y in cz]
+    if any(len(t) > (140 if k == 0 and naglowek else 70) or NIE_CZESC.match(t) or not re.search(r'[^\W\d_]{2}', t) for k, t in enumerate(teksty)):
+        return []
+    if len(cz) == 2 and not naglowek and not re.match(r'\[Z tego cyklu', teksty[1]) and (
+            gatunek != 'Wiersz' or not kropki or PODTYTUL.match(re.sub(r'^\[[^\]]*\]\s*', '', teksty[1])) or teksty[0][0] == '['):
+        return []
+    if naglowek:
+        n = naglowek.end()
+        cz[0:1] = [(0, len(s[:n].rstrip(' :'))), (n, cz[0][1])]
+    out = []
+    for x, y in cz:
+        m = re.match(r'(?:\[[^\]]*:\]|\d{1,2}\.)\s*(?=\S)', s[x:y])  # „[Z tego cyklu:] Sen”, „2. Łuna nad miastem”
+        out.append([a + x + (m.end() if m else 0), a + y, 'TYTUL'])
+    return out
+
+
+def spis_zawartosci(text):
+    """„Wiersze wojenne: Pióro. Rozmowa. Żart. Świt” – rekord bez źródła, same tytuły utworów z tomu."""
+    m = re.match(r'[\W_]*(?:\[?[^\W\d][^:\]\[]{0,14}:\]\s*|(?:Cz\.\s?)?(?:\d{1,2}|[IVX]{1,4})[.:]\s+)?', text)
+    a, b = m.end(), len(text.rstrip(' .'))
+    s = re.sub(r'\([^()]*\)|\[[^\[\]]*\]', '', text[a:b])
+    if re.search(rf'(?<![\w])[{U}]\.\s?[{U}][{L}]{{2}}|\s—\s|\s{{2,}}[{U}]{{3}}|\b(?:nr|s|zob|Zob|ser|Seria)\b\.?\s?\d|\d{{4}}[^)]', s) or re.search(rf'[{U}]{{4,}}', s):
+        return []
+    e = rozdziel_wyliczenie(text, a, b, 'Proza')
+    return e if len(e) >= 4 and sum(':' in text[x:y] for x, y, _ in e) < 2 and max(y - x for x, y, _ in e[1:]) < 60 else []
+
+
 def draft(r):
     short = lambda f: f if len(f) <= 60 else f'{f[:25]}…{f[-20:]}'
     return ' ¦ '.join(f"{KOD[l]}={short(flat(r['text'][a:b]))}" for a, b, l in r['encje']) or '-'
@@ -126,7 +285,63 @@ def read_answers(path, recs):
     return good, bad
 
 
+def dokoncz(y, recs, n):
+    """Poprawki wspólne dla wszystkich roczników: źródła, relacje, wyliczenia tytułów."""
+    popraw = Poprawki(y, recs)
+    for r in recs:
+        if r['zrodlo'] == 'gramatyka':
+            r['encje'] = popraw(r['text'], r['encje'])
+        r['encje'] = popraw.uklad(r['text'], r['encje'])
+        if r['zrodlo'] == 'gramatyka' and r['powody']:
+            r['zrodlo'] = 'gramatyka (niepewne)'
+        n[r['zrodlo']] += 1
+    ile = len(recs)
+    if y in ROCZNIKI:
+        recs = sklej(recs, y == '1977')
+        popraw.licznik['kawałki przecięte w nawiasie, dołączone'] = ile - len(recs)
+        ile = len(recs)
+    recs = [x for r in recs for x in rozetnij_relacje(r)]
+    popraw.licznik['opisy wydzielone przy relacji'] = len(recs) - ile
+    nr = gatunek = None
+    for r in recs:
+        if r['nr'] != nr:
+            nr, gatunek = r['nr'], None
+        m = GATUNEK.match(r['text'])
+        gatunek = 'Wiersz' if m and m[1] == 'W' or 'Wiersz' in r['flagi'] else 'Proza' if m or 'Proza' in r['flagi'] else gatunek
+        typy = {l for *_, l in r['encje']}
+        if typy & {'AUTOR', 'RODZAJ_DZIELA_ZALEZNEGO', 'WYDAWNICTWO', 'MIEJSCE_WYDANIA'} or 'Review' in r['flagi']:
+            gatunek = None
+        if not r['encje'] and not r['zob']:
+            r['encje'] = spis_zawartosci(r['text'])
+            if r['encje']:
+                r['zawartosc'] = True
+                popraw.licznik['spis zawartości tomu'] += 1
+        elif gatunek:
+            for e in [e for e in r['encje'] if e[2] == 'TYTUL']:
+                i = r['encje'].index(e)
+                nowe = rozdziel_wyliczenie(r['text'], *e[:2], gatunek, r['encje'][i + 1:i + 2] and r['encje'][i + 1][2] == 'TYTUL')
+                if nowe:
+                    r['encje'][i:i + 1] = nowe
+                    popraw.licznik['wyliczenie rozdzielone na tytuły'] += 1
+    return recs, popraw.licznik
+
+
+def reguly(y):
+    """Rocznik spoza trójki: same reguły; rekordy z niepustym `powody` czekają na drugiego czytelnika (GLiNER)."""
+    n = Counter()
+    recs, licznik = dokoncz(y, convert(y), n)
+    assert all(r['text'][a:b].strip() for r in recs for a, b, _ in r['encje'])
+    PELNY.mkdir(exist_ok=True)
+    json.dump(recs, open(PELNY / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    print(y, dict(n), dict(licznik))
+
+
 def main(argv):
+    if argv[:1] == ['reguly']:
+        for y in argv[1:]:
+            assert y in POZOSTALE, y
+            reguly(y)
+        return
     if argv[:1] == ['sprawdz']:
         from pathlib import Path
         recs = {r['id']: r for y in ROCZNIKI for r in json.load(open(WYNIKI / f'gramatyka_{y}.json', encoding='utf-8'))}
@@ -153,16 +368,9 @@ def main(argv):
                         by[b.split(':')[0]]['zrodlo'] = 'gramatyka'
                 for rid, e in good.items():
                     by[rid].update(encje=split_numbers(by[rid]['text'], e), zrodlo='model (poprawione)')
-            popraw = Poprawki(y, recs)
-            for r in recs:
-                if r['zrodlo'] == 'gramatyka':
-                    r['encje'] = popraw(r['text'], r['encje'])
-                r['encje'] = popraw.uklad(r['text'], r['encje'])
-                if r['zrodlo'] == 'gramatyka' and r['powody']:
-                    r['zrodlo'] = 'gramatyka (niepewne)'
-                n[r['zrodlo']] += 1
+            recs, licznik = dokoncz(y, recs, n)
             json.dump(recs, open(WYNIKI / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
-            print(y, dict(n), 'odrzucone poprawki:', len(errs), dict(popraw.licznik))
+            print(y, dict(n), 'odrzucone poprawki:', len(errs), dict(licznik))
         return
     for d in ('trudne', 'odczyty'):
         (WYNIKI / d).mkdir(parents=True, exist_ok=True)
@@ -179,6 +387,26 @@ def main(argv):
 
 
 if __name__ == '__main__':
+    R = [{'nr': '1', 'text': t, 'hasla': [], 'calostka': None, 'flagi': [], 'zrodlo': 'gramatyka', 'powody': [], 'encje': align(t, e)} for t, e in (
+        ('Maryśka ze Śląska. [Pow', [('TYTUL', 'Maryśka ze Śląska'), ('ADNOTACJA', '[Pow')]), ('Fragm.:] Egzamin. Wici nr 51', [('TYTUL', 'Fragm.:] Egzamin'), ('CZASOPISMO', 'Wici'), ('NUMER_CZASOPISMA', 'nr 51')]),
+        ('Kot. Odra 2:3 [not', [('TYTUL', 'Kot'), ('CZASOPISMO', 'Odra'), ('NUMER_CZASOPISMA', '2:3')]), ('; z fot.]', [('ADNOTACJA', 'z fot.]')]), ('A. Odra 1:2 [polem.: B', []), ('Orka 20:5]', []))]
+    x = sklej(R, False)
+    assert [[r['text'][a:b] for a, b, _ in r['encje']] for r in x[:2]] == [['Maryśka ze Śląska', '[Pow. — Fragm.:]', 'Egzamin', 'Wici', 'nr 51'], ['Kot', 'Odra', '2:3', '[not; z fot.]']]
+    y = sklej([{**R[2], 'nr': '2'}, {'nr': '2', 'text': '; z fot.]. — Sum. Wić nr 4', 'hasla': [], 'calostka': None, 'flagi': [], 'zrodlo': 'gramatyka', 'powody': [], 'encje': [[2, 9, 'ADNOTACJA'], [13, 16, 'TYTUL'], [18, 21, 'CZASOPISMO'], [22, 26, 'NUMER_CZASOPISMA']]}], False)
+    assert [[r['text'][a:b] for a, b, _ in r['encje']] for r in y] == [['Kot', 'Odra', '2:3', '[not; z fot.]'], ['Sum', 'Wić', 'nr 4']]
+    assert len(x) == 4 and [r.get('luka') for r in x] == [1, 0, None, None]
     t = 'Od 13:7, 26:6; 49:7, 9'
     assert [t[a:b] for a, b, _ in split_numbers(t, [[3, len(t), 'NUMER_CZASOPISMA']])] == ['13:7', '26:6', '49:7, 9']
+    t = 'Szonert E. Kier. 28:11, [polem.:] Daniłowska J., 37:10 [odp.:] Szonert E., 38:1'
+    e = [[t.index(x, od), t.index(x, od) + len(x), l] for x, l, od in (('Szonert E.', 'AUTOR', 0), ('28:11', 'NUMER_CZASOPISMA', 0), ('[polem.:]', 'RODZAJ_DZIELA_ZALEZNEGO', 0), ('Daniłowska J.', 'AUTOR', 0),
+                                                                    ('37:10', 'NUMER_CZASOPISMA', 0), ('[odp.:]', 'RODZAJ_DZIELA_ZALEZNEGO', 0), ('Szonert E.', 'AUTOR', 60), ('38:1', 'NUMER_CZASOPISMA', 0))]
+    x = rozetnij_relacje({'id': 'q', 'text': t, 'encje': e, 'hasla': ['H'], 'calostka': t, 'flagi': [], 'zob': None})
+    assert [[r['text'][a:b] for a, b, _ in r['encje']] for r in x] == [['Szonert E.', '28:11'], ['[polem.:]', 'Daniłowska J.', '37:10'], ['[odp.:]', 'Szonert E.', '38:1']] and ''.join(r['text'] for r in x) == t
+    w = lambda t, g='Wiersz': [t[a:b] for a, b, _ in rozdziel_wyliczenie(t, 0, len(t), g)]
+    assert w('Twarze: Nieobecna. Augustyna. Marta') == ['Twarze', 'Nieobecna', 'Augustyna', 'Marta']
+    assert w('Nowe wiersze: Rozdroże. Wysokość świtu') == ['Nowe wiersze', 'Rozdroże', 'Wysokość świtu'] and w('Jan w Oleju. Powrót. Wolność', 'Proza') == ['Jan w Oleju', 'Powrót', 'Wolność']
+    assert not w('Rudin. Powieść') and not w('Epigram (Anthol. Palat. I cap. V 16)') and not w('Europo! Europo!') and not w('Na morzu. Iłum. Edward Martuszewski') and not w('Sen. Jawa', 'Proza') and not w('Oleandry i krew. [Fragm.]')
+    assert w('Drwiny. [Z tego cyklu:] Towar') == ['Drwiny', 'Towar'] and w('Powrót (Łódź): 1. Świt. 2. Rano nad miastem') == ['Powrót (Łódź)', 'Świt', 'Rano nad miastem']
+    t = 'Cz. 4. Fraszki i bajdy: Odpowiedź Morawskiemu. Dola piosenki. Spust w hucie'
+    assert [t[a:b] for a, b, _ in spis_zawartosci(t)] == ['Fraszki i bajdy', 'Odpowiedź Morawskiemu', 'Dola piosenki', 'Spust w hucie'] and not spis_zawartosci('Biblioteka dla Wszystkich. Seria 1, nr 4a, b.')
     main(sys.argv[1:])

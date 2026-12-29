@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Statystyki – Polska Bibliografia Literacka</title>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=7">
 <style>
   .stat { --page:#fff; --surface:#fff; --ink2:#5b5b58; --grid:#e2e8f0; --axis:#1d1d1b; --s1:#1d1d1b; --s2:#e00010; --s3:#8a8a86; --s4:#c9c9c5; --old:#a9a9a5; --hover:#f7fafc; }
   .card h2 { font:500 1.25rem/1.3 var(--display); margin:0 0 2px; }
@@ -42,11 +42,11 @@
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-  <a href="./" class="wordmark"><span class="nazwa">Polska<br>Bibliografia<br>Literacka</span></a>
-  <nav class="site-nav" aria-label="Główna"><a href="./">Katalog</a><a href="./?indeks=osoby">Indeksy</a><a href="statystyki.html" aria-current="page">Statystyki</a><a href="./?strona=dane">Dane</a></nav>
+  <a href="./" class="wordmark"><span class="nazwa">Polska <br>Bibliografia <br>Literacka</span></a>
+  <nav class="site-nav" aria-label="Główna"><a href="./">Katalog</a><a href="./?indeks=osoby">Indeksy</a><a href="statystyki.html" aria-current="page">Statystyki</a><a href="sparql.html">SPARQL</a><a href="./?strona=dane">Dane</a></nav>
 </div></header>
 <main class="wrap stat">
-  <div class="page-head" style="margin-bottom:0"><p class="label">Statystyki</p><h1>Bibliografia jako graf</h1><p>Kto pisał, o kim, gdzie drukowano i jak odczytano rekordy w rocznikach 1946, 1959 i 1977 (cz. II).</p></div>
+  <div class="page-head" style="margin-bottom:0"><p class="label">Statystyki</p><h1>Bibliografia jako graf</h1><p>Kto pisał, o kim i gdzie drukowano w rocznikach 1946, 1959 i 1977 (cz. II).</p></div>
   <div class="bar" id="controls">
     <div role="group" aria-label="Rocznik" id="years"></div>
     <div class="search"><input id="q" type="search" placeholder="Szukaj osoby, czasopisma, hasła…" autocomplete="off" aria-label="Szukaj w grafie"><div class="hits" id="hits" hidden></div></div>
@@ -60,8 +60,7 @@
     <section class="card"><h2>Kto tłumaczył, redagował, ilustrował</h2><p class="sub">Osoby w roli współpracownika.</p><div id="contrib"></div></section>
     <section class="card"><h2>Kto wydawał książki</h2><p class="sub">Wydawcy według liczby książek.</p><div id="publishers"></div></section>
     <section class="card"><h2>Gdzie wydawano książki</h2><p class="sub">Miejsca wydania.</p><div id="places"></div></section>
-    <section class="card"><h2>Jak odczytano rekordy</h2><p class="sub">Udział rekordów według sposobu odczytu.</p><div id="sources"></div></section>
-    <section class="card"><h2>Połączenia ze światem</h2><p class="sub">Trzy roczniki razem, niezależnie od filtra.</p><div id="links"></div></section>
+    <section class="card wide"><h2>Połączenia ze światem</h2><p class="sub">Trzy roczniki razem, niezależnie od filtra.</p><div id="links"></div></section>
     <section class="card wide"><h2>Co widać teraz, a czego nie było widać wcześniej</h2><p class="sub">Odsetek rekordów, w których rozpoznano dany element.</p><div id="coverage"></div></section>
     <section class="card wide"><h2>Jak czytać te liczby</h2>
       <ul id="notes"></ul></section>
@@ -69,7 +68,7 @@
 </main>
 <footer class="site-footer"><div class="wrap footer-top">
   <div><strong>Polska Bibliografia Literacka</strong>Retrokonwersja drukowanych roczników: 1946, 1959, 1977 (cz. II)</div>
-  <ul><li><a href="./">Katalog</a></li><li><a href="./?indeks=osoby">Indeksy</a></li><li><a href="statystyki.html">Statystyki</a></li><li><a href="./?strona=dane">Dane i metoda</a></li></ul>
+  <ul><li><a href="./">Katalog</a></li><li><a href="./?indeks=osoby">Indeksy</a></li><li><a href="statystyki.html">Statystyki</a></li><li><a href="sparql.html">SPARQL</a></li><li><a href="./?strona=dane">Dane i metoda</a></li></ul>
   <p>Wersja pilotażowa. Opisy odczytano automatycznie z OCR i nie zweryfikowano ich ręcznie. Mogą zawierać błędy.</p>
 </div></footer>
 <div id="tip" role="status"></div>
@@ -107,13 +106,7 @@ function draw() {
   drawSources(); drawCoverage(); drawProfile();
 }
 
-const SRC = [['gramatyka', 'gramatyka, pełne dopasowanie', 'var(--s1)'], ['model (poprawione)', 'model, poprawiona propozycja', 'var(--s2)'], ['model (potwierdzone)', 'model, propozycja bez zmian', 'var(--s3)'], ['gramatyka (niepewne)', 'niesprawdzone', 'var(--s4)']];
 function drawSources() {
-  const used = SRC.filter(([k]) => YEARS.some(y => S.zrodla[y][k]));
-  $('sources').innerHTML = `<div class="legend">${used.map(([, l, c]) => `<span><i style="background:${c}"></i>${l}</span>`).join('')}</div>` +
-    YEARS.filter(y => !year || y === year).map(y => { const t = Object.values(S.zrodla[y]).reduce((a, b) => a + b);
-      return `<div class="row" style="grid-template-columns:48px 1fr"><span>${y}</span><span class="stack">${used.map(([k, l, c]) => S.zrodla[y][k] ? `<i tabindex="0" data-tip="${y}: ${l}\n${fmt(S.zrodla[y][k])} rekordów (${pct(S.zrodla[y][k] / t)})" style="background:${c};flex:${S.zrodla[y][k]}"></i>` : '').join('')}</span></div>`; }).join('') +
-    `<details><summary>Tabela</summary><table><tr><th>Sposób</th>${YEARS.map(y => `<th class="num">${y}</th>`).join('')}</tr>${used.map(([k, l]) => `<tr><td>${l}</td>${YEARS.map(y => `<td class="num">${fmt(S.zrodla[y][k] || 0)}</td>`).join('')}</tr>`).join('')}</table></details>`;
 }
 
 const EL = {TYTUL:'tytuł', AUTOR:'autor', WSPOLAUTOR:'współpracownik', OZNACZENIE_RODZAJU_WSPOLPRACY:'rodzaj współpracy', CZASOPISMO:'czasopismo', NUMER_CZASOPISMA:'numer i strony', ADNOTACJA:'adnotacja', MIEJSCE_WYDANIA:'miejsce wydania', WYDAWNICTWO:'wydawnictwo', OPIS_FIZYCZNY:'opis fizyczny', NUMER_WYDANIA:'numer wydania', DATA_WYDANIA:'data wydania', RODZAJ_DZIELA_ZALEZNEGO:'rodzaj dzieła zależnego'};
@@ -186,7 +179,7 @@ const tip = (t, x, y) => { $('tip').textContent = t; $('tip').style.cssText = `o
 document.addEventListener('pointermove', e => { const t = e.target.closest?.('[data-tip]'); t ? tip(t.dataset.tip, e.clientX, e.clientY) : $('tip').style.opacity = 0; });
 document.addEventListener('focusin', e => { const t = e.target.closest('[data-tip]'); if (t) { const b = t.getBoundingClientRect(); tip(t.dataset.tip, b.left, b.bottom); } else $('tip').style.opacity = 0; });
 
-Promise.all(['katalog', 'podsumowanie'].map(f => fetch(`dane/${f}.json?v=2`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }))).then(([d, s]) => {
+Promise.all(['katalog', 'podsumowanie'].map(f => fetch(`dane/${f}.json?v=8`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }))).then(([d, s]) => {
   D = d; S = s; rowsOf = {}; keys = D.podmioty.map(e => fold(e[0] + ' ' + e[2].join(' ')));
   D.opisy.forEach((r, k) => { for (const i of new Set([...r[R.aut], ...r[R.wsp], r[R.tem], r[R.czas], r[R.wyd], ...r[R.msc]])) if (i >= 0) (rowsOf[i] ||= []).push(k); });
   $('years').innerHTML = [0, ...YEARS].map(y => `<button data-y="${y}">${y || 'Wszystkie'}</button>`).join(' ');

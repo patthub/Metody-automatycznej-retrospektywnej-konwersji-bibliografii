@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zapytania SPARQL – Polska Bibliografia Literacka</title>
+<link rel="stylesheet" href="style.css?v=7">
+<style>
+  .sparql { padding-bottom:64px; } .uklad { display:grid; grid-template-columns:280px minmax(0,1fr); gap:32px; }
+  .przyklady { display:flex; flex-direction:column; margin-top:10px; border-top:1px solid var(--line); }
+  .przyklady button { font:400 .95rem/1.35 var(--sans); text-align:left; padding:10px 0; border:0; border-bottom:1px solid var(--hair); background:none; color:inherit; cursor:pointer; }
+  .przyklady button:hover { color:var(--accent); } .przyklady button[aria-pressed=true] { font-weight:700; }
+  textarea { display:block; width:100%; min-height:300px; font:400 .95rem/1.5 var(--mono); padding:14px; border:1px solid var(--line); border-radius:0; color:inherit; background:var(--paper); resize:vertical; tab-size:2; }
+  .akcje { display:flex; flex-wrap:wrap; gap:12px 16px; align-items:center; margin:14px 0 24px; } .akcje .btn { padding:12px 28px; border:1px solid var(--line); }
+  .akcje .btn.jasny { background:var(--paper); color:var(--ink); } .akcje .btn.jasny:hover { background:var(--plate); } .akcje p { margin:0; }
+  .blad { color:var(--accent); white-space:pre-wrap; overflow-wrap:anywhere; } .tabela { overflow-x:auto; } .tabela table { width:100%; border-collapse:collapse; }
+  .tabela th, .tabela td { text-align:left; vertical-align:top; padding:8px 14px 8px 0; border-bottom:1px solid var(--hair); width:auto; overflow-wrap:anywhere; min-width:7ch; }
+  .tabela td a { white-space:nowrap; }
+  .tabela th { border-color:var(--line); white-space:nowrap; text-transform:none; letter-spacing:0; }
+  @media (max-width:860px) { .uklad { grid-template-columns:minmax(0,1fr); gap:24px; } }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a href="./" class="wordmark"><span class="nazwa">Polska <br>Bibliografia <br>Literacka</span></a>
+  <nav class="site-nav" aria-label="Główna"><a href="./">Katalog</a><a href="./?indeks=osoby">Indeksy</a><a href="statystyki.html">Statystyki</a><a href="sparql.html" aria-current="page">SPARQL</a><a href="./?strona=dane">Dane</a></nav>
+</div></header>
+<main class="wrap sparql">
+  <div class="page-head"><p class="label">Baza RDF</p><h1>Zapytania SPARQL</h1><p>Graf roczników 1946, 1959 i 1977 (cz. II): prawie milion trójek w Schema.org i SKOS, z połączeniami do Biblioteki Narodowej, VIAF i Wikidaty. Baza działa w Twojej przeglądarce. Pierwsze zapytanie pobiera ok. 13 MB i potrzebuje ok. 1 GB pamięci, więc najlepiej użyć komputera.</p></div>
+  <div class="uklad">
+    <aside><h2 class="label">Przykłady</h2><div class="przyklady" id="przyklady"></div></aside>
+    <section>
+      <label class="label" for="zapytanie">Zapytanie</label><textarea id="zapytanie" spellcheck="false" autocomplete="off" style="margin-top:10px"></textarea>
+      <div class="akcje"><button class="btn" id="uruchom">Uruchom</button><button class="btn jasny" id="przerwij" hidden>Przerwij</button><button class="btn jasny" id="csv" hidden>Pobierz CSV</button><p id="stan" role="status" class="muted">Ctrl+Enter lub ⌘+Enter też uruchamia zapytanie.</p></div>
+      <div class="tabela" id="wynik" tabindex="0" role="region" aria-label="Wyniki zapytania"></div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer"><div class="wrap footer-top">
+  <div><strong>Polska Bibliografia Literacka</strong>Retrokonwersja drukowanych roczników: 1946, 1959, 1977 (cz. II)</div>
+  <ul><li><a href="./">Katalog</a></li><li><a href="./?indeks=osoby">Indeksy</a></li><li><a href="statystyki.html">Statystyki</a></li><li><a href="sparql.html">SPARQL</a></li><li><a href="./?strona=dane">Dane i metoda</a></li></ul>
+  <p>Wersja pilotażowa. Opisy odczytano automatycznie z OCR i nie zweryfikowano ich ręcznie. Mogą zawierać błędy.</p>
+</div></footer>
+<noscript>Zapytania wymagają włączonej obsługi JavaScript.</noscript>
+<script src="sparql.js?v=1"></script>
+</body>
+</html>

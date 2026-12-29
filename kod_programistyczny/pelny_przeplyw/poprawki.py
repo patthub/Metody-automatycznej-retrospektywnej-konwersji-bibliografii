@@ -5,17 +5,23 @@ import re
 from collections import Counter
 
 from gramatyka import norm
-from nazwy import Skroty
+from nazwy import CZLONY, Skroty
 from graf import source_authority
-from osoby import L, SURNAME, U, Index, key
+from osoby import IDEM, L, SURNAME, U, Index, key
 
 IMIE = rf'[{U}][{L}]{{2,}}(?:\s[{U}](?:[{L}]+|\.))?'
 
 
 KRYPTONIM = rf'(?:[\[/][^\[\]]{{4,45}}[\]J/](?:\s?(?:[{U}][{L}]?\.\s?){{1,3}}|\s?\([^)]{{1,14}}\)|\s?[{U}{L}.-]{{1,10}}(?=[:\s]))?|\([^)]{{1,12}}\)|(?:[{U}][{L}]?\.\s?){{1,3}})'
 OSOBA = rf'{SURNAME}(?:-[{L}]{{3,}})?\s(?:{IMIE}(?:\s{SURNAME})?|[{U}][{L}]{{1,5}}\.(?:\s{SURNAME})?|(?:[{U}]\.\s?){{0,2}}[{U}]\.?)'
-RECENZJA = re.compile(rf'(?:^|(?<=[.!?)\]”…])|(?<=\s))\s*(Re[ce]c?\.(?:\s?(?:t|f|ks|teatr|film)\b\.?)?[\s.]*[:;r]?)\s*')
+RECENZJA = re.compile(rf'(?:^|(?<=[.!?)\]”…])|(?<=\s))\s*(R[ec][ce]c?\.(?:\s?(?:t|f|i|l|1|ks|teatr|film)\b\.?)?[\s.]*[:;r]?)\s*')
 ROLA = re.compile(rf'(Tł\.|Tłum\.|Reż\.|Przeł\.|Przekł\.|Oprac\.|Wyw[.,])\s?((?:[{U}][{L}]?\.\s?(?:k\s)?){{1,2}}{SURNAME}|{SURNAME}\s(?:[{U}]\.\s?)*[{U}]\.?)(?=[\s.:,^J]|$)')
+
+
+# pierwszy człon skrótu czasopisma, także w odczytach OCR
+GLOWA = re.compile(r'(?:Gł|Kal|Mł|Chł|Tyg|Now|Żołn|Dz|Przegl|Rocz|Pam|Biul|Tryb|Świetl|Kwart|Zesz|' + '|'.join(k for k, v in CZLONY.items() if v in ('Gł', 'Kal', 'Mł', 'Chł', 'Tyg', 'Now', 'Żołn')) + r')(?:\.\s?\w{2,6})?')
+PODPIS = re.compile(rf"(\[{SURNAME}\s+{IMIE}\??\]:?\s?(?:\([^)]*\)|\[[^\]]*\]|[^\s:\[]{{1,8}}(?:\s[^\s:]{{1,6}}){{0,2}})?|({SURNAME})[’']?\s+([{U}][{L}]{{2,}})\.?(?:\s[{U}][{L}]*\.?|\s1\.)?[’'7]?(?:,?\s\([^)]*\))?)\s?:\s+(?=\S)")
+NOTA = re.compile(r'(?<=[.)\]?!])\s+(Not|Spraw|Nekrolog|Wspomn\.\s?pośm|Wywiady|Wyw|Fel)$')
 
 
 class Poprawki:
@@ -38,7 +44,7 @@ class Poprawki:
 
     def wykaz(self, s):
         k = norm(s)
-        return bool(k) and (k in self.skroty.znane or len(k) > 2 and k in self.kartoteka)
+        return bool(k) and (bool(self.skroty.tytul(s)) or len(k) > 2 and k in self.kartoteka)
 
     def znane(self, s):
         return self.wykaz(s) or bool(self.skroty.blisko(s))
@@ -63,21 +69,73 @@ class Poprawki:
             return [[a, b, 'AUTOR']]
         if re.fullmatch(rf'[{U}]\.\s?{SURNAME}', s):
             return [[a, b, 'WSPOLAUTOR']]
-        return [[a, b, 'ADNOTACJA' if s[0].islower() and self.skroty.year == '1977' else 'TYTUL']]
+        return [[a, b, 'ADNOTACJA' if s[0].islower() and self.skroty.kody else 'TYTUL']]
+
+    def zrodlo_zamiast_ksiazki(self, text, out):
+        """„O buduj się Warszawo. Kai. Warsz. s. 118” – kalendarz, a nie książka wydana w Warszawie."""
+        typy = {e[2] for e in out}
+        if self.skroty.year != '1946' or 'CZASOPISMO' in typy or 'MIEJSCE_WYDANIA' not in typy:
+            return out
+        for m in re.finditer(r'[.,]?\s+((?:nr|s\.|z\.|R\.)\s?\d[\d/\s,—–:-]*(?:s\.\s?\d[\d\s,—–-]*)?)', text):
+            if any(l == 'ADNOTACJA' and a < m.start() < b for a, b, l in out):
+                continue
+            w0 = max(0, m.start() - 55)
+            for q in re.finditer(r'(?:^[;\s]*|[.!?)\]…”]\s+)(?=[^\W\d_])', text[w0:m.start()]):
+                p = w0 + q.end()
+                if m.start() - p > 5 and self.wykaz(text[p:m.start()]) and not (w0 and not q.start()):
+                    k = m.start(1) + len(re.sub(r'\D+$', '', m[1]))
+                    przed = [[a, b if b <= p and l != 'TYTUL' else a + len(text[a:min(b, p)].rstrip(' .')), l] for a, b, l in out if a < p]
+                    self.licznik['czasopismo zamiast miejsca i wydawcy'] += 1
+                    return [e for e in przed if e[1] > e[0]] + [[p, m.start(), 'CZASOPISMO'], [m.start(1), k, 'NUMER_CZASOPISMA']] + [e for e in out if e[0] >= k]
+        return out
 
     def uklad(self, text, ents):
         """Granice tytuł/recenzent/czasopismo sprawdzone wykazem skrótów."""
         def znak(nazwa):
             self.licznik[nazwa] += 1
-        out, i = sorted(list(e) for e in ents), 0
+        out, i = self.zrodlo_zamiast_ksiazki(text, sorted(list(e) for e in ents)), 0
+        m = IDEM.match(text)
+        if m and out and out[0][0] < m.end():  # samo „[Id.]” zostaje bez etykiety, autora wstawia graf
+            a, b, l = out.pop(0)
+            a = m.end() + len(text[m.end():]) - len(text[m.end():].lstrip(' :.'))
+            if b > a and text[a:b].strip(' .:'):
+                dwukropek = re.match(r'\s?:', text[m.end():])
+                k = re.search(r'\.\s+(?=[^\s.]+\s\d)', text[a:b]) if l == 'ADNOTACJA' and dwukropek else None
+                b = a + k.start() if k else b
+                out[:0] = [[a, a + len(text[a:b].rstrip(' .')) if dwukropek else b, 'TYTUL' if dwukropek else l]]
+            znak('[Id.] oddzielone od reszty opisu')
+        m = re.match(r"[\W_]*(?:J\s)?([^\W\d_][^:;,\[\]()]{0,24}?)\s?(?::|\.?\*\.)\s+(?=[^\W\d_a-z„])", text)
+        if m and out and out[0][2] == 'TYTUL' and out[0][0] < m.end() < out[0][1] and not any(e[2] == 'CZASOPISMO' for e in out) and self.wykaz(m[1]):
+            out[:1] = [[m.start(1), m.end(1), 'CZASOPISMO'], [m.end(), out[0][1], 'TYTUL']]  # „; Rob.: Huragan, nr 87; Urlop, nr 57”
+            znak('czasopismo podane przed tytułem')
         while i < len(out):
             a, b, l = out[i]
             if l == 'CZASOPISMO':
                 s = text[a:b]
                 poprz = out[i - 1] if i else None
+                for k in range(max(0, i - 3), i - 1):  # „BOGURODZICA ¦ Kai ¦ Naucz ¦ Pol. na Obczyźnie”
+                    if not self.skroty.kody and out[k][2] == 'TYTUL' and b - out[k][0] < 60 and self.wykaz(text[out[k][0]:b]):
+                        a = out[k][0]
+                        out[k:i + 1] = [[a, b, l]]
+                        i, s, poprz = k, text[a:b], None
+                        znak('początek skrótu przeniesiony z tytułu do czasopisma')
+                        break
+                if poprz and poprz[2] == 'TYTUL' and not self.skroty.kody and not text[poprz[1]:a].strip(' .'):  # „Na Zmartwychwstanie (1907 rok). Kai ¦ Ludowca”
+                    p0 = poprz[0]
+                    for m in re.finditer(r'(?:^|(?<=[.!?”)\]»…])\s+)(?=[^\W_])', text[p0:poprz[1]]):
+                        x = text[p0 + m.end():b]
+                        if len(x) < 60 and (self.wykaz(x) or GLOWA.fullmatch(text[p0 + m.end():poprz[1]].strip(' .')) and not (self.wykaz(s) and re.search(r'\w\W+\w', s))):
+                            out[i][0] = a = p0 + m.end()
+                            poprz[1] = p0 + len(text[p0:a].rstrip(' .'))
+                            if poprz[1] <= p0:
+                                out.pop(i - 1)
+                                i, poprz = i - 1, None
+                            znak('początek skrótu przeniesiony z tytułu do czasopisma')
+                            s = text[a:b]
+                            break
                 if poprz and poprz[2] == 'TYTUL' and not text[poprz[1]:a].strip(' .'):  # „Kościuszko. Tyg ¦ Poicsz.”
                     m = re.search(r'(?:^|(?<=[.!?”)\]»…])\s+)([^\W\d_][\w’]{0,11}\.?(?:\s?[^\W\d_][\w’]{0,6}\.)?)$', text[poprz[0]:poprz[1]])
-                    if m and not (self.skroty.year == '1977' and self.wykaz(s)) and (self.wykaz(text[poprz[0] + m.start(1):b]) or not self.znane(s) and self.skroty.blisko(text[poprz[0] + m.start(1):b])):
+                    if m and not (self.skroty.kody and self.wykaz(s)) and (self.wykaz(text[poprz[0] + m.start(1):b]) or not self.znane(s) and self.skroty.blisko(text[poprz[0] + m.start(1):b])):
                         out[i][0] = a = poprz[0] + m.start(1)
                         nowy = poprz[0] + len(text[poprz[0]:a].rstrip(' .'))
                         if nowy > poprz[0]:
@@ -88,9 +146,9 @@ class Poprawki:
                         znak('początek skrótu przeniesiony z tytułu do czasopisma')
                         s = text[a:b]
                 if not self.znane(s):
-                    for m in list(re.finditer(r'(?<=[\w)\]”^][.!?J])\s*(?=[^\W\d_a-z])|(?<=[!?])\s+|\.{3}\s*', s))[::-1 if self.skroty.year == '1977' else 1]:  # „Przegląd prasy. Kuźn”
+                    for m in list(re.finditer(r'(?<=[\w)\]”^][.!?J])\s*(?=[^\W\d_a-z])|(?<=[!?])\s+|\.{3}\s*', s))[::-1 if self.skroty.kody else 1]:  # „Przegląd prasy. Kuźn”
                         lewa, prawa = s[:m.start()].rstrip(' .') or s[:m.start()], s[m.end():]
-                        if self.wykaz(prawa) and (len(norm(prawa)) > 1 or self.skroty.year == '1977') and (re.search(rf'[{L}]{{4}}', lewa) or ROLA.match(lewa)) and not self.znane(lewa):
+                        if self.wykaz(prawa) and (len(norm(prawa)) > 1 or self.skroty.kody) and (re.search(rf'[{L}]{{4}}', lewa) or ROLA.match(lewa)) and not self.znane(lewa):
                             nowe = self.rozbij_poczatek(text, a, a + len(lewa), bool(i) and out[i - 1][2] == 'AUTOR')
                             out[i:i + 1] = nowe + [[a + m.end(), b, l]]
                             i += len(nowe)
@@ -105,11 +163,27 @@ class Poprawki:
                     out[i][2] = 'ADNOTACJA' if s.startswith(('sprost', 'z ')) else 'TYTUL'
                     znak('tytuł wzięty za czasopismo')
             i += 1
+        if out and out[0][2] == 'TYTUL' and not any(e[2] == 'AUTOR' for e in out):  # „Jabłonowski Władysław': Książka nie na czasie”
+            a, b, l = out[0]
+            m = PODPIS.match(text[a:b])
+            if m and (m[1][0] == '[' or key(m[3]) in self.imiona and key(m[2]) not in self.imiona and m[2].lower() not in self.pospolite):
+                out[0:1] = [[a, a + m.end(1), 'AUTOR'], [a + m.end(), b, l]]
+                znak('autor wyjęty z tytułu')
+        if len(out) > 1 and out[0][2] == 'AUTOR' and re.match(r'\s?:\s*\[Inc', text[out[0][1]:]) and re.fullmatch(rf'[{U}][{L}]+(?:\s[{U}{L}]{{2,}})+', text[out[0][0]:out[0][1]]) and key(text[out[0][0]:out[0][1]].split()[0]) not in self.nazwiska:  # „Marsz Mokotowa: [Inc.] Nie grają nam surmy…”
+            out[0][2] = 'TYTUL'
+            znak('tytuł wzięty za autora')
+        if self.skroty.year != '1946':
+            for i in range(len(out) - 1, -1, -1):  # „Zgon (1976). Not. TgP 4:7”
+                a, b, l = out[i]
+                m = NOTA.search(text[a:b]) if l == 'TYTUL' else None
+                if m:
+                    out[i:i + 1] = [[a, a + len(text[a:a + m.start()].rstrip(' .')), l], [a + m.start(1), b, 'ADNOTACJA']]
+                    znak('określenie notatki wydzielone z tytułu')
         # „Dożywocie. Rec. t.: Brzoza Jan: „Dożywocie” w Bytomiu”
         res = []
         for a, b, l in out:
             m = RECENZJA.search(text[a:b]) if l == 'TYTUL' else None
-            if not m or b - a < 8 or text[a] == '[' and text[b - 1] == ']':
+            if not m or b - a < 8 and m.end() < b - a or text[a] == '[' and text[b - 1] == ']':
                 res.append([a, b, l])
                 continue
             przed = text[a:a + m.start()].rstrip(' .')
@@ -120,16 +194,21 @@ class Poprawki:
             r0 = a + m.end()
             if r0 >= b:
                 continue
-            k = re.match(rf'({OSOBA}|{KRYPTONIM})\s*(?::\s*|\.?\s*$)', text[r0:b])
+            k = re.match(rf'({OSOBA}|{KRYPTONIM}|\[{OSOBA}\]\s?[^:]{{1,12}}?|[^\W\d_][\w.-]{{1,11}}(?=:))\s*(?::\s*|\.?\s*$)', text[r0:b])
             if k:
                 res.append([r0, r0 + k.end(1), 'AUTOR'])
                 r0 += k.end()
             if text[r0:b].strip(' .:'):
                 res.append([r0, b, 'TYTUL'])
-        out = res
+        out, nowe = res, []
         for x, y in zip(out, out[1:]):
             s, t = text[x[0]:x[1]], text[y[0]:y[1]]
-            if x[2] == 'TYTUL' and re.fullmatch(r'(?:Tłum|Tł|Reż|Przeł)\.?', s) and y[2] in ('TYTUL', 'AUTOR'):  # „Tłum. ¦ E. Martuszewski”
+            m = re.search(r'(?<=[\s.])Tłum\.?$', s) if x[2] == 'TYTUL' and y[2] == 'AUTOR' and t[0] == '[' else None
+            if m:  # „Praga. Tłum ¦ [Mieczysław Kofta] M. K.”
+                nowe.append([x[0] + m.start(), x[1], 'OZNACZENIE_RODZAJU_WSPOLPRACY'])
+                x[1], y[2] = x[0] + len(s[:m.start()].rstrip(' .')), 'WSPOLAUTOR'
+                znak('tłumacz wydzielony z tytułu')
+            elif x[2] == 'TYTUL' and re.fullmatch(r'(?:Tłum|Tł|Reż|Przeł)\.?', s) and y[2] in ('TYTUL', 'AUTOR'):  # „Tłum. ¦ E. Martuszewski”
                 x[2], y[2] = 'OZNACZENIE_RODZAJU_WSPOLPRACY', 'WSPOLAUTOR'
                 znak('tłumacz wydzielony z tytułu')
             elif x[2] == 'AUTOR' and re.match(r'Pamięci\s', s):
@@ -139,7 +218,7 @@ class Poprawki:
             if x[2] == 'AUTOR' and y[2] == 'CZASOPISMO' and re.fullmatch(rf'[{U}]\.', s) and m and not self.wykaz(t) and self.znane(t[m.end():]):  # „A. ¦ M. Ż.W-wy”
                 x[1], y[0] = y[0] + len(m[0].rstrip()), y[0] + m.end()
                 znak('inicjał przeniesiony z czasopisma do autora')
-        res = []
+        res, out = [], sorted(out + nowe)
         for a, b, l in out:
             m = ROLA.match(text[a:b]) if l == 'TYTUL' else None
             if m and len(text[a:b]) - m.end() < 8 or m and text[a + m.end():a + m.end() + 1] in ('.', ':'):  # „Rondo. Tł. A. Czerny”
@@ -229,4 +308,11 @@ if __name__ == '__main__':
         [('TYTUL', 'Zemsta'), ('RODZA', 'Rec. t.:'), ('AUTOR', 'Brzoza Jan'), ('TYTUL', 'O Zemście'), ('CZASO', 'Kuźn.')]
     assert g('Przegląd prasy. Kuźn. nr 1', [('Przegląd prasy. Kuźn.', 'CZASOPISMO')]) == [('TYTUL', 'Przegląd prasy'), ('CZASO', 'Kuźn.')]
     assert g('; Koniec świata, nr 62 s. 5', [('Koniec świata', 'CZASOPISMO')]) == [('TYTUL', 'Koniec świata')]
+    assert g('[W:] Na Zmartwychwstanie (1907 rok). Kai. Ludowca s. 153.', [('Na Zmartwychwstanie (1907 rok). Kai', 'TYTUL'), ('Ludowca', 'CZASOPISMO')]) == [('TYTUL', 'Na Zmartwychwstanie (1907 rok)'), ('CZASO', 'Kai. Ludowca')]
+    assert g('O buduj się Warszawo. Kai. Warsz. s. 118', [('O buduj się Warszawo', 'TYTUL'), ('Kai', 'TYTUL'), ('Warsz.', 'MIEJSCE_WYDANIA'), ('s. 118', 'OPIS_FIZYCZNY')]) == [('TYTUL', 'O buduj się Warszawo'), ('CZASO', 'Kai. Warsz'), ('NUMER', 's. 118')]
+    assert g('/Id.J: Nahum. Arg 26:15', [('/Id.J: Nahum', 'TYTUL'), ('Arg', 'CZASOPISMO')]) == [('TYTUL', 'Nahum'), ('CZASO', 'Arg')]
+    assert not IDEM.match('Idzie wiosna') and not IDEM.match('[Idzikowski J.]') and IDEM.match('[Id.J. KP 207:4') and IDEM.match('£ld.J. ŻW')
+    assert g('; Rob.: Huragan, nr 87 s. 4', [('Rob.: Huragan', 'TYTUL'), ('nr 87 s. 4', 'NUMER_CZASOPISMA')])[:2] == [('CZASO', 'Rob.'), ('TYTUL', 'Huragan')]
+    assert g('Zet. Cl. Wlkp. nr 1', [('Zet', 'TYTUL'), ('Cl.', 'TYTUL'), ('Wlkp.', 'CZASOPISMO')]) == [('TYTUL', 'Zet'), ('CZASO', 'Cl. Wlkp.')]
+    assert g("Jabłonowski Władysław': Książka. Kuźn.", [("Jabłonowski Władysław': Książka", 'TYTUL'), ('Kuźn.', 'CZASOPISMO')])[:2] == [('AUTOR', "Jabłonowski Władysław'"), ('TYTUL', 'Książka')]
     print('ok')
