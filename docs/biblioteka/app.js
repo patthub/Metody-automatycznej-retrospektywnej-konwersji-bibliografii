@@ -3,7 +3,6 @@
 const K = { rok: 0, nr: 1, rodzaj: 2, tytul: 3, aut: 4, wsp: 5, temat: 6, czas: 7, wyd: 8, msc: 9, numer: 10, rec: 11, uwagi: 12, fiz: 13, data: 14, podpis: 15, odczyt: 16, kol: 17, emisja: 18, mms: 19, gat: 20, druk: 21, utwor: 22, osob: 23, rel: 24 };
 const RODZAJ = ["Artykuł, tekst w czasopiśmie", "Wiersz", "Proza", "Książka", "Recenzja, polemika, omówienie", "Spektakl, audycja i inne"];
 const RODZAJ1 = ["Artykuł", "Wiersz", "Proza", "Książka", "Recenzja", "Spektakl, audycja lub inne"];
-const ODCZYT = ["Reguły (pełne dopasowanie)", "Model językowy, poprawione", "Model językowy, bez zmian", "Niesprawdzone"];
 const TYP = ["Osoba", "Instytucja lub wydawca", "Miejsce", "Czasopismo lub źródło", "Hasło rzeczowe"];
 const ETYKIETY = { ADNOTACJA: "adnotacja", AUTOR: "autor", CZASOPISMO: "czasopismo", DATA_WYDANIA: "data", MIEJSCE_WYDANIA: "miejsce", NUMER_CZASOPISMA: "numer, strony", NUMER_WYDANIA: "wydanie", OPIS_FIZYCZNY: "objętość", OZNACZENIE_RODZAJU_WSPOLPRACY: "rola", RODZAJ_DZIELA_ZALEZNEGO: "relacja", TYTUL: "tytuł", WSPOLAUTOR: "współtwórca", WYDAWNICTWO: "wydawca" };
 const TOM = { 1946: "1946", 1959: "1959", 1977: "1977 (cz. II)" };
@@ -22,6 +21,8 @@ const abc = new Intl.Collator("pl").compare;
 
 let E, O, T = null, L, wg, poKodzie, poAdresie, H;
 const nazwa = i => { const e = E[i]; return e[1] === 0 ? e[0].split(", ").reverse().join(" ") : e[0]; };
+// adres opisu, który okazał się dalszym ciągiem poprzedniego („[Pow. | Fragm.:] …”), prowadzi do tego poprzedniego
+function znajdz(a) { const m = a?.match(/^(\d{4}-\d+[a-z]?-)(\d+)$/); if (!m) return poAdresie.get(a); for (let n = +m[2]; n > Math.max(0, +m[2] - 4); n--) if (poAdresie.has(m[1] + n)) return poAdresie.get(m[1] + n); }
 const adres = r => `${r[K.rok]}-${r[K.nr]}-${r[K.kol]}`;
 const lp = i => `<a href="?podmiot=${E[i][9]}">${esc(nazwa(i))}</a>`;
 const daty = e => (e[6] || e[7] ? `${e[6] || "?"}–${e[7]}` : "");
@@ -64,10 +65,9 @@ const FASETY = {
   autor: { t: "Autor", w: r => r[K.aut] }, temat: { t: "Temat", w: tematy },
   czasopismo: { t: "Czasopismo", w: r => (r[K.czas] >= 0 ? [r[K.czas]] : []) }, wspol: { t: "Tłumacz, redaktor, ilustrator…", w: r => r[K.wsp] },
   wydawca: { t: "Wydawca", w: r => (r[K.wyd] >= 0 ? [r[K.wyd]] : []) }, miejsce: { t: "Miejsce wydania", w: r => r[K.msc] },
-  odczyt: { t: "Sposób odczytu", w: r => [r[K.odczyt]], n: v => ODCZYT[v], kod: v => v },
 };
 for (const f of Object.values(FASETY)) { f.n ??= nazwa; f.kod ??= v => E[v][9]; }
-const wartosc = (k, s) => (["rodzaj", "rok", "odczyt"].includes(k) ? (/^\d+$/.test(s) && FASETY[k].n(+s) ? +s : null) : poKodzie.get(s) ?? null);
+const wartosc = (k, s) => (["rodzaj", "rok"].includes(k) ? (/^\d+$/.test(s) && FASETY[k].n(+s) ? +s : null) : poKodzie.get(s) ?? null);
 
 function szukaj(P) {
   const q = terminy(P.get("q") || ""), pole = P.get("pole") in POLA && P.get("pole") ? P.get("pole") : "", h = H[pole];
@@ -159,7 +159,7 @@ function widokOpis(k) {
   const obok = wg.calostka.get(`${r[K.rok]}-${r[K.nr]}`).filter(i => i !== k && !recenzje.includes(i));
   const pola = [["Autor", auto.join(", ")], ["Współtwórcy", r[K.wsp].map(lp).join(", ")], ["Źródło", r[K.czas] >= 0 ? lp(r[K.czas]) : ""], ["Numer, strony", esc(r[K.numer])], ["Miejsce wydania", r[K.msc].map(lp).join(", ")],
     ["Wydawca", r[K.wyd] >= 0 ? lp(r[K.wyd]) : ""], ["Data w opisie", esc(r[K.data])], ["Wydanie, objętość", esc(r[K.fiz])], ["Emisja", esc(r[K.emisja])], ["Temat", tematy(r).map(lp).join(", ")],
-    ["Inny druk utworu", r[K.druk] ? `<a href="?opis=${adres(O[r[K.druk] - 1])}">${esc(O[r[K.druk] - 1][K.tytul])}</a>` : ""], ["Omawiany utwór", esc(r[K.utwor])], [r[K.rel] ? `Dotyczy (${r[K.rel].toLowerCase()})` : "Dotyczy", rec >= 0 && rec !== k ? `<a href="?opis=${adres(O[rec])}">${esc(tytul(O[rec])[0])}</a>` : ""], ["Adnotacja", esc(r[K.uwagi])], ["Gatunek (BN)", esc(r[K.gat])], ["Rocznik PBL", `<a href="?rok=${r[K.rok]}">${TOM[r[K.rok]]}</a>, poz. ${esc(r[K.nr])}`], ["Sposób odczytu", ODCZYT[r[K.odczyt]]]].filter(x => x[1]);
+    ["Inny druk utworu", r[K.druk] ? `<a href="?opis=${adres(O[r[K.druk] - 1])}">${esc(O[r[K.druk] - 1][K.tytul])}</a>` : ""], ["Omawiany utwór", esc(r[K.utwor])], [r[K.rel] ? `Dotyczy (${r[K.rel].toLowerCase()})` : "Dotyczy", rec >= 0 && rec !== k ? `<a href="?opis=${adres(O[rec])}">${esc(tytul(O[rec])[0])}</a>` : ""], ["Adnotacja", esc(r[K.uwagi])], ["Gatunek (BN)", esc(r[K.gat])], ["Rocznik PBL", `<a href="?rok=${r[K.rok]}">${TOM[r[K.rok]]}</a>, poz. ${esc(r[K.nr])}`]].filter(x => x[1]);
   document.title = `${t} – PBL`;
   app.innerHTML = `${gora(`<a href="?rodzaj=${r[K.rodzaj]}">${RODZAJ1[r[K.rodzaj]]}</a>`)}<main class="wrap"><div class="record-head"><p class="label">${r[K.rel] || RODZAJ1[r[K.rodzaj]]}</p><h1 tabindex="-1"${bez ? ' class="bez"' : ""}>${esc(t)}</h1>
     <p class="byline">${auto.join(", ")}</p><div class="meta-row label"><span>PBL ${TOM[r[K.rok]]}</span><span>poz. ${esc(r[K.nr])}</span>${r[K.czas] >= 0 ? `<span>${esc(nazwa(r[K.czas]))}</span>` : ""}</div></div>
@@ -250,11 +250,10 @@ function widokIndeks(P) {
 
 function widokDane() {
   document.title = "Dane i metoda – PBL";
-  const o = [0, 1, 2, 3].map(k => O.filter(r => r[K.odczyt] === k).length);
   app.innerHTML = `<main class="wrap"><div class="page-head"><p class="label">Dane otwarte</p><h1 tabindex="-1">Dane i metoda</h1><p>Katalog powstał z drukowanych roczników „Polskiej Bibliografii Literackiej”. Każdy opis jest też węzłem w grafie wiedzy (RDF, Schema.org i SKOS).</p></div><div class="tekst">
     <h2>Zapytania</h2><p>Graf można odpytywać w przeglądarce na stronie <a href="sparql.html">SPARQL</a>. Trudne opisy, które przeczytał model językowy, i przybliżone połączenia z Biblioteką Narodową są w nim oznaczone.</p>
     <h2>Pobieranie</h2><ul><li><a href="dane/graf.ttl.gz" download>Graf bibliografii</a> (Turtle, spakowany)</li><li><a href="dane/wzbogacenia.ttl.gz" download>Połączenia z Biblioteką Narodową, VIAF, Wikidatą i Geonames</a> (Turtle, spakowany)</li><li>Wyniki dowolnego wyszukiwania: przycisk „Pobierz CSV” w katalogu</li></ul>
-    <h2>Jak powstały opisy</h2><p>Tekst po OCR podzielono na rekordy, a w nich oznaczono elementy opisu. ${fmt(o[0])} opisów rozpoznały ścisłe reguły, a ${fmt(o[1] + o[2])} trudniejszych przeczytał model językowy (w ${fmt(o[1])} poprawił propozycję reguł). Sposób odczytu widać przy każdym opisie i można po nim filtrować.</p>
+    <h2>Jak powstały opisy</h2><p>Tekst po OCR podzielono na rekordy, a w nich oznaczono elementy opisu. Większość opisów rozpoznały ścisłe reguły, a trudniejsze przeczytał model językowy.</p>
     <h2>Czego się spodziewać</h2><ul><li>Opisów nie zweryfikowano ręcznie. W losowej próbce 102 opisów, przejrzanej po korektach, wyraźny błąd miało 10 (zwykle źle ucięty tytuł, błędny autor lub brak czasopisma).</li>
     <li>Utwory wydrukowane pod hasłem pisarza nie mają w tomie podanego autora. Autorstwo przypisano im na podstawie układu działu, więc pojedyncze teksty o pisarzu mogą figurować jako jego własne.</li><li>W recenzjach teatralnych autor sztuki jest tematem opisu, a autorem jest recenzent. Rozdzielono je tam, gdzie pozwalał na to zapis.</li><li>Część skrótów czasopism pozostała nierozpoznana. Są w <a href="?indeks=czasopisma&nierozpoznane=1">osobnym wykazie</a>.</li><li>Osoby połączono przez indeksy na końcu tomów. Imiennicy mogą być pomyleni, a warianty pisowni rozdzielone.</li><li>Adresy <code>${URI}…</code> to identyfikatory w grafie; jeszcze nie otwierają się w przeglądarce.</li><li>Rocznik 1977 obejmuje tylko część II. Skanów stron tu nie ma.</li></ul></div></main>`;
 }
@@ -263,8 +262,8 @@ function widokDane() {
 function pobierz(nazwaPliku, tresc, typ) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([tresc], { type: typ })); a.download = nazwaPliku; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
 function csv() {
   const pole = s => `"${String(s).replace(/^([=+\-@\t])/, "'$1").replaceAll('"', '""')}"`; // apostrof: arkusz nie potraktuje szumu OCR jako formuły
-  const w = biezace.map(k => { const r = O[k]; return [`${r[K.rok]}`, r[K.nr], RODZAJ1[r[K.rodzaj]], r[K.tytul], [...r[K.aut].map(i => E[i][0]), r[K.podpis]].filter(Boolean).join("; "), r[K.wsp].map(i => E[i][0]).join("; "), tematy(r).map(i => E[i][0]).join("; "), r[K.czas] >= 0 ? E[r[K.czas]][0] : "", r[K.numer], r[K.msc].map(nazwa).join("; "), r[K.wyd] >= 0 ? nazwa(r[K.wyd]) : "", r[K.data], r[K.fiz], r[K.uwagi], ODCZYT[r[K.odczyt]], location.origin + location.pathname + "?opis=" + adres(r)].map(pole).join(","); });
-  pobierz("pbl-wyniki.csv", "\ufeff" + ["rocznik,pozycja,rodzaj,tytuł,autor,współtwórcy,temat,czasopismo,numer,miejsce,wydawca,data,objętość,adnotacja,odczyt,adres", ...w].join("\r\n"), "text/csv");
+  const w = biezace.map(k => { const r = O[k]; return [`${r[K.rok]}`, r[K.nr], RODZAJ1[r[K.rodzaj]], r[K.tytul], [...r[K.aut].map(i => E[i][0]), r[K.podpis]].filter(Boolean).join("; "), r[K.wsp].map(i => E[i][0]).join("; "), tematy(r).map(i => E[i][0]).join("; "), r[K.czas] >= 0 ? E[r[K.czas]][0] : "", r[K.numer], r[K.msc].map(nazwa).join("; "), r[K.wyd] >= 0 ? nazwa(r[K.wyd]) : "", r[K.data], r[K.fiz], r[K.uwagi], location.origin + location.pathname + "?opis=" + adres(r)].map(pole).join(","); });
+  pobierz("pbl-wyniki.csv", "\ufeff" + ["rocznik,pozycja,rodzaj,tytuł,autor,współtwórcy,temat,czasopismo,numer,miejsce,wydawca,data,objętość,adnotacja,adres", ...w].join("\r\n"), "text/csv");
 }
 const opisDo = r => ({ t: tytul(r)[0], a: r[K.aut].map(i => E[i][0]), c: r[K.czas] >= 0 ? nazwa(r[K.czas]) : "", w: r[K.wyd] >= 0 ? nazwa(r[K.wyd]) : "", m: r[K.msc].map(nazwa).join(", "), n: `Polska Bibliografia Literacka ${TOM[r[K.rok]]}, poz. ${r[K.nr]}`, u: location.origin + location.pathname + "?opis=" + adres(r) });
 function bib(r) {
@@ -280,7 +279,7 @@ function ris(r) {
 function pokaz() {
   const P = new URLSearchParams(location.search), brak = t => { document.title = "Nie znaleziono – PBL"; app.innerHTML = `${gora("Nie znaleziono")}<main class="wrap"><div class="page-head"><h1 tabindex="-1">Nie znaleziono</h1><p>${t} <a href="./">Wróć do katalogu.</a></p></div></main>`; };
   let nav = "szukaj";
-  if (P.has("opis")) { const k = poAdresie.get(P.get("opis")); k == null ? brak("Nie ma takiego opisu.") : widokOpis(k); }
+  if (P.has("opis")) { const k = znajdz(P.get("opis")); k == null ? brak("Nie ma takiego opisu.") : widokOpis(k); }
   else if (P.has("podmiot")) { const i = poKodzie.get(P.get("podmiot")); nav = "indeks"; i == null ? brak("Nie ma takiej osoby, czasopisma ani hasła.") : widokPodmiot(i); }
   else if (P.has("indeks")) { nav = "indeks"; widokIndeks(P); }
   else if (P.get("strona") === "dane") { nav = "dane"; widokDane(); }
@@ -310,7 +309,7 @@ document.addEventListener("submit", e => {
 });
 addEventListener("popstate", pokaz);
 
-const json = f => fetch(`dane/${f}.json?v=5`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
+const json = f => fetch(`dane/${f}.json?v=8`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
 json("katalog").then(d => {
   E = d.podmioty; O = d.opisy;
   poKodzie = new Map(E.map((e, i) => [e[9], i])); poAdresie = new Map(O.map((r, k) => [adres(r), k]));
@@ -325,7 +324,7 @@ json("katalog").then(d => {
   });
   indeksuj(); pokaz();
   return json("teksty").then(d => { T = d.teksty; L = d.etykiety; indeksuj();
-    const P = new URLSearchParams(location.search), k = poAdresie.get(P.get("opis"));
+    const P = new URLSearchParams(location.search), k = znajdz(P.get("opis"));
     if (k != null) $("zapis").innerHTML = zapis(k);
     // nie przerywaj pisania: odśwież tylko, gdy pole wyszukiwania jest nieaktywne
     else if (![...P.keys()].some(x => ["podmiot", "indeks", "strona"].includes(x)) && document.activeElement?.tagName !== "INPUT") { const y = scrollY; pokaz(); scrollTo(0, y); } });
