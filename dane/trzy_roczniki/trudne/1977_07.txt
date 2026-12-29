@@ -1,0 +1,460 @@
+1977-04485-1 ~ 9102. P: Utracone schronienie. Tł. K. i W. Chabasińscy. LitŚ 1:58—69.  Literatura rumuńska
+   T=Utracone schronienie. Tł. K. i W. Chabasińscy ¦ C=LitŚ ¦ N=1:58—69
+1977-04487 ~ Balota N.: Pisarz a obieg wartości we  współczesnej kulturze rumuńskiej. Tł. z franc. A. Szymanowski. Po 8:31—9 fz not o aut. art., s. 83j
+   A=Balota N. ¦ T=Pisarz a obieg wartości w…ranc. A. Szymanowski ¦ C=Po ¦ N=8:31—9 ¦ Z=fz not o aut. art., s. 83j
+1977-04488 ~ /^Bieńkowska D.J db: Postawy twórcze dramaturgii rumuńskiej. D 1:181—4 spraw, z art V. Silvestru w /Teatru! J
+   A=/^Bieńkowska D.J db ¦ T=Postawy twórcze dramaturgii rumuńskiej ¦ C=D ¦ N=1:181—4
+1977-04489 ~ Doinas S. A.: Poeci rumuńscy a folklor. Oprać, A. Tchorzewski J A. T.^Po 8:60—8
+   A=Doinas S. A. ¦ T=Poeci rumuńscy a folklor. Oprać, A. Tchorzewski J A. T.^Po ¦ N=8:60—8
+1977-04494 ~ Boża króv,ka. Panienka. Tł. M. Wawrz-kiewicz. Nigdy jesień... Przez dwie noce. Tł. A. Borowicz. Po 8:5—7 [znoi, s. 83 J
+   T=Boża króv,ka. Panienka ¦ R=Tł. ¦ W=M. Wawrz-kiewicz ¦ R=Tł. ¦ W=A. Borowicz ¦ C=Po ¦ N=8:5—7 ¦ Z=[znoi, s. 83 J
+1977-04497 ~ Akt fosforyzujący. Autoportret w czasie. Tł. D. Bieńkowska. _Po 8:23 /z not., s. 83 J
+   T=Akt fosforyzujący ¦ T=Autoportret w czasie ¦ R=Tł. ¦ W=D. Bieńkowska ¦ N=8:23 ¦ Z=/z not., s. 83 J
+1977-04498 ~ Elegia 1. Tł. I. Harasimowicz. L I 2:9
+   T=Elegia 1 ¦ R=Tł. ¦ W=I. Harasimowicz ¦ N=2:9
+1977-04501 ~ Wiatr. Tł. I. Harasimowicz. 4^12:8 /druk. w zw. ze śmiercią w czasie trzęsienia ziemi
+   T=Wiatr ¦ R=Tł. ¦ W=I. Harasimowicz ¦ N=12:8 ¦ Z=/druk. w zw. ze śmiercią w czasie trzęsienia ziemi
+1977-04503 ~ Dekoracja. Tł. A. Tchorzewski. Nuta wiosenna. Ołów zimy. Tł. /B. DrozdowskiJ bd. Po, 8:7-8 [z not, s. 83j.
+   T=Dekoracja ¦ R=Tł. ¦ W=A. Tchorzewski ¦ C=Po ¦ N=8:7-8 ¦ Z=[z not, s. 83j.
+1977-04506 ~ Arka. Z godziny wywodzi się głębia... Tł. J. Mar. Paw. Tł. /B. Drozdowski Jbd. Z godziny... Tł. Z. Jerzyna. Po 8:8—10 [z not, S
+   T=Arka ¦ T=Z godziny wywodzi się głębia... ¦ R=Tł. ¦ W=J. Mar ¦ R=Tł. ¦ W=Z. Jerzyna ¦ C=Po ¦ N=8:8—10 ¦ Z=[z not, S
+1977-04509 ~ Anna Kelemen. Tł. D. Bieńkowska. Młodzieńcem przybyłem znak Kriszu. Tł. Z. Jerzyna. Rozmowa ze Śmiercią. Tł. W. Zechenter. _Po 8:25-7 [z not, s. 84J.
+   T=Anna Kelemen ¦ R=Tł. ¦ W=D. Bieńkowska ¦ R=Tł. ¦ W=Z. Jerzyna ¦ R=Tł. ¦ W=W. Zechenter ¦ N=8:25-7 ¦ Z=[z not, s. 84J
+1977-04511 ~ Szp: Tł. R. Florans: Co on robi w niedzielę. Och, jakie to ciekawe, 8:15
+   T=Szp ¦ R=Tł. ¦ W=R. Florans ¦ N=8:15
+1977-04513 ~ Cisza. Tł. W. Piechocki. Dajcie mi wasze ciało o góry. Tł. J. Prokop. LitŚ 2:4-5
+   T=Cisza ¦ R=Tł. ¦ W=W. Piechocki ¦ R=Tł. ¦ W=J. Prokop ¦ C=LitŚ ¦ N=2:4-5
+1977-04514 ~ Cudowne ziarno. Pejzaż transcendentalny. Tł. K. Gąsiorowski. Czterowiersz. Tł. D. Bieńkowska. Góry, dajcie mi swą postać. Tł. I. Harasimowicz i W. Jesionowska /uzup. nazw, tł., Pp78 1:104 J. Lato. Tł. I. Harasimowicz. Po 8:10-3 /z not., s. 84j.
+   T=Cudowne ziarno ¦ T=Pejzaż transcendentalny ¦ R=Tł. ¦ W=K. Gąsiorowski ¦ R=Tł. ¦ W=D. Bieńkowska ¦ R=Tł. ¦ W=I. Harasimowicz ¦ W=W. Jesionowska ¦ R=Tł. ¦ W=I. Harasimowicz ¦ C=Po ¦ N=8:10-3 ¦ Z=/z not., s. 84j.
+1977-04516 ~ Ptak. Tł. D. Bieńkowska. Ze wsi. Tł. A. Borowicz.^o 8:27—8 [z not., s. 84j.
+   T=Ptak ¦ R=Tł. ¦ W=D. Bieńkowska ¦ R=Tł. ¦ W=A. Borowicz ¦ N=8:27—8 ¦ Z=[z not., s. 84j.
+1977-04518 ~ Kogut /proza poet^J. Prometeusz. Tł. U. Usakowska. Po 8:28—9 /z not., s. 84J. •  BARBU EUGEN  BOUREANU RADU
+   T=Kogut /proza poet^J. Prometeusz ¦ R=Tł. ¦ W=U. Usakowska ¦ C=Po ¦ N=8:28—9 ¦ Z=/z not., s. 84J. •  BARBU EUGEN  BOUREANU RADU
+1977-04521 ~ Czarna komoda. Tł. i post.: D. Bieńkowska. Wyd. 2 Wwa, PIW, s. 537.
+   T=Czarna komoda. Tł. i post.: D. Bieńkowska ¦ E=Wyd. 2 ¦ M=Wwa ¦ P=PIW ¦ F=s. 537
+1977-04524 ~ Śnieżne skrzydła £~Aripi de zapadaj. [Pow.J. Tł. D. Bieńkowska. II. Z. Łoskot. Wwa, NK, s. 418. Klub 7 Przygód.
+   T=Śnieżne skrzydła £~Aripi de zapadaj ¦ Z=[Pow.J. Tł. D. Bieńkowska…418. Klub 7 Przygód.
+1977-04527 ~ Geneza. Łza czasu. Nocna droga. Tajemnica orchidei. Tł. D. Bieńkowska. Fk 16:6 fznot. i fotj
+   T=Geneza ¦ T=Łza czasu ¦ T=Nocna droga ¦ T=Tajemnica orchidei ¦ R=Tł. ¦ W=D. Bieńkowska ¦ C=Fk ¦ N=16:6
+1977-04533 ~ Poezje. Wybór oprać, i wstępem poprzedził S. R. Dobrowolski. Wyd. 2 Wwa, PIW, s. 105, nlb. 7. Bibl. Poetów.  Tłumacze:J D. Czara-Stec, S. R. Dobrowolski, K Iłłakowi-czówna, A Kamieńska, A. Kozłowski, W. Lewik, L Lewin, J. Roman, W. Słobodnik, A Słucki, E. Zegadłowicz.
+   T=Poezje. Wybór oprać, i wstępem poprzedził S. R. Dobrowolski ¦ E=Wyd. 2 ¦ M=Wwa ¦ P=PIW ¦ F=s. 105, nlb. 7
+1977-04534 ~ Nicolescu V.: E.: logos i wizja. Tł. z franc. A. Ciemiakó wna. JJg, 8:14-21.
+   A=Nicolescu V. ¦ T=E.: logos i wizja. Tł. z franc. A. Ciemiakó wna ¦ C=JJg ¦ N=8:14-21
+1977-04536 ~ Tł. T. Truszkowska: Pamięć gwiazd. Pustynia. ŻL 46:9
+   R=Tł. ¦ W=T. Truszkowska ¦ C=ŻL ¦ N=46:9
+1977-04537-1 ~ GOMA PAUL
+   T=GOMA PAUL
+1977-04543 ~ Ptaki £pow., fragm. J Wojna nerwów. Tł. J. Wrzoskowa.J-12:8/"druk. w zw. ze śmiercią w czasie trzęsienia ziemi
+   T=Ptaki £pow., fragm. J Wojna nerwów ¦ R=Tł. ¦ W=J. Wrzoskowa ¦ C=J- ¦ N=12:8 ¦ Z=/"druk. w zw. ze śmiercią w czasie trzęsienia ziemi
+1977-04544 ~ ; nota o aut.: D. Bieńkowska J 15:12-5.
+   T=nota o aut.: D. Bieńkowska J ¦ N=15:12-5
+1977-04545 ~ Tylko tyle. We wszystkim. Tł. I. Harasi-mowicz.^Po 8:58 [z not, s. 85J.
+   T=Tylko tyle ¦ T=We wszystkim ¦ R=Tł. ¦ W=I. Harasi-mowicz ¦ N=8:58 ¦ Z=[z not, s. 85J
+1977-04546 ~ Epitafium I. Portret. Tł. A. Tchorzewski. Jestem duchem głębin. Tł. U. Usakowska. Po, 8:59 £z not, s. 85J-
+   T=Epitafium I. Portret ¦ R=Tł. ¦ W=A. Tchorzewski ¦ R=Tł. ¦ W=U. Usakowska ¦ C=Po ¦ N=8:59 ¦ Z=£z not, s. 85J-
+1977-04549 ~ Mozart. Tł. U. Usakowska. Portret Tł. A. Tchorzewski.^^8:69—70 [z not, s. 85J.
+   T=Mozart ¦ R=Tł. ¦ W=U. Usakowska ¦ R=Tł. ¦ W=A. Tchorzewski ¦ N=8:69—70 ¦ Z=[z not, s. 85J
+1977-04550 ~ Przed dalekim rejsem. Tł. B. Zagała. Św^  34:540-1.
+   T=Przed dalekim rejsem ¦ R=Tł. ¦ W=B. Zagała ¦ N=34:540-1
+1977-04551 ~ Anastazja Duios Anastasia treceaj. /"PowJ. Tł. Z. Szuperski. Kr., WL, s. 97
+   T=Anastazja Duios Anastasia treceaj. /"PowJ. ¦ R=Tł. ¦ W=Z. Szuperski ¦ M=Kr. ¦ P=WL ¦ F=s. 97
+1977-04553 ~ Mętrak K. KyL32:6.
+   T=Mętrak K. KyL32:6
+1977-04556 ~ ; nota o aut: D. Bieńkowska, s. 8j.
+   T=nota o aut: D. ¦ C=Bieńkowska ¦ N=s. 8j
+1977-04560 ~ Byk morski /"Taurul MariiJ. /PowJ. Tł. J. Wrzoskowa. 11. J. Kotarba. Wwa, NK, s. 183
+   T=Byk morski /"Taurul MariiJ. /PowJ. ¦ R=Tł. ¦ W=J. Wrzoskowa ¦ M=Wwa ¦ P=NK ¦ F=s. 183
+1977-04565 ~ Zajazd Anusi: Kobyłka u płotu... hospodara. Haralamb. Tł. S. Wawrzkowicz. jlj.tŚ, 2:20-37.
+   T=Zajazd Anusi: Kobyłka u płotu... hospodara. Haralamb ¦ R=Tł. ¦ W=S. Wawrzkowicz ¦ N=2:20-37
+1977-04566 ~ Zajazd Anusi (druk. JJtŚ nr 2). Manolescu N.: Świat fikcji u S. Tł. S. Bik. LitŚ. 2:38^11.
+   T=Zajazd Anusi (druk. JJtŚ ….: Świat fikcji u S. ¦ R=Tł. ¦ W=S. Bik ¦ C=LitŚ. ¦ N=2:38
+1977-04568 ~ Historioterapia. Kobieta. Tł. Z. Szuperski ŻL 36:5
+   T=Historioterapia ¦ T=Kobieta ¦ R=Tł. ¦ W=Z. Szuperski ¦ N=36:5
+1977-04573 ~ Zielony liść. Tł. A. Nawrocki NW 16:8
+   T=Zielony liść ¦ R=Tł. ¦ W=A. Nawrocki ¦ N=16:8
+1977-04575 ~ ; NW 16:8 fznotj.
+   C=NW ¦ N=16:8
+1977-04576 ~ P. [Posłowie do książki „Młodość Don QuijotaJ. Tł. A. TchórzewskiJ A. T. Po 8:75-7 /nt własnego stosunku do poezji
+   T=P. ¦ Z=[Posłowie do książki „Mło…. TchórzewskiJ A. T. ¦ C=Po ¦ N=8:75-7 ¦ Z=/nt własnego stosunku do poezji
+1977-04582 ~ Góry z marzeń. Tł. I. Harasimowicz. Podróż. Poemat pływaka. Przemiana. Tł. D. Bieńkowska. £2.8:80—2 /~z noL, s. 85J.  UTAN TIBERIU  WLCANESCU ROMULUS
+   T=Góry z marzeń ¦ R=Tł. ¦ W=I. Harasimowicz ¦ R=Tł. ¦ W=D. Bieńkowska ¦ N=8:80—2 ¦ Z=/~z noL, s. 85J
+1977-04584-1 ~ 9175. W: Oda do poranka. Tł. U. Usakowska.^Po 8:83 fz not., s. 85J.  Literatura salwadorska
+   T=Oda do poranka ¦ R=Tł. ¦ W=U. Usakowska ¦ N=8:83 ¦ Z=fz not., s. 85J
+1977-04587 ~ Tł. W. Kania: Pieśń o Bożym Narodze  niu. TgP 51/52:1
+   R=Tł. ¦ W=W. Kania ¦ C=TgP ¦ N=51/52:1
+1977-04589 ~ Piasek i piana ffragm.:J Winny jesteś wszystko wszystkim. Tł. z niem. K. Wojtowicz. WDr 4:86—9 [z not.J
+   T=Piasek i piana ffragm.:J …z niem. K. Wojtowicz ¦ C=WDr ¦ N=4:86—9 ¦ Z=[z not.J
+1977-04590 ~ Le Prophete ffragm.J Małżeństwo. Dzieci. Dar. Wolność. Śmierć. Tł. z pizekł. franc. K. Konarska-Łosiowa. Wź 3:3—8 [z not.J.
+   T=Le Prophete ffragm.J Małż… K. Konarska-Łosiowa ¦ C=Wź ¦ N=3:3—8 ¦ Z=[z not.J
+1977-04592 ~ Wschodnie zaślubiny. Tł. M. Tunkins. LitŚ 6:104-11. ^11^  Literatura szwajcarska  CZASOP1ŚM1ENNICTWD  DUR RENM ATT FRIEDRICH
+   T=Wschodnie zaślubiny ¦ R=Tł. ¦ W=M. Tunkins ¦ C=LitŚ ¦ N=6:104-11
+1977-04593 ~ Welt im Wort. Adamski M. ĄUWr 373:193-5 Dornów, nr 1-3 J.
+   T=Welt im Wort. Adamski M. ĄUWr 373:193-5 Dornów ¦ N=nr 1-3
+1977-04597 ~ Zielony Henryk. Tł. £z niem.J. 1. Czerma-kowa. T. 1-2. Wyd. 2. Wwa, PIW, s. 394
+   T=Zielony Henryk. Tł. £z niem.J. 1. Czerma-kowa. T. 1-2 ¦ E=Wyd. 2. ¦ M=Wwa ¦ P=PIW ¦ F=s. 394
+1977-04602 ~ Umiński Z. 39:10.
+   A=Umiński Z. ¦ N=39:10
+1977-04603 ~ 9189/9190. Szewczyk W.J Kora. Pgl nr 3 okł. ffeLj
+   T=9189/9190. Szewczyk W.J Kora ¦ C=Pgl ¦ N=nr 3
+1977-04607 ~ Wywiad. Sauerland K. Tł. A. Wołkowicz. JL 42:11 [m. in. nt. zag. istnienia odrębnej lit. szwajc.
+   Q=Wywiad ¦ T=Sauerland K. ¦ R=Tł. ¦ W=A. Wołkowicz ¦ C=JL ¦ N=42:11 ¦ Z=[m. in. nt. zag. istnienia odrębnej lit. szwajc.
+1977-04611 ~ Koczy K. PgM6:l 2
+   T=Koczy K. PgM6:l 2
+1977-04612 ~ Rajska 1J Mól. WdW
+   T=Rajska 1J Mól. WdW
+1977-04614 ~ Walc L LitŚ 6:362 JnotJ-K19:13 Jnot.J.  Literatura szwedzka
+   T=Walc L LitŚ ¦ N=6:362 ¦ Z=JnotJ-K19:13 Jnot.J
+1977-04615 ~ Kwiatkowski P.: Blaski i cienie stabilizacji. L 18:4 ^sytuacja w kult, szwedz.J
+   A=Kwiatkowski P. ¦ T=Blaski i cienie stabilizacji ¦ C=L ¦ N=18:4
+1977-04617 ~ /Jd.j: Przybliżanie szwedzkiej literatury. ŻWy 182:1—2 fwyw. z tłumaczem
+   T=/Jd.j: Przybliżanie szwedzkiej literatury ¦ C=ŻWy ¦ N=182:1—2
+1977-04620 ~ Liryka szwedzka. Oprać. Ł. Winiarski. Londyn 1975.
+   T=Liryka szwedzka. Oprać. Ł. Winiarski ¦ M=Londyn ¦ D=1975
+1977-04623 ~ Przekłady wierszy poetek szwedzkich. Witryna poetycka OKS „Od Nowa” Klub „Nurt” prezentowana 8 III 1977. Red.: W. Gawłowski, J. K. Adamkiewicz. Wstęp: Autorzy przekładów. jB.m.w., n.J, s. 36, powiel.  Wiersze autorekj I. Arvidsson, K. Boye, I. Granlund, E. Lindqvist, J. Qvarnstrom, M. Renberg, E. Sódergran, M. Winę
+   T=Przekłady wierszy poetek …zentowana 8 III 1977 ¦ R=Red. ¦ W=W. Gawłowski ¦ W=J. K. Adamkiewicz ¦ C=J ¦ N=s. 36
+1977-04624 ~ /TłumaczeJ G. Drewniak, A. Krajewski-Bola, E. Niewiarowska, Ł. Winiarski.
+   T=/TłumaczeJ G. Drewniak, A…rowska, Ł. Winiarski
+1977-04625 ~ Współczesna poezja szwedzka. Witryna poetycka OKS „Od Nowa” prezentowana dn. 21 IV 1977. Red.: W. Gawłowski, J. K. Adamkiewicz. JB.m.w., n.J, s. 80, powiel.  ^Wiersze au torowej E. Błomberg, K. Boye, E. Diktonius, G. Ekelbf, V. Ekelund, N. Ferlin, L Forsell, I. Granlund, H. Gullberg, L. Hulden, B. T. Kallifatides, B. Norman, B. Setter-lind, Ó. Sjóstrand, E. Stidergran, R. Strómberg, S. Widerberg
+   T=Współczesna poezja szwedz…owana dn. 21 IV 1977 ¦ R=Red. ¦ W=W. Gawłowski ¦ W=J. K. Adamkiewicz ¦ C=J ¦ N=s. 80
+1977-04626 ~ Tłumacze J G. Drewniak, E. Niewiarowska.
+   T=Tłumacze J G. Drewniak, E. Niewiarowska
+1977-04627 ~ Wiersze. Wybrał i tł. A. Krajewski-Bola. Konsultacja poet., wstęp i red.: Z. Łanowski. Wwa, PIW, s. 45
+   T=Wiersze ¦ R=Wybrał i tł. ¦ W=A. Krajewski-Bola ¦ M=Wwa ¦ P=PIW ¦ F=s. 45
+1977-04633 ~ Skrócona filmografia I. B
+   T=Skrócona filmografia I. B
+1977-04634 ~ ^Scenariusze:} Wieczór kuglarzy /"Gycklarnas aftonj. Siódma pieczęć T>et sjunde insegletj Tam, gdzie rosną poziomki SmultronstalletJ Milczenie TystnadenJ. ‘Persona PersonaJ. Szepty i krzyki £Viskningar och ropj
+   T=^Scenariusze:} Wieczór ku…£Viskningar och ropj
+1977-04635 ~ £Tłumacze:J A Asłanowicz, S. Hebanowski, S. H. Kaszyński, K. Młynarz, G. Sadalska.
+   T=£Tłumacze:J A Asłanowicz,…Młynarz, G. Sadalska
+1977-04637 ~ Jajo węża /"scenariusz, fragm.J. Frm 46:18-9
+   T=Jajo węża /"scenariusz, fragm.J. ¦ C=Frm ¦ N=46:18-9
+1977-04644 ~ Śmierć w słońcu. Tł. I. Kania. 1695:15—7 /z noL o aut.J.  GRAYE ELSA  BERGQUIST LARS
+   T=Śmierć w słońcu ¦ R=Tł. ¦ W=I. Kania ¦ N=1695:15—7 ¦ Z=/z noL o aut.J
+1977-04648-1 ~ 9205. Mamy boksera /Vi har en boxerj. /Pow.J.
+   T=Mamy boksera /Vi har en boxerj. /Pow.J.
+1977-04648-2 ~ Tł. M. Olszańska. II. M. Pokora. Wwa, NK, s. 98
+   R=Tł. ¦ W=M. Olszańska ¦ M=Wwa ¦ P=NK ¦ F=s. 98
+1977-04650 ~ Nicpan Ł. NKsJkll—2.  CARPELAN BO
+   T=Nicpan Ł. NKsJkll—2.  CARPELAN BO
+1977-04653-1 ~ 9207. L 8:2; TrL 40:7 /not o przyzn. B. C. nagr. lit. Rady Nordyckiej^.  DAGERMAN STIG
+   T=L 8:2 ¦ C=TrL ¦ N=40:7 ¦ Z=/not o przyzn. B. C. nagr. lit. Rady Nordyckiej^.
+1977-04653-3 ~ ENQUIST PER OLOV
+   T=ENQUIST PER OLOV
+1977-04656 ~ /“Rajska I.J Mól. 28:15.
+   A=/“Rajska I.J Mól. ¦ N=28:15
+1977-04660 ~ Wełna /YlletJ. /Pow.J. Tł. i post: Z. Łanowski. Wwa, Czyt, s. 278. [Ser. NikeJ
+   T=Wełna /YlletJ. /Pow.J. Tł. i post: Z. Łanowski ¦ M=Wwa ¦ P=Czyt ¦ F=s. 278 ¦ Z=[Ser. NikeJ
+1977-04668 ~ Powieść o Olofie /Romanen om OloJ. /Pow.J. T. 1—2. Posł.: Z. Łanowski. Pozn., WP, Ser. Dzieł Pis. Skand.  T. 1: Tł. E. Bielicka, s. 287.
+   T=Powieść o Olofie /Romanen om OloJ. /Pow.J. T. 1—2 ¦ R=Posł. ¦ W=Z. Łanowski ¦ C=Bielicka ¦ N=s. 287
+1977-04668-1 ~ T. 2. Tł. Z. Wawrzyniak, s. 485.
+   T=T. 2. Tł. Z. ¦ C=Wawrzyniak ¦ N=s. 485
+1977-04670 ~ Czasy Jego Wysokości Iwaszkiewicz J. ŻW 60:7
+   T=Czasy Jego Wysokości Iwaszkiewicz J. ¦ C=ŻW ¦ N=60:7
+1977-04677 ~ Cudowna podróż. Tł. £z niem.J J. Mortko-wiczowa. T. 1—2. Wyd. 3. II. J. Grabiański. Wwa, NK, s. 256
+   T=Cudowna podróż. Tł. £z niem.J J. Mortko-wiczowa. T. 1—2 ¦ E=Wyd. 3. ¦ T=II. J. Grabiański ¦ M=Wwa ¦ P=NK ¦ F=s. 256
+1977-04685 ~ Malanowski T. A
+   T=Malanowski T. A
+1977-04689 ~ Vindingeński walc. Tł. i przedni.: Z. Łanowski. Wyd. 2 Wwa, Czyt, s. 319, portr.
+   T=Vindingeński walc. Tł. i przedni.: Z. Łanowski ¦ E=Wyd. 2 ¦ M=Wwa ¦ P=Czyt ¦ F=s. 319, portr.
+1977-04690 ~ Była tam rzeka, klasyczna, muzykalna... Tł. Z. Łanowski. 19:4—5 /fragm. wspomn. z II Świat. Kongresu Pokoju, Wwa 1950J.
+   T=Była tam rzeka, klasyczna, muzykalna... ¦ R=Tł. ¦ W=Z. Łanowski ¦ N=19:4—5 ¦ Z=/fragm. wspomn. z II Świat. Kongresu Pokoju, Wwa 1950J
+1977-04692 ~ Maśliński J.j M. A. Styks. ŻL 21:2
+   T=Maśliński J.j M. A. Styks ¦ C=ŻL ¦ N=21:2
+1977-04693 ~ W Poznaniu. Mańkowski J. jCrWlkp 3.215 fna zaproszenie WPJ
+   T=W Poznaniu. Mańkowski J. jCrWlkp 3.215 fna zaproszenie WPJ
+1977-04696 ~ ; j&s. 13:94
+   T=j&s ¦ N=13:94
+1977-04699 ~ ; ŻWJ11:4 £hot
+   T=ŻWJ11:4 £hot
+1977-04702 ~ Wywiady. Ciesielski A. jfcW 112:1, 6
+   T=Wywiady. Ciesielski A. jfcW ¦ N=112:1, 6
+1977-04707 ~ Sawicki ICJG* 22:3-4 //w odp. na ank. Dlaczego piszą”
+   T=Sawicki ICJG ¦ N=22:3-4
+1977-04709 ~ Sprusiński M-JL 22:11.
+   T=Sprusiński M-JL ¦ N=22:11
+1977-04710 ~ Wachowicz B.jJ 1679:10-1 frep. z domu A. M. na CapriJ.
+   A=Wachowicz B. ¦ C=jJ ¦ N=1679:10-1
+1977-04712 ~ Svampe i jego kot Buse Svampe och BusenJ. [DziecJ. Tł. M. Olszańska. II. M. Uszacka. Wwa, NK, s. 68.
+   T=Svampe i jego kot Buse Svampe och BusenJ. ¦ Z=[DziecJ. Tł. M. Olszańska. II. M. Uszacka. Wwa, NK, s. 68.
+1977-04714 ~ Jednorożec EnhómingenJ. /Pow.J. Tł. T. Chłapowska. II. J. Karwowska-Wnuczak. Wwa, NK, s. 146
+   T=Jednorożec EnhómingenJ. /Pow.J. ¦ R=Tł. ¦ W=T. Chłapowska ¦ M=Wwa ¦ P=NK ¦ F=s. 146
+1977-04719 ~ Wybór dramatów. Wybór, tł. i przyp.: Z. Łanowski. Wstęp: L. Sokół. Wr., Kr., Ossol., s. CXXV, 1097, tabl. 9, il., portr. BN II 185
+   T=Wybór dramatów. Wybór, tł. i przyp.: Z. Łanowski ¦ R=Wstęp ¦ W=L. Sokół
+1977-04722 ~ Greń Z. ŻL47:8-9
+   T=Greń Z. ŻL47:8-9
+1977-04728-1 ~ WINĘ MARIA 47:3
+   T=WINĘ MARIA ¦ N=47:3
+1977-04730 ~ Jeszcze. Wiersz. Tł. Z. Łanowski. LJ  Literatura turecka  HISTORIA LITERATURY  ARIF AU
+   T=Jeszcze ¦ T=Wiersz ¦ R=Tł. ¦ W=Z. Łanowski
+1977-04731 ~ Babinger F.: Sztuka, literatura i nauka za panowania Mehmeda Zdobywcy. Tł. T. Zabłudowski. W ks.: id. :J Z dziejów imperium Osmanów. Sułtan Mehmed Zdobywca i jego czasy. Wwa, s. 466-503.
+   A=Babinger F. ¦ T=Sztuka, literatura i nauka za panowania Mehmeda Zdobywcy ¦ R=Tł. ¦ W=T. Zabłudowski ¦ C=Wwa ¦ N=s. 466-503
+1977-04731-1 ~ UTWORY ANONIMOWE
+   T=UTWORY ANONIMOWE
+1977-04731-2 ~ Tibr al-masbuk fi gihad-i guzat-i Ćaza’ir wa’imul-uk. Ciecierska-Chłapówa T.: Attaque des Espagnols contrę Alger en 1775 d’apres „Tibr al--masbuk fi gihad-i guzat-i Gaza’ir wa’imul-uk”. FO s. 49-64 fpocz. art. w 1976J.  UTERATURA LUDOWA
+   A=Ciecierska-Chłapówa T. ¦ T=Attaque des Espagnols con… Gaza’ir wa’imul-uk” ¦ C=FO ¦ N=s. 49-64
+1977-04732 ~ Czy przedziurawiłeś moją cebulę? Lampy szpitala... Lniana koszula jest cieniutka. Należy sprzedać pokoje fryzjera... Pod drabiną stoi płot... Wstałam rano... Zasadziłem w ogrodzie cebulę... Tł. W. Zajączkowski. RkQr t 38 s. 303—8 [ teksty w wersji oryg. i przekł. poi.
+   T=Czy przedziurawiłeś moją cebulę? ¦ T=Lampy szpitala... ¦ T=Lniana koszula jest cieniutka ¦ T=Należy sprzedać pokoje fryzjera... ¦ T=Pod drabiną stoi płot... ¦ T=Wstałam rano... ¦ T=Zasadziłem w ogrodzie cebulę... ¦ R=Tł. ¦ W=W. Zajączkowski ¦ N=s. 303—8 ¦ Z=[ teksty w wersji oryg. i przekł. poi.
+1977-04739 ~ Fiołkowa dolina. Tł.  wicz-Bauer. NW 1:8—9 [z not. i fot J.  L. A n tono
+   T=Fiołkowa dolina. Tł.  wicz-Bauer ¦ C=NW ¦ N=1:8—9 ¦ Z=[z not. i fot J
+1977-04740 ~ Daniszmendname ffragm.:_7 Z medżlisu I, IV. Tł. M. Łabęcka-Koecherowa. Prz() 3:186, 220.
+   T=Daniszmendname ffragm.:_7 Z medżlisu I, IV. ¦ R=Tł. ¦ W=M. Łabęcka-Koecherowa ¦ N=3:186, 220
+1977-04741 ~ Matka. Tł. T. Ciecierska-Ch łapówa. PrzO 3:207—14 £monodram
+   T=Matka ¦ R=Tł. ¦ W=T. Ciecierska-Ch ¦ C=PrzO ¦ N=3:207—14 ¦ Z=£monodram
+1977-04744 ~ De la patience. Tł. na jęz. franc. J. Ciopiński. £O s. 65—85 [tekst w przekł. franc. ogł. i koment: J. Ciopiński: Le Traitó de Bons Conseils de Y. E.
+   T=De la patience. Tł. na jęz. franc. J. Ciopiński. £O ¦ N=s. 65—85 ¦ Z=[tekst w przekł. franc. o…ns Conseils de Y. E.
+1977-04747 ~ Człowiek z goździkiem. Tł. B. Olszewski. Cz§z, 74:3
+   T=Człowiek z goździkiem ¦ R=Tł. ¦ W=B. Olszewski ¦ N=74:3
+1977-04750 ~ Tuliakowa-Hikmet W.: [ Pamiętni ki, fragm.:_} Omyłka Hikmeta. Pj 17:6 /^szczegół biogr.}
+   A=Tuliakowa-Hikmet W. ¦ Z=[ Pamiętni ki, fragm.:_} …6 /^szczegół biogr.}
+1977-04753-1 ~ AMCA IHMAL  NASREDDIN HODŻA
+   T=AMCA IHMAL  NASREDDIN HODŻA
+1977-04753-2 ~ 9251. P: Skąpiec Dławigrosz. Tł. L. Antono wicz-Bauer. Płcz 1:2—5.
+   T=Skąpiec Dławigrosz ¦ R=Tł. ¦ W=L. Antono ¦ C=Płcz ¦ N=1:2—5
+1977-04755 ~ Synowie Bozkurta Yaratilis ve tureyisj. Tureckie legendy i mity. Tł. i oprać. M. Łabęcka-Koecherowa. Wwa, PIW, s. 204, il
+   T=Synowie Bozkurta Yaratili…. Łabęcka-Koecherowa ¦ M=Wwa ¦ P=PIW ¦ F=s. 204, il
+1977-04757 ~ Tomaszewski R.^NKs 12:66-7
+   T=Tomaszewski R.^NKs ¦ N=12:66-7
+1977-04759 ~ Poranny spacer Sancho. Tł. I. Tatarzyńska. £rzQ 1:19-26.
+   T=Poranny spacer Sancho ¦ R=Tł. ¦ W=I. Tatarzyńska ¦ N=1:19-26
+1977-04761-1 ~ 9262. P: Ballada o Alim z Keszanu. Tł. M.
+   T=Ballada o Alim z Keszanu. Tł. M.
+1977-04764 ~ Kolekcjoner. Komorowski A. ^NK£ 18:67-8.
+   T=Kolekcjoner. Komorowski A. ^NK£ ¦ N=18:67-8
+1977-04765 ~ Zarżnięta kura. Tł. J. KUhn. bj, 2:23— 4.
+   T=Zarżnięta kura. Tł. J. KUhn ¦ C=bj ¦ N=2:23— 4
+1977-04768-1 ~ 9268. P: Tł. R. Kalicki: Album. £ 1673:15-7
+   R=Tł. ¦ W=R. Kalicki ¦ N=1673:15-7
+1977-04770 ~ Samsel R.: W obronie wartości kultury narodowej. ££301:7.  £Pow.J. Tł. i posł.: A. Nowak. Kr., WL, s. 169. Proza Iberoamerykańska
+   A=Samsel R. ¦ T=W obronie wartości kultury narodowej. ££ ¦ N=301:7 ¦ Z=£Pow.J. Tł. i posł.: A. Nowak. Kr., WL, s. 169
+1977-04774 ~ Śmierć Honoria La muerte de HonorioJ.  Literatura węgierska
+   T=Śmierć Honoria La muerte de HonorioJ.  Literatura węgierska
+1977-04776 ~ Kawiński W.J (TW). MgzKlt 3:69.
+   T=Kawiński W.J (TW) ¦ C=MgzKlt ¦ N=3:69
+1977-04778 ~ Olszański T. TrL 46:7 fwyw. z tłumaczem
+   A=Olszański T. ¦ C=TrL ¦ N=46:7
+1977-04780 ~ Salapska M._J Lr.: Węgry. Tw 4:153—4 fprzegl. zawartości czas. litj
+   T=Salapska M._J Lr.: Węgry ¦ C=Tw ¦ N=4:153—4
+1977-04781 ~ Sieroszewski A.: Współczesna literatura węgierska. BiblGd76, z IX s. 8—18 fz foL aut. art.J
+   A=Sieroszewski A. ¦ T=Współczesna literatura węgierska. BiblGd76, z IX ¦ N=s. 8—18 ¦ Z=fz foL aut. art.J
+1977-04785 ~ Mozgó Vilag. Mikołejko A.:,,Mozgo Vilag” — węgierskie pismo młodych. NW 4:148—50.
+   T=Mozgó Vilag. Mikołejko A.…erskie pismo młodych ¦ C=NW ¦ N=4:148—50
+1977-04786 ~ Ludas Matyi. Humor z papryką. Wstęp, wybór tekstów i rysunków: U Tabi. Tł. T. Fangrat M. Paczoska-Nowak. Wwa, WAF, s. 146. Przedstawiamy Pisma Sat Świata.  /Utwory autorów:^ Sz. Darvas, L. Fele ki, G. Fóldes, B. Gddor, Sz. Galambos, A. Kiirti, G. Mikes, S. Novobaczky, F. Osz, P. Peterdi, B. Radvanyi, P. Somogyi, A Stella, L TabL
+   T=Ludas Matyi. Humor z papr…w i rysunków: U Tabi ¦ R=Tł. ¦ W=T. Fangrat ¦ M=Wwa ¦ P=WAF ¦ F=s. 146
+1977-04787 ~ Kleyny J.J YAK. Szg 8:17
+   T=Kleyny J.J YAK. ¦ C=Szg ¦ N=8:17
+1977-04788 ~ Rajchert G. Scena 5:31 nota 7.  go. Fk 47:6
+   T=Rajchert G. Scena 5:31 nota 7.  go ¦ C=Fk ¦ N=47:6
+1977-04789 ~ ; Wspomnienie pewnej nocy letniej. ŻL 49:11 - Czarny fortepian. Łóżko wzywa mnie. Tł. M. Białoszewski i G. Kerenyi. Daj mi twe oczy. Jastrzębie gody na opadłych liściach. Jestem piekącą raną. Judasz i Jezus. Ostatni Kuruc. Płynę po nowych wodach. Rzucony w górę kamień. Węgierscy Mesjasze. Tł. B. Zadura. jJt£, 2:91— 9
+   T=Wspomnienie pewnej nocy l…an. Łóżko wzywa mnie ¦ R=Tł. ¦ W=M. Białoszewski ¦ W=G. Kerenyi ¦ R=Tł. ¦ W=B. Zadura ¦ N=2:91— 9
+1977-04790 ~ Jastrzębie gody w uschłym listowiu. Krew i złoto. Którzy spóźniają się zawsze. Modlitwa do boga Baala. Na czele zmarłych. U oczu twoich czuwam. Tł. K. Sutarski.J^ 8:21-2
+   T=Jastrzębie gody w uschłym…U oczu twoich czuwam ¦ R=Tł. ¦ W=K. Sutarski ¦ C=J^ ¦ N=8:21-2
+1977-04793 ~ Carskie ryby. Tł. T. Csorba. WTK49:12 fz noL i portr., rys. T. BródyJ.
+   T=Carskie ryby ¦ R=Tł. ¦ W=T. Csorba
+1977-04795 ~ Engelmayer A TgKl 46:8—9 fz fotj
+   T=Engelmayer A TgKl ¦ N=46:8—9 ¦ Z=fz fotj
+1977-04797 ~ Nowak J. R. L 48:2—4 fbiogr.
+   A=Nowak J. ¦ C=R. L ¦ N=48:2—4
+1977-04799 ~ fld-J. UtŚ 2:100-3
+   T=fld-J. ¦ C=UtŚ ¦ N=2:100-3
+1977-04802 ~ Sutarski K.^N 8:21 /charakt. twórcz.}
+   T=Sutarski K.^N ¦ N=8:21 ¦ Z=/charakt. twórcz.}
+1977-04806 ~ ; Kr., 5 XII, zorg. Węg, Klub Lit. w Wwie, WL, KMPiKj
+   T=Kr., 5 XII, zorg. Węg, Klub Lit. w Wwie, WL, KMPiKj
+1977-04809 ~ ; Wwa, zorg, ZG ZLPJ.  ADY ENDRE  ANNUS JÓZSEF
+   T=Wwa, zorg, ZG ZLPJ.  ADY ENDRE  ANNUS JÓZSEF
+1977-04809-1 ~ 9278. Ady Endre 1877—1919. Przedm. i wybór: F. Kereny. Tł. K. Iłłakowiczówna, T. Fangrat /i in. J. Przedm. tł. P. Pap. Budapest, Inst. Współpr. Kult z Zagr., s. 38, il. /IB?.
+   T=Ady Endre 1877—1919 ¦ R=Przedm. i wybór ¦ W=F. Kereny ¦ R=Tł. ¦ W=K. Iłłakowiczówna ¦ W=T. Fangrat ¦ R=Przedm. tł. ¦ W=P. Pap ¦ M=Budapest ¦ P=Inst. Współpr. Kult z Zagr. ¦ F=s. 38, il.
+1977-04809-2 ~ 9279. Złoto i krew. /Wierszej. Wybór, posł. i przyp.: J. R- Nowak. Konsultacja: I. Kiraly i G. Kerenyi. Kr., WL, s. 216. Humanum Est.  /Tłumacze: J M. Białoszewski, W. Dąbrowski, T. Fangrat, K. Iłłakowiczówna, M. Jachimowicz, G. Kerenyi, T. Nowak, T. Różewicz, A Rymkiewicz, J. Waczków, B. Zadura.
+   T=Złoto i krew. /Wierszej. … Kiraly i G. Kerenyi ¦ M=Kr. ¦ P=WL ¦ F=s. 216
+1977-04810-1 ~ 9280. W: Tł. T. Fangrat: Chłop lato. TgKJ 46.9
+   R=Tł. ¦ W=T. Fangrat
+1977-04815 ~ ; Płakać, płakać, płakać. K48:8
+   T=Płakać, płakać, płakać. K48:8
+1977-04819 ~ ; Wiersz syna robotnicze-
+   T=Wiersz syna robotnicze-
+1977-04826 ~ fld.J. SłP 178:4
+   T=fld.J. ¦ C=SłP ¦ N=178:4
+1977-04832 ~ Wywiady. Irzyk Z. K49:9 £nt twórcz. lit. i plastycznej^
+   T=Wywiady. Irzyk Z. K49:9 £nt twórcz. lit. i plastycznej^
+1977-04834 ~ Zgon (18 VIII 1977). Not L, 34:2
+   T=Zgon (18 VIII 1977). Not L ¦ N=34:2
+1977-04843 ~ Netz F. £alMX4:8
+   T=Netz F. £alMX4:8
+1977-04846 ~ Wojsko Pawełka. Tł. T. Fangrat Św 34:535.
+   T=Wojsko Pawełka ¦ R=Tł. ¦ W=T. Fangrat ¦ N=34:535
+1977-04846-1 ~ CSURKA ISTYAN  FEJER IREN B.
+   T=CSURKA ISTYAN  FEJER IREN B.
+1977-04846-2 ~ 9290. Na kogo wypadnie Moór es PadlJ. £Pow.J. Tł. K. Pisarska. Wwa, Czyt., s. 146
+   T=Na kogo wypadnie Moór es PadlJ. £Pow.J. ¦ R=Tł. ¦ W=K. Pisarska ¦ M=Wwa ¦ P=Czyt. ¦ F=s. 146
+1977-04851 ~ Dziewczyny na wydaniu. Tł. K. B.  Kotela. KiŻ 48:8, 19.
+   T=Dziewczyny na wydaniu. Tł. K. B.  Kotela ¦ C=KiŻ ¦ N=48:8, 19
+1977-04851-1 ~ 9291. W: Miniatury gdańskie /"z tego cyklu:J Żuraw. Baszta. Morze. D%B 154:5 [z not.
+   T=Miniatury gdańskie /"z te…. Baszta. Morze. D%B ¦ N=154:5 ¦ Z=[z not.
+1977-04853 ~ Portret. %ŻL 31:4 £ wiersz napisany w jęz. poi J.
+   T=Portret. %ŻL ¦ N=31:4 ¦ Z=£ wiersz napisany w jęz. poi J
+1977-04853-1 ~ DARYAS SZILARD
+   T=DARYAS SZILARD
+1977-04853-2 ~ 9292. P: Tł. T. Fangrat: Bohater wieczoru. ŻW 89:7
+   R=Tł. ¦ W=T. Fangrat ¦ C=ŻW ¦ N=89:7
+1977-04854-1 ~ DECIUS BARONIUS JOHANNES (Detsi  Baronyai Janos)
+   T=DECIUS BARONIUS JOHANNES (Detsi  Baronyai Janos)
+1977-04854-3 ~ DEKANY ANDRAS
+   T=DEKANY ANDRAS
+1977-04854-5 ~ DERY TIBOR
+   T=DERY TIBOR
+1977-04854-6 ~ 9295. P: Jednouchy. Tł. T. Olszański. Raz, nr 39—47
+   T=ednouchy ¦ R=Tł. ¦ W=T. Olszański ¦ C=Raz ¦ N=nr 39—47
+1977-04855 ~ Nie ma wyroku /"fragm.J. Tł. A. Sieroszewski. Nikt (Historia pewnego psa). Tł. M. Sadowski. Szkoła starzenia się. Tł. M. Salapska. LitS 2:110-201.
+   T=Nie ma wyroku /"fragm.J. ¦ R=Tł. ¦ W=A. Sieroszewski ¦ R=Tł. ¦ W=M. Sadowski ¦ R=Tł. ¦ W=M. Salapska ¦ C=LitS ¦ N=2:110-201
+1977-04858 ~ Tł. T. Fangrat: Mój dziennik wczasowy. ŻW 119:7
+   R=Tł. ¦ W=T. Fangrat ¦ C=ŻW ¦ N=119:7
+1977-04863 ~ Długo żyć. Tł. T. Nowak. Kobieta w słońcu. Tł. B. Zadura. L 3:9.
+   T=Długo żyć ¦ R=Tł. ¦ W=T. Nowak ¦ R=Tł. ¦ W=B. Zadura ¦ C=L ¦ N=3:9
+1977-04866 ~ Plączące dziecko. Śpiew płomieni. Tę 9318. P: Zając tłumaczem. Tł. T. Fangrat. Śwr piękną, dawną kobietę. Tł. F. Netz. PgH0:7. 46:730—1.
+   T=Plączące dziecko ¦ T=Śpiew płomieni ¦ T=Tę 9318. P: Zając tłumaczem ¦ R=Tł. ¦ W=T. Fangrat ¦ R=Tł. ¦ W=F. Netz ¦ N=46:730—1
+1977-04867 ~ KoczkAs S.: A. J. klasyk węgierskiej poezji socjalistycznej. Pgl 10:7-8 fz fot?
+   T=KoczkAs S.: A. J. klasyk węgierskiej poezji socjalistycznej ¦ C=Pgl ¦ N=10:7-8 ¦ Z=fz fot?
+1977-04869 ~ ; £Pilot MJ (p). TgKl 4:12 o wyd. nr węg. czas. Arion, pośw. A. J. w 40 roczn. śmierci
+   A=£Pilot MJ (p). ¦ C=TgKl ¦ N=4:12
+1977-04871 ~ Budapeszteńska wiosna /Budapesti tavaszj. /"Pow.J. Tł. A. Mazurkiewicz. Wwa, Czyt., s. 228. Bibl. Zwycięstwa.
+   T=Budapeszteńska wiosna /Budapesti tavaszj. /"Pow.J. ¦ R=Tł. ¦ W=A. Mazurkiewicz ¦ M=Wwa ¦ P=Czyt. ¦ F=s. 228
+1977-04872 ~ Tł. T. Fangrat: Na plaży. ^W 143:7
+   R=Tł. ¦ W=T. Fangrat ¦ N=143:7
+1977-04874 ~ Wielcy myśliciele. Tł. K. Kłem. W$®r 39:8.
+   T=Wielcy myśliciele ¦ R=Tł. ¦ W=K. Kłem ¦ N=39:8
+1977-04875 ~ Czarne miasto [A fekete v Ar os J. ^Pow.J. Tł. i posł.: C. Mondral. Wwa, PIW, s. 522. Bibl. Klasyki Pol. i Obcej
+   T=Czarne miasto ¦ Z=[A fekete v Ar os J. ^Pow…al. Wwa, PIW, s. 522
+1977-04879 ~ Mętrak K. KuL 24:5. “ /“Rajska IJ Mói/wdWr 6:15
+   T=Mętrak K. KuL 24:5. “ /“Rajska IJ Mói/wdWr ¦ N=6:15
+1977-04880-1 ~ MOLDOYA GYÓRGY  KARINTHY FRIGYES
+   T=MOLDOYA GYÓRGY  KARINTHY FRIGYES
+1977-04880-2 ~ 9313. P: Tł. T. Fangrat: Biały anioł. ŻW 89:7
+   R=Tł. ¦ W=T. Fangrat ¦ C=ŻW ¦ N=89:7
+1977-04883 ~ ; Rozmowa w ciemnościach. ^Z. 49:13
+   T=Rozmowa w ciemnościach. ^Z. ¦ N=49:13
+1977-04885 ~ ; Wzywam doktora. Zabawka dla mojego syn a. ^Z^ 49:12—3
+   T=Wzywam doktora. Zabawka dla mojego syn a. ^Z^ ¦ N=49:12—3
+1977-04886-1 ~ KERENYI GRACIA
+   T=KERENYI GRACIA
+1977-04886-2 ~ 9314. Kowalski M.A._Z 36:5fz fotj.  KERTESZ AKOS
+   T=Kowalski M.A._Z 36:5fz fotj.  KERTESZ AKOS
+1977-04886-3 ~ 9315. Wdowy. Biłobran wej(Rzesz) z IV fz fot J.  M. PgTSiemaszko-  KESZI IM RE
+   T=Wdowy. Biłobran wej(Rzesz…maszko-  KESZI IM RE
+1977-04886-4 ~ 9316. Nie kończąca się melodia /~A vegtelen dallam?. Powieść o Wagnerze. Tł. A. Brosz. Kr., PWM, s. 401, tabl. 12, il., portr
+   T=Nie kończąca się melodia …. Powieść o Wagnerze ¦ R=Tł. ¦ W=A. Brosz ¦ M=Kr. ¦ P=PWM ¦ F=s. 401, tabl. 12, il., portr
+1977-04888-1 ~ KRUDY GYULA
+   T=KRUDY GYULA
+1977-04892 ~ Szósta księga Mojżesza (druk. It nr 37—38). Kmosek E. Itd 44:28.
+   T=Szósta księga Mojżesza (druk. It nr 37—38) ¦ A=Kmosek E. ¦ C=Itd ¦ N=44:28
+1977-04893 ~ Chłopcy z Placu Broni. Tł. [z niem.J J. Mortkowiczowa. II. L. Janecka. Wyd. 14. Wwa, NK, s. 143.
+   T=Chłopcy z Placu Broni. Tł. ¦ Z=[z niem.J J. Mortkowiczow…14. Wwa, NK, s. 143.
+1977-04896 ~ Od północy. Tł. T. Śliwiak.Jf>o^7:6.
+   T=Od północy ¦ R=Tł. ¦ W=T. Śliwiak ¦ N=7:6
+1977-04901 ~ Ostatni pociąg. Tł. A. Rak. £,24:12—3, 22.
+   T=Ostatni pociąg ¦ R=Tł. ¦ W=A. Rak ¦ N=24:12—3, 22
+1977-04902 ~ Netz F.^JYgj 166:3 /m. in. o spotk. z 1. O. w BudapeszciejL
+   T=Netz F.^JYgj ¦ N=166:3 ¦ Z=/m. in. o spotk. z 1. O. w BudapeszciejL
+1977-04904 ~ Świniobicie fbisznótorj. /"Pow.J. Tł. K. Pisarska. Wwa, PIW, s. 187. KIK.’-
+   T=Świniobicie fbisznótorj. /"Pow.J. ¦ R=Tł. ¦ W=K. Pisarska ¦ M=Wwa ¦ P=PIW ¦ F=s. 187
+1977-04906 ~ Tajemnica Abigel /"AbigelJ. £Pow.J. Tł. A. Mazurkiewicz. Wwa, Iskry, s. 375
+   T=Tajemnica Abigel /"AbigelJ. £Pow.J. ¦ R=Tł. ¦ W=A. Mazurkiewicz ¦ M=Wwa ¦ P=Iskry ¦ F=s. 375
+1977-04910 ~ Tł. J. Nogaj: Nos Boba. WczW 157:6
+   R=Tł. ¦ W=J. Nogaj ¦ C=WczW ¦ N=157:6
+1977-04911-1 ~ 9333. [Jakubiuk J.: Recepcja Petófiego w Polsce do r. 1971. Rocznik Biblioteki^ Narodowej 1973
+   Z=[Jakubiuk J.: Recepcja Pe…teki^ Narodowej 1973
+1977-04912 ~ ; rec.J Gomulicki J. W. RkL(74) s. 376-80. ” *  SIMONFFY ANDRAS
+   T=rec.J Gomulicki J. W. ¦ C=RkL(74) ¦ N=s. 376-80
+1977-04912-2 ~ SOMOGYI PAL
+   T=SOMOGYI PAL
+1977-04913 ~ Tł. £W. ZagórskaJ (wz): Co za lato. Widn 6:85-9, 115—9
+   T=Tł. £W. ZagórskaJ (wz): Co za lato ¦ C=Widn ¦ N=6:85-9, 115—9
+1977-04917 ~ Poezje. Wybór, wstęp, tł. [z franc.J i  przyp.: F. Machalski. Wwa, PIW 1977 £właśc.J 1978 s. 82.  Literatura włoska
+   T=Poezje. Wybór, wstęp, tł ¦ Z=[z franc.J i  przyp.: F. …£właśc.J 1978 s. 82.
+1977-04919 ~ ; Zakł. Hist. Nauki, Ośw. i Techn.
+   T=Zakł. Hist. Nauki, Ośw. i Techn
+1977-04920 ~ ; Mcnogr. z Dziejów Nauki i Techn., 113.  /Rozdz.:J Prolog: Akademia Platona w Atenach i dalszy rozwój form organizacyjnych współpracy intelektualnej na świecie przed powstaniem akademii włoskich. I. Zaczątki  ruchu akademickiego we Florencji [m. in. o roli: L. de’Mar silić go, A. Traversariego, R. Rossiego, G. ArgyropulosaJ. II. Florencka Akademia Platońska czołowa reprezentantka akademii humanistów renesansowych /rola Medyceuszów i M. FicinąJ. III. Początki ruchu akademickiego i akademie renesansowych humanistów poza Florencją /"Akademia rzymska P. Leta, Porticusa A. Beccadeliego Panormity i G. Pontana w Neapolu, Sodalitas Litteraria Yistulana F. Buonaccorsiego Kallimacha i K. Celtesa w Krakowie//. IV. Akademie literatów i pierwszy ogólny kryzys ruchu akademickiego. V. Akademie przyrodników ekspery-  men ta torów - pierwsze towarzystwa naukowe /Związki Galileusza z ruchem akademickim. Accademia del CimentoJ. Dalsze dzieje akademii i towarzystw naukowych we Włoszech i na świecie.
+   T=Mcnogr. z Dziejów Nauki i…ickiego we Florencji ¦ Z=[m. in. o roli: L. de’Mar…oszech i na świecie.
+1977-04922 ~ Brahmer M.: Poezja rzymskiego Zatybrza. jGS 2:3-8 [o poetach: G. G. Belli, C. Pascarella, Trilussa właśc. C. A. Salustri/
+   A=Brahmer M. ¦ T=Poezja rzymskiego Zatybrza. jGS ¦ N=2:3-8 ¦ Z=[o poetach: G. G. Belli, …aśc. C. A. Salustri/
+1977-04923 ~ * Rokosz M.: A. Manucjusz - renesans książki antycznej. 305:232-44
+   A=Rokosz M. ¦ T=A. Manucjusz - renesans książki antycznej ¦ N=305:232-44
+1977-04929 ~ Fortini F.: Przeciwko pewnej koncepcji liryki nowoczesnej. Tł. A. Zieliński. 8:180—5
+   A=Fortini F. ¦ T=Przeciwko pewnej koncepcji liryki nowoczesnej ¦ R=Tł. ¦ W=A. Zieliński ¦ N=8:180—5
+1977-04936 ~ /Pietrzak Rl/ (p). TrL 141:8
+   T=/Pietrzak Rl/ (p) ¦ C=TrL ¦ N=141:8
+1977-04937 ~ Stanuch S. pzP 158:6.
+   T=Stanuch S. pzP ¦ N=158:6
+1977-04938 ~ Mała kwiaciarka. Wybór prozy włoskiej od realizmu do neorealizmu. /Tł./ S. Piekut. Londyn, Oficyna Poet. i Malarzy, s. 141.  Wstęp: R. Sirii
+   T=Mała kwiaciarka. Wybór pr…zmu. /Tł./ S. Piekut ¦ M=Londyn ¦ P=Oficyna Poet. i Malarzy ¦ F=s. 141
+1977-04939 ~ /Utwory autorów:/ G. C. Abba, E. De Amicis, M. Bontempelli, G. Borsi, L Capuana, G. Carducci, F. Chiesa, G. D’Annunzio, G. Deledda, S. Di Giacomo, A. Fogazzaro, G. Gozzano, G. Marotta, I. Nieri, A. Panzini, F. Paolieri, G. Papini, M. Serao, G. Verga, O. Yergani, C. Zavattini.
+   T=/Utwory autorów:/ G. C. A…ergani, C. Zavattini
+1977-04941-1 ~ CZASOPIŚMIENNICTWO  AMICIS EDMONDO DE
+   T=CZASOPIŚMIENNICTWO  AMICIS EDMONDO DE
+1977-04945 ~ Biliński B.: Prolegomena alle Yite dei mate-matici di Bemardino Baldi (1587-1596). Manoscritti Ros-miniani-Celli gia Albani-Boncompagni. /Con-ferenze tenute al Centro di Studi a Roma dell’ Academia Polacca delle Scienze il 13 febbraio 1973 ed il 30 ottobre 1975/ Wr., Ossol., s. 131, nlb. 9, il. Academia Polacca della Scienze, Biblioteca e Centro di Studi a Roma
+   A=Biliński B. ¦ T=Prolegomena alle Yite dei… il 30 ottobre 1975/ ¦ M=Wr. ¦ P=Ossol. ¦ F=s. 131, nlb. 9, il.
+1977-04946 ~ ; Conferenze e Studi, 71.
+   T=Conferenze e Studi, 71
+1977-04946-1 ~ 9351. Chora fontanna. Wiersze futurystów włoskich. Tł. i esej wstępny: J. Kurek Posł.: H. Młynarska. Kr., WL, s. 87.  Kurek J.: Romantyk futuryzmu /wstęp dot F. T* Mari-nettiego
+   T=Chora fontanna. Wiersze f…ej wstępny: J. Kurek ¦ R=Posł. ¦ W=H. Młynarska ¦ M=Kr. ¦ P=WL ¦ F=s. 87
+1977-04947 ~ ; przedr. z RL68 nr 3j
+   T=przedr. z RL68 ¦ N=nr 3j
+1977-04948 ~ /Utwory autorów/ P.
+   T=/Utwory autorów/ P.
+1977-04949 ~ Axer J.: Dedykowana Polakowi XY-wieczna edycja mów Cycerona, jdd 4/5:167—71 /z tekstem łac. dedykacji S. Ostrorogowi/.  BONTEMPELLI MASSIMO  CASSOLA CARLO
+   A=Axer J. ¦ T=Dedykowana Polakowi XY-wieczna edycja mów Cycerona, jdd ¦ N=4/5:167—71 ¦ Z=/z tekstem łac. dedykacji S. Ostrorogowi/
+1977-04950 ~ Jedyny wieczór. Tł. H. Wiśniewska. £ 1664:15 fz notj.
+   T=Jedyny wieczór ¦ R=Tł. ¦ W=H. Wiśniewska ¦ N=1664:15 ¦ Z=fz notj.
+1977-04951-1 ~ C1ALENTE FAUSTA  BORSI GIOSUE
+   T=C1ALENTE FAUSTA  BORSI GIOSUE
+1977-04953-1 ~ BUZZATI DINO  CORTI EUGENIO
+   T=BUZZATI DINO  CORTI EUGENIO
+1977-04953-2 ~ 9361. Pustynia Tatarów £11 deser to dei TartariJ. £PowJ. Tł. A. Pałłasz. Wwa, PIW, s. 182. Współcz. Proza Świat —
+   T=Pustynia Tatarów £11 deser to dei TartariJ. £PowJ. ¦ R=Tł. ¦ W=A. Pałłasz ¦ M=Wwa ¦ P=PIW ¦ F=s. 182
+1977-04957 ~ [Rajska I.J Mól. W^j 40:15
+   Z=[Rajska I.J Mól. W^j ¦ N=40:15
+1977-04958 ~ Zieliński A. NKsJ21:71-2 fz fotj.
+   T=Zieliński A. NKsJ21:71-2 fz fotj
+1977-04958-1 ~ 9362. P: Epidemia słoni. Tł. £B. LovellJ top.J? 1689:15
+   T=Epidemia słoni. Tł. £B. LovellJ top ¦ C=J? ¦ N=1689:15
+1977-04959 ~ Krytyk sztuki. Tł. A. Sambor. Niedźwiedź prześladowca £komiksj. Oprać. E. Kabatc i M. Malcharek. Nocna bitwa na Biennale w Wenecji. Tł. A. M. Wasilewska. Poemat w obrazkach fkomiksj. Tł. K. Kabatcowa. LitŚ, 12:5-21, 32-129, 136-44.
+   T=Krytyk sztuki ¦ R=Tł. ¦ W=A. Sambor ¦ R=Tł. ¦ W=A. M. Wasilewska ¦ R=Tł. ¦ W=K. Kabatcowa ¦ C=LitŚ ¦ N=12:5-21, 32-129, 136-44
+1977-04960 ~ Poemat w obrazkach (druk. LitŚ nr 12). Kabatc E.: Piekło w niebie, czyli poemat obrazkowy D. B. UtŚ 12:30-1, 130-1.
+   T=Poemat w obrazkach (druk.…emat obrazkowy D. B. ¦ C=UtŚ ¦ N=12:30-1, 130-1
+1977-04960-1 ~ CALEPINO (CALEPINUS) AMBROGIO
+   T=CALEPINO (CALEPINUS) AMBROGIO
+1977-04960-3 ~ CALYINO ITALO
+   T=CALYINO ITALO
+1977-04964 ~ Sąd nad Stalinem £Processo e morte di Stalin J. ^DramatJ. Rzym. Mediolan 1969 Wydawn. Mundus, s. 238. [BiP].
+   T=Sąd nad Stalinem £Processo e morte di Stalin J. ^DramatJ ¦ M=Rzym ¦ P=Mediolan 1969 Wydawn. Mundus ¦ F=s. 238 ¦ Z=[BiP]
+1977-04965 ~ Żałobne czuwanie. Tł. S. Kasprzysiakj’ 1662:15-6 fz notj.
+   T=Żałobne czuwanie ¦ R=Tł. ¦ W=S. Kasprzysiakj’ ¦ N=1662:15-6 ¦ Z=fz notj.
+1977-04967 ~ 9374/9375. Boska komedia. Wybór. Tł. E. Porę-bowicz. Wstęp i koment.: K. Morawski. Wr., Ossol., s. CXIII, 450, il BN II 187.  DA PONTE LORENZO właśc. nazw. Conegliano Emanuel
+   T=9374/9375. Boska komedia ¦ R=Wybór. ¦ W=Tł. E. Porę-bowicz ¦ R=Wstęp i koment. ¦ W=K. Morawski
+1977-04968 ~ Pamiętniki £Memorie di Lorenzo Da Ponte da CenedaJ. Tł. J. Popiel Posł.: B. Pociej. Kr., PWM, s. 502, nlb. 5, tabl. 16, il., portr.
+   T=Pamiętniki £Memorie di Lorenzo Da Ponte da CenedaJ. ¦ R=Tł. ¦ W=J. Popiel ¦ R=Posł. ¦ W=B. Pociej ¦ M=Kr. ¦ P=PWM ¦ F=s. 502, nlb. 5, tabl. 16, il., portr.
+1977-04970 ~ Zieliński A.: E. De Filippo - doktor h.c. £> 10:177—8 C° sztukach teatr. E. De F.
+   A=Zieliński A. ¦ T=E. De Filippo - doktor h.c. £> ¦ N=10:177—8
+1977-04971-1 ~ 9367. P: Anioł w kamaszkach. Tł. £A. SarJ. Z$z.t, 67:10.  CASANOVA DE SEINGALT GIOVANNI  GIACOMO  DELEDDA GRAZIA
+   T=Anioł w kamaszkach. Tł. £A. SarJ. Z$z ¦ C=t ¦ N=67:10
+1977-04972 ~ Pies. Tł. S. Piekut OP 1:18 fz not J.
+   T=Pies ¦ R=Tł. ¦ W=S. Piekut ¦ N=1:18 ¦ Z=fz not J
+1977-04978 ~ Rejman Z. NKs 13:75-6.   938la. W: Pieśń słoneczna. Tł. P. Hertz. TgP 15:6
+   T=Rejman Z. NKs 13:75-6.   938la. W: Pieśń słoneczna ¦ R=Tł. ¦ W=P. Hertz ¦ C=TgP ¦ N=15:6
+1977-04979 ~ Pochwała stworzenia. Tł. L. Staff.271:138-9.
+   T=Pochwała stworzenia ¦ R=Tł. ¦ W=L. Staff ¦ N=271:138-9
+1977-04980 ~ Bonawentura św. ^Fidanza J.j: Mniejsza biografia św. Franciszka [Legenda minor S. FrancisciJ. Tł. [z łac.J S. Kafel. Kr., Kuria Prowincjonalna 00. Kapucynów 1976, k. 52 w różnych paginacjach.  Zawiera także: Sacrum Commercium. Tł. z łac. S. Kafel, M. Solarz. Wprowadzenie T. Desbonnets.  9382a. Sas K.: Śladami Świętego Franciszka fln de voetstappen van St. Franciscus: derde ordę centrale]. Tł. z hol. K. Ambrożkiewicz. Wwa, Ojcowie Kapucyni, s. 13.
+   T=Bonawentura św. ^Fidanza …ol. K. Ambrożkiewicz ¦ M=Wwa ¦ P=Ojcowie Kapucyni ¦ F=s. 13
+1977-04981 ~ Ateneum Kapłańskie. Włocławek R. 70. T. 88 z. 1(408), s. 175.  Święty Franciszek z Asyżu wczoraj i dziś (1226-1976). [Numer pośw. św. Franciszkowi z Asyżu, zawiera m. in.J K. Wojtyła: Słowo wygłoszone na rozpoczęcie sympozjum naukowego z okazji 750 rocznicy śmierci św. Franciszka z Asyżu, dnia 26 IV 1976 r
+   T=Ateneum Kapłańskie. Włocławek R. 70. T. 88 z. 1(408) ¦ N=s. 175 ¦ Z=[Numer pośw. św. Francisz…u, dnia 26 IV 1976 r
+1977-04982 ~ J. Majka: Św. Franciszek na tle swojej epoki
+   T=J. Majka: Św. Franciszek na tle swojej epoki
+1977-04983 ~ O. Schmucki: Św. Franciszka z Asyżu mistyczna wizja świata i stworzeń oraz jej szczególna rola w warunkach dzisiejszego życia /~m. in. rozdz.:J „Hymn stworzeń” jako wzór symbolicznej wizji dzieła stworzenia
+   T=O. Schmucki: Św. Francisz…ji dzieła stworzenia
+1977-04984 ~ C. Niezgoda: Bóg w życiu i pismach św. Franciszka
+   T=C. Niezgoda: Bóg w życiu i pismach św. Franciszka
+1977-04985 ~ Cz. Te klak: Kościół w życiu i pismach św. Franciszka z Asyżu
+   T=Cz. Te klak: Kościół w ży…. Franciszka z Asyżu
+1977-04986 ~ Dyskusja: Humanizm św. Franciszka z Asyżu (Dyskusja panelowa). Z*Wypow. m. in.:J A. Szczypiorski, W. Voise, E» Szelburg-Zarembina. Zebrał i oprać. A. Pabin.
+   T=Dyskusja: Humanizm św. Fr…ał i oprać. A. Pabin
+1977-04989 ~ Hymn do słońca. Galii M. von. Tł. L. Grygiel. Zn 271:134-8
+   T=Hymn do słońca. Galii M. von ¦ R=Tł. ¦ W=L. Grygiel ¦ C=Zn ¦ N=271:134-8

@@ -1,0 +1,460 @@
+1977-12735 ~ Natanson W. ŻW 235:5 //wyst. w WwieJ
+   A=Natanson W. ¦ C=ŻW ¦ N=235:5
+1977-12736 ~ Sieradzka Z. GłP 260:3 //wyst. w WwieJ
+   A=Sieradzka Z. ¦ C=GłP ¦ N=260:3
+1977-12738 ~ T 13:3, 15:4, 19:8  //fot tj
+   C=T ¦ N=13:3 ¦ N=15:4 ¦ N=19:8
+1977-12739 ~ Gombrowicz W.: Operetka. Prem. 1975.
+   A=Gombrowicz W. ¦ T=Operetka. Prem. 1975
+1977-12741 ~ TeP 5/6:10 //fot. tj
+   C=TeP ¦ N=5/6:10
+1977-12745 ~ Młynarski W.: Cień. Wg E. Szwarca. Reź. K. Dejmek.
+   A=Młynarski W. ¦ T=Cień. Wg E. Szwarca. Reź. K. Dejmek
+1977-12747 ~ Kłossowicz J. L 28:11, fsprost: Stępień J., Wójcik M., 32:11; odp.: Kłossowicz J., 32:11J
+   T=Kłossowicz J. L 28:11, fsprost: Stępień J., Wójcik M. ¦ N=32:11
+1977-12751 ~ Molifere: Tartuffe czyli obłudnik. Tł. i reż. Bi Korzeniewski.
+   T=Molifere: Tartuffe czyli …reż. Bi Korzeniewski
+1977-12758 ~ Żurek J. DzL 280:3 //wyst w WwieJ. Głowaczy ński A.: Wie lid Fryderyk Wybór tekstu i reź. K. Dejmek.
+   A=Żurek J. ¦ C=DzL ¦ N=280:3
+1977-12767 ~ TeP 7:36'/Jot. t.J.  Mała Sala
+   C=TeP ¦ N=7:36
+1977-12770 ~ Kral A. W, T 7:12-3
+   T=Kral A. W ¦ C=T ¦ N=7:12-3
+1977-12777 ~ Bober J. GPł 64:2 //wyst. w Kr.J
+   A=Bober J. ¦ C=GPł ¦ N=64:2
+1977-12778 ~ /Jd.J. GPł 74:5 //wyst. w Kr.J
+   T=/Jd.J. ¦ C=GPł ¦ N=74:5
+1977-12786 ~ Platon: Obrona Sokratesa. Prem. 1976.
+   T=Platon: Obrona Sokratesa. Prem. 1976
+1977-12788 ~ £ld.J. GW 74:5 £wyst. w Kr.J
+   T=£ld.J. ¦ C=GW ¦ N=74:5 ¦ Z=£wyst. w Kr.J
+1977-12789 ~ Słonimski A.: Obecność. Wybór tekstów i oprać. K. Dejmek — Szaniawski J.: Ptak  Reż. M. Straszewska.
+   A=Słonimski A. ¦ T=Obecność. Wybór tekstów i… Szaniawski J.: Ptak ¦ R=Reż. ¦ W=M. Straszewska
+1977-12793 ~ //Hrouda V.J (da). RPt z 28 VI s. 5 /Jo współpr. z teatrem Divadlo S. K. Neumanna w PradzeJ
+   T=//Hrouda V.J (da) ¦ C=RPt ¦ N=z 28 VI s. 5 ¦ Z=/Jo współpr. z teatrem Divadlo S. K. Neumanna w PradzeJ
+1977-12796 ~ T nr 4, 15, 25 //obsady przedstj
+   C=T ¦ N=nr 4
+1977-12798 ~ Żeromski S.: Turoń. Kopkov A.: Słoń. T, 16:24 //not. o wyst. w PradzeJ.
+   A=Żeromski S. ¦ T=Turoń. Kopkov A.: Słoń ¦ C=T ¦ N=16:24
+1977-12799 ~ Repert. Głowacki J.: Mecz. ReŁ J. Kondratiuk.
+   A=Głowacki J. ¦ T=Mecz. ReŁ J. Kondratiuk
+1977-12805 ~ Haśek J.: Szwejk? Prem. 1976?
+   A=Haśek J. ¦ T=Szwejk? Prem. 1976?
+1977-12808 ~ K nr 39—42, 44-45 ^portrety aktorów wyst. w sztuce
+   C=K ¦ N=nr 39—42
+1977-12813 ~ Kopkoy A.: Słoń. Prem. 1976.
+   A=Kopkoy A. ¦ T=Słoń. Prem. 1976
+1977-12815 ~ Bąbol J. DzPop 69:3 /?także o profilu repert. teatru?
+   A=Bąbol J. ¦ C=DzPop ¦ N=69:3
+1977-12817 ~ Putrament J.: Bołdyn. Prem. 1976.
+   A=Putrament J. ¦ T=Bołdyn. Prem. 1976
+1977-12825 ~ ; f^P 7:17 fot tj
+   T=f^P ¦ N=7:17
+1977-12826 ~ Shakespeare W.: Ryszard III. Tł. R. Brandstaetter. Reż. J. Hoffmann. Kłosowski R. GłR 297:5 /?wyw.
+   A=Shakespeare W. ¦ T=Ryszard III. ¦ R=Tł. ¦ W=R. Brandstaetter ¦ R=Reż. ¦ W=J. Hoffmann ¦ A=Kłosowski R. ¦ C=GłR ¦ N=297:5
+1977-12832 ~ Tołstoj L: Zmartwychwstanie. Tł., adapt. i reż. L. Zamków.
+   T=Tołstoj L: Zmartwychwstanie ¦ R=Tł., adapt. i reż. ¦ W=L. Zamków
+1977-12833 ~ Bąbol J. 61:6
+   A=Bąbol J. ¦ N=61:6
+1977-12838 ~ TeP 9/10:49 pot. t.J
+   C=TeP ¦ N=9/10:49
+1977-12839 ~ Żeromski S.: Turoń. Prem. 1975.
+   A=Żeromski S. ¦ T=Turoń. Prem. 1975
+1977-12840 ~ Szczawiński J. SłP 21:4.  i.^—-.
+   A=Szczawiński J. ¦ C=SłP ¦ N=21:4
+1977-12841 ~ Repert. Morawski Z.: Rzymska potrawka,
+   A=Morawski Z. ¦ T=Rzymska potrawka
+1977-12842 ~ Wachnowski S.J (w ). Ndod 11:10 £hot.J.
+   T=Wachnowski S.J (w ) ¦ C=Ndod ¦ N=11:10 ¦ Z=£hot.J
+1977-12843 ~ /Pawlak H.J P. GłR 69:5 fotorep. z pracy na wyjeździej
+   A=/Pawlak H.J P. ¦ C=GłR ¦ N=69:5
+1977-12846 ~ Xnr 9, 20 Jobsady przedstj.
+   T=Xnr 9, 20 Jobsady przedstj
+1977-12857 ~ Mrożek S.: Indyk Prem. 1976.
+   A=Mrożek S. ¦ T=Indyk Prem. 1976
+1977-12859 ~ Jld.j. Odgł 13:1, 6 pep. z wyst. w StrykowieJ
+   T=Jld.j ¦ C=Odgł ¦ N=13:1, 6
+1977-12861 ~ * Orłowski W,: Każdy chwyt  dozwolony. Reż. R. Szejd. Orłowski W. Odgł 47:11 fna marg. premiery wy w. nt. własnego warsztatu  dramatopisarskiego
+   T=Orłowski W,: Każdy chwyt  dozwolony ¦ R=Reż. ¦ W=R. Szejd ¦ A=Orłowski W. ¦ C=Odgł ¦ N=47:11
+1977-12864 ~ /Tilejko J.j Żmudzka E. T^26:l 1—2
+   T=/Tilejko J.j Żmudzka E. T^26:l 1—2
+1977-12873 ~ T 21:27 /?fot t.J.
+   C=T ¦ N=21:27
+1977-12875 ~ fld.J (B. D.). WiM 10:26 fm. in. sylwetka nowego dyr. A. RozhinaJ
+   T=fld.J (B. D.) ¦ C=WiM ¦ N=10:26 ¦ Z=fm. in. sylwetka nowego dyr. A. RozhinaJ
+1977-12876 ~ Z~ld.?. WiN£ 11:31 /"omów, zamierzeń org., kontaktów i planów repert.J
+   T=Z~ld.? ¦ C=WiN£ ¦ N=11:31 ¦ Z=/"omów, zamierzeń org., kontaktów i planów repert.J
+1977-12878 ~ Kurowski B. Kntr(B) 11:59 ? charakt. repert. za dyr. A. RozhinaJ
+   A=Kurowski B. ¦ C=Kntr(B) ¦ N=11:59
+1977-12879 ~ LUejko J J Żmudzka E. T 14:18— 20 [omów. sez. WltyTl]
+   T=LUejko J J Żmudzka E. ¦ C=T ¦ N=14:18— 20 ¦ Z=[omów. sez. WltyTl]
+1977-12885 ~ /jd.J. Kntr(B) 12:58—60 Jwyw. nt. pracy dyr. w Gorzowie i Olszt oraz planów repert.
+   T=/jd.J. ¦ C=Kntr(B) ¦ N=12:58—60
+1977-12889 ~ /"Id.?. GO nr 177 /"z 5/7 VIII właśc. 176j s. 1, 6 /"charakt. sez. pod dyr. K. RościszewskiegoJ
+   T=/"Id.? ¦ C=GO ¦ N=nr 177 ¦ Z=/"z 5/7 VIII właśc. 176j … K. RościszewskiegoJ
+1977-12890 ~ fld.?. GO 217:6 £plany na sez. 1977/78J
+   T=fld.? ¦ C=GO ¦ N=217:6 ¦ Z=£plany na sez. 1977/78J
+1977-12891 ~ /?Szczawiński J.j (es). SłP 142:4
+   T=/?Szczawiński J.j (es) ¦ C=SłP ¦ N=142:4
+1977-12892 ~ fld.j. SłP 147:4 ?omów. bieżącego repert.J
+   T=fld.j ¦ C=SłP ¦ N=147:4
+1977-12895 ~ Zobaczymy ich na scenie olsztyńskiej. GO nr 252, 258, 263, 269, 274 ?noty biogr. i fot. aktorów: L. Jeziorska, D. Oherow, J. Pacocha, M. Szaforz, J. Bocheńska, J. Kapuściński, W. Matuszak, M. Meyer, L. Hellwig-Górzyński, R. Kress, S. Kwiatkowski, D. Kamińska, J. Kozłowski, Z. Krężałowski, A. Januszkiewicz, A. Maciejewski, J. SajdakJ
+   T=Zobaczymy ich na scenie olsztyńskiej ¦ C=GO ¦ N=nr 252
+1977-12899 ~ ypi\25 ?not. o objęciu dyr. przez A. RozhinaJ
+   T=ypi\25 ?not. o objęciu dyr. przez A. RozhinaJ
+1977-12900 ~ T nr 4, 6, 8, 9, 22, 25 /"obsady przedstj.
+   C=T ¦ N=nr 4
+1977-12901 ~ „Poznajemy arcydzieła teatru”. £Segiet (js). GO 3:3 ?mf. o cyklu imprez zorg. przez teatr w porozumieniu z Kuratorium Ośw. i WychowaniaJ
+   T=„Poznajemy arcydzieła teatru”. £Segiet (js) ¦ C=GO ¦ N=3:3
+1977-12909 ~ Repert. Cechoy A.: Trzy siostry. Prem. 1976.
+   A=Cechoy A. ¦ T=Trzy siostry. Prem. 1976
+1977-12916 ~ T 11:27 ffoL t.J
+   C=T ¦ N=11:27
+1977-12917 ~ Garcia Lorca F.: Dom Bernardy Alba. Tł. J. Kurek. Reż. Z. Wróbel.
+   T=Garcia Lorca F.: Dom Bernardy Alba ¦ R=Tł. ¦ W=J. Kurek ¦ R=Reż. ¦ W=Z. Wróbel
+1977-12918 ~ Segiet J. 223:6
+   A=Segiet J. ¦ N=223:6
+1977-12919 ~ Giraudoux J.: Wariatka z Chaillot. Tł. M. Żurowski. Reż. L Hellwig-Górzyński.
+   A=Giraudoux J. ¦ T=Wariatka z Chaillot ¦ R=Tł. ¦ W=M. Żurowski
+1977-12921 ~ Gombrowicz W.: Iwona księżniczka Burgunda. Prem. 1976.
+   A=Gombrowicz W. ¦ T=Iwona księżniczka Burgunda. Prem. 1976
+1977-12927 ~ Kraszewski T.: Robin Hood. AdapL P. Cieślak i A. Koper. Reż. P. Cieślak
+   A=Kraszewski T. ¦ T=Robin Hood. AdapL P. Cieślak i A. Koper ¦ R=Reż. ¦ W=P. Cieślak
+1977-12930 ~ Latko R.: Tato, tato, sprawa się rypła. Reż. M. Szczerski. Segiet J.7 SEG. GO 223:5 fart. przedprem.J
+   A=Latko R. ¦ T=Tato, tato, sprawa się rypła ¦ R=Reż. ¦ W=M. Szczerski ¦ C=GO ¦ N=223:5 ¦ Z=fart. przedprem.J
+1977-12933 ~ fld.j (SEG). PanPn 47:13 4 fotorep. z przedst w Mrągo-wieJ
+   T=fld.j (SEG) ¦ C=PanPn ¦ N=47:13
+1977-12934 ~ Mickiewicz A.: Dziady. Oprać, tekstu i reż. H. Baranowski. £ Segiet J.j SEG: Przed premierą. GO 112:3
+   A=Mickiewicz A. ¦ T=Dziady. Oprać, tekstu i r… SEG: Przed premierą ¦ C=GO ¦ N=112:3
+1977-12940 ~ Lilejko J.J Żmudzka E. T 17:9-10
+   T=Lilejko J.J Żmudzka E. ¦ C=T ¦ N=17:9-10
+1977-12944 ~ £Szczepański J. Aj JASZCZ. Per 28:27
+   T=£Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=28:27
+1977-12946 ~ Moliśre: Grzegorz Niezguła. Prem. 1976.
+   T=Moliśre: Grzegorz Niezguła. Prem. 1976
+1977-12949 ~ Schiller L: Pastorałka. Reż. M. Broniewska.
+   T=Schiller L: Pastorałka ¦ R=Reż. ¦ W=M. Broniewska
+1977-12951 ~ Repert. Fredro A.: Zemsta. Prem. 1976.
+   A=Fredro A. ¦ T=Zemsta. Prem. 1976
+1977-12954 ~ Fugard A.: Dzień dobry i do widzenia. Prem. 1976.
+   A=Fugard A. ¦ T=Dzień dobry i do widzenia. Prem. 1976
+1977-12959 ~ Strindberg A.: Pelikan. Prem. 1976.
+   A=Strindberg A. ¦ T=Pelikan. Prem. 1976
+1977-12962 ~ Repert. German A.:Premia. Tł. J. Koenig. Reż. A. Rozhin.
+   T=Repert. German A.:Premia ¦ R=Tł. ¦ W=J. Koenig ¦ R=Reż. ¦ W=A. Rozhin
+1977-12966 ~ Repert Briusoy V.: Natalia. Tł. R. Śli-wowski. Reż. J. Bocheńska
+   T=Repert Briusoy V.: Natalia ¦ R=Tł. ¦ W=R. Śli-wowski ¦ R=Reż. ¦ W=J. Bocheńska
+1977-12975 ~ Hussakowski B. SłP 56:4 fwyw. z dyr.jrozm. E. MiśJ
+   A=Hussakowski B. ¦ C=SłP ¦ N=56:4
+1977-12976 ~ £ld.J. TrOd 258:1, 4 fwyw. nt. działaln. teatru
+   T=£ld.J. ¦ C=TrOd ¦ N=258:1, 4
+1977-12978 ~ Konieczna R.J (rok). TrOd 75:3 LnoL o wyst na III Opól. Konfrontacjach Teatr. J
+   T=Konieczna R.J (rok) ¦ C=TrOd ¦ N=75:3
+1977-12979 ~ £ Id. J (Rok). TrOd 96:3 /.not. o uczestnictwie w Rzesz. Spotk. Teatr, i Kaliskich Spotk. Teatr.J
+   T=£ Id. J (Rok) ¦ C=TrOd ¦ N=96:3
+1977-12980 ~ £ld.J. TrOd 269:4 fsylwetki ludzi pracujących 25 lat w teatrze
+   T=£ld.J. ¦ C=TrOd ¦ N=269:4
+1977-12981 ~ ; m. in. Z. Bebak, M. GłowackiJ. * Markoya E. Teatr(M) 9:132-4
+   T=m. in. Z. Bebak, M. GłowackiJ. * Markoya E. ¦ C=Teatr(M) ¦ N=9:132-4
+1977-12983 ~ Smandzik Z. TrL 105:5 fwyw. z dyr.
+   A=Smandzik Z. ¦ C=TrL ¦ N=105:5
+1977-12987 ~ T nr 2, 3, 5, 8, 9, 11, 14, 22 obsady przedst.J.  Scena Duża
+   C=T ¦ N=nr 2
+1977-12988 ~ Repert. Chaucer G.: Opowieści kanterbe-ryjskie. Prem. 1976.
+   A=Chaucer G. ¦ T=Opowieści kanterbe-ryjskie. Prem. 1976
+1977-12991 ~ Lazarowicz M. 11:13
+   A=Lazarowicz M. ¦ N=11:13
+1977-12998 ~ TeP 7:37 fot?t.J
+   C=TeP ¦ N=7:37
+1977-13003 ~ German A.: Protokół pewnego zebrania partyjnego. Tł. J. Koenig. Real. Z. Mich i T. Banovich.
+   A=German A. ¦ T=Protokół pewnego zebrania partyjnego ¦ R=Tł. ¦ W=J. Koenig
+1977-13006 ~ /Szczurek M.J (masz). TrOd 235:6fnot.J
+   T=/Szczurek M.J (masz). TrOd 235:6fnot.J
+1977-13014 ~ T 15:5; Te? 7:15 ffoL tj
+   T=T 15:5; Te? ¦ N=7:15
+1977-13015 ~ Moltere: Grzegorz Dandin. Tł. B. Korzeniewski. Reż. P. Piaskowski. Piaskowski P. PgTKochanow-skiego/Ogolę) z 23 IV /od reż.J
+   T=Moltere: Grzegorz Dandin ¦ R=Tł. ¦ W=B. Korzeniewski ¦ R=Reż. ¦ W=P. Piaskowski
+1977-13017 ~ /Jało-wieckaTtry (HAN). DzZ 108:2 /wyst. na XV Śl. Wiośnie Teatr. J
+   T=/Jało-wieckaTtry (HAN) ¦ C=DzZ ¦ N=108:2 ¦ Z=/wyst. na XV Śl. Wiośnie Teatr. J
+1977-13023 ~ Rozov V.: Cztery krople. Prem. 1976.
+   A=Rozov V. ¦ T=Cztery krople. Prem. 1976
+1977-13024 ~ Ter-Zacharova M. SovKl z 15 II
+   T=Ter-Zacharova M. SovKl z 15 II
+1977-13026 ~ Zanussi K., Żebrowski E.: Niedostępna. Miłosierdzie płatne z góry. Prem. 1976.
+   A=Zanussi K. ¦ A=Żebrowski E. ¦ T=Niedostępna. Miłosierdzie płatne z góry. Prem. 1976
+1977-13031 ~ ,Jakiego chcemy teatru?” /"Dysk nad przyszłym teatrem: wypow.J Wandowski H. ZmN 7:5, Cywińska I., 8:5 /wy w.
+   T=Jakiego chcemy teatru?” /…ZmN 7:5, Cywińska I. ¦ N=8:5 ¦ Z=/wy w.
+1977-13032 ~ ; rozm. H. WandowskiJ, Kamiński T., 9:5 /"głos przedstawiciela Nadnoteckie-go Tow. Społ
+   T=rozm. H. WandowskiJ, Kamiński T. ¦ N=9:5 ¦ Z=/"głos przedstawiciela Nadnoteckie-go Tow. Społ
+1977-13033 ~ Kult.J, Szczygieł W., 11:5, Lepsze czasy dla Melpomeny, 12:5 /podsumowanie dyskusji
+   T=Kult.J, Szczygieł W., 11:5, Lepsze czasy dla Melpomeny ¦ N=12:5 ¦ Z=/podsumowanie dyskusji
+1977-13044 ~ T nr 3, 9, 12, 14, 18, 20 /."obsady przedst J.  Duża Scena
+   C=T ¦ N=nr 3
+1977-13045 ~ Repert. Druce L: Największa świętość. Tł. G. Strumiłło-Miłosz. Reż. R. Żuromski
+   T=Repert. Druce L: Największa świętość ¦ R=Tł. ¦ W=G. Strumiłło-Miłosz ¦ R=Reż. ¦ W=R. Żuromski
+1977-13048 ~ GePman A.: Protokół pewnego zebrania. Tł. J. Koenig. Reż. J. Skotnicki. /"Jachmann J.j ja. NTr 44:4 / spraw, z dysk, nt przedst. zorg. w Płocku, 17 IIJ
+   T=GePman A.: Protokół pewnego zebrania ¦ R=Tł. ¦ W=J. Koenig ¦ R=Reż. ¦ W=J. Skotnicki ¦ A=/"Jachmann J.j ja. ¦ C=NTr ¦ N=44:4 ¦ Z=/ spraw, z dysk, nt przedst. zorg. w Płocku, 17 IIJ
+1977-13058 ~ Kertesz A.: Wdowy. Tł. A. Mazurkiewicz. Reż. J. Kuszewski. O „Wdowach” z autorem, reżyserem, aktorami i widzami. TgPł 23:6 £wyw.
+   A=Kertesz A. ¦ T=Wdowy ¦ R=Tł. ¦ W=A. Mazurkiewicz ¦ R=Reż. ¦ W=J. Kuszewski ¦ C=TgPł ¦ N=23:6 ¦ Z=£wyw.
+1977-13062 ~ Patrick J,: Każdy kocha Opalę. Tł. J. Nehring. Reż. Z. Wojdan.
+   T=Patrick J,: Każdy kocha Opalę ¦ R=Tł. ¦ W=J. Nehring ¦ R=Reż. ¦ W=Z. Wojdan
+1977-13066 ~ Lekcja reżyserska wielkiej „Improwizacji” A. Mickiewicza z III cz. „Dziadów”. Reż. J. Skotnicki
+   T=Lekcja reżyserska wielkie… z III cz. „Dziadów” ¦ R=Reż. ¦ W=J. Skotnicki
+1977-13068 ~ Przybyszewska S.: Dziewięćdziesiąty trzeci. Prem. 1976.
+   A=Przybyszewska S. ¦ T=Dziewięćdziesiąty trzeci. Prem. 1976
+1977-13076 ~ /Kusztelski B.J ^bk). GZch 207:1—2 £plany repertj- — /Jd.J.
+   T=/Kusztelski B.J ^bk) ¦ C=GZch ¦ N=207:1—2 ¦ Z=£plany repertj- — /Jd.J
+1977-13078 ~ Repert. Bajka o baranku i złotej Szpilce czyli pocałujcie nas w usta.
+   T=Repert. Bajka o baranku i…ocałujcie nas w usta
+1977-13086 ~ /Id.J. Pol(niem) 6:46-7, 58 /z fot.J
+   T=/Id.J. ¦ C=Pol(niem) ¦ N=6:46-7, 58 ¦ Z=/z fot.J
+1977-13088 ~ T nr 4, 14 /obsady przedst.J.
+   C=T ¦ N=nr 4
+1977-13089 ~ Repert. Fugard A.: Dzień dobry i do widzenia. Prem. 1976.
+   A=Fugard A. ¦ T=Dzień dobry i do widzenia. Prem. 1976
+1977-13091 ~ Gofkij M,: Letnicy. Prem. 1976.
+   T=Gofkij M,: Letnicy. Prem. 1976
+1977-13096 ~ /Lewandowski J., Wyszyński Rj. DzZ 256:1—2 /wyst na VIII Festiwalu Dramaturgii Ros. i Radź, w KatJ
+   T=/Lewandowski J., Wyszyński Rj. ¦ C=DzZ ¦ N=256:1—2 ¦ Z=/wyst na VIII Festiwalu Dramaturgii Ros. i Radź, w KatJ
+1977-13100 ~ f Id. J. TeP 9/10:21—3 [z 4 foL tj
+   T=f Id. J. ¦ C=TeP ¦ N=9/10:21—3 ¦ Z=[z 4 foL tj
+1977-13102 ~ /Idj. R 8:16-7
+   T=/Idj ¦ C=R ¦ N=8:16-7
+1977-13107 ~ /Id../. TrL 270:8 /wyst w Kat.J
+   T=/Id../ ¦ C=TrL ¦ N=270:8 ¦ Z=/wyst w Kat.J
+1977-13112 ~ Lubkie-wicz-Urbanowicz T.: Wijuny. Prem. 1976.
+   A=Lubkie-wicz-Urbanowicz T. ¦ T=Wijuny. Prem. 1976
+1977-13114 ~ Pysiak K. 2^7:20 [wyst na XII Wwskich Spotk. Teatr.J
+   T=Pysiak K. 2^ ¦ N=7:20 ¦ Z=[wyst na XII Wwskich Spotk. Teatr.J
+1977-13121 ~ Swinarski A. M.: Achilles i panny. Adapt J. Kofta, M. Sprusiński pt „Achilles i miłość”. Reż. J. Rzesze wski.
+   A=Swinarski A. M. ¦ T=Achilles i panny ¦ R=Adapt ¦ W=J. Kofta ¦ W=M. Sprusiński ¦ R=Reż. ¦ W=J. Rzesze
+1977-13123 ~ /Idj O. B. Td 26:15 /notaj
+   T=/Idj O. B. ¦ C=Td ¦ N=26:15 ¦ Z=/notaj
+1977-13144 ~ Ratajczakowie D. i J.:Bunt. Reż. I. Cywińska, J. Kowarski.
+   T=Ratajczakowie D. i J.:Bunt ¦ R=Reż. ¦ W=I. Cywińska ¦ W=J. Kowarski
+1977-13153 ~ T nr 1, 3, 9, 14 /obsady przedstj.
+   C=T ¦ N=nr 1
+1977-13154 ~ Repert. Abramów J,: Derby w pałacu. Prem. 1976.
+   T=Repert. Abramów J,: Derby w pałacu. Prem. 1976
+1977-13160 ~ Dostoeyskij F.: Biesy. Adapt A. Camus. Tł. J. Guze. Oprać, i reż. J. Gruda.
+   A=Dostoeyskij F. ¦ T=Biesy ¦ R=Adapt ¦ W=A. Camus ¦ R=Tł. ¦ W=J. Guze
+1977-13164 ~ Gombrowicz W.: Operetka. Prem. 1976.
+   A=Gombrowicz W. ¦ T=Operetka. Prem. 1976
+1977-13167 ~ TeP 3:32 fot tjT- Musil R.: Marzyciele. Tł. M. Kurecka. Reż. D. Jagła.
+   C=TeP ¦ N=3:32
+1977-13170 ~ Fik M. Plt 48:8 - Korczak J. ŻL 25:5
+   T=Fik M. Plt 48:8 - Korczak J. ¦ C=ŻL ¦ N=25:5
+1977-13174 ~ fldj O. B. Td 19:15
+   T=fldj O. B. ¦ C=Td ¦ N=19:15
+1977-13190 ~ Repert. Ionesco E.: Krzesła. Reż. J.  Greber.
+   A=Ionesco E. ¦ T=Krzesła. Reż. J.  Greber
+1977-13192 ~ Budowa teatru. Duda B. ŻR 183:8 frep.J
+   T=Budowa teatru ¦ A=Duda B. ¦ C=ŻR ¦ N=183:8
+1977-13197 ~ ; rozm. (n) właśc. A. Duda-Nowac-kaj. Zawadzki S. ŻL 49:19
+   T=rozm. (n) właśc. A. Duda-Nowac-kaj ¦ A=Zawadzki S. ¦ C=ŻL ¦ N=49:19
+1977-13211 ~ T nr 1, 2, 3, 6, 14, 18, 24 Jobsady przedst.J.  Duża Scena
+   C=T ¦ N=nr 1
+1977-13213 ~ Calderon de la Barca P.: Życie jest snem. Imitacja: J. M. Rymkiewicz. Reż. K. Meissner.
+   T=Calderon de la Barca P.: …ja: J. M. Rymkiewicz ¦ R=Reż. ¦ W=K. Meissner
+1977-13223 ~ Gofkij M.: Fałszywa moneta. Prem. 1976.
+   A=Gofkij M. ¦ T=Fałszywa moneta. Prem. 1976
+1977-13226 ~ Grochowiak S,: Dulle Griet. Reż. S. Wieszczycki
+   T=Grochowiak S,: Dulle Griet ¦ R=Reż. ¦ W=S. Wieszczycki
+1977-13232 ~ Teodorczyk E. Prof 3:29. Montgomery L: Ania z Zielonego Wzgórza. Tł. R. Bemsteinowa. Adapt A. Konic. Reż. E. Turska
+   A=Teodorczyk E. ¦ C=Prof ¦ N=3:29
+1977-13237 ~ Sinko G. T 20:7 fsprost. red., 22:25j
+   T=Sinko G. T 20 ¦ C=7 fsprost. red. ¦ N=22:25j
+1977-13244 ~ Repert. Arbuzoy A.: Staroświecka kome-dia. Prem. 1976.
+   A=Arbuzoy A. ¦ T=Staroświecka kome-dia. Prem. 1976
+1977-13251 ~ /Id.J. Wcz 170:6 fwypow. nt. minionego sez.J
+   T=/Id.J. ¦ C=Wcz ¦ N=170:6 ¦ Z=fwypow. nt. minionego sez.J
+1977-13254 ~ £Id.J. TrR 249:3 £wyw. nt. działaln. teatru
+   T=£Id.J. ¦ C=TrR ¦ N=249:3 ¦ Z=£wyw. nt. działaln. teatru
+1977-13256 ~ » T nr 11, 15, 20, 26 £ obsady przedstj
+   T=» T ¦ N=nr 11
+1977-13258 ~ jLewandow-ski J. F.J (jal). 287:5. •
+   T=jLewandow-ski J. F.J (jal) ¦ N=287:5
+1977-13259 ~ Repert. Andersen H. Ch.: Ubogi książę. Adapt J. Żylińska. Reż. H. Maruszczyk. Lewandow-ski J. Fj (jal). DzZ 283:5
+   A=Andersen H. Ch. ¦ T=Ubogi książę ¦ R=Adapt ¦ W=J. Żylińska ¦ R=Reż. ¦ W=H. Maruszczyk ¦ C=DzZ ¦ N=283:5
+1977-13260 ~ Dychoyićnyj V,, Slobodskoj M.: Podróż poślubna. Tł. H. Pieczarkow-ska. Adapt S. Bugajski, Z. Skowroński. Reż. J. MedwedeckL
+   T=Dychoyićnyj V,, Slobodskoj M.: Podróż poślubna ¦ R=Tł. ¦ W=H. Pieczarkow-ska ¦ R=Adapt ¦ W=S. Bugajski ¦ W=Z. Skowroński
+1977-13263 ~ Gawlik J. R: Egzamin. Reż. J. Ostrowski.
+   T=Gawlik J. R: Egzamin ¦ R=Reż. ¦ W=J. Ostrowski
+1977-13268 ~ Krzemiński W.: O księżniczce Bladoliczce i Kaziku ogrodniku. Prem. 1976.
+   A=Krzemiński W. ¦ T=O księżniczce Bladoliczce i Kaziku ogrodniku. Prem. 1976
+1977-13269 ~ /poniatowski WJ Got). Wcz 30:8
+   T=/poniatowski WJ Got) ¦ C=Wcz ¦ N=30:8
+1977-13270 ~ Molićre: Szkoła żon. Tł. B. Korzeniewski. Reż. Si Olejniczak.
+   T=Molićre: Szkoła żon ¦ R=Tł. ¦ W=B. Korzeniewski
+1977-13274 ~ T 25:27 fot. tj
+   C=T ¦ N=25:27
+1977-13275 ~ Williams T,: Kotka na rozpalonym blaszanym dachu. Tł. K. Piotrowski. Reż. Z. Bogdański.
+   T=Williams T,: Kotka na rozpalonym blaszanym dachu ¦ R=Tł. ¦ W=K. Piotrowski ¦ R=Reż. ¦ W=Z. Bogdański
+1977-13277 ~ /poniatowski W.J G°0- Wcz 40:6
+   T=/poniatowski W.J G°0- Wcz ¦ N=40:6
+1977-13280 ~ Pgl nr 12 okł.
+   C=Pgl ¦ N=nr 12
+1977-13289 ~ Liskowacki R. ŻL 13:19 /^obszerniej o Teatrach Pol. i Współcz.
+   A=Liskowacki R. ¦ C=ŻL ¦ N=13:19
+1977-13290 ~ ; polem.:J /prydrykiewicz J.j GO-KSz 72:4-5
+   Q=polem.:J ¦ T=/prydrykiewicz J.j GO-KSz ¦ N=72:4-5
+1977-13292 ~ /ld.J. GłSz 164:5 /Jztuki poi. w repert szczec. teatrówj.  GłSz 198:3 £ początek sez. w Teatrach Pol. i WspółczJ
+   T=/ld.J. ¦ C=GłSz ¦ N=164:5 ¦ Z=/Jztuki poi. w repert szc…rach Pol. i WspółczJ
+1977-13294 ~ Zaborowski T. GłSz 227:3, 6 /^realizacja „Wytycznych do programu rozwoju kult, w woj. szczec. wl. 1972—1980” na odcinku życia teatr.J.
+   A=Zaborowski T. ¦ C=GłSz ¦ N=227:3, 6
+1977-13294-1 ~ SZCZECIN. TEATR „KRYPTA”  SOSNOWIEC. TEATR ZAGŁĘBIA
+   T=SZCZECIN. TEATR „KRYPTA”  SOSNOWIEC. TEATR ZAGŁĘBIA
+1977-13298 ~ Repert. Ćechoy A.:  Niedźwiedź.
+   A=Ćechoy A. ¦ T=Niedźwiedź
+1977-13300 ~ Trzy miłości //Montaż poet twórcz. B. Okudżawy, W. Szymborskiej i J. TuwimaJ.
+   T=Trzy miłości //Montaż poe…rskiej i J. TuwimaJ.
+1977-13301 ~ Stankiewicz A. GłSz 164:6 fhotj.
+   A=Stankiewicz A. ¦ C=GłSz ¦ N=164:6
+1977-13302 ~ Bukowski J. KSz 34:6—7 //wy w. z dyr. nt. org.
+   A=Bukowski J. ¦ C=KSz ¦ N=34:6—7
+1977-13304 ~ //Id.J. TrL 75:8 //wy w. z dyr._}. Miśniakiewicz J.
+   T=//Id.J. ¦ C=TrL ¦ N=75:8
+1977-13304-1 ~ Jnt 11:4 //działaln. teatruj
+   C=Jnt ¦ N=11:4
+1977-13306 ~ (WAN). GłSz 203:5 //o remoncie teatru/}
+   T=(WAN) ¦ C=GłSz ¦ N=203:5
+1977-13307 ~ KSz 4:2 //not o zmianach personalnych od 1 I 77_}
+   C=KSz ¦ N=4:2
+1977-13310 ~ T nr 1, 12, 16, 22 //obsady przedst.J.  Teatr Polski
+   C=T ¦ N=nr 1
+1977-13311 ~ Repert. Gombrowicz W.: Ślub. Prem. 1976.
+   A=Gombrowicz W. ¦ T=Ślub. Prem. 1976
+1977-13316 ~ Mrożek S.: Rzeźnia. Adapt i reź. B. Cybulski.
+   A=Mrożek S. ¦ T=Rzeźnia. Adapt i reź. B. Cybulski
+1977-13319 ~ Róże-wicz T.: Kartoteka. Reż. J. Jeruzal. Jeruzal J. KSz 114:6-7 //wy w.
+   A=Róże-wicz T. ¦ T=Kartoteka ¦ R=Reż. ¦ W=J. Jeruzal ¦ A=Jeruzal J. ¦ C=KSz ¦ N=114:6-7
+1977-13325 ~ ; TeP 9/10:50 //fot tj
+   C=TeP ¦ N=9/10:50
+1977-13331 ~ Żeromski S.: Przedwiośnie. Adapt J. Adamski. Reż. j. Bukowski. //Frydrykiewicz J._} (jf). KSz 46:6 /_rep. z próby przedst}.
+   A=Żeromski S. ¦ T=Przedwiośnie ¦ R=Adapt ¦ W=J. Adamski ¦ C=KSz ¦ N=46:6 ¦ Z=/_rep. z próby przedst}
+1977-13334 ~ Kielak E. TrL 80?T- Kowalski M. T 9:6-8
+   T=Kielak E. TrL 80?T- Kowalski M. ¦ C=T ¦ N=9:6-8
+1977-13336 ~ ■ Starcz ak-Kozłowska K. GPm 143:3, 5 fwyst. w Torf/
+   T=■ Starcz ak-Kozłowska K. ¦ C=GPm ¦ N=143:3, 5 ¦ Z=fwyst. w Torf/
+1977-13338 ~ T 16:5, 19:5 //fot. t.J.  Sala Bogusława
+   C=T ¦ N=16:5 ¦ N=19:5
+1977-13339 ~ Repert. Calderon P
+   T=Repert. Calderon P
+1977-13340 ~ Słowacki J.: Książę Niezłomny. Reź. B. Cybulski.
+   A=Słowacki J. ¦ T=Książę Niezłomny. Reź. B. Cybulski
+1977-13343 ~ /polem.f} Osterloff B., 26:10-1
+   T=/polem.f} Osterloff B. ¦ N=26:10-1
+1977-13348 ~ Sophokles: Antygona. Tł. S. Hebanowski. Reż. J. Bukowski. Chudzianka D. GłSz 250:6 //wyw. z aktorką
+   T=Sophokles: Antygona ¦ R=Tł. ¦ W=S. Hebanowski ¦ R=Reż. ¦ W=J. Bukowski ¦ A=Chudzianka D. ¦ C=GłSz ¦ N=250:6
+1977-13353 ~ Repert. Gprin G.: Zapomnieć o Herostra  tesie.
+   A=Gprin G. ¦ T=Zapomnieć o Herostra  tesie
+1977-13355 ~ Shakespeare W.: Hamlet
+   A=Shakespeare W. ¦ T=Hamlet
+1977-13357 ~ Wieczór poetycki (Monodram „Dedal”, wiersze H. Nowobiel-skiej oraz porzekadła i fraszki ludowe).
+   T=Wieczór poetycki (Monodra…ła i fraszki ludowe)
+1977-13358 ~ //Frydrykiewicz J._} (jf). KSz 286:4—5
+   T=//Frydrykiewicz J._} (jf) ¦ C=KSz ¦ N=286:4—5
+1977-13359 ~ Zelnik J.: Chłystek podwójnie przyłapany.
+   A=Zelnik J. ¦ T=Chłystek podwójnie przyłapany
+1977-13362 ~ ; TeP 4:40 //o powst. przy teatrze „telefonu zaufania”, w którym aktorzy odpowiadają na pytania widzów//
+   C=TeP ¦ N=4:40
+1977-13363 ~ T nr 12, 16, 22 ^obsady przedst//.
+   C=T ¦ N=nr 12
+1977-13367 ~ T 21:13 fot. tj
+   C=T ¦ N=21:13
+1977-13368 ~ Ghelderode M. de: Farsa mrocznych. Tł. Z. Stolarek. Reż. M. Englert
+   T=Ghelderode M. de: Farsa mrocznych ¦ R=Tł. ¦ W=Z. Stolarek ¦ R=Reż. ¦ W=M. Englert
+1977-13372 ~ Oleradzka J. Nwc 140:2 //wyst. na XIX Festiwalu Teatrów Pol. Pn. w Tor.J
+   A=Oleradzka J. ¦ C=Nwc ¦ N=140:2
+1977-13373-2 ~ TeP 8:32—3 fot tj. Gofkij M.: Ostatni. Tł. K. Truchanowski. Reż. A. Towstonogow. Towstonogow A. GłSz 221:5 /}wyw.
+   T=TeP 8:32—3 fot tj. Gofkij M.: Ostatni ¦ R=Tł. ¦ W=K. Truchanowski ¦ R=Reż. ¦ W=A. Towstonogow ¦ A=Towstonogow A. ¦ C=GłSz ¦ N=221:5
+1977-13375 ~ ; z fot. reż.J.'-* SłP 242:5 £p przygot do prem.J}
+   T=z fot. reż.J.'-* SłP ¦ N=242:5 ¦ Z=£p przygot do prem.J}
+1977-13379 ~ Śuksin V,: Ludzie energiczni. Tł. G. Strumiłło--Miłosz. Reż. A. Minkiewicz.
+   T=Śuksin V,: Ludzie energiczni ¦ R=Tł. ¦ W=G. Strumiłło--Miłosz ¦ R=Reż. ¦ W=A. Minkiewicz
+1977-13381 ~ Starczak--Kozłowska K. GPm 142:7 /}wyst. w Tor//
+   A=Starczak--Kozłowska K. ¦ C=GPm ¦ N=142:7
+1977-13384 ~ ; TeP 9/10:33 fot t.J
+   C=TeP ¦ N=9/10:33
+1977-13385 ~ Williams T.: Lato i dym. Prem. 1976.
+   A=Williams T. ¦ T=Lato i dym. Prem. 1976
+1977-13388 ~ £ld//. Ptech 5:12 £spraw. ze spotk. z wykonawcami po spektaklu}
+   T=£ld// ¦ C=Ptech ¦ N=5:12 ¦ Z=£spraw. ze spotk. z wykonawcami po spektaklu}
+1977-13390 ~ ; TeP 4:33 fot tj.
+   C=TeP ¦ N=4:33
+1977-13391 ~ /}Bujas A.J (ab). TrL 68:8 /}progr. wyst. w Wwie7
+   T=/}Bujas A.J (ab) ¦ C=TrL ¦ N=68:8
+1977-13393 ~ //Jarosz I._} I. J. PrzmK 3:23 //dot porozumienia dyr. R. Smożewskiego z Óśrodkami Kult, w sprawie warunków objazdów terenowych}
+   T=//Jarosz I._} I. J. ¦ C=PrzmK ¦ N=3:23
+1977-13395 ~ ; £ldj. ŻL 43:10 fo współpr. teatru w Tarnowie z Państw. Teatrem w Sibiu (rum.)J. Kazimierczyk B. K 20:1, 8 £o działaln. objazd.J.
+   T=£ldj ¦ C=ŻL ¦ N=43:10 ¦ Z=fo współpr. teatru w Tarn…o działaln. objazd.J
+1977-13395-1 ~ Mierzwa W. KliT 9:9—13 //nt. działaln. objazd, i pomocy dla ruchu amat.J
+   A=Mierzwa W. ¦ C=KliT ¦ N=9:9—13
+1977-13396 ~ (rpt). SłP 55:2 //not o współpr. z Klubem Stud. „Stodoła”
+   T=(rpt) ¦ C=SłP ¦ N=55:2
+1977-13401 ~ /Id.J. Prof 1:29 Jwyw.
+   T=/Id.J. ¦ C=Prof ¦ N=1:29
+1977-13403 ~ ; sprost. tekstu, 2:32j
+   T=sprost. tekstu ¦ N=2:32j
+1977-13404 ~ /Jd.J, Radar 10:16-7 Jcharakt działaln. i repertj
+   T=/Jd.J ¦ C=Radar ¦ N=10:16-7
+1977-13406 ~ £ Szczepański J. A.J JASZCZ. Per 39:29 £na marg. wyst w WwieJ
+   T=£ Szczepański J. ¦ C=A.J JASZCZ. Per ¦ N=39:29 ¦ Z=£na marg. wyst w WwieJ
+1977-13408 ~ /Jd.J. GPł 282:3 fplany na sez. 1977/78J
+   T=/Jd.J. ¦ C=GPł ¦ N=282:3
+1977-13413 ~ nawiąz. współpr. z Klubem Stud. „Stodoła” w WwieJ
+   T=nawiąz. współpr. z Klubem Stud. „Stodoła” w WwieJ
+1977-13414 ~ T nr 3, 10, 15, 16, 18, 22, 26 [obsady przedstj.
+   C=T ¦ N=nr 3 ¦ Z=[obsady przedstj.
+1977-13415 ~ Występy w Rumunii. Jędrzejczyk O.J (Jędrz.). GPł 197:2 [notj
+   T=Występy w Rumunii. Jędrzejczyk O.J (Jędrz.) ¦ C=GPł ¦ N=197:2 ¦ Z=[notj
+1977-13418 ~ Ghelderode M.: Escurial. Kram Karoliny.
+   A=Ghelderode M. ¦ T=Escurial. Kram Karoliny
+1977-13420 ~ Ostroyskij A.: Burza.
+   A=Ostroyskij A. ¦ T=Burza
+1977-13422 ~ Sebastian M.: Bezimienna gwiazda.
+   A=Sebastian M. ¦ T=Bezimienna gwiazda
+1977-13426 ~ Ghelderode M. de: Escurial. Kram Karoliny. Tł. Z. Stolarek. Reż. H. Duda.
+   T=Ghelderode M. de: Escurial. Kram Karoliny ¦ R=Tł. ¦ W=Z. Stolarek ¦ R=Reż. ¦ W=H. Duda
+1977-13432 ~ Tosza B. GPł 85:5.~ TeP 7:29 Jfot t.J
+   T=Tosza B. GPł 85:5.~ TeP ¦ N=7:29
+1977-13433 ~ • Moltere: Chory z urojenia. Tł. T. Boy Żeleński. Reż. S. Elsner-Załuski.
+   T=Moltere: Chory z urojenia ¦ R=Tł. ¦ W=T. Boy ¦ R=Reż. ¦ W=S. Elsner-Załuski
+1977-13441 ~ Ostroyskij A.: Burza. Prem. 1976.
+   A=Ostroyskij A. ¦ T=Burza. Prem. 1976
+1977-13445 ~ Piwowski M.: Przepraszam, czy tu biją. Prem. 1976.
+   A=Piwowski M. ¦ T=Przepraszam, czy tu biją. Prem. 1976
+1977-13458 ~ Zabłocki F.: Zabobonni k. Reż. B. Ford Hanaoka.
+   A=Zabłocki F. ¦ T=Zabobonni k ¦ R=Reż. ¦ W=B. Ford
+1977-13461 ~ Repert Brzechwa J.: Szelmostwa Lisa Witalisa. Oprać, tekstu Z. Guzik. Reż. M. Grabowski
+   T=Repert Brzechwa J.: Szelm…rać, tekstu Z. Guzik ¦ R=Reż. ¦ W=M. Grabowski
+1977-13466 ~ OkudŻaya B.: Jeszcze pożyjesz. Prem. 1976.
+   T=OkudŻaya B.: Jeszcze pożyjesz. Prem. 1976
+1977-13469 ~ Różewicz T.: Świadkowie albo nasza mała stabilizacja. Prem. 1976.
+   A=Różewicz T. ¦ T=Świadkowie albo nasza mała stabilizacja. Prem. 1976
+1977-13472 ~ Aleksandrowicz P. TgKl 29:14 Dornów, sez. 1976/77J
+   A=Aleksandrowicz P. ¦ C=TgKl ¦ N=29:14
+1977-13473 ~ Nowak A. 1KP 201:3 [o planach repert. na sez. 1977/787
+   T=Nowak A. 1KP ¦ N=201:3 ¦ Z=[o planach repert. na sez. 1977/787
+1977-13476 ~ £ld.J. Nwc 136:3 [wyw,, autoocena po rocznej działaln.
+   T=£ld.J. ¦ C=Nwc ¦ N=136:3 ¦ Z=[wyw,, autoocena po rocznej działaln.
+1977-13478 ~ Oleradzka J. Nwc 170:4 Jocena pracy w sez. 1976/77J
+   A=Oleradzka J. ¦ C=Nwc ¦ N=170:4
+1977-13482 ~ T nr 3, 8, 13, 14, 18 [obsady przedstj.  Duża Scena
+   C=T ¦ N=nr 3 ¦ Z=[obsady przedstj.
+1977-13483 ~ Repert. Beckett S.: Radosne dni. Tł. M. i A. Tarnowie. Reż. M. Okopiński.
+   A=Beckett S. ¦ T=Radosne dni. Tł. M. i A. Tarnowie ¦ R=Reż. ¦ W=M. Okopiński
+1977-13485 ~ Brydak W.: Szansa. Reż. W. Brydak. Frankowska B. PgTHorzycyjTor) z 22 XII Jprzed premj
+   A=Brydak W. ¦ T=Szansa ¦ R=Reż. ¦ W=W. Brydak
+1977-13486 ~ Enguist P. O.: Noc trybad. Prem. 1976.
+   A=Enguist P. O. ¦ T=Noc trybad. Prem. 1976
+1977-13492 ~ Gawlik J. P? Egzamin. Reż. E. Aniszczenko.
+   T=Gawlik J. P? Egzamin ¦ R=Reż. ¦ W=E. Aniszczenko
+1977-13504 ~ Gofkij M.: Matka. Adapt. J.  Lubimow i B. Głagolin. Tł. Z. Wróbel. Reż. B. Głagolin i M. Okopiński. Głagolin B. A. Nwc 204:4 /wy w.
+   A=Gofkij M. ¦ T=Matka. Adapt. J.  Lubimow i B. Głagolin ¦ R=Tł. ¦ W=Z. Wróbel ¦ R=Reż. ¦ W=B. Głagolin ¦ W=M. Okopiński ¦ A=Głagolin B. A. ¦ C=Nwc ¦ N=204:4 ¦ Z=/wy w.
+1977-13507 ~ /Lewandowski J., Wyszyński R.J. DzZ 258:1 /wyst. na VIII Ogólnopol. Festiwalu Dramaturgii Ros. i Radź, w Kat.J
+   T=/Lewandowski J., Wyszyński R.J. ¦ C=DzZ ¦ N=258:1 ¦ Z=/wyst. na VIII Ogólnopol.…Ros. i Radź, w Kat.J
+1977-13510 ~ /Poniatowski W.J jot. Wc^ 257:1—2 /wyst. w KatJ
+   T=/Poniatowski W.J jot. Wc^ ¦ N=257:1—2 ¦ Z=/wyst. w KatJ
+1977-13512 ~ T 26:3 pot. t.J
+   C=T ¦ N=26:3

@@ -1,0 +1,460 @@
+1977-14228 ~ Gofkij M,: Barbarzyńcy. Prem. 1976. Zaczyk S. TrR 253:3 fwyw. z aktorem
+   T=Gofkij M,: Barbarzyńcy. Prem. 1976 ¦ A=Zaczyk S. ¦ C=TrR ¦ N=253:3
+1977-14234 ~ Terlecki W.: Odpocznij po biegu. Prem. 1976.
+   A=Terlecki W. ¦ T=Odpocznij po biegu. Prem. 1976
+1977-14235 ~ Buski T. GR 126:5 //wystaw. na Festiwalu Pol. Sztuk Współcz. we WrJ
+   A=Buski T. ¦ C=GR ¦ N=126:5
+1977-14242 ~ Pysiak IG £ 13:20
+   T=Pysiak IG £ ¦ N=13:20
+1977-14243 ~ //Szczepański J. A.j JASZCZ. Per 12:277- T 15:3, 19:8
+   T=//Szczepański J. A.j JASZCZ. Per 12:277- T ¦ N=15:3 ¦ N=19:8
+1977-14244 ~ ; TeP 7:23 fot. t J
+   C=TeP ¦ N=7:23
+1977-14245 ~ < Wasserman D.: Lot nad kukułczym gniazdem. Wg pow. K. Keseya. Tł. B. Zieliński. Reż. Z. Htibner. Hubner Z. Raz 36:27—31 /"wyw. z reż.
+   T=< Wasserman D.: Lot nad k…m. Wg pow. K. Keseya ¦ R=Tł. ¦ W=B. Zieliński ¦ R=Reż. ¦ W=Z. Htibner ¦ A=Hubner Z. ¦ C=Raz ¦ N=36:27—31 ¦ Z=/"wyw. z reż.
+1977-14251 ~ /"Groński R. M J F. Z. K. Szp 40:17-8
+   T=/"Groński R. M J F. Z. K. ¦ C=Szp ¦ N=40:17-8
+1977-14262 ~ Żurek J. DzL 23k3
+   T=Żurek J. DzL 23k3
+1977-14264 ~ Repert. Białoszewski M.: Teatr Osobny. Donosy rzeczywistości. Prem. 1976.
+   A=Białoszewski M. ¦ T=Teatr Osobny. Donosy rzeczywistości. Prem. 1976
+1977-14266 ~ Pysiak K Z 11:20
+   T=Pysiak K Z ¦ N=11:20
+1977-14267 ~ Choiński IG: Otwórz drzwi. Prem. 1976.
+   T=Choiński IG: Otwórz drzwi. Prem. 1976
+1977-14270 ~ TeP 1:21, 23 //fot tj
+   C=TeP ¦ N=1:21, 23
+1977-14271 ~ Enguist P. O.: Noc trybad. Tł. Z. Łanowski. Reż. E. Giinther. GUnther E. SzM 33:2 //wyw.
+   A=Enguist P. O. ¦ T=Noc trybad ¦ R=Tł. ¦ W=Z. Łanowski ¦ R=Reż. ¦ W=E. Giinther ¦ C=SzM ¦ N=33:2
+1977-14276 ~ //Groński R. MJ F. Z. K. Szp 12:18
+   T=//Groński R. MJ F. Z. K. ¦ C=Szp ¦ N=12:18
+1977-14281 ~ //Szczepański J. AJ JASZCZ. Per 11:29?- Zagórski J. KP 45:4
+   T=//Szczepański J. AJ JASZCZ. Per 11:29?- Zagórski J. ¦ C=KP ¦ N=45:4
+1977-14283 ~ £13:4 fot. tj
+   N=13:4
+1977-14284 ~ Moczarski K.: Rozmowy z katem. Reż. A. Wajda. KP 277:4 fwyw. nt przedst. z Z. Hilbnerem, K. Kaczorem i S. Zaczykiem
+   A=Moczarski K. ¦ T=Rozmowy z katem ¦ R=Reż. ¦ W=A. Wajda ¦ C=KP ¦ N=277:4
+1977-14288 ~ T nr 8, 17 / obsady przedst J.
+   C=T ¦ N=nr 8
+1977-14289 ~ Repert. Gogol’ M.: Martwe dusze. Tł. W. Broniewski. Oprać. Z. Fedecki. Reż. A. Strzelecki.
+   A=Gogol’ M. ¦ T=Martwe dusze ¦ R=Tł. ¦ W=W. Broniewski ¦ R=Reż. ¦ W=A. Strzelecki
+1977-14292 ~ /Groński R. M J F. Z. K. Szg 41:19
+   T=/Groński R. M J F. Z. K. ¦ C=Szg ¦ N=41:19
+1977-14293 ~ kłossowicz J. L 40:5
+   T=kłossowicz J. ¦ C=L ¦ N=40:5
+1977-14295 ~ Natanson W. ŻW 229:7 fsprost. tyt.
+   A=Natanson W. ¦ C=ŻW ¦ N=229:7
+1977-14301 ~ Lane D.: Happy end. Songi B. Brecht Prem. 1976.
+   A=Lane D. ¦ T=Happy end. Songi B. Brecht Prem. 1976
+1977-14307 ~ /Bury S. E.J Polanica S. SłP 257:4
+   T=/Bury S. ¦ C=E.J Polanica S. SłP ¦ N=257:4
+1977-14308 ~ /Groński R. MJ F. Z. K. Szg 47:18 /not. sat.J
+   T=/Groński R. MJ F. Z. K. ¦ C=Szg ¦ N=47:18 ¦ Z=/not. sat.J
+1977-14312 ~ /Bu-ryS. Ej Polanica S. £łP 50:4
+   T=/Bu-ryS. ¦ C=Ej Polanica S. £łP ¦ N=50:4
+1977-14322 ~ kucharski K. GR 123:7 /wystaw, na Festiwalu Pol. Sztuk Współcz. we Wr.J
+   T=kucharski K. ¦ C=GR ¦ N=123:7 ¦ Z=/wystaw, na Festiwalu Pol. Sztuk Współcz. we Wr.J
+1977-14331 ~ Blachij E. Molodeź’ Gruzii/ZSRR, ros.) z 7 VI /LIJ
+   T=Blachij E. Molodeź’ Gruzii/ZSRR, ros.) z 7 VI /LIJ
+1977-14332 ~ Filier W. TrL 93:6." - Siemion W. TrL 154:8 /wyw.
+   T=Filier W. TrL 93:6." - Siemion W. ¦ C=TrL ¦ N=154:8 ¦ Z=/wyw.
+1977-14334 ~ Repert. Fatum na zakręcie. Wg tekstów J. Kulmowej. Reż. A. Górska-Szajewska.
+   T=Repert. Fatum na zakręcie. Wg tekstów J. Kulmowej ¦ R=Reż. ¦ W=A. Górska-Szajewska
+1977-14338 ~ O winie, karze i zmartwychwstaniu przez miłość. Wg F. Dostojewskiego.
+   T=O winie, karze i zmartwyc…Wg F. Dostojewskiego
+1977-14340 ~ Romans śpiewam, bo śpiewam.
+   T=Romans śpiewam, bo śpiewam
+1977-14344 ~ Strindberg A.: Panna Julia.
+   A=Strindberg A. ¦ T=Panna Julia
+1977-14351 ~ /Gucewicz K.J (peg).  ExW 208:4 /plany repert
+   T=/Gucewicz K. ¦ C=J (peg).  ExW ¦ N=208:4 ¦ Z=/plany repert
+1977-14353 ~ Kronika Galerii Studio (1977). PgTStu-dio(Wwa) z III s. 20, z IX s. 18
+   T=Kronika Galerii Studio (1…a) z III s. 20, z IX ¦ N=s. 18
+1977-14357 ~ jjirokij V. SovKl z 12 VIII
+   T=jjirokij V. SovKl z 12 VIII
+1977-14358 ~ T nr 5, 7, 17 /obsady przedst.J.  Występy za granicą
+   C=T ¦ N=nr 5
+1977-14365 ~ PnPolSugl 10:IX/not.J
+   T=PnPolSugl 10:IX/not.J
+1977-14367 ~ Portugalia. Szajna J.: Replika. P^StudioWwa^ z IX s. 17 /fragm. rec. pism, portj
+   A=Szajna J. ¦ T=Replika. P^StudioWwa^ z IX ¦ N=s. 17 ¦ Z=/fragm. rec. pism, portj
+1977-14375 ~ Sopho-kies: Edyp królem. Tł. A. Sandauer. Reż. M. Z. Bordowicz.
+   T=Sopho-kies: Edyp królem ¦ R=Tł. ¦ W=A. Sandauer ¦ R=Reż. ¦ W=M. Z. Bordowicz
+1977-14376 ~ /Bury S. E.J Polanica S. SłP 83:4
+   T=/Bury S. ¦ C=E.J Polanica S. SłP ¦ N=83:4
+1977-14383 ~ ; rys. A. PerzykJ. *- TeP 9/10:38—9 /fot. tj
+   T=rys. A. PerzykJ. *- TeP ¦ N=9/10:38—9 ¦ Z=/fot. tj
+1977-14384 ~ Szajna J.: Cervantes. Prem. 1976.
+   A=Szajna J. ¦ T=Cervantes. Prem. 1976
+1977-14385 ~ /Bury S. E.J Polanica S. SłP 9:4
+   T=/Bury S. ¦ C=E.J Polanica S. SłP ¦ N=9:4
+1977-14386 ~ * fĆhynowski P J (pa). ŻW 32:7
+   T=fĆhynowski P J (pa) ¦ C=ŻW ¦ N=32:7
+1977-14388 ~ Głogowski IG K 10:10 /z rys. A. PerzykaJ
+   T=Głogowski IG K ¦ N=10:10 ¦ Z=/z rys. A. PerzykaJ
+1977-14389 ~ » Gostkowski J. ŚMł 46:5
+   T=» Gostkowski J. ¦ C=ŚMł ¦ N=46:5
+1977-14390 ~ ■ Grodzicki A. TeP 7:3—7 fz 13 fot. tj
+   T=■ Grodzicki A. ¦ C=TeP ¦ N=7:3—7 ¦ Z=fz 13 fot. tj
+1977-14392 ~ Hausbrandt A- KI 4:11
+   T=Hausbrandt A- KI ¦ N=4:11
+1977-14396 ~ Szydłowski R-^Kul 7:4. /Id//. TrL  20:8
+   T=Szydłowski R-^Kul ¦ N=7:4 ¦ Z=/Id//. TrL  20:8
+1977-14397 ~ ŚMł 26:1, 5 fotorepj
+   C=ŚMł ¦ N=26:1, 5
+1977-14398 ~ T 13:4 ffoL tj
+   C=T ¦ N=13:4
+1977-14400 ~ Repert. Eurypides: Medea. Tł. J. Łanow-ski. Reż. H. Skarżanka.
+   T=Repert. Eurypides: Medea ¦ R=Tł. ¦ W=J. Łanow-ski ¦ R=Reż. ¦ W=H. Skarżanka
+1977-14401 ~ /Huty S. EJ Polanica S. SłP 50:4
+   T=/Huty S. ¦ C=EJ Polanica S. SłP ¦ N=50:4
+1977-14410 ~ Briccaire J
+   T=Briccaire J
+1977-14411 ~ J., Lasaygues M.: Taaka ryba! Tł. A.  Miłosz. Reż. K. Brusikiewicz.
+   T=J., Lasaygues M.: Taaka ryba! Tł. A.  Miłosz ¦ R=Reż. ¦ W=K. Brusikiewicz
+1977-14416 ~ Gozdawa Z., Stępień W,: Tylko u nas. Reż. IG Brusikiewicz.
+   T=Gozdawa Z., Stępień W,: Tylko u nas. Reż. IG Brusikiewicz
+1977-14417 ~ ffcury S. Ej Polani-ca S. SłP 36:4
+   T=ffcury S. ¦ C=Ej Polani-ca S. SłP ¦ N=36:4
+1977-14422 ~ /Wittiin J.jlerwit Szg 5:17.
+   A=/Wittiin J.jlerwit Szg ¦ N=5:17
+1977-14424 ~ /polem. J Gąssowski A., 50:3, Szymocha L., 50:3.
+   T=/polem. J Gąssowski A., 50:3, Szymocha L. ¦ N=50:3
+1977-14433 ~ Repert. Bernhard T.: Święto Borysa. Prem. 1976.
+   A=Bernhard T. ¦ T=Święto Borysa. Prem. 1976
+1977-14436 ~ Dzieduszycka ML TeP 4:12—6 /z 16 fot. t.J. /Szczepański J.
+   T=Dzieduszycka ML TeP ¦ N=4:12—6 ¦ Z=/z 16 fot. t.J. /Szczepański J
+1977-14437 ~ TeP nr 3 okł. /fot tj
+   C=TeP ¦ N=nr 3
+1977-14438 ~ Druce L: Największa świętość. Tł. G. Strumiłło-Miłosz. Reż. M. Englert.
+   T=Druce L: Największa świętość ¦ R=Tł. ¦ W=G. Strumiłło-Miłosz ¦ R=Reż. ¦ W=M. Englert
+1977-14439 ~ /Bury S. Ej Polanica S. SłP 262:4
+   T=/Bury S. ¦ C=Ej Polanica S. SłP ¦ N=262:4
+1977-14441 ~ /Groński R. MJ F. Z. IG Szg50:19
+   T=/Groński R. MJ F. Z. IG Szg ¦ N=50:19
+1977-14449 ~ /IdJ. TrL 276:8, 278:8 /wyst. w  KatJ
+   T=/IdJ. ¦ C=TrL ¦ N=276:8 ¦ N=278:8 ¦ Z=/wyst. w  KatJ
+1977-14452 ~ Fredro A.: Pan Jowialski. Reż. J
+   A=Fredro A. ¦ T=Pan Jowialski. Reż. J
+1977-14453 ~ ; Kreczmar. /£Łęska Rj (R. Ś.). SzM 146:4 /hot przedpremj
+   T=Kreczmar. /£Łęska Rj (R. Ś.) ¦ C=SzM ¦ N=146:4 ¦ Z=/hot przedpremj
+1977-14455 ~ rBury S. Ej Polanica S. SłP 163:4
+   T=rBury S. ¦ C=Ej Polanica S. SłP ¦ N=163:4
+1977-14457 ~ £ld.J. Kul 29:6 £notj
+   T=£ld.J. ¦ C=Kul ¦ N=29:6 ¦ Z=£notj
+1977-14458 ~ /Groński R. Mj F. Z. IG Szg 30:17
+   T=/Groński R. Mj F. Z. IG Szg ¦ N=30:17
+1977-14462 ~ ^Szczepański J. Aj JASZCZ. Per 42:29
+   T=^Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=42:29
+1977-14463 ~ Szydłowski R. TrL nr 169 z 19 VII s. & - T 19:11, 25:4/Jot tj. <- Gry kobiece: Zanussi K.: Niedostępna. Zebrowski E.: Miłosierdzie płatne z góry. Reż. E. Żebrowski.
+   T=Szydłowski R. TrL nr 169 z 19 VII s. & - T ¦ N=19:11 ¦ N=25:4 ¦ Z=/Jot tj. <- Gry kobiece: …. Reż. E. Żebrowski.
+1977-14464 ~ £Bury S. Ej Polanica S. SłP 73:4
+   T=£Bury S. ¦ C=Ej Polanica S. SłP ¦ N=73:4
+1977-14466 ~ £ldj. Kul 16:4 £notj
+   T=£ldj ¦ C=Kul ¦ N=16:4 ¦ Z=£notj
+1977-14469 ~ ^Groński R. ~MJ F. Z. K. Szg 18:16
+   T=^Groński R. ~MJ F. Z. K. ¦ C=Szg ¦ N=18:16
+1977-14472 ~ ^Szczepański J. A.J JASZCZ. Per 38:27 £hotj
+   T=^Szczepański J. ¦ C=A.J JASZCZ. Per ¦ N=38:27 ¦ Z=£hotj
+1977-14473 ~ Zagórski J. KP 84:4 fsprost. 90:4j - T 19:8 fot UJ
+   T=Zagórski J. KP 84:4 fsprost. 90:4j - T ¦ N=19:8
+1977-14475 ~ /Bury S.EJ Polanica S. SłP 101:4
+   T=/Bury S. ¦ C=EJ Polanica S. SłP ¦ N=101:4
+1977-14477 ~ £ldj. TeP 12:18-20 fz 5 fot tj
+   T=£ldj ¦ C=TeP ¦ N=12:18-20 ¦ Z=fz 5 fot tj
+1977-14481 ~ Głogowski IG K 21:10 /z rys. A. PerzykaJ —
+   T=Głogowski IG K ¦ N=21:10 ¦ Z=/z rys. A. PerzykaJ
+1977-14481-1 ~ Jakubowska J.
+   A=Jakubowska J.
+1977-14485 ~ /Id J. iw 98:7
+   T=/Id J. iw ¦ N=98:7
+1977-14486 ~ Pysiak IG Z 30:14
+   T=Pysiak IG Z ¦ N=30:14
+1977-14488 ~ Sienkiewicz M. 1682:8
+   A=Sienkiewicz M. ¦ N=1682:8
+1977-14489 ~ /Szczepański J. A.J JASZCZ. Per 22:27? — Szydłowski R. TrL 109:8
+   T=/Szczepański J. A.J JASZCZ. Per 22:27? — Szydłowski R. ¦ C=TrL ¦ N=109:8
+1977-14494 ~ ^Gucewicz K. ExW 68:4
+   T=^Gucewicz K. ¦ C=ExW ¦ N=68:4
+1977-14495 ~ zLldJ (peg). ExW 262:4 £ plany repert. na sez. 1977/78J - Kempińska J.
+   T=zLldJ (peg) ¦ C=ExW ¦ N=262:4 ¦ Z=£ plany repert. na sez. 1977/78J - Kempińska J
+1977-14499 ~ ; rozm. R. ŁęskaJ -* /IdJ. ŻW 194:7 /wyw. nt. planów na sez. 1977/78
+   T=rozm. R. ŁęskaJ -* /IdJ. ¦ C=ŻW ¦ N=194:7 ¦ Z=/wyw. nt. planów na sez. 1977/78
+1977-14502-1 ~ T nr 5, 10, 24 £ obsady przedstj.
+   C=T ¦ N=nr 5
+1977-14503 ~ Repert. Durrenmatt F.: Wizyta starszej pani. Tł. I. i E. Naganowscy. Reż. A. Ziębiński.
+   A=Durrenmatt F. ¦ T=Wizyta starszej pani. Tł. I. i E. Naganowscy ¦ R=Reż. ¦ W=A. Ziębiński
+1977-14509 ~ /Szczepański J. Aj JASZCZ. Per 40:29 /notj. Szydłowski R. TrL  223:8
+   T=/Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=40:29 ¦ Z=/notj. Szydłowski R. TrL  223:8
+1977-14510 ~ Feiffer J.: Małe morderstwa. Prem. 1976.
+   A=Feiffer J. ¦ T=Małe morderstwa. Prem. 1976
+1977-14513 ~ £Bury S. EJ Polanica S. SłP 101:4
+   T=£Bury S. ¦ C=EJ Polanica S. SłP ¦ N=101:4
+1977-14516 ~ Miles B.: Córeczki pod klucz. Wg H. Fieldinga. Tł. G. Gottesman i A. Jarecki. Reż. A. Ziębiński
+   A=Miles B. ¦ T=Córeczki pod klucz. Wg H. Fieldinga ¦ R=Tł. ¦ W=G. Gottesman ¦ W=A. Jarecki ¦ R=Reż. ¦ W=A. Ziębiński
+1977-14518 ~ Pirandello L: Tak jest jak się państwu zdaje. Prem. 1976.
+   T=Pirandello L: Tak jest jak się państwu zdaje. Prem. 1976
+1977-14522 ~ Rittner T.: W małym domku. Prem. 1976.
+   A=Rittner T. ¦ T=W małym domku. Prem. 1976
+1977-14526 ~ Zapolska G.: Mężczyzna. Prem. 1976.
+   A=Zapolska G. ¦ T=Mężczyzna. Prem. 1976
+1977-14527 ~ /Bury S. Ej Polanica S. SłP 61:4
+   T=/Bury S. ¦ C=Ej Polanica S. SłP ¦ N=61:4
+1977-14529 ~ Stulecie teatru żydowskiego na świecie. Szurmiej Sz. £7:18—9 /wy w.
+   T=Stulecie teatru żydowskiego na świecie. Szurmiej Sz. £ ¦ N=7:18—9 ¦ Z=/wy w.
+1977-14531 ~ BŻIH 2:123^4
+   C=BŻIH ¦ N=2:123
+1977-14534 ~ Repert. Szolem A.: Jołszym. Dram, i reż. J. Rotbaum
+   A=Szolem A. ¦ T=Jołszym. Dram, i reż. J. Rotbaum
+1977-14536 ~ /Bury S. EJ Polanica S. SłP 124:4
+   T=/Bury S. ¦ C=EJ Polanica S. SłP ¦ N=124:4
+1977-14537 ~ Szurmiej Sz., Szwejlich M.: Gwiazdy na dachu. Reź. Sz. Szurmiej.
+   A=Szurmiej Sz. ¦ A=Szwejlich M. ¦ T=Gwiazdy na dachu. Reź. Sz. Szurmiej
+1977-14538 ~ Buski T. GR 151:5 /^podsumowanie sez. 1976/77J.
+   A=Buski T. ¦ C=GR ¦ N=151:5
+1977-14542 ~ /IdJ. Op 12:31 fo teatrach Wr. i  ...  Dolnego Ś.J
+   T=/IdJ. ¦ C=Op ¦ N=12:31 ¦ Z=fo teatrach Wr. i  ...
+1977-14545 ~ Kolankiewicz L PU 6:9- -TeP 5/6:22—4 fot. J. Grotowskiego^
+   T=Kolankiewicz L PU 6:9- -TeP ¦ N=5/6:22—4
+1977-14547 ~ Makowiecka G.: Un aspecto del teatr o actual en Polonia. Jerzy Grotowski y su yersion de Calderon. Filologia Moderna(Hiszp.) 1975 s. 401-6 [igZj
+   A=Makowiecka G. ¦ T=Un aspecto del teatr o ac…ogia Moderna(Hiszp.) ¦ N=1975 s. 401-6 ¦ Z=[igZj
+1977-14551 ~ Teatr Polski. Wrocław. Sezon 1976/1977. Red. H. Sarnecka-Partyka. Wr., KAW, s. 132. Repertuar /obsady przedst., fot, tj
+   T=Teatr Polski ¦ M=Wrocław ¦ P=Sezon 1976/1977. Red. H. Sarnecka-Partyka. Wr., KAW ¦ F=s. 132
+1977-14552 ~ Bibliografia [rec. \J
+   T=Bibliografia ¦ Z=[rec. \J
+1977-14553 ~ Krótka kronika sezonu
+   T=Krótka kronika sezonu
+1977-14554 ~ Zespół Teatru Polskiego
+   T=Zespół Teatru Polskiego
+1977-14555 ~ XI Międzyszkolny Konkurs Teatralny 1976/1977 ,,Młodzieź poznaje teatr” (A. Hannowa: Teatr młodzieży potrzebny [z wykazem nagród konk._7. Fragmenty recenzji uczniów).
+   T=XI Międzyszkolny Konkurs … młodzieży potrzebny ¦ Z=[z wykazem nagród konk._7. Fragmenty recenzji uczniów).
+1977-14557 ~ /IdJ (TTB). GR 233:3 /plany na sez. 1977/78//
+   T=/IdJ (TTB) ¦ C=GR ¦ N=233:3 ¦ Z=/plany na sez. 1977/78//
+1977-14561 ~ * £ nr 10, 14, 22, 24 /obsady przedst.J
+   N=nr 10
+1977-14562 ~ Występy w NRD. Różewicz T.: Kartoteka.
+   A=Różewicz T. ¦ T=Kartoteka
+1977-14566 ~ Repert. Beckett S.: Radosne dni. Tł. M. i A. Tarnowie. Reź. F. Starowieyski.
+   A=Beckett S. ¦ T=Radosne dni. Tł. M. i A. Tarnowie. Reź. F. Starowieyski
+1977-14571 ~ Terpiłowski U Szj) 29:18
+   T=Terpiłowski U Szj) ¦ N=29:18
+1977-14572 ~ TeP 12:35?fot. tj
+   C=TeP ¦ N=12:35
+1977-14579 ~ /polem.:J Rutkowska M., 30:11
+   Q=/polem.:J ¦ T=Rutkowska M. ¦ N=30:11
+1977-14586 ~ TeP 11:27 /.fot. tj
+   C=TeP ¦ N=11:27
+1977-14587 ~ GePman A.:Protokółpewnego zebrania. Prem. 1976.
+   T=GePman A.:Protokółpewnego zebrania. Prem. 1976
+1977-14591 ~ Gombrowicz W.: Ślub. Prem. 1976.
+   A=Gombrowicz W. ¦ T=Ślub. Prem. 1976
+1977-14598 ~ Sienkiewicz M.j (s). P 1705:8.  Teatr Kameralny
+   T=Sienkiewicz M.j (s) ¦ C=P ¦ N=1705:8
+1977-14599 ~ Repert. O’Neill E.: Zmierzch długiego dnia. Tł. W. Komarnicka i K. Tarnowska. Reż. W. Górski.
+   T=Repert. O’Neill E.: Zmierzch długiego dnia ¦ R=Tł. ¦ W=W. Komarnicka ¦ W=K. Tarnowska ¦ R=Reż. ¦ W=W. Górski
+1977-14603 ~ TeP 123? [fot. tj
+   T=TeP 123? ¦ Z=[fot. tj
+1977-14604 ~ Plenzdorf U.: Nowe cierpienia młodego W. Prem. 1976.
+   A=Plenzdorf U. ¦ T=Nowe cierpienia młodego W. Prem. 1976
+1977-14611 ~ Lutogniewski ^T. WdWr 11:12
+   T=Lutogniewski ^T. ¦ C=WdWr ¦ N=11:12
+1977-14613 ~ Nagr'. zob.' 10581 VI
+   T=Nagr'. zob.' 10581 VI
+1977-14621 ~ Chynowski P.J (pa). ŻW91:7
+   T=Chynowski P.J (pa). ŻW91:7
+1977-14624 ~ /^Pietrusiński P.J (P. P.). WczWr 198:3 fzapow. reperL na sez. 1977/787
+   A=/^Pietrusiński P.J (P. P.). ¦ C=WczWr ¦ N=198:3
+1977-14625 ~ [IA.J (P.P.). WczWr 237:5 fplany repert. w nowym sez.J
+   Z=[IA.J (P.P.). ¦ C=WczWr ¦ N=237:5
+1977-14626 ~ T nr 8, 18 fobsady przedst.J.
+   C=T ¦ N=nr 8
+1977-14627 ~ Repert. Brecht B.: Mutter Courage. Prem. 1976.
+   A=Brecht B. ¦ T=Mutter Courage. Prem. 1976
+1977-14630 ~ X7:27i TeP 7:32 fot fj. “ Gombrowicz W.: Operetka. Reż. K. Braun.
+   T=X7:27i TeP ¦ N=7:32
+1977-14642 ~ ; TeP 11:18-9 fot. tj
+   C=TeP ¦ N=11:18-9
+1977-14643 ~ Ibsen" H.: Peer Gynt Tł. Z. Krawczykowski. Reż. Z. Cynkutis. Cynkutis Z.: Od reżysera. PgTWspółcz(Wr) z 11 s. 3—5 fz noL biogr. s. 12—3J
+   T=Ibsen" H.: Peer Gynt ¦ R=Tł. ¦ W=Z. Krawczykowski ¦ R=Reż. ¦ W=Z. Cynkutis ¦ N=s. 3—5 ¦ Z=fz noL biogr. s. 12—3J
+1977-14649 ~ TeP 7:44-5 fot. t.J
+   C=TeP ¦ N=7:44-5
+1977-14650 ~ Kajzar H,: Trzema krzyżykami. Reż. aut Różewicz J.  *1 ” Rec’: B^k B- SlEsl 273:4‘ — Lutogniewski T. WdWr 45:12
+   T=Kajzar H,: Trzema krzyżyk…4‘ — Lutogniewski T. ¦ C=WdWr ¦ N=45:12
+1977-14663 ~ fldj (s). P 1673:9
+   T=fldj (s) ¦ C=P ¦ N=1673:9
+1977-14664 ~ fld.J. TeP 8:14-7 fz 7 fot. t.J
+   T=fld.J. ¦ C=TeP ¦ N=8:14-7 ¦ Z=fz 7 fot. t.J
+1977-14665 ~ T 15:4; TeP nr 8 okł. fot t.J
+   T=T 15:4 ¦ C=TeP ¦ N=nr 8
+1977-14667 ~ Słomczyński M.: Anna Ljyia. Wg. J. Joyce’a. Prem. 1976.
+   A=Słomczyński M. ¦ T=Anna Ljyia. Wg. J. Joyce’a. Prem. 1976
+1977-14668 ~ Dzieduszycka M. TeP 1:3—6 fzfot t.J
+   A=Dzieduszycka M. ¦ C=TeP ¦ N=1:3—6
+1977-14670 ~ X 3:7, 19:12; TeP 5/6:31 [fot. t.J
+   T=X 3:7, 19:12 ¦ C=TeP ¦ N=5/6:31 ¦ Z=[fot. t.J
+1977-14671 ~ Stejn A.: Opowieść sceniczna o Aleksandrze Błoku. Tł. R. Szydłowski. Reż. K. Braun. Jastrzębska Z. Flj) 22:10—1 [spraw, z próbyj
+   A=Stejn A. ¦ T=Opowieść sceniczna o Aleksandrze Błoku ¦ R=Tł. ¦ W=R. Szydłowski ¦ R=Reż. ¦ W=K. Braun ¦ N=22:10—1 ¦ Z=[spraw, z próbyj
+1977-14677 ~ Filier W. ExW 277:2 fwysL na XIII Wwskich Spotk Teatr.J
+   A=Filier W. ¦ C=ExW ¦ N=277:2
+1977-14678 ~ /^Lewandowski J., Wyszyński R.J. DzZ 257:1—2 fwyst. na VIII Ogólnopol. Festiwalu Dramaturgii Ros. i Radź, w Kat.J
+   T=/^Lewandowski J., Wyszyński R.J. ¦ C=DzZ ¦ N=257:1—2 ¦ Z=fwyst. na VIII Ogólnopol.…Ros. i Radź, w Kat.J
+1977-14681 ~ Sławińska I. . T. Trjf259:3 /wyst. w KatJ
+   T=Sławińska I. . T. ¦ C=Trjf ¦ N=259:3 ¦ Z=/wyst. w KatJ
+1977-14683 ~ T 26:4 fot. tj
+   C=T ¦ N=26:4
+1977-14685 ~ Frąckiewicz Z. KWr15 s. 290—2 fcharakt. dorobkuj. Kowal J.
+   A=Frąckiewicz Z. ¦ C=KWr15 ¦ N=s. 290—2
+1977-14686 ~ Pietrusiń-ski P.J (P. P.). WczWr 202:6 fplany reperL w sez. 1977/78j
+   T=Pietrusiń-ski P.J (P. P.) ¦ C=WczWr ¦ N=202:6
+1977-14687 ~ Tomaszewski H. GZch 25:4 fwyw. w czasie wyst w Pozn.
+   A=Tomaszewski H. ¦ C=GZch ¦ N=25:4
+1977-14689 ~ fld.j. N 7:19—22 fwyw.
+   T=fld.j ¦ C=N ¦ N=7:19—22
+1977-14694 ~ TeP 3:42 fnoL o jubil.20-leciaJ
+   C=TeP ¦ N=3:42
+1977-14695 ~ TrjOd 36:5 fnot. o wyst. w OpoluJ
+   T=TrjOd ¦ N=36:5 ¦ Z=fnot. o wyst. w OpoluJ
+1977-14696 ~ X™- obsady przedstj
+   T=X™- obsady przedstj
+1977-14700 ~ ; SłPol 106:1 fnoLj
+   C=SłPol ¦ N=106:1
+1977-14704 ~ Repert. Przyjeżdżam jutro. Prem. 1974.
+   T=Repert. Przyjeżdżam jutro. Prem. 1974
+1977-14705 ~ Kydryński L. X 1683:8—9 fwysL w Wwie
+   A=Kydryński L. ¦ C=X ¦ N=1683:8—9
+1977-14707 ~ Sceny fantastyczne z legendy o panu Twardowskim. Prem. 1976.
+   T=Sceny fantastyczne z legendy o panu Twardowskim. Prem. 1976
+1977-14708 ~ Błaźewicz O.J O. B. GłWl 26:6 fwyst. w Pozn.J
+   T=Błaźewicz O.J O. B. ¦ C=GłWl ¦ N=26:6 ¦ Z=fwyst. w Pozn.J
+1977-14712 ~ T 3:7 fot tj, - Zob. 10592 VII.
+   C=T ¦ N=3:7
+1977-14713 ~ Daszewski M. TrR. 205:7 fwyw. z dyr. nt.  repert.
+   A=Daszewski M. ¦ C=TrR. ¦ N=205:7
+1977-14720 ~ T nr 4, 14 £ obsady przedst.J.  Duża Scena
+   C=T ¦ N=nr 4
+1977-14731 ~ Konopiński L.: Lisek Urwisek Feil A.: Jak Janek i Marianek szczęścia szukali Reż. K< Iłłakowicz i G. Szalszówna
+   A=Konopiński L. ¦ T=Lisek Urwisek Feil A.: Ja…wicz i G. Szalszówna
+1977-14732 ~ Landovsky P.: Pokój na godziny. Prem. 1976.
+   A=Landovsky P. ¦ T=Pokój na godziny. Prem. 1976
+1977-14739 ~ PlautusT. M.: Kupiec. Tł. G. Przychocki. Reż. M. Daszewski.
+   T=PlautusT. M.: Kupiec ¦ R=Tł. ¦ W=G. Przychocki ¦ R=Reż. ¦ W=M. Daszewski
+1977-14740 ~ Ruda M. ŻL 39:11 - Surówka B. DzZ 122:4
+   T=Ruda M. ŻL 39:11 - Surówka B. ¦ C=DzZ ¦ N=122:4
+1977-14741 ~ Zwoźniakowa R, Pg[ 15:10
+   T=Zwoźniakowa R ¦ C=Pg[ ¦ N=15:10
+1977-14742 ~ Strahl R.: Nie ma ludzi, nie ma ludzi Tł. H. Lipowczan, A. Góry woda. Reż. D. Jagła.  Mała Scena
+   A=Strahl R. ¦ T=Nie ma ludzi, nie ma ludzi ¦ R=Tł. ¦ W=H. Lipowczan ¦ W=A. Góry ¦ R=Reż. ¦ W=D. Jagła
+1977-14748 ~ Sokoloya A,: Człowiek nie z tej ziemi Tł. G. Strumiłło-Miłosz. Reż. I. Korogid.
+   T=Sokoloya A,: Człowiek nie z tej ziemi ¦ R=Tł. ¦ W=G. Strumiłło-Miłosz ¦ R=Reż. ¦ W=I. Korogid
+1977-14751 ~ Giżejewski Z.: Kronika teatru.  nr 162—166 Dodatki
+   A=Giżejewski Z. ¦ T=Kronika teatru ¦ N=nr 162—166
+1977-14757 ~ T nr 1, 6, 10, 12, 14, 20, 25 £obsady przedst.}
+   C=T ¦ N=nr 1
+1977-14762 ~ Repert. Grochowiak S,: Król IV. Prem. 1976.
+   T=Repert. Grochowiak S,: Król IV. Prem. 1976
+1977-14766 ~ Repert. Ajschylos: Prometeusz w okowach. Tł. S. Srebrny. Reż. J. Glapa.
+   T=Repert. Ajschylos: Prometeusz w okowach ¦ R=Tł. ¦ W=S. Srebrny ¦ R=Reż. ¦ W=J. Glapa
+1977-14776 ~ Ghelderode M. de: Czerwona magia. Tł. Z. Stolarek. Reż. W. Skibiński
+   T=Ghelderode M. de: Czerwona magia ¦ R=Tł. ¦ W=Z. Stolarek ¦ R=Reż. ¦ W=W. Skibiński
+1977-14779 ~ Patrick J.: Każdy kocha Opalę. Tł. J. Nehring. Reż. J. Kuszewski Dębek J. J. GLb 23:4 £art przedprem.J
+   A=Patrick J. ¦ T=Każdy kocha Opalę ¦ R=Tł. ¦ W=J. Nehring ¦ R=Reż. ¦ W=J. Kuszewski ¦ C=GLb ¦ N=23:4 ¦ Z=£art przedprem.J
+1977-14785 ~ Jerzy Błock. Rozmowa Wity z frantem. Tł. K. Byrski. Rec. Scena 6:41 £nota, z fot._}
+   T=Jerzy Błock. Rozmowa Wity z frantem ¦ R=Tł. ¦ W=K. Byrski ¦ C=Scena ¦ N=6:41 ¦ Z=£nota, z fot._}
+1977-14787 ~ Krzesi-sława Dubielówna. Iredyński L: Maria.
+   T=Krzesi-sława Dubielówna. Iredyński L: Maria
+1977-14789 ~ Marian Dworakowski. Zob. 10784
+   T=Marian Dworakowski. Zob. 10784
+1977-14791 ~ Andrzej Grąziewicz. Reniak M.: Powrót
+   A=Reniak M. ¦ T=Powrót
+1977-14793 ~ Wiesława Kosmalska. Zob. 10797
+   T=Wiesława Kosmalska. Zob. 10797
+1977-14796 ~ Maria Malicka. Zob. 10832
+   T=Maria Malicka. Zob. 10832
+1977-14797 ~ Danuta Michałowska. Teatr pana Sienkiewicza.
+   T=Danuta Michałowska. Teatr pana Sienkiewicza
+1977-14804 ~ Anna Mozolanka. Zob. 10784
+   T=Anna Mozolanka. Zob. 10784
+1977-14805 ~ Alicja Telatycka. Zob. 10784
+   T=Alicja Telatycka. Zob. 10784
+1977-14808 ~ Magda Teresa Wójcik. Anna. Zob. 10592 V.
+   T=Magda Teresa Wójcik. Anna. Zob. 10592 V.
+1977-14809 ~ Repert. Bałucki M.: Klub kawalerów. Piosenki J. Kulmowa. Muz. J. Derfel. Reż. J. Słotwiń-ski. Operetka Śląska w Gliwicach.
+   A=Bałucki M. ¦ T=Klub kawalerów. Piosenki J. Kulmowa ¦ R=Muz. ¦ W=J. Derfel ¦ R=Reż. ¦ W=J. Słotwiń-ski
+1977-14812 ~ Gombrowicz W.: Operetka. Reż. M. Prus. Teatr Muzyczny w Słupsku.
+   A=Gombrowicz W. ¦ T=Operetka ¦ R=Reż. ¦ W=M. Prus
+1977-14816 ~ Grzesiuk S.: Boso ale w ostrogach. Libretto K. Wodnicka i R. Pietruski. Muz. J. Tomaszewski. Reż. B. Fijewska. Operetka Lubelska.
+   A=Grzesiuk S. ¦ T=Boso ale w ostrogach ¦ R=Libretto ¦ W=K. Wodnicka ¦ W=R. Pietruski ¦ R=Muz. ¦ W=J. Tomaszewski ¦ R=Reż. ¦ W=B. Fijewska
+1977-14818 ~ HaŚek L: 1 wygody dobrego wojaka Szwejka. Libretto A. J. Rowiński. Teksty piosenek: A. Nowicki. Muz. R. Sielicki. Reż. Z. Bogdański. Teatr Muzyczny w Gdyni.
+   T=HaŚek L: 1 wygody dobrego wojaka Szwejka ¦ R=Libretto ¦ W=A. J. Rowiński ¦ R=Muz. ¦ W=R. Sielicki ¦ R=Reż. ¦ W=Z. Bogdański
+1977-14821 ~ Kijonka T.: Jal baśni. Muz. J. Świder. Opera Śląska w Bytomiu.
+   A=Kijonka T. ¦ T=Jal baśni ¦ R=Muz. ¦ W=J. Świder
+1977-14824 ~ Machiavelli N.: Mandragora. Adapt. R. M. Groński, A. Marianowicz pt. ,>Machiavelli”. Muz. J. Wasowski. Reż. W. Kwaskowski. Teatr Muzyczny w Łodzi.
+   A=Machiavelli N. ¦ T=Mandragora ¦ R=Adapt. ¦ W=R. M. Groński ¦ W=A. Marianowicz ¦ R=Muz. ¦ W=J. Wasowski ¦ R=Reż. ¦ W=W. Kwaskowski
+1977-14826 ~ Makarenko A.: Poemat pedagogiczny. Adapt. K. Dejmek. Teatr Muzyczny w Gdyni.
+   A=Makarenko A. ¦ T=Poemat pedagogiczny ¦ R=Adapt. ¦ W=K. Dejmek
+1977-14830 ~ Ruszkowski R.: Wesele Fonsia. Adapt. i piosenki J. Jurandot. Muz. J. Wasowski. Reż. H. Olszewski. Teatr Muzyczny w Poznaniu.
+   A=Ruszkowski R. ¦ T=Wesele Fonsia. Adapt. i piosenki J. Jurandot ¦ R=Muz. ¦ W=J. Wasowski ¦ R=Reż. ¦ W=H. Olszewski
+1977-14833 ~ Tirso de Molina: Zielony Gil. Tł. J. Tuwim. Muz. A. Markowski. Teatr Muzyczny we Wrocławiu.
+   T=Tirso de Molina: Zielony Gil ¦ R=Tł. ¦ W=J. Tuwim ¦ R=Muz. ¦ W=A. Markowski
+1977-14835 ~ £Wiechecki Sj Wiech: Cafć pod Minogą. AdapL J. Majdrowicz. Piosenki K. Winkler. Muz. M. Lida. Reż. Cz. Jarosiewicz. Teatr Muzyczny w Krakowie.
+   A=£Wiechecki Sj Wiech ¦ T=Cafć pod Minogą. AdapL J. Majdrowicz. Piosenki K. Winkler ¦ R=Muz. ¦ W=M. Lida ¦ R=Reż. ¦ W=Cz. Jarosiewicz
+1977-14840 ~ Teatr lalek. Oprać. A. Golsztyńska, S. Starczewski, J. Wesołowski. Wwa 1972 s. 40, bibliogr
+   T=Teatr lalek. Oprać. A. Go…ewski, J. Wesołowski ¦ M=Wwa ¦ D=1972 ¦ F=s. 40, bibliogr
+1977-14841 ~ Min. Kult, i SzL COK. Progr. Nauczania na Kursie Kwalifikacyjnym II Stopnia. Powiel.
+   T=Min. Kult, i SzL COK. Pro…m II Stopnia. Powiel
+1977-14846 ~ Rybarski L. Scena 7:20 /}o zestawach teatr, w serii „Teatrzyk Tyci-Tyci” i wykorzystywaniu ich w przedszkolach }
+   A=Rybarski L. ¦ C=Scena ¦ N=7:20
+1977-14848 ~ *Śpet L G. Teatr(M) 7:56-60 spraw. z konf. „Teatr lalek i jego związki z innymi gatunkami sztuki”
+   T=Śpet L G. ¦ C=Teatr(M) ¦ N=7:56-60
+1977-14849 ~ ; Wwa, czerwiec 1962.}
+   T=Wwa, czerwiec 1962.}
+1977-14851 ~ Festiwal Lalkarzy ^poprzednio} Ogólnopolski Konkurs Solistów Teatrów Lalek (IV: Biały  stok, 12-16 VI 1977). fkoziara AJ (ank). GWsg 130:6 Jprogr J
+   T=Festiwal Lalkarzy ^poprze…). fkoziara AJ (ank) ¦ C=GWsg ¦ N=130:6
+1977-14853 ~ T 16:24 ^repert, wykaz nagrj
+   C=T ¦ N=16:24
+1977-14855 ~ £Id J. SłP 153:4
+   T=£Id J. ¦ C=SłP ¦ N=153:4
+1977-14856 ~ Frankowska B. T 20:3^1
+   A=Frankowska B. ¦ C=T ¦ N=20:3
+1977-14860 ~ ~Wieli ńska M. KBk s. 129-32.
+   T=~Wieli ńska M. ¦ C=KBk ¦ N=s. 129-32
+1977-14863 ~ /TdJ (rok). TrOd 206:4
+   T=/TdJ (rok) ¦ C=TrOd ¦ N=206:4
+1977-14864 ~ £ldj (rok). TrOd 217:4, 218:1-2
+   T=£ldj (rok) ¦ C=TrOd ¦ N=217:4 ¦ N=218:1-2
+1977-14866 ~ ; T 20:25 frepertj
+   C=T ¦ N=20:25
+1977-14880 ~ Przebieg festiwalu. /.Batorowicz HJ (bat). SzM 283:2 £ werdykt jury}.  - Bąbol J.j (jb). DzPop 263:2
+   T=Przebieg festiwalu. /.Bat…}.  - Bąbol J.j (jb) ¦ C=DzPop ¦ N=263:2
+1977-14881 ~ £ldj (jb). DzPop 269:2 £wynikij
+   T=£ldj (jb) ¦ C=DzPop ¦ N=269:2 ¦ Z=£wynikij
+1977-14888 ~ Opolskie Spotkania Lalkarzy (XI: Strzelce Opolskie, 23-24 IV 1977). Spraw. Cz. W. TrOd 92:1
+   T=Opolskie Spotkania Lalkar…1977). Spraw. Cz. W. ¦ C=TrOd ¦ N=92:1
+1977-14894 ~ £ldj (bk): „Marcinek” pierwszym laureatem. GZch 50:1 /jzak.
+   T=£ldj (bk): „Marcinek” pierwszym laureatem ¦ C=GZch ¦ N=50:1 ¦ Z=/jzak.
+1977-14895 ~ ; wykaz nagr. teatr.J, — Spraw. Błażewicz O. 21:12—4
+   T=wykaz nagr. teatr.J, — Spraw ¦ A=Błażewicz O. ¦ N=21:12—4
+1977-14897 ~ ; £polem.:j Domańska W. KI 50:12
+   Q=£polem.: ¦ T=j Domańska W. ¦ C=KI ¦ N=50:12
+1977-14898 ~ Grzegorzewska B.J (bg). GłWl 89:4
+   T=Grzegorzewska B.J (bg) ¦ C=GłWl ¦ N=89:4
+1977-14899 ~ Krempf Z.J Ochmistrz. Nwn 209:5
+   T=Krempf Z.J Ochmistrz ¦ C=Nwn ¦ N=209:5
+1977-14901 ~ Ogrodzińska T. Scen9:32 4
+   A=Ogrodzińska T. ¦ C=Scen ¦ N=9:32
+1977-14907 ~ Pgl_9:10 [not o wyst. w WwieJ
+   T=Pgl_9:10 ¦ Z=[not o wyst. w WwieJ
+1977-14908 ~ T~ 13:25 //wykaz prem. i obsady przedst. 1 XII 1976 -28 II 1977J
+   C=T~ ¦ N=13:25
+1977-14912 ~ Repert. Dorman J.: Wiosna, lato, jesień, zima. Reż. aut
+   A=Dorman J. ¦ T=Wiosna, lato, jesień, zima. Reż. aut
+1977-14914 ~ Kielak E.: U białostockich lalkarzy. TrL 241:8 /^również o działaln. Wydziału Lalkarskiego przy PWST w Wwie z siedzibą w BiałymstokuJ
+   A=Kielak E. ¦ T=U białostockich lalkarzy ¦ C=TrL ¦ N=241:8
+1977-14917 ~ /jld.J: LjaTki dlja daroslych. Niva 40:1, 4 /jwyw., rozm. M. HajdukJ
+   T=/jld.J: LjaTki dlja daroslych ¦ C=Niva ¦ N=40:1, 4 ¦ Z=/jwyw., rozm. M. HajdukJ
+1977-14923 ~ Repert. Gołębska N.: Leć głosie po rosie. Wg O. Kolberga i J. Zaborowskiego. Reż. E. Dobraczyński.
+   A=Gołębska N. ¦ T=Leć głosie po rosie. Wg O. Kolberga i J. Zaborowskiego ¦ R=Reż. ¦ W=E. Dobraczyński
+1977-14927 ~ KakoS J.: Smyki Kwik. Tł. B. Benke, Z. Szczygielska. Reż. J. Plewako
+   T=KakoS J.: Smyki Kwik ¦ R=Tł. ¦ W=B. Benke ¦ W=Z. Szczygielska ¦ R=Reż. ¦ W=J. Plewako
+1977-14928 ~ Król Admetus i Królowa Alcesta. Tragedia czes. lalkarzy lud. Adapt. J. Bartoś. Tł. J. Bułakowska, K. Wnukowa. Reż. K. Rau.
+   T=Król Admetus i Królowa Alcesta. Tragedia czes. lalkarzy lud ¦ R=Adapt. ¦ W=J. Bartoś ¦ R=Tł. ¦ W=J. Bułakowska ¦ W=K. Wnukowa ¦ R=Reż. ¦ W=K. Rau

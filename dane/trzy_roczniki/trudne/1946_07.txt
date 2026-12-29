@@ -1,0 +1,460 @@
+1946-08415 ~ ; Emigracja. Kai. Inf. dla Rodziców i Opiekunów s. 18
+   T=Emigracja. Kai. Inf. dla Rodziców i Opiekunów ¦ N=s. 18
+1946-08417 ~ ; Któż ten kamień odwali? Nowe Wyzwól, ni 2 s. 14
+   T=Któż ten kamień odwali? Nowe Wyzwól, ni 2 ¦ N=s. 14
+1946-08423 ~ Wesele Prometeusza. Bari Sekcja Wydawnicza 2 Korpusu, ss. 91. [Maszynopis powielony]. [Zab.].
+   T=Wesele Prometeusza. Bari Sekcja Wydawnicza 2 Korpusu ¦ N=ss. 91 ¦ Z=[Maszynopis powielony]. [Zab.]
+1946-08432 ~ W Roztokach. [Fragm.:] (Fragment tomu 1). Ml. Rzeczposp. nr 12 s. 4
+   T=W Roztokach. [Fragm.:] (Fragment tomu 1) ¦ C=Ml. Rzeczposp. ¦ N=nr 12 s. 4
+1946-08434 ~ O strojach ziem. Śuietl. nr 8 s. 8 —9.
+   T=O strojach ziem. Śuietl ¦ N=nr 8 s. 8 —9
+1946-08435 ~ [W:] Wici: Antoni Olcha (Sylwetki pisarzy chłopskich. Wiosna 1946), nr 32 s. 3
+   T=Wici: Antoni Olcha (Sylwe…pskich. Wiosna 1946) ¦ N=nr 32 s. 3
+1946-08461 ~ Wici: 0 człowieku co przedeptał mapę (Nad grobem wielkiego przyjaciela młodych ś. p. Aleksandra Janowskiego), nr 42 s. 4 — 5
+   T=Wici: 0 człowieku co prze…ksandra Janowskiego) ¦ N=nr 42 s. 4 — 5
+1946-08471 ~ Mnemotechnika. Pocztowiec nr 3 s. 6
+   T=Mnemotechnika. Pocztowiec ¦ N=nr 3 s. 6
+1946-08482 ~ Gloria victis. Przedruk z serwisu prasowego „Światpolu”. Monachium — Dillingen „Słowo Polskie”, ss. 40. [Zab.].
+   T=Gloria victis. Przedruk z…ngen „Słowo Polskie” ¦ N=ss. 40 ¦ Z=[Zab.]
+1946-08483 ~ Gloria victis. T. 1. [Nowele. Obwol. proj.] W. J. [Wojciech Jastrzębowski]. Londyn Wydawn. Światowego Związku Polaków z Zagranicy, ss. 165.
+   T=Gloria victis. T. 1. [Nowele. Obwol. proj.] W. J. ¦ Z=[Wojciech Jastrzębowski] ¦ M=Londyn ¦ P=Wydawn. Światowego Związku Polaków z Zagranicy ¦ F=ss. 165
+1946-08484 ~ Opowiadania. Newtown Biblioteka Autorów Polskich, ss. 119, 1 nlb. [Zab.].
+   T=Opowiadania. Newtown Biblioteka Autorów Polskich ¦ N=ss. 119, 1 ¦ Z=[Zab.]
+1946-08485 ~ Panna Róża. [Nowele. Obwol. proj.] W. J. [Wojciech Jastrzębowski]. Londyn Wydawn. Światowego Związku Polaków zza Granicy[!], ss. 136. [Zawiera także: Hekuba].
+   T=Panna Róża. [Nowele. Obwo…laków zza Granicy[!] ¦ N=ss. 136 ¦ Z=[Zawiera także: Hekuba]
+1946-08486 ~ Wybór nowel. [B. m. w.], ss. 81. Biblioteczka „Głosu Robotniczego”. [Wkładka do Głosu Robotniczego],
+   T=Wybór nowel. [B. m. w.] ¦ N=ss. 81
+1946-08487 ~ Wybór pism. Paryż Wydawn. Rady Narodowej Polaków we Francji, ss. 109, 2 nlb. Książka Polska we Francji.
+   T=Wybór pism ¦ M=Paryż ¦ P=Wydawn. Rady Narodowej Polaków we Francji ¦ F=ss. 109, 2 nlb.
+1946-08489 ~ La Nonnina. Tłum. Giovanni Maver. Norellieri Slavi s 383 — 393
+   T=La Nonnina ¦ R=Tłum. ¦ W=Giovanni Maver
+1946-08490 ~ Legenda. Nauka i Czyn R. 9: 1946/47 nr 4 [wkładka:] W świecie starożytnym z. 4 s. 29 — 31
+   T=Legenda. Nauka i Czyn R. … świecie starożytnym ¦ N=z. 4 s. 29 — 31
+1946-08491 ~ Oblicze matki. Wstępem opatrzył Bolesław' Hryniewiecki. N. i Szt. nr 7/8 s. 58 — 81 i odb. [Warszawa] Zakł. Graf. W. I. N. W. [Wojsk. Inst. Nauk
+   T=Oblicze matki. Wstępem opatrzył Bolesław' Hryniewiecki ¦ C=N. i Szt. ¦ N=nr 7/8 s. 58 — 81 ¦ Z=[Wojsk. Inst. Nauk
+1946-08492 ~ Wydawn.], ss. 28.
+   T=Wydawn.] ¦ N=ss. 28
+1946-08492-1 ~ Państwowa Rada Ochrony Przyrody nr 61
+   T=Państwowa Rada Ochrony Przyrody ¦ N=nr 61
+1946-08498 ~ Hans Schneider. Dialog dramatyczny. Przygotowany do druku przez Zdzisława Hie-rowskiego. Z winietą tyt. wyk. przez Józefa Mroszczaka oraz z podobizną autora wyk. przez J. Palecznego. Katowice. Wyd. Z. Z. L. P. Oddział Śląski, ss. 15, 1 nlb. Arkusz Śląski 4
+   T=Hans Schneider. Dialog dr… przez J. Palecznego ¦ M=Katowice ¦ P=Wyd. Z. Z. L. P. Oddział Śląski ¦ F=ss. 15, 1 nlb.
+1946-08499 ~ Druk. wr skrócie w nr 2 dwutyg. Odra z dn. 5.VIII.1945 r.
+   T=Druk. wr skrócie w ¦ N=nr 2
+1946-08500 ~ Sprawy Polaków. Obwol. proj. Janusz M. Brzeski. Katowice Wyd. AWiR, ss. 159
+   T=Sprawy Polaków. Obwol. proj. Janusz M. Brzeski ¦ M=Katowice ¦ P=Wyd. AWiR ¦ F=ss. 159
+1946-08502 ~ Czy dorównamy? Rewolucja, w której nic wzięliśmy udziału. Granica upływu  krwi. Most czy przepaść [w tekście wiersz Tadeusza Borowskiego „Przepaść” [Inc.] „Jeżeli się nie zrozumiemy...” i Jana Rostworowskiego „Most”]. Antypolonizm. Niemcy. Prawda o Niemcach. Łużyce. Praca! Praca! Praca!
+   T=Czy dorównamy? Rewolucja,…Praca! Praca! Praca!
+1946-08503 ~ Sprawy Polaków. [Z tego cyklu:] Przekrój: I. Czy dorównamy? nr 63 s. 5 — 7
+   T=Sprawy Polaków. [Z tego cyklu:] Przekrój: I. Czy dorównamy? ¦ N=nr 63 s. 5 — 7
+1946-08506 ~ ; IV. Most czy przepaść? nr 67 s. 8 — 9
+   T=IV. Most czy przepaść? ¦ N=nr 67 s. 8 — 9
+1946-08519 ~ [P:] „Westfalak” (Opowiadanie dla młodzieży) [w odcinkach]. Gl. Wlkp. nr 216 — 222, 225-229, 231-238, 240-246, 248-249
+   T=„Westfalak” (Opowiadanie dla młodzieży) ¦ Z=[w odcinkach] ¦ C=Gl. Wlkp. ¦ N=nr 216 — 222
+1946-08520 ~ Z lotu ptaka. Przekrój nr 42 s. [12], nr 84 s. 4.
+   T=Z lotu ptaka. Przekrój nr 42 s. [12] ¦ N=nr 84 s. 4
+1946-08521 ~ [W krainie niedźwiedzi] lin Land der Barcn. Mit Zeichnungen von Ottomar Starkę. Baden-Baden H. Stuffcr, ss. 87. [Bibliogr. Fr.].
+   T=[W krainie niedźwiedzi] l…den-Baden H. Stuffcr ¦ N=ss. 87 ¦ Z=[Bibliogr. Fr.]
+1946-08522 ~ Jasnooki łowca. Powieść dla młodzieży. Z 7 ilustr. [Okł. proj.] Oracz. Kraków T. Gieszczykiewicz, ss. 300, 2 nlb.
+   T=Jasnooki łowca. Powieść d…. [Okł. proj.] Oracz ¦ M=Kraków ¦ P=T. Gieszczykiewicz ¦ F=ss. 300, 2 nlb.
+1946-08524-1 ~ Mali vit’azi. Prfhody detf v phśti Samo. Preloźil Mikulaś Stano. Bratislava J. Horaćek, ss. 132, 2 nlb. Knihy pre mladeź nr 20. [Bibliogr. Kat.].
+   T=Mali vit’azi. Prfhody det…eloźil Mikulaś Stano ¦ M=Bratislava ¦ P=J. Horaćek ¦ F=ss. 132, 2 nlb. ¦ Z=[Bibliogr. Kat.]
+1946-08526 ~ Nauk.
+   T=Nauk
+1946-08542 ~ Pełnia. G. I. nr 186 s. 4
+   T=Pełnia ¦ T=G. I. ¦ N=nr 186 s. 4
+1946-08605 ~ Czas nieludzki. [Pow
+   T=Czas nieludzki ¦ Z=[Pow
+1946-08608 ~ Nagrobek. [Powieść]. [B.m.w.] Książka, ss. 143, 1 nlb
+   T=Nagrobek. [Powieść]. [B.m.w.] Książka ¦ N=ss. 143, 1
+1946-08610 ~ Nagrobek. [Pow
+   T=Nagrobek ¦ Z=[Pow
+1946-08612 ~ Wielkanoc. Dramat w trzech aktach z prologiem. [Przedmowa:] Michał Maksymilian Borwicz. Okł. i rys. w tekście wyk. Antoni Uniechowski. Kraków Centr. Komitet Żydów Polskich, ss. 91, 1 nlb. Książki Wojew. Żydowskiej Komisji Historyczni] w Krakowie nr 7
+   T=Wielkanoc. Dramat w trzec…. Antoni Uniechowski ¦ M=Kraków ¦ P=Centr. Komitet Żydów Polskich ¦ F=ss. 91, 1 nlb.
+1946-08620 ~ W Krakowie (List pierwszy — dziesiąty). Kuźn. nr 31. 33, 34, 36, 41, 42, 44, 47, 51 [polemiki: J. K.: Kompleks. Tygodnik Powszechny nr 35 s. 8
+   T=W Krakowie (List pierwszy — dziesiąty) ¦ C=Kuźn. ¦ N=nr 31 ¦ Z=[polemiki: J. K.: Kompleks. Tygodnik Powszechny nr 35 s. 8
+1946-08621 ~ ; (Kawecki JanusiJ Kalinka: O sek< iarzach gadu... gadu. . Dziś i Jutro nr 38 s. 7
+   T=(Kawecki JanusiJ Kalinka: O sek< iarzach gadu... gadu. . ¦ C=Dziś i Jutro ¦ N=nr 38 s. 7
+1946-08622 ~ ; Kudliński Tadeusz: Nie pi< prz Piętrzę... Tygodnik Powszechny nr 40 s. 8
+   A=Kudliński Tadeusz ¦ T=Nie pi< prz Piętrzę... ¦ C=Tygodnik Powszechny ¦ N=nr 40 s. 8
+1946-08631 ~ ; polemika: Mat.: Diabłu świecę, a Panu Bogu ogarek. Tygodnik Warszawski nr 29 s. 8]
+   T=polemika: Mat.: Diabłu świecę, a Panu Bogu ogarek ¦ C=Tygodnik Warszawski ¦ N=nr 29 s. 8
+1946-08642 ~ Poemat nowosielecki. Z przedmową Jana Aleksandra Króla. [Kielce] NKWSL, ss. 38, 1 nlb
+   T=Poemat nowosielecki. Z pr…róla. [Kielce] NKWSL ¦ N=ss. 38, 1
+1946-08650 ~ M. rys. przez S. Ciclocha]
+   T=M. rys. przez S. Ciclocha]
+1946-08671 ~ [W:] Było tak... czyli Cztery Pory Roku 1946. Echo Krak, nr 287 Dod. Świąteczny s. 2.
+   T=Było tak... czyli Cztery … 287 Dod. Świąteczny ¦ N=s. 2
+1946-08672 ~ [W:] Świerszczyk: Co mówi parasol? nr 40/41 s. 13
+   T=Świerszczyk: Co mówi parasol? ¦ N=nr 40/41 s. 13
+1946-08674 ~ ; [Inc.] Idzie Kasia po lesie i koszyczki dwa niesie..., nr 28 s. [1]
+   T=[Inc.] Idzie Kasia po lesie i koszyczki dwa niesie... ¦ N=nr 28
+1946-08677 ~ ; Kopanie kartofli, nr 33 s. [16]
+   T=Kopanie kartofli ¦ N=nr 33 ¦ Z=[16]
+1946-08682 ~ ; [Inc.] Płynie Wisła do Krakowa..., nr 34/35 s. [1]
+   T=[Inc.] Płynie Wisła do Krakowa... ¦ N=nr 34/35
+1946-08684 ~ ; Pomieszane narzędzia, nr 38/39 s. [32]
+   T=Pomieszane narzędzia ¦ N=nr 38/39 ¦ Z=[32]
+1946-08689 ~ ; [Inc.] Tym pięknym dyliżansem..., nr 13 s. [1]
+   T=[Inc.] Tym pięknym dyliżansem... ¦ N=nr 13
+1946-08697 ~ [P:] Świerszczyk: Bajka,'nr 31 s. 12 — 13
+   T=Świerszczyk: Bajka,' ¦ N=nr 31 s. 12 — 13
+1946-08712 ~ ; U Zosi i Małgosi, nr 38/39 s. 14 15
+   T=U Zosi i Małgosi ¦ N=nr 38/39 s. 14
+1946-08721 ~ Wczoraj i dziś. Ml. Opól, nr 1 s. [6]
+   T=Wczoraj i dziś. Ml. ¦ C=Opól ¦ N=nr 1
+1946-08734 ~ Grusza. Zagroda Chł. nr 23 Dod.: Zagroda Lit
+   T=Grusza ¦ C=Zagroda Chł. ¦ N=nr 23
+1946-08741 ~ Koń Jagiełły (1943). Dz. Pol. nr 176 $. 4
+   T=Koń Jagiełły (1943) ¦ C=Dz. Pol. ¦ N=nr 176
+1946-08745-1 ~ Nie wszystko. G. L.  Wtercłyńhki? I'<)bka blbl. AlLOF- UHM  nr 138 s. 4
+   T=Nie wszystko. G. L.  Wtercłyńhki? I'<)bka blbl. AlLOF- UHM ¦ N=nr 138 s. 4
+1946-08751 ~ Poległy. Dziś i Jutro nr 16 8. 4
+   T=Poległy ¦ C=Dziś i Jutro ¦ N=nr 16
+1946-08772 ~ Z wojny powrót. Zagroda Chł. nr 23 Dod.: Zagroda Lit
+   T=Z wojny powrót ¦ C=Zagroda Chł. ¦ N=nr 23
+1946-08789 ~ Wiersze zebrane i Pierwsza bitwa. Poprzedzone słowem wstępnym Jana Lechonia oraz przedmową Ireny Gałęzowskiej. Z rys. Feliksa Topolskiego i podobizną autora. [Obwol. proj.] W. J. [Wojciech Jastrzębowski]. Londyn Orbis, ss. 68.  Młodość. [Inc.] Być żaglem chybotliwym... Dzieje grzechu. Księżyc sentymentalny. Do mego syna. Powrót. Historia miłości (I. G.). Lawenda. Do przyjaciela z tamtej  strony lustra. Lato. Wiatr. Dunajcem. [Inc.] Spośród wszystkich uśmiechów... Francja, śnieg w Paryżu. Spotkanie dawnych kochanków. 12 maja 1938 (Kazimierzowi Tarnowskiemu). Bezsenność (Kazimierzowi Wierzyńskiemu). Modlitwa. Wiersz (Bolesławowi Micińskiemu). W lustrze. Powrót Muzy (Adamowi Mauersbergerowi). ęa va! Wiersz o starym flecie (Wacławowi Grzybowskiemu). List do żony. Do przyjaciół Francuzów. Pacierz żołnierski. Wiersz do młodszego brata. Do przyjaciela z tamtej strony Atlantyku (Grenoble, 24 kwietnia 1942 r.)
+   T=Wiersze zebrane i Pierwsz…[Obwol. proj.] W. J. ¦ Z=[Wojciech Jastrzębowski] ¦ M=Londyn ¦ P=Orbis ¦ F=ss. 68
+1946-08790 ~ [P:] Pierwsza bitwa.
+   T=Pierwsza bitwa
+1946-08802 ~ Pieśni pompejańskie. Bruxclles R. J. Stenuit, ss. 54.  Dedykacja
+   T=Pieśni pompejańskie. Bruxclles R. J. Stenuit ¦ N=ss. 54
+1946-08803 ~ Auschwitz (Fragment poematu. Mietkowi Jasińskiemu i Staszkowi Czarnkowi — zmarłym przyjaciołom poświęcam). Germanie. Stulecie moje. Do młodych. Drzewom. Wieczór przy ulach. Nad potokiem. Lato. Wieczór sanocki. Do Anny. Za mną jest ziemia. Zdrada. Wierszu... cóż? O, jodło Karpat... Gonitwa. Kasztan. Pieśń wardze ślepej. Morze. Pieśń. Deszcz na dni moje. Pompea. Pacierz. Wina (Klerkom). O smutnych ludziach i o smutnej ziemi. Będzie.
+   T=Auschwitz (Fragment poema…mutnej ziemi. Będzie
+1946-08814 ~ Szczury morskie. (Sea rats). Opracowanie graficzne St. Brzęczkowski. [B. m. w.] Książka, ss. 183, 1 nlb
+   T=Szczury morskie. (Sea rat…. [B. m. w.] Książka ¦ N=ss. 183, 1
+1946-08815 ~ Rec. zob. 5463. Zburzony dom. Zderzenie. Wieczerza wigilijna. Przerwany poker. Kapitan z kurskiej guberni. Najpiękniejszy rejs. „Pole”. Sca rats. Jego maleńka Vcra. Burzyciel. Safari. Konwój.
+   T=Zburzony dom. Zderzenie. …ciel. Safari. Konwój
+1946-08818 ~ ; Gl. Rob. nr 97 s. 4 5 [z ilustr. J. M. Szancera]
+   C=Gl. Rob. ¦ N=nr 97 s. 4 ¦ Z=[z ilustr. J. M. Szancera]
+1946-08827 ~ |P:] Na lepsze (Z przeżyć marynarzy polskich na Zachodzie). Pol. Zbrój, nr 284 — 297
+   T=|P:] Na lepsze (Z przeżyć marynarzy polskich na Zachodzie) ¦ C=Pol. Zbrój ¦ N=nr 284 — 297
+1946-08828 ~ ; [Fragm.:] Powrót z konwoju. Dz. Bałt, nr 199 s. 4.   . 1900. Dwie wiosny. Wyd. 3. Poznań Wielko-  polska Księg. Wydawn., ss. 174, 1 nlb., tabl. 10.
+   T=Powrót z konwoju. Dz. Bał… . 1900. Dwie wiosny ¦ E=Wyd. 3. ¦ M=Poznań ¦ P=Wielko-  polska Księg. Wydawn. ¦ F=ss. 174, 1 nlb., tabl. 10
+1946-08832 ~ Rec. zob. 4715.  Od Kikonów do Cyklopów. Nierozwikłane ścieżki świata. Od królestwa cieniów do wyspy słońca. Rozbitek. Dom bez pana. Podróż Telemacha. Klątwa Polifema. Scheria. Powrót. Król-żebrak. Straszny dzień. Nowe życie. [Z fragmentami Odysei].
+   Z=[Z fragmentami Odysei] ¦ T=Od Kikonów do Cyklopów. N…ny dzień. Nowe życie
+1946-08840 ~ Powrót do życia. [Pow
+   T=Powrót do życia ¦ Z=[Pow
+1946-08845 ~ Trzy znaki Zodiaku. [Fragm.:] [Inc.] Horacy i Cicero przeciskali się z trudem... Dz. Łódź, nr 90 s. 4.
+   T=Trzy znaki Zodiaku. [Frag…kali się z trudem... ¦ C=Dz. Łódź ¦ N=nr 90 s. 4
+1946-08850 ~ Rzeź niewiniątek. Ilustr. Mieczysław Piotrowski. [Warszawa] 1946 (1947) Czytelnik, ss. 127, 1 nlb.
+   T=Rzeź niewiniątek ¦ R=Ilustr. ¦ W=Mieczysław Piotrowski ¦ N=ss. 127, 1
+1946-08851 ~ 1936-1939: Morały (1936 r.). Toast (1936). Nocą (1936 r.). Co wolno poecie? (1936 r.). Życic ułatwione (1936 r.). Do artystów oficjalnych (1936 r.). Praojce (1936 r.). Rodzina pana dziedzica (1936 r.). Powiedzcie mi... (1937r.). Zbawcom narodu (1937 r.). Brylanty i wszy (1936 r.) Do pewnego poety (1937 r.). Do pewnej poetki — list niezbyt złośliwy (1937 r.). Pan Szczygielski (1937 r.). Do pismaka (1937 r.). Na pismaka z expresiaka (1936 r.). Do pana cenzora w sprawie niektórych satyryków (1938 r.). Niedziela w małym miasteczku (1937 r.). Jeszcze nie czas... (1938 r.). Saga rodu Bezforsytów (1938 r.)
+   T=1936-1939: Morały (1936 r…ezforsytów (1938 r.)
+1946-08852 ~ Fraszki: Karierowiczom. Lekcja historii. Marzenie. Hymny endeckie. Na wypadki w Palestynie. W sprawie „Płomyka”. Na pismo sanacyjne „Droga”. Na ,.Wróble na dachu”. O konfiskacie pisma „Czarno na białem”. Na „Sztafetę”. Na zgon „Podbipięty”. Na „Pion”. Na „Kronikę”. Na pismo „Polityka”. Na „Kamenę” (1936 — 1937 r.)
+   T=Fraszki: Karierowiczom. L…nę” (1936 — 1937 r.)
+1946-08853 ~ Fraszki z życia pewnej damy: I. II. Higiena przede wszystkim (1936—1937 r.) [krótka nota od au  tora]
+   T=Fraszki z życia pewnej da…stkim (1936—1937 r.) ¦ Z=[krótka nota od au  tora]
+1946-08854 ~ 1939 —1945: Do widzenia na „Unter den Lin-den” (1941). „Horst Wessel Lied” (1942 r.). Nagrobek generała von Briesen (1942 r.). Pamiętnik leutnanta Pifke (1942 r.). Prasa podaje... (1942 r.). Na hitlerowskiego namiestnika Ukrainy — Kocha (1942 r.)
+   T=1939 —1945: Do widzenia n…ny — Kocha (1942 r.)
+1946-08855 ~ Fraszki: Architektura. Pochód krzyżowy. Usque ad finem. Na Antonescu. Na „Planowy odwrót”. Na agencję Fagas-Ofi. Rzym i gęsi. Na Goebbelsa. Na mowę Hitlera. Na „Kocioł” 16-tej armii niemieckiej w rejonie Stara Russa. Paradoksy. O niemieckich generałach. Fraszka japońska na nominację nowego ministra spraw zagranicznych Togo (1942 r.)
+   T=Fraszki: Architektura. Po…znych Togo (1942 r.)
+1946-08856 ~ Bruk emigracji (1942 r.). Tak było (1943 r.). Słuchajcie (1943 r.)
+   T=Bruk emigracji (1942 r.).…Słuchajcie (1943 r.)
+1946-08857 ~ 1945-1946: Chytry wierszyk (1945 r.). Taki już jestem (1945 r.). Interpelacja (1945). Przypomnienie na czasie (1945 r.).Bar kawowy (1945 r.). A broda rośnie (1945 r.). Hipolit Taine i ja (1946 r.). Jednością silni (1946 r.). Do Mariana Hemara wierszyk zbyt poufały (1946 r.). Grunt to rodzinka (1946 r.). Tradycja? (1946 r.). Prośba poetów do czynników rządowych (1946 r.). Temperament narodowy (1946r.). Spowiedź byłego miazmata (1946 r.).
+   T=1945-1946: Chytry wierszy…o miazmata (1946 r.)
+1946-08865 ~ ; Niedziela w małym miasteczku (1937 r.). Kużn. nr 20 s. 10: Nocą (1936 r.). Kużn. nr 20 s. 10
+   T=Niedziela w małym miastec…. 10: Nocą (1936 r.) ¦ C=Kużn. ¦ N=nr 20 s. 10
+1946-08867 ~ ; Pan Szczygielski (1937 r.). Powiedzcie mi (1937 r.). Co wolno poecie? (1936 r.). Fraszki: Karierowiczom. Lekcja historii. Marzenie (1936 r.). Na siebie (1942 r.). Szpilki nr 22 s. 4 [z ilustr. Mieczysława Piotrowskiego]
+   T=Pan Szczygielski (1937 r.… Na siebie (1942 r.) ¦ C=Szpilki ¦ N=nr 22 s. 4 ¦ Z=[z ilustr. Mieczysława Piotrowskiego]
+1946-08881 ~ Jesteśmy z wami. Echo Krak, nr 43 Dod. Świąteczny s. 2
+   T=Jesteśmy z wami. Echo Krak, nr 43 Dod. Świąteczny ¦ N=s. 2
+1946-08883 ~ Kolęda. Dz. Poivsz. nr 354 s. 6 Kolędy niedawnej przeszłości
+   T=Kolęda. Dz. Poivsz ¦ N=nr 354 s. 6
+1946-08896 ~ Warszawskoje szosse (17 września 1943 r
+   T=Warszawskoje szosse (17 września 1943 r
+1946-08903 ~ Zezem po Europie: Podróże kształcą: A świat należy do ciebie — człowieku. A za kilka godzin można być w Rio de Janeiro... A przecież wkrótce będziemy jechali na księżyc? (Paryż, wrzesień 46 r.). Zuchwalstwo ukarane (Genewa, wrzesień 46 r.). Recenzja z wystaw nowego malarstwa za granicą (Genewa, wrzesień 46 r.). Porwanie Europy (Naśladowanie. Paryż —Genewa wrzesień 1946 r.). Szpilki nr 45 s. 4 [z rys. Mieczysława Piotrowskiego]
+   T=Zezem po Europie: Podróże…wa wrzesień 1946 r.) ¦ C=Szpilki ¦ N=nr 45 s. 4 ¦ Z=[z rys. Mieczysława Piotrowskiego]
+1946-08908-1 ~ PASZKOWSKA WŁADYSŁAWA
+   T=PASZKOWSKA WŁADYSŁAWA
+1946-08908-2 ~ 1913. [W:] Świat i Z.: [liczne wiersze].  Do gwiazdki. Dz. Zach, nr 354 s. 14
+   T=Świat i Z.: [liczne wiersze].  Do gwiazdki ¦ C=Dz. Zach ¦ N=nr 354 s. 14
+1946-08909-1 ~ PASZKOWSKI KAZIMIERZ
+   T=PASZKOWSKI KAZIMIERZ
+1946-08909-2 ~ 1914. RAF contra Luftwaffe. Bitwa o An  glię. Z licznymi oryg. ilustr. Okł. proj. Marian Puchalski. Łódź Księg. Polska St. Jamiołkowski, ss. 191, 2 nlb
+   T=RAF contra Luftwaffe. Bit…oj. Marian Puchalski ¦ M=Łódź ¦ P=Księg. Polska St. Jamiołkowski ¦ F=ss. 191, 2 nlb
+1946-08910 ~ Rcc. zob. 5469.
+   T=Rcc. zob. 5469
+1946-08910-1 ~ 1915. [W:] List z Oświęcimia. Gł. Wlkp. nr 32 s 1.  PASZKOWSKI KAZIMIERZ - zob. CZERWIŃSKI MIECZYSŁAW, PASZKOWSKI KAZIMIERZ  PASZKOWSKI MARCIN
+   T=List z Oświęcimia ¦ C=Gł. Wlkp. ¦ N=nr 32
+1946-08910-2 ~ 1916. [W:] Dzieje tatarskie, kozackie i tureckie. [Fragm.
+   T=Dzieje tatarskie, kozackie i tureckie ¦ Z=[Fragm.
+1946-08911 ~ ;] [Inc.] Chrześcijańska niezgoda wszystko to sprawiła .. Ż. Slow, nr 7/8 s. 228 Rozwój idei słowiańskiej w Polsce.  PAUKSZTA EUGENIUSZ
+   T=] [Inc.] Chrześcijańska niezgoda wszystko to sprawiła .. ¦ C=Ż. Slow ¦ N=nr 7/8 s. 228
+1946-08916 ~ Trud ziemi nowej. [Pow
+   T=Trud ziemi nowej ¦ Z=[Pow
+1946-08963-1 ~ PAWLAK WŁADYSŁAW
+   T=PAWLAK WŁADYSŁAW
+1946-08964-1 ~ PAWLIKOWSKA-JASNORZEWSKA MARIA
+   T=PAWLIKOWSKA-JASNORZEWSKA MARIA
+1946-08964-2 ~ 1920. [W:] Tryb. Rob.: Kulawy, nr 266 s. 6
+   T=Tryb. Rob.: Kulawy ¦ N=nr 266 s. 6
+1946-08967-1 ~ PAWLIKOWSKI JAN GWALBERT
+   T=PAWLIKOWSKI JAN GWALBERT
+1946-08968 ~ ; polemika: Wnuk Włodzimierz: Związek Górali to nic Komitet Góralski. Tygodnik Powszechny nr 9 s. 8].  PAWLIKOWSKI MIECZYSŁAW
+   T=polemika: Wnuk Włodzimier…nic Komitet Góralski ¦ C=Tygodnik Powszechny ¦ N=nr 9 s. 8
+1946-08969-1 ~ PAWŁOWSKI WŁADYSŁAW
+   T=PAWŁOWSKI WŁADYSŁAW
+1946-08973-1 ~ PEIPER TADEUSZ
+   T=PEIPER TADEUSZ
+1946-08974 ~ Krzysztof Kolumb odkrywca. [Pow
+   T=Krzysztof Kolumb odkrywca ¦ Z=[Pow
+1946-08979-1 ~ PELLOWSKI NORBERT
+   T=PELLOWSKI NORBERT
+1946-08979-3 ~ PEPLINSKI ANTONI
+   T=PEPLINSKI ANTONI
+1946-08983-1 ~ PERTEK JERZY
+   T=PERTEK JERZY
+1946-08983-2 ~ 1927. Pod polską banderą wojenną. Okł. proj. Z. Eichlcr, rys. w tekście wyk.: Z. Eichlcr, Cz. Borowczyk. Poznań Wydawn. Zachodnie Nakł. Zach. Ag. Prasowa i Pol. Zw. Zach,, ss. 45.
+   T=Pod polską banderą wojenn…chlcr, Cz. Borowczyk ¦ M=Poznań ¦ P=Wydawn. Zachodnie Nakł. Zach. Ag. Prasowa i Pol. Zw. Zach ¦ F=ss. 45
+1946-08983-3 ~ PETERSOWA ZOFIA
+   T=PETERSOWA ZOFIA
+1946-08984 ~ Rcc. zob. 5474.
+   T=Rcc. zob. 5474
+1946-08986 ~ Zryw. [Opow
+   T=Zryw ¦ Z=[Opow
+1946-08987-1 ~ PĘKALSKI MICHAŁ
+   T=PĘKALSKI MICHAŁ
+1946-08987-2 ~ 1930. [W:] Śuiatlo: Jędrzejówka, nr 9 s. 7
+   T=Śuiatlo: Jędrzejówka ¦ N=nr 9 s. 7
+1946-08992-1 ~ PIANOWSKA ALEKSANDRA
+   T=PIANOWSKA ALEKSANDRA
+1946-08992-3 ~ PIASECKI SERGIUSZ
+   T=PIASECKI SERGIUSZ
+1946-08993 ~ ; 3. Nikt nie da nam zbawienia.
+   T=Nikt nie da nam zbawienia
+1946-08993-1 ~ 1933. [Kochanek Wielkiej Niedźwiedzicy] L’amante dell’ Orsa maggiore. Romanzo. Unica Lraduzione autorizzata dal polacco di Evelina Bocca Radomska, Gian Galeazzo Scvcri. Ed. 6 prowisoria. [B. m. w.] A. Mondadori ed. OTi-cine Grafiche Yeronesi, ss. 386, 3 nlb. I Grandi Narratori d’Ogni Paese
+   T=[Kochanek Wielkiej Niedźw…ne Grafiche Yeronesi ¦ N=ss. 386, 3
+1946-08994 ~ Medusa vol. 134.  PIECHAL MARIAN
+   T=Medusa vol. 134.  PIECHAL MARIAN
+1946-08999 ~ Fraszki:  Na jednego. Na koła. Powinszowanie ślubne* Kocynder nr 62 s. 3
+   T=Fraszki:  Na jednego. Na …nie ślubne* Kocynder ¦ N=nr 62 s. 3
+1946-09014 ~ ; J. Kochanowski (1530—1584): Do pana P. Rózgi nr 19 s. 7: S. Trembecki (1736 — 1812): Do pewnej damy, co chciała się uwiecznić przez romans z poetą. Rózgi nr 19 s. 7
+   T=J. Kochanowski (1530—1584…przez romans z poetą ¦ C=Rózgi ¦ N=nr 19 s. 7
+1946-09025 ~ [W:] Poselstwo i krótkie opisanie rozprawy z Moskwą i traktatów z r. 1601. [Fragm.:] [Inc.] Myśmy z wami Słowacy narodu jednego... Ż>. Slow. nr 1 s. 21 Rozwój idei słowiańskiej w Polsce.
+   T=Poselstwo i krótkie opisa…cy narodu jednego... ¦ C=Ż>. Slow. ¦ N=nr 1 s. 21
+1946-09026 ~ [W:] Na hajduckich ugorach (Sierpień 1946 r.). Zwiere. nr 5 s. 7
+   T=Na hajduckich ugorach (Sierpień 1946 r.). Zwiere ¦ N=nr 5 s. 7
+1946-09027 ~ Nasz wiek. Zwiere. nr 2 s. 2
+   T=Nasz wiek ¦ T=Zwiere ¦ N=nr 2 s. 2
+1946-09030 ~ PIEŚNI Batalionów Chłopskich. Wyd. 2 rozsz. i uzup. po konspiracji oprać. Walerian Batko. Warszawa Wydawn. Wydz. Prasy i Propagandy P. S. L., ss. 55.
+   T=PIEŚNI Batalionów Chłopskich ¦ E=Wyd. 2 rozsz. i uzup. ¦ T=po konspiracji oprać. Walerian Batko ¦ M=Warszawa ¦ P=Wydawn. Wydz. Prasy i Propagandy P. S. L. ¦ F=ss. 55
+1946-09030-1 ~ Biblioteka Ruchu Ludowego nr 9.  Wybicki Józef: Hymn narodowy. Konopnicka Maria: Rota. Feliński Alojzy: Boże, coś Polskę. Delavigne C.: Warszawianka. Tłum, z franc. Karol Sienkiewicz. Nieśmiertelna: [Inc.] W morzu łez i krwi poczęta... Młodożeniec Stanisław: Do niebieskich pował. My w pochodzie. Czyżowski A.: Hymn spółdzielczy: [Inc.] Oto staje nas wolnych gromada... Ehrenberg Gustaw: Gdy naród do boju... Solarzowa Zofia: Do boju o Polskę Ludową... Rozszumiały się wierzby... Tropaczyńska-Ogarkowa W.: Rozśpiewały się nad ziemią ptaki. Wilbik Weronika: Bez munduru my, żołnierze. Boryna: Idą z podziemi chłopskie bataliony. Sokół: Wiersz: Nadejdzie dzień, że dłonie nasze. [Świrski Jerzy] Świt: Wyrośliśmy z Polski Podziemi. Trawa: Dalej bracia my kosami... Radło: Hej, do czynu, chłopskie dzieci... [Wilbik Weronika] Płomień: Zaszumiały złote łany. [Świrski Jerzy] Ryt: Na niebie wolności. Kiść: Dalej wraz, w jedności siła. Grad [Mieczysław]: Kołysze się w słońcu nasz sztandar zielony. Kraj: Idziem ku Tobie, Polsko... Znicz: Ideą wolności. Oracz J.: „Roch”: [Inc.] Kto z ludu i lud kocha... Na polskim zagonie. Chłostra. Oracz J.: Chlo-strzaki. Oracz J.: L. Z. K.: [Inc.] Zakochałem ci się... [słowa: Koło Mł. W. w Majdanie Starym, zapisał Jawor]: Szumiały bory. Smutno wietrzyk wieje. Tam za lasami. [Owczarek M.] Bula, [Sońta] Ośka: Na miastach spleśniałych. Zielone rozwińmy sztandary. Skończyła się już bierność ludu. Rybczyński Aleksander: Oddział partyzancki. Szturmówka: [Inc.] Ej po drogach dinic wichura... Tropaczyńska-Ogarkowa W.: Hej, twardym krokiem
+   T=Biblioteka Ruchu Ludowego ¦ N=nr 9
+1946-09031 ~ Posłowie autora pierwszego wydania [Jerzego świrskiego].
+   T=Posłowie autora pierwszego wydania ¦ Z=[Jerzego świrskiego]
+1946-09032 ~ PIEŚNI Wiejskiego Uniwersytetu Orkanowego. [Oprać.] Zofia Solarzowa. Warszawa Nakł. Tow. Uniwersytetów Ludowych R. P. Sgł. Inst. Wydawn. Nasza Księgarnia, ss. 190. Towarzystwo Uniwersytetów Ludowych R. P. [Pieśni śpiewane na Uniwersytecie Ludowym w Szycach i Gaci]. Słowo od autorki zbioru
+   T=PIEŚNI Wiejskiego Uniwers…ać.] Zofia Solarzowa ¦ M=Warszawa ¦ P=Nakł. Tow. Uniwersytetów …wn. Nasza Księgarnia ¦ F=ss. 190
+1946-09033 ~ Od . wydawcy
+   T=Od . wydawcy
+1946-09034 ~ I. Hymny i pieśni: Wybicki J.: Jeszcze Polska nie zginęła... [Inc.] Kde domov muj... [Inc.] Hej, Slovane... [Inc.] Szumi Marica... [Inc.] W morzu łez i krwi poczęta... Solarzowa Zofia: Błogosławiona dobroć człowieka. Rydel Lucjan: Tak mało na świecie dobroci. Solarzowa  Zofia: Kolęda Gacka. Ani ty się smjć, o ssreę. Młodożeniec St.: Pod sztandarem naszym. Solarzowa Zofia: Do boju o Polskę Ludową. Czyżewski A. K.: Hymn spółdzielców. Pottier E.: Międzynarodówka. Pieśń młodzieży robotniczej: [Inc.] Naprzeciw blaskom jutrzni... Kowalski A.: O, Panie, któryś jest na niebie. Solarzowa Zofia: Pieśń poranna. Pieśń wieczorna. II. W zadumie: Solarzowa Zofia: Idziemy, idziemy. [Pieśni ludowe:] Listeczku dębowy. Siałem rutę. Na drogę życia. Na polu wierzba. Dziwują się ludzie. Zielone liście. Grześ. Czego kalino. Siałem proso. Świeć, miesiączku. Konopnicka Maria: Jakże cię mam brać? — Namówiłem rzekę. Pod borem sosna. Jabłoneczka. Siadajże na wóz. Siadajże, Maryś. Siadaj, Różuś, na wóz. Potoczy się mój wiane-czck. A za tą Gacią. Obróć się Maryś. W polu lipeńka. Zaśnijże mi, Kasiuleńko. Uśnijże mi, uśnij. Kaczor. Sabałowa nuta. Konopnicka M.: A gdy skonał
+   T=I. Hymny i pieśni: Wybick…cka M.: A gdy skonał
+1946-09035 ~ Hej, Krywaniu! Świętokrzyskie góry. Za lasem, tam biały dwór. III. Maszerują chłopcy: Maszerują chłopcy. Solarzowa Zofia: Maszerują chłopcy
+   T=Hej, Krywaniu! Świętokrzy…a: Maszerują chłopcy
+1946-09036 ~ Zawodzą dzwony. Solarzowa Zofia: Pódźcież, chłopcy. IV. Na wiciowej roli: Na wiciarza roli ruń. Oj, ode wsi do miasta. Szczawińska Maria: Na wiciarza roli studzieneczka
+   T=Zawodzą dzwony. Solarzowa…a roli studzieneczka
+1946-09037 ~ Wiejska dziewczyna. Otwórzcie nam tu. Jasieński Bruno: W sadzie drzewa grube. Solarzowa Zofia: Wędrujemy z Brusu. Oj, jedziemy. Hej, pod górą, doliną. Piosenka traktorzysty. V. Pieśni opowieści: Z tamtej strony jezioreczka. Trzy córy. Burmis-trzanka. Kasia Jasiowa. Podolanka. A ty, ptaszku. Iskiercczka ognia. A w niedzielę raniusieńko. VI. Cóż komu do tego, że my się kochamy: Choćbym ja jeździł. Oj, idę ja, idę. Zaświeć gwiazdko. A dajźe mi, Boże. Jeno ty mnie. Zielony dąbek. Z tamtej strony wody. Nic będzie mnie. Hej, od Krakowa jadę. Jak ja sobie stąpnę. Chodziła dziewczyna. Jakem jechał. Za las, chłopcy. Ty chcesz. Oj, w losie. Rano, rano. Na wójtowej roli. Gdzie to jedziesz, Jasiu? W ciemnym lesie. Cyganie. Desc. Słoneczko na zachodzie. Cóżeś Ty, Kasiu robiła? Szedłem sobie. Konopnicka M.: Wesele. VII. Kasieńka z Jasicńkiem pogniewali się: A koło tej Gaci. Na środku pola. Czerwona róża. Przyjechał do niej. Przed chałupą. Od bucka, do bucka. Na buku, na grabie. W lesie kalina. Po cóżeś mi w ogródeczek wjechał. Cztery Jasio konie miał. Jakem ja siła. Czarna chmureczka. Szła dziewczyna. Murarze, murarze. Siano grabała. Pod Krakowem. VIII. Świdrygał: świdrygał. Pił koniś wodę. Matuś moja. Siałam pszeniczkę. Już mi minęło. Służyłem u stryja. Jakem jechał. A ten Wojtek z Gronia. Szewczyk. Już minęły młode lata. Stary dziad. Kogutek. Za górami. Oj, leży, leży. Leć, głosie, po rosie. Powiedział mi słowicek. Czerwone jabłuszko. Wyrosła róża. W stawie ryby. Wiejska matulu. Łączka zielona. Zasiałem se owiesek. Rozpaliły się.
+   T=Wiejska dziewczyna. Otwór…iesek. Rozpaliły się
+1946-09038 ~ [W:] PIEŚŃ o pruskiej porażce. [Fragm.]. 6. L. nr 192 s. 3 [z not. o pochodzeniu pieśni z r. 1510],
+   T=PIEŚŃ o pruskiej porażce. [Fragm.]. 6. L. ¦ N=nr 192 s. 3 ¦ Z=[z not. o pochodzeniu pieśni z r. 1510]
+1946-09039 ~ Znaki na niebie. [Wiersze]. Wydanie  trzecie. Lubeka Sekcja Wydawnicza w Lubece, ss. [42].
+   T=Znaki na niebie. [Wiersze…awnicza w Lubece, ss ¦ Z=[42]
+1946-09040 ~ ] Przystanek 1944. Żołn. Pol. nr 38 s. 17 [ze zbiorku „Pogrzeb Europy’’ wyd. w Londynie]
+   T=] Przystanek 1944 ¦ C=Żołn. Pol. ¦ N=nr 38 s. 17 ¦ Z=[ze zbiorku „Pogrzeb Europy’’ wyd. w Londynie]
+1946-09041 ~ Styginaty. FForyzonty nr 6 s. 23-24.   28 [z portr. L. T. P.].  PIETRZAK WŁODZIMIERZ [pseud.BALK] 1945. [W:] Droga zwycięska. G. Kuj. nr 33 s. 3
+   T=Styginaty. FForyzonty nr …[W:] Droga zwycięska ¦ C=G. Kuj. ¦ N=nr 33 s. 3
+1946-09044 ~ [P:] Między Wschodem i Zachodem. [Pow
+   T=Między Wschodem i Zachodem ¦ Z=[Pow
+1946-09046 ~ Dom rodzinny. [Poezje]. Oki. proj. Władysław Stańczykowski. Krakówr 1947 [antedat.
+   T=Dom rodzinny. [Poezje]. O…kowski. Krakówr 1947 ¦ Z=[antedat.
+1946-09047 ~ ; 1946] ZZLP Oddz. Wiejski, ss. 141, 3 nlb. Biblioteka Oddziału Wiejskiego Związku Zawodowego Literatów Polskich t. 3
+   T=1946] ZZLP Oddz. Wiejski ¦ N=ss. 141, 3
+1946-09048 ~ Rec. zob. 4729.  I. Losy wojenne. Po drodze do domu. Na warcie. W polu. Zimowa noc. Do matki. W półśnie. Wiosna 1942. Żniwa. Popołudnie niedzielne. Odpoczynek. Wieczór. II. Rozmowa z matką (1945). Wspomnienie (1934). Burza śnieżna (1936). Dalej księżyc (1934). Powrót (1934). Dzieciństwo (1933). Dzień z igieł (Głód. 1933). Narzeczona (1932). Noc letnia (1932). Pola (1932). Pejzaże (1932). Wspominanie epopei (1932). Sen chłopca (1944). III. Dla poematu (1934). Miłość (1935). Z powrotem w Wielowsi (1935). Lato (1936). Po chorobie (1935). Atak serca (1935). Wyznanie (1935). Dzień letni (1936). Zmierzch nadchodził (1936). Nad rzeką w nocy (1944). Upał (1937). Na ślub siostry (1937). Niebo (1944). Znów... (1935). Rapsod (1937). Pożegnanie (1937). Ojczyzna (1937). IV. Pomór (Wielowieś, grudzień 1934). Zdrada (1937). Ballada (1938). Pożegnanie żołnierza (1938). Wesele (1938). Zbieg (1935—1945). V. W podróży. M. przeszła ulicą. Dla Zosi. Ogród. Powrót wnuczka. Przechadzka z ukochaną. Pamięci umarłej. Lipiec. VI. Bitwa — poemat: Piosenka dziecka. Pieśń matki. Pieśń poety. Epilog. Pobojowisko. Wyzwolenie. Front. Opowieść wojenna. Sandomierskie w kwietniu 1945 roku. Stare Miasto w Warszawie. Po napadzie na mój dom rodzinny. Na Wigilię 1945 roku. Kraj ojczysty. VII. Po lekturze. Postój w nieznanej wiosce. Rodowód. W rok po rozstaniu. Obraz dawny. Gwiazdy. Nad sobą samym .. Po latach. Dalej w drogę. Romans polny. Spotkanie w smutnym śnie. W dzienniku. Do rodaków. Samotność. Wyznanie.
+   T=I. Losy wojenne. Po drodz… Samotność. Wyznanie
+1946-09049 ~ Dom rodzinny. [Z tego zbioru:] Bitwa (poemat): Wstęp. Piosenka dziecka. Pieśń matki. Pieśń poety. Epilog. Wieś nr 15/16 s. 7
+   T=Dom rodzinny. [Z tego zbi… Pieśń poety. Epilog ¦ C=Wieś ¦ N=nr 15/16 s. 7
+1946-09058 ~ ; Ogród. Wieś nr U s. 3
+   T=Ogród. Wieś nr U ¦ N=s. 3
+1946-09088 ~ Front nad Wisłą. Cykl opowieści. [B. m. w.] Czytelnik, ss. 181, 2 nlb
+   T=Front nad Wisłą. Cykl opowieści. [B. m. w.] Czytelnik ¦ N=ss. 181, 2
+1946-09089 ~ Rec. zob. 4730.  Ostatnie noce. Adiunkt. Okupacja. Rozstanie. Zasadzka. Nagłe odwiedziny. Ostrzyżona. Niedola. Egzekucja. Lipiec 1944. Front nad Wisłą. Bitwa. Koniokrad. Kartka historii.
+   T=Ostatnie noce. Adiunkt. O…rad. Kartka historii
+1946-09097 ~ Niedziela. Dz. Łódź, nr 345 s. 5 Dod.: Panorama
+   T=Niedziela ¦ C=Dz. Łódź ¦ N=nr 345 s. 5
+1946-09110 ~ [P:] Wieś: Dzielenie ziemi, nr 27/28 s. 5 — 6
+   T=Wieś: Dzielenie ziemi ¦ N=nr 27/28 s. 5 — 6
+1946-09117 ~ Z Komborni w świat. Wspomnienia młodości. Z przedmową Franciszka Bujaka. Kraków Wyd. Spółdz. Wydawn. Wieś, Sgł. Księg. Ossolineum, ss. VIII, 274, 3 nlb. Biblioteka Dziejów i Kultury Wsi t. 10.
+   T=Z Komborni w świat. Wspom…wą Franciszka Bujaka ¦ M=Kraków ¦ P=Wyd. Spółdz. Wydawn. Wieś, Sgł. Księg. Ossolineum ¦ F=ss. VIII, 274, 3 nlb.
+1946-09124 ~ Zły wiersz. Ś wieli. nr 2 s. 21 [omów, wiersza w art. Stefana Lichańskiego pt.: Na bezdrożach liryzmu. Dział literacki naszych czytelników].
+   T=Zły wiersz ¦ T=Ś wieli ¦ N=nr 2 s. 21 ¦ Z=[omów, wiersza w art. Ste…naszych czytelników]
+1946-09138 ~ [W:] Kocynder: Gdy wiosna rozbiera, nr 27 s. 8
+   T=Kocynder: Gdy wiosna rozbiera ¦ N=nr 27 s. 8
+1946-09148 ~ Warszawa 39/40. [Fragm. pow.]. Gl. L. nr 353 s. 12.  25
+   T=Warszawa 39/40. ¦ Z=[Fragm. pow.] ¦ C=Gl. L. ¦ N=nr 353 s. 12
+1946-09154 ~ [P:] Żniwa. Wieś ni 24 s. 5.
+   T=Żniwa. Wieś ni 24 ¦ N=s. 5
+1946-09155 ~ [W:] Sztandar L.: Chopin, nr 284 s. 4
+   A=Sztandar L. ¦ T=Chopin ¦ N=nr 284 s. 4
+1946-09158 ~ ; Oczekiwani^, nr 112 s. 4
+   T=Oczekiwani^ ¦ N=nr 112 s. 4
+1946-09160 ~ ; Śv\it Wielkanocny, nr 109 s. [1]
+   T=Śv\it Wielkanocny ¦ N=nr 109
+1946-09168 ~ [W:] Jedność (Płock), Jedność Mazow.: [liczne wiersze].
+   T=Jedność (Płock), Jedność Mazow. ¦ Z=[liczne wiersze]
+1946-09171-1 ~ Biblioteka Teatrów Amatorskich nr 207.
+   T=Biblioteka Teatrów Amatorskich ¦ N=nr 207
+1946-09201 ~ f- sprostowanie 1 k. luźna. Druk jako rękopis
+   T=f- sprostowanie 1 k. luźna. Druk jako rękopis
+1946-09203 ~ I. Rok 1939: Rok 1939 (Zawiercie, 3 I 46.). Do samolotu (Zawiercie, 3 I 46.). Rozstanie (Zawiercie, 3 I 46.)
+   T=I. Rok 1939: Rok 1939 (Za…(Zawiercie, 3 I 46.)
+1946-09204 ~ Krwawa msza: Zabili (20 XI 13). Więzienie (Rzeszowskim więźniom politycznym z lat 1940 — 1914 były kapelan. Kraków, 30 XI 43). Śmierć partyzanta (Kraków, 12 XII 43.). Msza święta w suterenach (pamięci Wincentego Witosa, więźnia politycznego z 1940 roku w Rzeszowie. Zawiercie, 4 146.). IMater Dolorosa (Rzeszów, w styczniu 1943.). On z nami (Rzeszów, 12 4 1943)
+   T=Krwawa msza: Zabili (20 X…(Rzeszów, 12 4 1943)
+1946-09205 ~ Raj utracony: Krajobraz polski (30.7.44). Raj utracony (Rzeszów, w styczniu 1915). [Inc.] Czy płynie tam... (Kraków, dn. 17 X 45). List do Niej (29 X11 43). [Inc.] Przychodzą... siadają... (Kraków, 16 X 1944). Z wygnania (Kraków, 27 XI 45)
+   T=Raj utracony: Krajobraz p…a (Kraków, 27 XI 45)
+1946-09206 ~ Odwet: Pożegnanie Dziesiątej Dywizji w Rze  szowie. Walka (Żołnierzom garnizonu rzeszowsko-krakow-skiego z lat 1944/45 były kapelan)
+   T=Odwet: Pożegnanie Dziesią…944/45 były kapelan)
+1946-09207 ~ Wymowa grobów: Przez kraty więzienne (Tren. Najdroższej Matce zmarłej w Besarabii. Rzeszów, 17 VII 44). Podróż na cmentarz (Tren. Rzeszów, 17 VII 44). Czy powrócą (Tren. Rzeszów, 7 VII 44). Tym, co odeszli (Modlitwa. Rzeszów, lipiec 1944). Błogosławione kości... (Rzeszów, 10 VIII 1944). Myśli na grobach ich (26 listopada 1945)
+   T=Wymowa grobów: Przez krat… (26 listopada 1945)
+1946-09208 ~ W nowy dzień: Czym winna być (Rzeszów, w sierpniu 1941). Od nowa (Kraków, 7 XII 45). U progu dnia (Kraków 3 XI 45)
+   T=W nowy dzień: Czym winna …nia (Kraków 3 XI 45)
+1946-09209 ~ II. Ołtarze Pańskie: Ołtarze Pańskie (Rzeszów, w październiku 1912). Modlitwa od Matki (Rzeszów, w kwietniu 1943). W świątyni (Rzeszów, 8 I 45)
+   T=II. Ołtarze Pańskie: Ołta…ni (Rzeszów, 8 I 45)
+1946-09210 ~ III. Głos ziemi: Podróż (Kraków, 12X1145). Ranek (23 listopada 1945). Wieczór (Kraków, 19 X 1915). Jesień (Kraków, 10 X 1945). Pod wieczór życia (Rzeszów, w styczniu 1945.). [Inc.] Zegar czas kąpie... (Kraków, 27 I 1916).
+   T=III. Głos ziemi: Podróż (… (Kraków, 27 I 1916)
+1946-09212 ~ [W:] Czyn. Dz. Rzesz, nr 444 s. J.  Defilada. Spólnota nr 9 s. 1
+   T=Czyn ¦ T=Dz. Rzesz, nr 444 s. J.  Defilada ¦ C=Spólnota ¦ N=nr 9 s. 1
+1946-09223 ~ Chopin w Dusznikach. G. Nar. nr 240 s. 4; Tyg. Warsz. nr 40 s. 4
+   T=Chopin w Dusznikach. G. Nar. nr 240 s. 4 ¦ C=Tyg. Warsz. ¦ N=nr 40 s. 4
+1946-09225 ~ Odkrycie cennych malowideł ściennych w kaplicy Matki B. Częstochowskiej. Tyg. Warsz. ni 50 s. 7 [na Jasnej Górze]
+   T=Odkrycie cennych malowide…j. Tyg. Warsz. ni 50 ¦ N=s. 7 ¦ Z=[na Jasnej Górze]
+1946-09227 ~ ■ Wystawa Artystów Plastyków w Częstochowie. Cychry nr 7/8 s. 15 —17
+   T=■ Wystawa Artystów Plastyków w Częstochowie ¦ C=Cychry ¦ N=nr 7/8 s. 15 —17
+1946-09232 ~ My<di. Tyg. Powsz. ni 10 s. 2
+   T=My<di. Tyg. Powsz. ni 10 ¦ N=s. 2
+1946-09235 ~ Pochwała domu. Wiei nr 51 s. 10
+   T=Pochwała domu. Wiei ¦ N=nr 51 s. 10
+1946-09237 ~ Rozmowa z gruzami. H arsz. nr 3 s. 1 [o gruzach Warszawy
+   T=Rozmowa z gruzami. H arsz ¦ N=nr 3 s. 1 ¦ Z=[o gruzach Warszawy
+1946-09239 ~ Biała sukmana. Sztuka w 3 aktach z epilogiem. Kraków Tow. Teatru i Muzyki Lud. z zasil. Gł. Komitetu Kościuszkowskiego, ss. 48.
+   T=Biała sukmana. Sztuka w 3 aktach z epilogiem ¦ M=Kraków ¦ P=Tow. Teatru i Muzyki Lud.…tu Kościuszkowskiego ¦ F=ss. 48
+1946-09243 ~ PODRÓŻE polskich pisarzy do Włoch. Oprać. Giovanni Maver. Okł. proj. Jerzy Młodnicki. Rzym Nakł. Oddz. Kultury i Prasy 2 Korp. A. P., ss. 101, 1 nlb. Biblioteka Orła Białego.  |Giovanni Maver]: Słowo wstępne
+   T=PODRÓŻE polskich pisarzy …roj. Jerzy Młodnicki ¦ M=Rzym ¦ P=Nakł. Oddz. Kultury i Prasy 2 Korp. A. P. ¦ F=ss. 101, 1 nlb.
+1946-09244 ~ Stanisław Staszic: Dziennik podróży. Antoni Edward Odyniec: Listy z podróży. Juliusz Słowacki: List do matki z Neapolu. Zygmunt Krasiński: Z sycylijskiej podróży kart kilka. Józef Krenier: Podróż do Włoch. Henryk Sienkiewicz: List z Wenecji. Stefan Żeromski: Dziennik podróży. Józef Wittlin: Żywy Assyż. Jarosław Iwaszkiewicz: Podróż do Włoch: Syrakuzy.
+   A=Stanisław Staszic ¦ T=Dziennik podróży. Antoni …ż do Włoch: Syrakuzy
+1946-09245-1 ~ A gdzie jcdzicsz? (Pieśń ludowa z Podlasia. Opr Kazimierz Piejzner). Praca Ośic. nr 8/9 s. 53
+   T=A gdzie jcdzicsz? (Pieśń ludowa z Podlasia ¦ R=Opr ¦ W=Kazimierz Piejzner ¦ N=nr 8/9 s. 53
+1946-09253 ~ Dalszy ciąg kłótni. Praca Ośic. nr 5 s. 42 [pieśń do widowiska „Kąpaław oprać. W. Batki
+   T=Dalszy ciąg kłótni ¦ T=Praca Ośic ¦ N=nr 5 s. 42 ¦ Z=[pieśń do widowiska „Kąpaław oprać. W. Batki
+1946-09255 ~ Dwugłos. Praca Ośic. nr 5 s. 38 — 39 [pieśń do widowiska „Kąpała”
+   T=Dwugłos ¦ T=Praca Ośic ¦ N=nr 5 s. 38 — 39 ¦ Z=[pieśń do widowiska „Kąpała”
+1946-09259 ~ Hymn górników tarnogórskich: [Inc.] Już się rozlega miły głos dzwoneczka z naszej wieży... Ogniica nr 10 s. 1
+   T=Hymn górników tarnogórski…zej wieży... Ogniica ¦ N=nr 10 s. 1
+1946-09260 ~ ; Świat Górnika nr lis. 24 [z nutami]
+   T=Świat Górnika nr lis ¦ T=24 ¦ Z=[z nutami]
+1946-09261 ~ Ja sc góralicck... Świetl. Krak, nr 2 s. 29^30 [pieśń z Zarzecza
+   T=Ja sc góralicck... ¦ C=Świetl. Krak ¦ N=nr 2 s. 29 ¦ Z=[pieśń z Zarzecza
+1946-09264 ~ Kłótnia. Praca Ośw. nr 5 s. 41 42 [pieśń do widowi-ka „Kąpała” w’ oprać. W. Batki]
+   T=Kłótnia ¦ C=Praca Ośw. ¦ N=nr 5 s. 41 ¦ Z=[pieśń do widowi-ka „Kąpała” w’ oprać. W. Batki]
+1946-09265 ~ Korowody. Praca Ośw. nr 5 s. 34 — 35 ^pieśń do widowiska „Kąpała” w oprać. W. Batki]
+   T=Korowody ¦ C=Praca Ośw. ¦ N=nr 5 s. 34 — 35
+1946-09269 ~ Na wiciarza roli (Ze śpiewi ika Zofii Solarzo-w ej). Praca Ośw. nr 10/11 s. 64 Pięć lubelskich pieśni ludowych [z nutami]
+   T=Na wiciarza roli (Ze śpiewi ika Zofii Solarzo-w ej) ¦ C=Praca Ośw. ¦ N=nr 10/11 s. 64 ¦ Z=[z nutami]
+1946-09275 ~ Oj, dajże mi, Boże! (Pieśń ludowa z Podlasia zapisał E. Sokalski. Oprać. Józef Rafalski). Praca Ośw. nr 6/7 s. 64 — 65 |z nutami]
+   T=Oj, dajże mi, Boże! (Pieś…rać. Józef Rafalski) ¦ C=Praca Ośw. ¦ N=nr 6/7 s. 64 — 65
+1946-09276 ~ Oj, ode wsi do miasta (Pieśń ludowa z nieznanych stron. Słowa Zofii Solarzowej. Oprać. Feliks Rybicki). Praca Ośw.  nr 2 s. 55 — 56
+   T=Oj, ode wsi do miasta (Pi…rać. Feliks Rybicki) ¦ C=Praca Ośw. ¦ N=nr 2 s. 55 — 56
+1946-09286 ~ Rozpaliły się (Ze śpiewnika Zofii Solarzowej). Praca Ośw. nr 10/11 s. 65 Pięć lubelskich pieśni ludowych [z nutami]
+   T=Rozpaliły się (Ze śpiewnika Zofii Solarzowej) ¦ C=Praca Ośw. ¦ N=nr 10/11 s. 65 ¦ Z=[z nutami]
+1946-09291 ~ Taniec wszystkich par. Praca Ośic. nr 5 s. 36 [pieśń do widowiska 5,Kąpała” w oprać. W. Batki
+   T=Taniec wszystkich par ¦ T=Praca Ośic ¦ N=nr 5 s. 36 ¦ Z=[pieśń do widowiska 5,Kąpała” w oprać. W. Batki
+1946-09299 ~ Wianki wr lubelskim (Obyczaj świętojański. Zebrał melodie i opracował muzycznie Walerian Batko. Inscenizował Bolesław Lubicz Nycz). Praca Ośw. nr 4 s. 34 —  48
+   T=Wianki wr lubelskim (Obyc…olesław Lubicz Nycz) ¦ C=Praca Ośw. ¦ N=nr 4 s. 34
+1946-09302 ~ Wojtku spod Gronicka (pieśń ludowa z Zawoi). Świetl. nr 7 s. 31 |z nutami]
+   T=Wojtku spod Gronicka (pieśń ludowa z Zawoi) ¦ C=Świetl. ¦ N=nr 7 s. 31
+1946-09309 ~ - Pobudki wojenne: Jakub Jasiński: Wiersz do narodu. Frankowski: Pieśń Korpusu Towarzyskiego Kawalerii Narodowej. Antoni Hoffman: Wiersz w dzień zaczynającego się obozu. A. H. W.: Wiersz do Polaków 1794 r. Janusz Tyszkiewicz: Piosnka. Alexius Nedeczky: Ad Polonos. Józef Win. Łańcucki: Wiersz JMci Xię.dza De Nedecze Nedeczkiego... z łacińskiego na polski przełożony
+   T=Pobudki wojenne: Jakub Ja…na polski przełożony
+1946-09310 ~ Marsylianki Kościuszkowskie: Alojzy Feliński: Pieśń ochotników krakowskich i pieśni anonimowe
+   A=Marsylianki Kościuszkowskie ¦ T=Alojzy Feliński: Pieśń oc…h i pieśni anonimowe
+1946-09311 ~ Liryka religijna: pieśni anonimowe
+   T=Liryka religijna: pieśni anonimowe
+1946-09312 ~ Liryka satyryczna: F. B.: Ad urbem Varsaviam seu Neo-Louis-Bourg. Ks. S. M.: Do miasta Warszawy czyli Luisbarga chybionego i satyry anonimowe
+   T=Liryka satyryczna: F. B.:…o i satyry anonimowe
+1946-09313 ~ Liryka narracyjna: anonimowa
+   T=Liryka narracyjna: anonimowa
+1946-09314 ~ Liryka pochwalna: Alojzy Feliński: Na powstanie Krakowa i Warszawy. Józef Bielawski: Do uzbrojonego ludu pod naczelnictwem Tadeusza Kościuszki dnia 24 maja r. 1794. B. M. B.: Żal po wzięciu Kościuszki. Franciszek Dionizy Kniaźnin: Na rewolucję 1794 r. F. B.: Ad Thadeum Kościuszko Manes Polonorum. Toż po polsku. Adam Łabęcki: Epigramma Thadeo Kościuszko... po łacinie i po polsku. Adam Łabęcki: Thadeus Kościuszko de se ipso. L. J. L.: Wiersz na narodzenie się 18 kwietnia 1794... Franciszek Dionizy Kniaźnin: Do Tadeusza Ma-tuszewicza r. 1794 i teksty anonimowe
+   T=Liryka pochwalna: Alojzy …4 i teksty anonimowe
+1946-09315 ~ [Teksty opa-1 rzone komentarzami].
+   Z=[Teksty opa-1 rzone komentarzami]
+1946-09341 ~ Kamienie i piasek. Chi. Świat nr 7 s. 27 Wiersze z obozu Ravcnsbriick [podpisane: M. R.]
+   T=Kamienie i piasek ¦ T=Chi ¦ C=Świat ¦ N=nr 7 s. 27 ¦ Z=[podpisane: M. R.]
+1946-09344 ~ Krematorium (Oświęcim w sierpniu 1943 r.). Jednodniówka Tyg. B. Więźniów Polif. s. 10
+   T=Krematorium (Oświęcim w s…g. B. Więźniów Polif ¦ N=s. 10
+1946-09345 ~ List. Chi. Świat nr 7 s. 26 — 27 Wiersze  z obozu Ravensbruck [podpisane: H. G.].  List otwarty (drukowane w podziemnym piśmie humorystycznym). Pobudka nr 30 s. 12
+   T=List. Chi. Świat nr 7 s. …śmie humorystycznym) ¦ C=Pobudka ¦ N=nr 30 s. 12
+1946-09372 ~ ; Gl. Prądnika nr 12 Praca i kultura [pieśń śpiewana w obozach polskich w Niemczech oraz przez Polaków' w Rumunii i Anglii]
+   C=Gl. Prądnika ¦ N=nr 12 ¦ Z=[pieśń śpiewana w obozach… w Rumunii i Anglii]
+1946-09386 ~ Prawo wolnego człowieka (Obóz Oświęcim, październik 1944 rok). Druty s. 1.
+   T=Prawo wolnego człowieka (…nik 1944 rok). Druty ¦ N=s. 1
+1946-09387 ~ Rocznica. Chi. Świat nr 7 s. 27 Wiersze z obozu Ravensbruck [podpisane: H. G.]
+   T=Rocznica ¦ T=Chi ¦ C=Świat ¦ N=nr 7 s. 27 ¦ Z=[podpisane: H. G.]
+1946-09389 ~ Salut „barykad*'. G. L. nr 209 s. 7 [podpisane: td.J. 17.1.1945: [Inc.] Przez martwe idąc ulice... I. K. P. nr 20 s. 5
+   T=Salut „barykad*'. G. L. n…martwe idąc ulice... ¦ C=I. K. P. ¦ N=nr 20 s. 5
+1946-09390 ~ Szałwie... Jednodniówka Tyg. B. Więźniów Polit. s. 5
+   T=Szałwie... ¦ T=Jednodniówka Tyg ¦ T=B. Więźniów Polit ¦ N=s. 5
+1946-09405 ~ Tułacz. Chi. Świat nr 7 s. 27 Wiersze z obozu Ravensbruck [podpisane: Kr. D.]
+   T=Tułacz ¦ T=Chi ¦ C=Świat ¦ N=nr 7 s. 27 ¦ Z=[podpisane: Kr. D.]
+1946-09416 ~ Dekret niebieski. Biedny i bogaty. Opowiadania. Podobiznę autora i ilustr. w tekście wyk. Stanisław Cieloch. Okł. proj. Hanka Czajkowska. Łódź Wydawn. Zw. Samopomocy Chł.. ss. 16. Popularna Biblioteczka Tygodnia „Wieś” t. 1.  Dekret niebieski. Zob. 2001 Legenda o reformie rolnej.
+   T=Dekret niebieski. Biedny …oj. Hanka Czajkowska ¦ M=Łódź ¦ P=Wydawn. Zw. Samopomocy Chł ¦ F=ss. 16
+1946-09422 ~ Ludzie pustkowia. [Pow
+   T=Ludzie pustkowia ¦ Z=[Pow
+1946-09426 ~ Miłość Irki (Nowela). Zagroda Chi. nr 19 s. 2—4 Dod.: Zagroda Lit
+   T=Miłość Irki (Nowela) ¦ C=Zagroda Chi. ¦ N=nr 19 s. 2—4
+1946-09429 ~ Pod gnojem. Twórcz. z. 5 s 130 —134 Proza autentyczna
+   T=Pod gnojem. Twórcz. z. 5 s 130 —134 Proza autentyczna
+1946-09431 ~ Ubogi duch (Opowiadanie). Orka nr 4 s. 4 8
+   T=Ubogi duch (Opowiadanie) ¦ C=Orka ¦ N=nr 4 s. 4
+1946-09432 ~ Ugory. [Fragm.:] Kaplica. Zagroda Chi. nr 25 s. 2 —3 Dod.: Zagroda Lit
+   T=Ugory. [Fragm.:] Kaplica ¦ C=Zagroda Chi. ¦ N=nr 25 s. 2 —3
+1946-09442 ~ Most (VII
+   T=Most (VII
+1946-09447 ~ Spalonemu w Radogoszczu. Świeli, nr 1 s. 33 [krótkie omów, wiersza w art. Stefana Lichań-  skiego: Parę slow o wierszach s. 34—- 35]
+   T=Spalonemu w Radogoszczu. Świeli ¦ N=nr 1 s. 33 ¦ Z=[krótkie omów, wiersza w …ierszach s. 34—- 35]
+1946-09469 ~ POKOLENIE podziemia. Nowele i opowiadania. Okł. według rysunku J. Rzewuskiej. Paryż Księgarnia Polska w Paryżu, ss. 153, 2 nlb. Proza Polska 1939—1945 zebrał Stanisław Lam T. 3.  [Opowiadania pisarzy:] J. Andrzejewski, K. Brandys, R. Dalborowa, P. Hertz, I. Krzywicka, S. Kuszelewska, S. Piętak, A. Sandaucr, W. Żółkiewska.
+   T=POKOLENIE podziemia. Nowe…ysunku J. Rzewuskiej ¦ M=Paryż ¦ P=Księgarnia Polska w Paryżu ¦ F=ss. 153, 2 nlb.
+1946-09478 ~ Nauk
+   T=Nauk
+1946-09484 ~ 63 dni powstania warszawskiego. Dziennik przeżyć cywila. Oki. proj. Stanisław Krzyształowski. Układ graf. Z. Kmiecik. [B. m. w.] Inst. Wydawn. IW, ss. 136.
+   T=63 dni powstania warszaws…isław Krzyształowski ¦ R=Układ graf. ¦ W=Z. Kmiecik ¦ N=ss. 136
+1946-09486 ~ [P:] Churchill wstąpił do piekieł... (sen). Echo Krak, nr okazowy s. 1.
+   T=Churchill wstąpił do piekieł... (sen). Echo Krak, nr okazowy ¦ N=s. 1
+1946-09491 ~ [Pr] Kocynder: „Fortuna kołem się toczy”, nr 38 s. 3
+   T=[Pr] Kocynder: „Fortuna kołem się toczy” ¦ N=nr 38 s. 3
+1946-09514 ~ Rzeczposp. [artykuły prawie w każdym numerze]
+   T=Rzeczposp ¦ Z=[artykuły prawie w każdym numerze]
+1946-09521 ~ Wiatr od Śląska. 7. K. P. nr 334 s. 1 - 2
+   T=Wiatr od Śląska. 7 ¦ C=K. P. ¦ N=nr 334 s. 1 - 2
+1946-09523 ~ Godzina życia. Poezje. [Łódź] Książka, ss. 64
+   T=Godzina życia. Poezje. [Łódź] Książka ¦ N=ss. 64
+1946-09524 ~ Rec. zob. 5484.  Apokalipsa (1938). Wiosenny wiersz (1940)- Paryż (1940). Pióropusze (Pamięci R. G.). [Inc.] Czy na jawie to... (1943). Granice nocy: 1. Dom zaciemniony (1911). 2. Gra ostateczna (1911). 3. 22 czerwca 1911 (Żonie). 4. W ysoki piorun (1911). 5. Żywiąc się nadzieją (1912). 6. Granice nocy (1941). 7. Powitanie jesieni (1943). 8. Niedostrzegalne (1913). 9. Słowik (Mieczysławowi Jastrunowi  1942). 10. Przypomnienie (1913)
+   T=Apokalipsa (1938). Wiosen…Przypomnienie (1913)
+1946-09525 ~ Ballada o niemieckim lotniku (1911). Noc fantastyczna: 1. [Inc.| Pierwszym śniegiem pieni się listopad... 2. |Tnc.] Noc fanatyczna stalową pieśnią... (1942)
+   T=Ballada o niemieckim lotn…wą pieśnią... (1942)
+1946-09526 ~ Nalot (1942). List do przyjaciela (Pamięci Franciszka Siedleckiego. 1942). Dickens (Stefanii Knispel. 1944). Poezja (1938). Rozmowa z żoną (1938). List (1939). Józefów (1939). [Inc.] Kłótliwe kumkanie żab... Jesień filologa. Ojczyzna. Zachód. Most. Przemijanie. [Inc.] Gdy miejski zmrok za oknem kładzie... (1940). Cień. Pożegnanie. Elegia (1946). Napis na pomniku poety (1916). Wieczność. Powrót (1946). Margaryta (1916). |Inc.] Jasna woda spływa ze skal... (1915).'
+   T=Nalot (1942). List do prz… ze skal... (1915).'
+1946-09529 ~ ; [Inc.] Czy na jawie to... Gł. L. nr 34 Dod. Niedz. s. 4
+   T=[Inc.] Czy na jawie to... Gł. L. nr 34 Dod ¦ C=Niedz. ¦ N=s. 4
+1946-09536 ~ ; Nalot (1942). Gl. L. nr 34 Dod. Niedz. s. 4
+   T=Nalot (1942). Gl. L. nr 34 Dod ¦ C=Niedz. ¦ N=s. 4
+1946-09538 ~ ; Noc fanatyczna. Gl. L. nr 20 Dod. Niedz. s. 3
+   T=Noc fanatyczna. Gl. L. nr 20 Dod ¦ C=Niedz. ¦ N=s. 3
+1946-09549 ~ POLSKIE tradycje demokratyczne. Idea demokracji w ujęciu myślicieli polskich od St. Staszica do St. Witkiewicza. [Oprać.] Bogdan Suchodolski. Oki. proj. Wł. Stańczykowski. Wrocław Wydawn. M. Arcta. Wiedza, Zawód, Kultura — Kraków', ss. 181, 2 nlb. Książki dla Wszystkich. Seria Humanistyczna. Naczelne Idee Polski. Seria H c. 7.  [Teksty pisarzy:] E. Abramowski, S. Brzozowski, J.W. Dawid, E. Dembowski, E. Estkowski, S. Goszczy ński, W. Hellman, J. M. Hoene-Wronski, II. Kamieński, II. Kołłątaj, K. Krauz, L. Królikowski, L. Krzywicki, J. Lelewel, K. Libelt, B. Limanowski, A. Mickiewicz, L. Mierosławski, M. Mochnacki, C. K. Norwid, J. K. Potocki, B. Prus, S. Staszic, S. Szczepanowski, A. Świętochowski, B. Tren-towski, S. Witkiewicz, S. Worcell, S. Żeromski.
+   T=POLSKIE tradycje demokrat…j. Wł. Stańczykowski ¦ M=Wrocław ¦ P=Wydawn. M. Arcta. Wiedza, Zawód, Kultura — Kraków' ¦ F=ss. 181, 2 nlb.
+1946-09550 ~ [W:] POLSKIEGO Morza Święto (Montaż inscenizacyjno-recytacyjny z utworów Jadwigi Korczakowskiej, Antoniego Bogusławskiego, Antoniego Madeja i Feliksa Nowowiejskiego, opracował Marian M. Ostręga). Świetl. nr 5 s. 25 —26.
+   T=POLSKIEGO Morza Święto (M…ł Marian M. Ostręga) ¦ C=Świetl. ¦ N=nr 5 s. 25 —26
+1946-09551 ~ Ku najjaśniejszej z gwiazd. Opowiadania lotnicze. Okł. proj. Józef Mroszczak. Katowice AWiR ss. 233, 5 nlb.  Najjaśniej świeci Betelgeusc’a (Kolegom rozpoczynającym drugą turę ,,OPS"). Georgc i pani Żyrafa we wrześniu 1939. Moja Anglia i moi Anglicy. „C.ome on, George, go on!’*. Połów gwiazd. „A. R. 813 ovcrdue” (Kolegom z Coastal Command). Przelot (Mojej pióruszej polskiej załodze). Północną trasą (Swemu skipperowi Julkowi poświęcam). Sabaudzki książę. Rozpoznać (F/Lt Zbigniewowi Whisky poświęcam). Toast. Allach jest miłosierny i przebaczający. Nalepka Polskich Linii Lotniczych „LOT”. Handlowcy (Kmotrom ze wspólnych szlaków poświęcam). Piosenki 8-ej /Innii
+   T=Ku najjaśniejszej z gwiaz…roj. Józef Mroszczak ¦ M=Katowice ¦ P=AWiR ¦ F=ss. 233, 5 nlb.
+1946-09552 ~ Tłumaczenie wyrazów obcych.
+   T=Tłumaczenie wyrazów obcych
+1946-09553 ~ [Ku najjaśniejszej z gwiazd] Up to the brightest star. Edinburgh Składnica Księgarska, ss. 227. [Zab.].  WicrciyńMd uibl. liter Ihir
+   T=[Ku najjaśniejszej z gwia…Składnica Księgarska ¦ N=ss. 227 ¦ Z=[Zab.]
+1946-09557-1 ~ Biblioteka Teatrów Amatorskich nr 66.
+   T=Biblioteka Teatrów Amatorskich ¦ N=nr 66

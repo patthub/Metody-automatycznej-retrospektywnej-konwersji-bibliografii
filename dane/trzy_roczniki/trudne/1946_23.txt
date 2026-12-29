@@ -1,0 +1,460 @@
+1946-25054 ~ Zob. 5786 Irzykowski Karol: Materia poctica
+   T=rzykowski Karol: Materia poctica
+1946-25056 ~ [Dzienisiuk Aleksander] Al. D.: XXVII Śro  da literacka
+   A=[Dzienisiuk Aleksander] Al. D. ¦ T=XXVII Śro  da literacka
+1946-25057 ~ ; Piechocki Jan: O istocie poezji
+   A=Piechocki Jan ¦ T=O istocie poezji
+1946-25060 ~ ; [Hertz Paweł] ph: Przegląd prasy
+   A=[Hertz Paweł] ph ¦ T=Przegląd prasy
+1946-25061 ~ ; Martuszewski E.: Słów parę o poezji
+   A=Martuszewski E. ¦ T=Słów parę o poezji
+1946-25062 ~ ; Kocwa Eugenia: Druga lewa ręka czyli tajemnica artyzmu
+   A=Kocwa Eugenia ¦ T=Druga lewa ręka czyli tajemnica artyzmu
+1946-25063 ~ ; Ważyk Adam: Rymy, rymy
+   A=Ważyk Adam ¦ T=Rymy, rymy
+1946-25064 ~ ; S.: O rymach
+   A=S. ¦ T=O rymach
+1946-25065 ~ ; Timofiejcw Grzegorz: Czy czytasz wiersze? — Zob. 5697 R. Ś.: Odczyty prof. Konrada Górskiego.
+   A=Timofiejcw Grzegorz ¦ T=Czy czytasz wiersze? — Zo…f. Konrada Górskiego
+1946-25068 ~ W}ka Kazimierz: Czas powieściowy. Inter Arma s. 119 —129 [fragm.]
+   T=W}ka Kazimierz: Czas powieściowy. Inter Arma ¦ N=s. 119 —129 ¦ Z=[fragm.]
+1946-25071 ~ Zob. 5786 Irzykowski Karol: Materia poetka.
+   T=rzykowski Karol: Materia poetka
+1946-25086 ~ ; krytyka tez A. Sandauera w art. Filozofia Leśmiana, Odrodzenie, nr 2]
+   T=krytyka tez A. Sandauera w art. Filozofia Leśmiana ¦ C=Odrodzenie ¦ N=nr 2
+1946-25090 ~ Hoialek Kareł: Studie o slovanskcm versi (Starocesky verś jako vzor verśe staropolskeho). Sbornik Filo-logicky 1940 — 46 s. 261 — 343
+   A=Hoialek Kareł ¦ T=Studie o slovanskcm versi…lo-logicky 1940 — 46 ¦ N=s. 261 — 343
+1946-25097 ~ ; Kocwa Eugenia: Druga lewa ręka czyli tajemnica artyzmu. Tyg. Powsz. nr 10 8. 4 [rym we współczesnej poezji
+   A=Kocwa Eugenia ¦ T=Druga lewa ręka czyli tajemnica artyzmu ¦ C=Tyg. Powsz. ¦ N=nr 10 ¦ Z=[rym we współczesnej poezji
+1946-25107 ~ nawiązanie do archaizmów w języku F. Karpińskiego, A. Mickiewicza, J. Słowackiego, J. I. Kraszewskiego, S. Żeromskiego, H. Sienkiewicza, Z. Kossak i M. Dąbrowskiej]
+   T=nawiązanie do archaizmów …ak i M. Dąbrowskiej]
+1946-25110 ~ Zawodziński K. W.: Pomiędzy poetyką a krytyką (Wrzesień 1946). Kamena nr 1/3 s. 6 — 12, nr 4 s. 56 —60 [polemika z rec. r. d. c. wiersza B. Stillera, Kuźnica nr 28
+   A=Zawodziński K. W. ¦ T=Pomiędzy poetyką a krytyką (Wrzesień 1946). Kamena ¦ N=nr 1/3 s. 6 — 12 ¦ N=nr 4 s. 56 —60 ¦ Z=[polemika z rec. r. d. c. wiersza B. Stillera, Kuźnica nr 28
+1946-25115 ~ ; Ficowski Jerzy: O „słowianizmach”
+   A=Ficowski Jerzy ¦ T=O „słowianizmach”
+1946-25116 ~ ; Podhorski-Okołów Leonard: Jeszcze o nietoperzu
+   A=Podhorski-Okołów Leonard ¦ T=Jeszcze o nietoperzu
+1946-25117 ~ ; Wyka Kazimierz: Klucz nie zawsze doskonały
+   A=Wyka Kazimierz ¦ T=Klucz nie zawsze doskonały
+1946-25118 ~ ; Z dyskusji literackich
+   T=Z dyskusji literackich
+1946-25119 ~ ; [Ważyk Adam] awk: Szaleństwo Sandauera
+   A=[Ważyk Adam] awk ¦ T=Szaleństwo Sandauera
+1946-25120 ~ ; Sandauer Artur: Szekspir był ssakiem
+   A=Sandauer Artur ¦ T=Szekspir był ssakiem
+1946-25121 ~ ; [Ważyk Adam] awk: Szaleństwo się udziela
+   A=[Ważyk Adam] awk ¦ T=Szaleństwo się udziela
+1946-25122 ~ ; [Żółkiewski Stefan] żłk: Nie wybiera się stylu
+   A=[Żółkiewski Stefan] żłk ¦ T=Nie wybiera się stylu
+1946-25123 ~ ; [Ważyk Adam] awk: To już nie szaleństwo
+   A=[Ważyk Adam] awk ¦ T=To już nie szaleństwo
+1946-25124 ~ ; [Woźniakowski Jacek] J. W. W.: Styl i metoda
+   A=[Woźniakowski Jacek] J. W. W. ¦ T=Styl i metoda
+1946-25125 ~ ; Kubacki Wacław: Dokształcające kursy dla literatów
+   A=Kubacki Wacław ¦ T=Dokształcające kursy dla literatów
+1946-25126 ~ ; Kubacki Wacław: O rzeczach przykrych i zabawnych
+   A=Kubacki Wacław ¦ T=O rzeczach przykrych i zabawnych
+1946-25127 ~ ; [Radkowski Jerzy] J. R.: Kronika
+   A=[Radkowski Jerzy] J. R. ¦ T=Kronika
+1946-25128 ~ ; K-k: Wojna w klanie
+   T=K-k: Wojna w klanie
+1946-25129 ~ ; Budzyk Kazimierz: „Szaleństwo” i wiedza o stylu
+   A=Budzyk Kazimierz ¦ T=„Szaleństwo” i wiedza o stylu
+1946-25133 ~ Huszcza Jan: Podręcznik dla krytyki literackiej. Kuźn. nr 45 s. 12 Noty [parodia schematu recenzji literackiej]
+   A=Huszcza Jan ¦ T=Podręcznik dla krytyki literackiej ¦ C=Kuźn. ¦ N=nr 45 s. 12 ¦ Z=[parodia schematu recenzji literackiej]
+1946-25137 ~ nawiązanie do art. E. Aniszczenki: Krytyka jaka jest i jaka powinna być, Życie Literackie 1945 nr 9/10]
+   T=nawiązanie do art. E. Ani…t i jaka powinna być ¦ C=Życie Literackie ¦ N=1945 nr 9/10
+1946-25141 ~ Zob. 5805 Irzykowski Karol: Literatura od wewnątrz
+   T=rzykowski Karol: Literatura od wewnątrz
+1946-25142 ~ Zob. 5928 — 5929 (Krytyka teatralna).
+   T=5929 (Krytyka teatralna)
+1946-25143 ~ Życzyński Henryk: Kształcenie zdolności pisarskich, psychologicznych i literackich. Pisma. T. 1, cz. 1—2. Wrocław’ Wyd. Pism H. Życzyński* go, ss. 64
+   A=Życzyński Henryk ¦ T=Kształcenie zdolności pis…ism H. Życzyński* go ¦ N=ss. 64
+1946-25144 ~ ; J. Życzyński, ss. 32. Cz. 1. Sztuka pisania. Metodyka wypracowali pisemnych i technika pisarska (Teoretyczne i praktyczne zagadnienia pisarstwa czyli metody zbierania materiału, porządkowania, rozwijania i stylizacji). Gz. 2. Materiały psychologiczne w literaturze pięknej. .Metodyka ćwiczeń początkowych z analizy humanistyczno-psychoolgicznej. Istota jaźni. Wyobraźnia. Fantazja. Wartości. Stany uczuciowe. Uczucia wyższe. Pożądania. Dziedzina woli.
+   T=J. Życzyński ¦ N=ss. 32
+1946-25147 ~ ; wymienieni: H. Sienkiewicz, S. Przybyszewski, S. Jaracz, J. Kasprowicz, K. Tetmajer, R. Berwiński, W. Syrokomla, K. I. Gałczyński, E. A. Poe, R. Dehmel, M. ArcybaŚev, P. Yerlaine, J. Strindberg, T. Dosto-evski, Ch. Baudelaire, C. Farrćre, S. I. Witkiewicz, A. Mickiewicz, H. Balzac, F. Schiller, J. J. Rousseau]
+   Z=wymienieni: H. Sienkiewic…ler, J. J. Rousseau]
+1946-25157 ~ Dworzaczek Włodzimierz: Polish archives war losscs. The Slauonic and East European Revieiv T. 24 nr 63 s. 189 — 192 [przedruk z Odrodzenia 1945 nr 43]
+   A=Dworzaczek Włodzimierz ¦ T=Polish archives war lossc…ast European Revieiv ¦ N=T. 24 nr 63 s. 189 — 192 ¦ Z=[przedruk z Odrodzenia 1945 nr 43]
+1946-25159 ~ Gołębiowska L.: Biblioteka Archiwum- Miejskiego M. St. Warszawy. Bibliotekarz nr 11/12 s. 241 — 242
+   A=Gołębiowska L. ¦ T=Biblioteka Archiwum- Miejskiego M. St. Warszawy ¦ C=Bibliotekarz ¦ N=nr 11/12 s. 241 — 242
+1946-25162 ~ Piskorska Helena: Archiwum M. Torunia. Bibliotekarz nr 10 s. 211—212
+   A=Piskorska Helena ¦ T=Archiwum M. Torunia ¦ C=Bibliotekarz ¦ N=nr 10 s. 211—212
+1946-25163 ~ Rozporządzenie Ministra Oświaty z dnia 30 listopada 1946 r. (Nr IV SW-3930/46) w sprawie utworzenia w Uniwersytecie Jagiellońskim w Krakowie zakładu naukowego archiwum uni  wersyteckiego. Dz. Urzęd. Min. Ośw. nr 12 s. 553
+   T=Rozporządzenie Ministra O…m uni  wersyteckiego ¦ C=Dz. Urzęd. Min. Ośw. ¦ N=nr 12 s. 553
+1946-25170 ~ Vetulani Adam: Les societes et instituts scientifiques
+   A=Vetulani Adam ¦ T=Les societes et instituts scientifiques
+1946-25171 ~ ; les archives. Pologne s. 208 — 214 [w latach 1919—1939], —
+   T=les archives ¦ C=Pologne ¦ N=s. 208 — 214 ¦ Z=[w latach 1919—1939]
+1946-25172 ~ Wąsowicz Michał
+   T=Wąsowicz Michał
+1946-25179 ~ Omów, i
+   T=Omów, i
+1946-25184 ~ Biclatowicz Jan: Bibliografia druków polskich we Włoszech. 1.IX.1939- 1.IX.1945. Rzym. Nakł. Oddziału Kultury i Prasy 2 Korpusu, ss. 53. Biblioteka Orła Białego.
+   A=Biclatowicz Jan ¦ T=Bibliografia druków polsk…1.IX.1939- 1.IX.1945 ¦ M=Rzym ¦ P=Nakł. Oddziału Kultury i Prasy 2 Korpusu ¦ F=ss. 53
+1946-25185 ~ Przewodnik Bibliograficzny. Urzędowy Wykaz Druków wydanych w Rzeczypospolitej Polskie j i poloniców zagranicznych, opracowany w Bibliotece Narodowej. Warszawa Zw. Księgarzy Polskich i Polskie Tow7. Wydawców7 Książek, nr 1 — 3 (styczeń —marzec)
+   T=Przewodnik Bibliograficzn…7. Wydawców7 Książek ¦ N=nr 1 — 3 ¦ Z=(styczeń —marzec)
+1946-25188 ~ Sawicki Tadeusz: Rocznik bibliograficzny druków w języku polskim oraz w językach obcych o Polsce, wydanych poza terytorium Rzeczypospolitej Polskiej 1.IX.1939 — 31.XII.1941. Londyn 1942, 1.1.1942-31.X U. 1942. Londyn 1943,Yl.l943-3LXII.1943. Londyn 1944
+   A=Sawicki Tadeusz ¦ T=Rocznik bibliograficzny d…X.1939 — 31.XII.1941 ¦ M=Londyn ¦ D=1942
+1946-25196 ~ Hahn Wiktor: Odezwa w sprawie wydania bibliografii filologii klasycznej i literatury humanistycznej w Polsce za rok 1946. Eos z. 1/2 s. 252
+   A=Hahn Wiktor ¦ T=Odezwa w sprawie wydania …sce za rok 1946. Eos ¦ N=z. 1/2 s. 252
+1946-25200 ~ Kazimierz Witkiewicz: [Przedmowa].
+   A=Kazimierz Witkiewicz ¦ Z=[Przedmowa]
+1946-25209 ~ Koczorowski Stanisław Piotr: O powołaniu polskiej książki. Tyg. IParsz. nr 21 s. 6 [dzieje i rola książki w7 Polsce]
+   A=Koczorowski Stanisław Piotr ¦ T=O powołaniu polskiej książki. Tyg. IParsz ¦ N=nr 21 s. 6 ¦ Z=[dzieje i rola książki w7 Polsce]
+1946-25237 ~ Czemiatowicz Janina: Możliwości restytucji księgozbiorów filologicznych. Eos 1940/46 z. 1/2 s. 243—245.
+   A=Czemiatowicz Janina ¦ T=Możliwości restytucji księgozbiorów filologicznych. Eos ¦ N=1940/46 z. 1/2 s. 243—245
+1946-25238 ~ Wł. Dw. [Dworaczek Władysław]: Biblioteki wielkopolskie po wojnie. Świat i Ż. nr 10 s. II
+   T=Wł. Dw. [Dworaczek Władys…lkopolskie po wojnie ¦ C=Świat i Ż. ¦ N=nr 10
+1946-25240 ~ Grycz Józef: Problemy biblioteczne obecnej doby. Przegl. Bibliot. s. 4 24
+   A=Grycz Józef ¦ T=Problemy biblioteczne obecnej doby. Przegl ¦ C=Bibliot. ¦ N=s. 4
+1946-25245 ~ Knot Antoni: Potrzeby i zadania biblioteczne na Dolnym Śląsku. Pionier nr 107, 110
+   A=Knot Antoni ¦ T=Potrzeby i zadania biblioteczne na Dolnym Śląsku ¦ C=Pionier ¦ N=nr 107
+1946-25261 ~ Aktualne zagadnienia bibliotekarskie. Pierwsza powojenna konferencja okręgowych wizytatorów bibliotek w dn. 24 — 27 października 1945 w Pabianicach (Red. K. Ś.) [Ksawery Świerkowski]. Warszawa. Nakł. Min. Oświaty, ss. 144.  Zawiera: Adam Łysakowski: Rola biblioteki i bibliotekarza w' Polsce współczesnej
+   T=Aktualne zagadnienia bibl…anicach (Red. K. Ś.) ¦ Z=[Ksawery Świerkowski] ¦ M=Warszawa ¦ P=Nakł. Min. Oświaty ¦ F=ss. 144
+1946-25262 ~ Ksawery Świerkowski: Zabezpieczanie księgozbiorów poniemieckich i podworskich oraz sprawa ich zużytkowania
+   A=Ksawery Świerkowski ¦ T=Zabezpieczanie księgozbio…awa ich zużytkowania
+1946-25263 ~ Zofia Hryniewicz: Najbliższe zadania w zakresie organizacji bibliotek powszechnych. E. Markiewicz-Bialkowska: Biblioteka szkolna w całokształcie akcji bibliotecznej
+   A=Zofia Hryniewicz ¦ T=Najbliższe zadania w zakr… akcji bibliotecznej
+1946-25264 ~ Wanda Dąbrowska: Organizacja kształcenia pracowników bibliotecznych (problemy — program)
+   A=Wanda Dąbrowska ¦ T=Organizacja kształcenia p…(problemy — program)
+1946-25265 ~ K. Wojciechowski: Biblioteki powszechne a organizacja oświaty dorosłych
+   T=K. Wojciechowski: Bibliot…ja oświaty dorosłych
+1946-25266 ~ Bronisława Wajszcznkowa: Święto książki
+   A=Bronisława Wajszcznkowa ¦ T=Święto książki
+1946-25267 ~ Sprawozdanie z dotychczasowej działalności Kuratorium Okręgu Szkolnego Poznańskiego w zakresie bibliotekarstwa
+   T=Sprawozdanie z dotychczas…esie bibliotekarstwa
+1946-25268 ~ Sprawozdanie z dotychczasowej działalności Kuratorium Okręgu Szkolnego Lubelskiego w zakresie bibliotekarstwa
+   T=Sprawozdanie z dotychczas…esie bibliotekarstwa
+1946-25269 ~ Projekt organizacji władz i organów bibliotecznych.
+   T=Projekt organizacji władz i organów bibliotecznych
+1946-25271 ~ Grycz Józef: Bibliotekarstwo praktyczne w zarysie. Podręcznik i poradnik. [B. m. wr.] Czytelnik 1945
+   A=Grycz Józef ¦ T=Bibliotekarstwo praktyczn… wr.] Czytelnik 1945
+1946-25277 ~ Hleb-Koszańska H. Przegl. Bibliot. s. 28 — 44
+   T=Hleb-Koszańska H. Przegl ¦ C=Bibliot. ¦ N=s. 28 — 44
+1946-25278-1 ~ Lipska Helena.  Ż. Nauki nr 3 s. 226-227
+   T=Lipska Helena.  Ż. Nauki ¦ N=nr 3 s. 226-227
+1946-25281 ~ Wargowski Mieczysław: Książka i biblioteka najlepszymi przyjaciółmi człowieka. Nowy Targ Powiat. Komitet „Święta Oświaty”, ss. 8 [organizacja bibliotek].
+   A=Wargowski Mieczysław ¦ T=Książka i biblioteka najl…tet „Święta Oświaty” ¦ N=ss. 8 ¦ Z=[organizacja bibliotek]
+1946-25288 ~ Krahelska J.: Organizacja bibliotek szkolnych (Sprawozdanie według danych dostarczonych przez ministerstwa oświaty 43 państw w odpowiedzi na ankietę Międzynarodowego Biura Wychowania w Genewie — 1940 r.). Ruch Ped. 1946/47 nr 1 s. 67 — 72 [cd. artykułu w r. 1947].
+   A=Krahelska J. ¦ T=Organizacja bibliotek szk…w Genewie — 1940 r.) ¦ C=Ruch Ped. ¦ N=1946/47 nr 1 s. 67 — 72 ¦ Z=[cd. artykułu w r. 1947]
+1946-25289 ~ Łodyński Marian: Biblioteki w odbudowującym się życiu naukowym Warszawy. Przegl. Ilist. s. 42 — 50 [sposób zorganizowania księgozbiorów warszawskich]
+   A=Łodyński Marian ¦ T=Biblioteki w odbudowujący…szawy. Przegl. Ilist ¦ N=s. 42 — 50 ¦ Z=[sposób zorganizowania księgozbiorów warszawskich]
+1946-25296 ~ Okólnik Nr 7 z dnia 19 stycznia  w tarczyński * pokka diul iii»i  1946 r. (Bibl
+   T=Okólnik Nr 7 z dnia 19 st…iii»i  1946 r. (Bibl
+1946-25316 ~ Nepustil Bohumir: Novy polsky knihovnicky zakon. Knihovna 1945/46 nr 10 s. 297 — 301
+   A=Nepustil Bohumir ¦ T=Novy polsky knihovnicky zakon. Knihovna ¦ N=1945/46 nr 10 s. 297 — 301
+1946-25319 ~ Rodziewiczowa Zofia: Upowszechnienie książki. Ośw. Rotn. nr 4 s. 203 — 205
+   A=Rodziewiczowa Zofia ¦ T=Upowszechnienie książki. Ośw. Rotn ¦ N=nr 4 s. 203 — 205
+1946-25324 ~ 5827,'Dekret z dnia 22 marca ]946r. o Państwowym Instytucie Książki. Dz. Ustaw R. P. nr 12 s. 152
+   T=5827,'Dekret z dnia 22 ma…m Instytucie Książki ¦ C=Dz. Ustaw R. P. ¦ N=nr 12 s. 152
+1946-25338 ~ Jasińska Stanisława: Śp. Helena Olszewska. Pam. Bibl. Kórn. 1939 —1946 s. 331—332
+   A=Jasińska Stanisława ¦ T=Śp. Helena Olszewska. Pam. Bibl ¦ C=Kórn. 1939 ¦ N=1946 s. 331—332
+1946-25343 ~ ; Jeszcze w sprawie „Roty”: Grim Emanuel: [list]
+   T=Jeszcze w sprawie „Roty”: Grim Emanuel ¦ Z=[list]
+1946-25356 ~ Biblioteka Public,zna. [Bednorz Zbyszko] (Zby): Kto winien jest kary? Odra nr 2 s. 8 [o karygodnym zaniedbaniu ochrony zbiorów biblioteki].  Cieszyn
+   T=Biblioteka Public,zna. [B…to winien jest kary? ¦ C=Odra ¦ N=nr 2 s. 8 ¦ Z=[o karygodnym zaniedbaniu ochrony zbiorów biblioteki]
+1946-25376 ~ ; Zar. ŚL 7.. 1/2 s. 75 — 76 [historia i stan obecny].  Kielce
+   T=Zar. ŚL 7.. 1/2 ¦ N=s. 75 — 76 ¦ Z=[historia i stan obecny]
+1946-25379 ~ Nowak-Dlużewski Juliusz: Publiczna Biblioteka Wojewódzka w Kielcach. Bibliotekarz nr 6/7 s. 148 149
+   A=Nowak-Dlużewski Juliusz ¦ T=Publiczna Biblioteka Wojewódzka w Kielcach ¦ C=Bibliotekarz ¦ N=nr 6/7 s. 148
+1946-25386 ~ Horodyski Bogdan: Fragment katalogu dokumentów pergaminowych Biblioteki Ordynacji Zamoyskich. Przegl. Hist. s. 96 119 [fragin. inwentarza zaginionych w czasie wojny pergaminów]
+   A=Horodyski Bogdan ¦ T=Fragment katalogu dokumen…Ordynacji Zamoyskich ¦ C=Przegl. Hist. ¦ N=s. 96 ¦ Z=[fragin. inwentarza zaginionych w czasie wojny pergaminów]
+1946-25393 ~ n. i. o.: Czy istnieje Biblioteka Jagiellońska? Kuzn. nr 17 s. 12 [fakt znikania książek z Biblioteki Jagiel-lońGkicj]
+   T=n. i. o.: Czy istnieje Biblioteka Jagiellońska? ¦ C=Kuzn. ¦ N=nr 17 s. 12 ¦ Z=[fakt znikania książek z Biblioteki Jagiel-lońGkicj]
+1946-25395 ~ ; Mauers-berger Adam: Listy Krakowskie i Biblioteka Jagiellońska. Odiodz. nr 41 s. 9.
+   A=Mauers-berger Adam ¦ T=Listy Krakowskie i Biblioteka Jagiellońska. Odiodz ¦ N=nr 41 s. 9
+1946-25396 ~ 5840, Biblioteka Muzeum XX. Czartoryskich. Buczek Karol: Biblioteka Muzeum XX. Czartoryskich w Krakowie w czasie wojnv 1939-1945 r. Bibliotekarz nr 1/2 s. 25-26.
+   T=Biblioteka Muzeum XX. Cza…ie wojnv 1939-1945 r ¦ C=Bibliotekarz ¦ N=nr 1/2 s. 25-26
+1946-25400 ~ Rudniańska L: Biblioteka Publ. im. H. Lopacińskiego. Bibliotekarz nr 8/9 s. 182-183
+   T=Rudniańska L: Biblioteka Publ. im. H. Lopacińskiego ¦ C=Bibliotekarz ¦ N=nr 8/9 s. 182-183
+1946-25403 ~ Sprawozdania Biblioteki Uniwersyteckiej w Łodzi za rok akad. 1945/46 i 1946/47 (od 11 lutego 1945 do 31 sierpnia 1947). Łódź 1948 luty. [Maszynopis powielony ss. 30]
+   T=Sprawozdania Biblioteki U…do 31 sierpnia 1947) ¦ M=Łódź ¦ D=1948 ¦ Z=[Maszynopis powielony ss. 30]
+1946-25408 ~ Gałęzowska [Irena:] Bibliotheque Po-lonaise de Paris. 1839 — 1939. Paris [Druk.] (S. G. I. E.) [Soc. Generale d’Imprimcrie et d’fidition], ss. 88.  Historia B. P. w Paryżu [po francusku]
+   T=Gałęzowska [Irena:] Bibliotheque Po-lonaise de ¦ M=Paris ¦ D=1839 — 1939
+1946-25409 ~ Spis wydawnictw B. P
+   T=Spis wydawnictw B. P
+1946-25410 ~ Spis wykładów zorganizowanych przez B. P.
+   T=Spis wykładów zorganizowanych przez B. P.
+1946-25420 ~ Przegl. Bibliot. s. ]43 —151 [sylwetki pracowników Biblioteki Uniwersyteckiej zmarłvch w czasie wojny]
+   T=Przegl. Bibliot. s. ]43 —151 ¦ Z=[sylwetki pracowników Bib…łvch w czasie wojny]
+1946-25440 ~ Michalski Stanisław F.: Biblioteka S. i J. Michalskich. Tyg. Warsz. nr 19 s. 7
+   A=Michalski Stanisław F. ¦ T=Biblioteka S. i J. Michalskich ¦ C=Tyg. Warsz. ¦ N=nr 19 s. 7
+1946-25446 ~ Biblioteka Narodowa. Karski Gabriel: Biblioteka Narodowa. K. Codz. nr 130, 132
+   T=Biblioteka Narodowa. Karski Gabriel: Biblioteka Narodowa ¦ C=K. Codz. ¦ N=nr 130
+1946-25447 ~ Mystkowska Romana: Powrót z tułaczki  do domu. Płoni. R. 1: 1946 nr 4 s. 123 —124 [straty wojenne, stan obecny]
+   A=Mystkowska Romana ¦ T=Powrót z tułaczki  do domu. Płoni ¦ N=R. 1: 1946 nr 4 s. 123 —124 ¦ Z=[straty wojenne, stan obecny]
+1946-25449 ~ [Redakcja] rkm: Sezamie otwórz się! Kuźn. nr 4 s. 12 Noty [w sprawie udostępnienia zbiorów publiczności]
+   T=[Redakcja] rkm: Sezamie otwórz się! ¦ C=Kuźn. ¦ N=nr 4 s. 12 ¦ Z=[w sprawie udostępnienia zbiorów publiczności]
+1946-25457 ~ Gulry Maria: Muzeum Książki Dziecięcej Biblioteki Publicznej M. St. Warszawy. Bibliotekarz nr 8/9 s. 190 — 191
+   A=Gulry Maria ¦ T=Muzeum Książki Dziecięcej…znej M. St. Warszawy ¦ C=Bibliotekarz ¦ N=nr 8/9 s. 190 — 191
+1946-25467 ~ Biblioteka Uniwersytecka. Du-najówna M.: Biblioteka Uniwersytecka w Warszawie w okresie ostatniej wojny. Rob. Kuj. nr  330 s. 4
+   A=Du-najówna M. ¦ T=Biblioteka Uniwersytecka …y. Rob. Kuj. nr  330 ¦ N=s. 4
+1946-25472 ~ P-ska: Książka warszawska na przestrzeni wieków: [wywiad z dyrektorem Lewakiem]
+   T=P-ska: Książka warszawska na przestrzeni wieków ¦ Z=[wywiad z dyrektorem Lewakiem]
+1946-25474 ~ Biblioteki we Wrocławdu. Wywiad z dyr. Biblioteki Uniwersyteckiej Dr. Antonim Knotem. Naprzód Dolnośl. nr 70 s. 3
+   T=Biblioteki we Wrocławdu. …j Dr. Antonim Knotem ¦ C=Naprzód Dolnośl. ¦ N=nr 70 s. 3
+1946-25475 ~ Mikulski Tadeusz: „Trzeba petycyować o wspaniałomyślne dary”. Odra nr 42 s. 3 Polonistyka Wrocławska 1945 — 1946. [powstanie biblioteki polonistycznej we Wrocławiu w 1836 r., kompletowanie zbiorów w 1945 r., z ilustr]. [Tułasiewicz Tadeusz] (tt): Miasto — Uniwersytetowi. Pionier nr 138 s. 1 — 2 [zbiory biblioteki miejskiej oliarowranc Bibliotece Uniwersyteckiej]
+   A=Mikulski Tadeusz ¦ T=„Trzeba petycyować o wspa…sto — Uniwersytetowi ¦ C=Pionier ¦ N=nr 138 s. 1 — 2 ¦ Z=[zbiory biblioteki miejsk…ece Uniwersyteckiej]
+1946-25481 ~ Aftanazy Roman: Kontynuatorzy idei J. M. Ossolińskiego. Naprzód Dolnośl. nr 226 s. 3 [o zbiorach Ossolineum pochodzących z fundacji różnych osób prywatnych]
+   A=Aftanazy Roman ¦ T=Kontynuatorzy idei J. M. Ossolińskiego ¦ C=Naprzód Dolnośl. ¦ N=nr 226 s. 3 ¦ Z=[o zbiorach Ossolineum po…ych osób prywatnych]
+1946-25491 ~ Karczewrska-Markiewicz Zofia: Duchowy skarbiec Wrocławia ^Ossolineum” w roli pioniera. Rzeczposp. nr 308 s. 5
+   A=Karczewrska-Markiewicz Zofia ¦ T=Duchowy skarbiec Wrocławia ^Ossolineum” w roli pioniera ¦ C=Rzeczposp. ¦ N=nr 308 s. 5
+1946-25493 ~ Knot Antoni: Skarbnica narodowa. Wolu. nr 239 s. 5 [z fot.]
+   A=Knot Antoni ¦ T=Skarbnica narodowa. Wolu ¦ N=nr 239 s. 5 ¦ Z=[z fot.]
+1946-25496 ~ Lutman Roman: Ossolineum we Wrocławiu symbol wiecznej polskości Ziem Odzyskanych. Zwicrc. nr 1 s. 1 — 2
+   A=Lutman Roman ¦ T=Ossolineum we Wrocławiu s… Odzyskanych. Zwicrc ¦ N=nr 1 s. 1 — 2
+1946-25501 ~ [Muszyńska-Hoffmanowa Hanna] H. M. Kiedy uruchomimy „Ossolineum”? Piojiier nr 261 s. 2
+   T=[Muszyńska-Hoffmanowa Han…ssolineum”? Piojiier ¦ N=nr 261 s. 2
+1946-25503 ~ [Muszyńska-Hoffmanowa Hanna] H. Musz.: Ossolineum wczoraj i dziś. Piołtier nr 267 s. 2
+   A=[Muszyńska-Hoffmanowa Hanna] H. Musz. ¦ T=Ossolineum wczoraj i dziś. Piołtier ¦ N=nr 267 s. 2
+1946-25509 ~ Pajączkówski Franciszek: Ossolineum wczoraj i dziś. Zuierc. nr 1 s. 3—4
+   A=Pajączkówski Franciszek ¦ T=Ossolineum wczoraj i dziś. Zuierc ¦ N=nr 1 s. 3—4
+1946-25510 ~ Pajączkowski Franciszek: Ossolineum we Wrocławiu. Sobótka półr. 2 s. 312 — 329 Kronika [wraz z bibliografią artykułów' dotyczących Ossolineum we Wrocławiu]
+   A=Pajączkowski Franciszek ¦ T=Ossolineum we Wrocławiu ¦ C=Sobótka półr. 2 ¦ N=s. 312 — 329 ¦ Z=[wraz z bibliografią arty…lineum we Wrocławiu]
+1946-25511 ~ |Pajączkowski Franciszek] F. P.: Towarzystwo Przyjaciół Ossolineum. SI. Pol. nr 9 s. 6
+   T=|Pajączkowski Franciszek]…rzyjaciół Ossolineum ¦ C=SI. Pol. ¦ N=nr 9 s. 6
+1946-25525 ~ Radlińska Helena: Książka wśród ludzi. Wyd. 4 zmienione. Okł. proj. Tadeusz Kryszak. Warszawa „Światowid”, ss. 423, 1 nlb
+   A=Radlińska Helena ¦ T=Książka wśród ludzi ¦ E=Wyd. 4 ¦ T=zmienione. Okł. proj. Tadeusz Kryszak ¦ M=Warszawa ¦ P=„Światowid” ¦ F=ss. 423, 1 nlb
+1946-25530 ~ Augustyniak Jan: Karykatury biblio-    tecznc. Książka i Kult, nr 1/3 s. 2 —4 [błędy w prowadzeniu bibliotek oświatowych]
+   A=Augustyniak Jan ¦ T=Karykatury biblio-    tecznc ¦ C=Książka i Kult ¦ N=nr 1/3 s. 2 —4 ¦ Z=[błędy w prowadzeniu bibliotek oświatowych]
+1946-25536 ~ Borowska Maria: Książka na wsi: (1 Jakie książki czyta wieś najchętniej ?). Chi. nr 14 s. 4
+   A=Borowska Maria ¦ T=Książka na wsi: (1 Jakie książki czyta wieś najchętniej ?) ¦ C=Chi. ¦ N=nr 14 s. 4
+1946-25537 ~ ; (II Aktualne potrzeby). Clił. nr 15/16 s. 8
+   T=(II Aktualne potrzeby). Clił ¦ N=nr 15/16 s. 8
+1946-25540-3 ~ [Dunin Michałowski Janusz] D-M: Oddajmy książki do społecznego użytku. Gł. Wlkp. nr 120 s. 5 [apel do społeczeństwa poznańskiego o oddanie książek z prywatnych zbiorów' dla użytku publicznego], — (E. B. M.): Kurs dla przodowników pracy bibliotecznej i czytelniczej w szkole. Nowa Szkoła nr 4/5 s. 92 — 95 [spraw, z kursu organizowanego przez Min. Ośw. od 24 IV do 4 V 1946 r. w Krakowie]
+   T=[Dunin Michałowski Janusz… szkole. Nowa Szkoła ¦ N=nr 4/5 s. 92 — 95
+1946-25555 ~ Kostenicz X.: Z okazji wznowień klasyków polskich. Książka i Kult. nr lis. 17—18
+   A=Kostenicz X. ¦ T=Z okazji wznowień klasykó… Kult. nr lis. 17—18
+1946-25560 ~ Książka rozjaśnia mroki (Czytelnictwo powszechne w Łodzi). I. K. P. nr 272 s. IV—V
+   T=Książka rozjaśnia mroki (Czytelnictwo powszechne w Łodzi) ¦ C=I. K. P. ¦ N=nr 272
+1946-25578 ~ p. o.: Na pewnej wsi. Wieś nr 5 s. 2 [lektura wsi
+   T=p. o.: Na pewnej wsi ¦ C=Wieś ¦ N=nr 5 s. 2 ¦ Z=[lektura wsi
+1946-25580 ~ Piechocki Jan: Książka czy czasopismo? Ziemia Pom. ir 307 s. 4
+   A=Piechocki Jan ¦ T=Książka czy czasopismo? Ziemia Pom. ir 307 ¦ N=s. 4
+1946-25584 ~ Powszechny konkurs. CM. Prawda  WHirrryńnkt Foltku blb1. Htrr  nr 16 s. 5 [„Czytelnik”, „Książka”, „Wiedza” ogłaszają konkurs „Jak dostarczyć słowo drukowane na wieś”
+   T=Powszechny konkurs. CM. P…kt Foltku blb1. Htrr ¦ N=nr 16 s. 5 ¦ Z=[„Czytelnik”, „Książka”, …o drukowane na wieś”
+1946-25597 ~ świdwiński Stanisław: Kilka obserwacji i uwag o czytelnictwie młodzieży. Nowa Szk. nr 1/2 s. 54—65
+   T=świdwiński Stanisław: Kil…telnictwie młodzieży ¦ C=Nowa Szk. ¦ N=nr 1/2 s. 54—65
+1946-25606 ~ [Waldorff Jerzy] J. W-ff: Czy je drukować? Przekrój nr 84 s. 18 [ankieta w sprawie wydawania sztuk teatralnych], Wardęga Michał: Książka na wsi w oczach młodzieży. Ziemia Pom. nr 300 s. 4
+   T=[Waldorff Jerzy] J. W-ff:…i w oczach młodzieży ¦ C=Ziemia Pom. ¦ N=nr 300 s. 4
+1946-25629 ~ Drukarstwo polskie na Dolnym Śląsku. W pierwszą rocznicę założenia Związku Zawodowego Pracowników Przemysłu Poligraficznego. Okręg Wrocław. Rys. wyk. Władysław Adamczak. Wróci A w Z w. Zawr. Prac. Przcm. Poligraf. Państw. Zakł. Graf, nr 2.
+   T=Drukarstwo polskie na Dol…ligraf. Państw. Zakł ¦ C=Graf ¦ N=nr 2
+1946-25629-1 ~ Klisze „Wiedza”, ss. 23.  Rok pracy drukarstwa na Ziemiach Odzyskanych
+   T=Klisze „Wiedza” ¦ N=ss. 23
+1946-25630 ~ Zarys historycznego rozwoju drukarstwa na Dolnym Śląsku.
+   T=Zarys historycznego rozwoju drukarstwa na Dolnym Śląsku
+1946-25668 ~ Wojciechowski K., Tarkowski Stanisław’: Witold Lichaczcwski — księgarz — kolega i społecznik. W drugą rocznicę zgonu. Przegl. Księg. nr 6 s. 130 —131 [z fot. Licha-czewskiego]
+   T=Wojciechowski K., Tarkows…drugą rocznicę zgonu ¦ C=Przegl. Księg. ¦ N=nr 6 s. 130 —131 ¦ Z=[z fot. Licha-czewskiego]
+1946-25674 ~ Dąbrowska W[anda], Czarnecka J[ad-wiga], Słomczewska Jfózefa]: 555 książek wydanych w okresie powojennym. Warszawa Ludowy Inst. Oświaty i Kultury. Wydz. Książki i Czytelnictwa, ss. 80
+   T=Dąbrowska W[anda], Czarne…w okresie powojennym ¦ M=Warszawa ¦ P=Ludowy Inst. Oświaty i Kultury. Wydz. Książki i Czytelnictwa ¦ F=ss. 80
+1946-25687 ~ ; potrzeba koordynacji ruchu wydawniczego — „Biblioteka utworów dramatycznych*. Listy z Teatru nr 2/3 s. 22 [konieczność stworzenia takiego wydawnictwa]
+   T=potrzeba koordynacji ruch…tworów dramatycznych ¦ C=Listy z Teatru ¦ N=nr 2/3 s. 22 ¦ Z=[konieczność stworzenia takiego wydawnictwa]
+1946-25691 ~ ; Skarpa W arsz. nr 2J s. I — 2
+   T=Skarpa W arsz. nr 2J s. I — 2
+1946-25697 ~ ; Dz. Urzęd. Min. Inf. i Prop. nr 6 s. 112 — 1 13
+   C=Dz. Urzęd. Min. Inf. i Prop. ¦ N=nr 6 s. 112 — 1
+1946-25699 ~ Donat Alcxander: Publishing and Bookselling in Prcsent-Day Poland. Publishers' Weekly nr 20 s. 3404—3409 [z ilustr.]
+   A=Donat Alcxander ¦ T=Publishing and Booksellin…. Publishers' Weekly ¦ N=nr 20 s. 3404—3409 ¦ Z=[z ilustr.]
+1946-25710 ~ s. j.: Wydawcy polscy pod okupacją niemiecką. Przegl. Księg. nr 1 s. 6 — 7 [działalność Polskiego Towarzystwa Wydawców Książek]
+   T=s. j.: Wydawcy polscy pod okupacją niemiecką ¦ C=Przegl. Księg. ¦ N=nr 1 s. 6 — 7 ¦ Z=[działalność Polskiego Towarzystwa Wydawców Książek]
+1946-25713 ~ ; 14 s. 25
+   T=14 ¦ N=s. 25
+1946-25715 ~ (tb)
+   T=(tb)
+1946-25725 ~ Zob. 5639 (Prawo autorskie).  Dekret o umowach wydawniczych 5868. Dekret z dnia 9 kwietnia 1946 r. o zawieszeniu mocy niektórych umów wydawniczych w dziedzinie literackiej. Dz. Ustaw R.P. nr 19 s. 241 — 242
+   T=(Prawo autorskie).  Dekre…. nr 19 s. 241 — 242
+1946-25727 ~ Rozporządzenie Ministerstwa Kultury i Sztuki z dnia 19 lipca 1946 r. w’ sprawie wykonania dekretu z dnia 9 kwietnia 1946 r. o zawieszeniu mocy niektórych umów  wydawniczych w dziedzinie literackiej. Dz. Ustaw R. P. nr 36 s. 397 — 398
+   T=Rozporządzenie Ministerst…iedzinie literackiej ¦ C=Dz. Ustaw R. P. ¦ N=nr 36 s. 397 — 398
+1946-25737 ~ Zob. 1234 Kott Jan: Po prostu. [Rozdz.] Smok i śpiące królewny. Sprawa książki.  DZIAŁALNOŚĆ FIRM WYDAWNICZYCH 5869. Araszkiewicz Feliks: Charakterystyki literackie „Lamusa”. G. Lube!. nr 83 s. 5.
+   A=Kott Jan ¦ T=Po prostu. [Rozdz.] Smok …G. Lube!. nr 83 s. 5
+1946-25740 ~ Polish publisher in New York dcscribcs Warsaw conditions. Publishers' Weekly nr 13 s. 1608— 1609 [historia firmy Trzaska, Evert i Michalski]
+   T=Polish publisher in New Y…. Publishers' Weekly ¦ N=nr 13 s. 1608— 1609 ¦ Z=[historia firmy Trzaska, Evert i Michalski]
+1946-25747 ~ Zob. 5705 (Nagroda E. Kuthana). Zob. 5640 (Spór J. Brzechwy z wyd. E. Kuthana)
+   T=(Nagroda E. Kuthana). Zob…y z wyd. E. Kuthana)
+1946-25757 ~ Kiciński Adam: Stały rozwój „Czytelnika”. 67. B Ikp. nr 344 s. 3
+   A=Kiciński Adam ¦ T=Stały rozwój „Czytelnika”. 67. B Ikp ¦ N=nr 344 s. 3
+1946-25759 ~ ; | hic. | „Nowe Atein ...” Tydz. nr 22 s. 6 [uwagi na temat prospektu „Czytelnika” wydanego p. t. „Popularyzacja wiedzy”]
+   T=| hic. | „Nowe Atein ...” ¦ C=Tydz. ¦ N=nr 22 s. 6 ¦ Z=[uwagi na temat prospektu…pularyzacja wiedzy”]
+1946-25762 ~ Misio-łek Edmund: Sto książek „Czytelnika’ . Dz. Bali, nr 121 s. 3
+   A=Misio-łek Edmund ¦ T=Sto książek „Czytelnika’ . Dz. Bali ¦ N=nr 121 s. 3
+1946-25765 ~ Przełom w rozwoju Spółdzielni „Czytelnik”. Wybór członków Ra<h Nadzorczej i Zarządu Głównego. Ziemia Pom. nr 350  s. 3
+   T=Przełom w rozwoju Spółdzi…j i Zarządu Głównego ¦ C=Ziemia Pom. ¦ N=nr 350  s. 3
+1946-25770 ~ Szczepański Jan Alfred] (jaszcz): Wasza w tym także zasługa. Dz. Pol. nr 284 s. 3
+   T=Szczepański Jan Alfred] (jaszcz): Wasza w tym także zasługa ¦ C=Dz. Pol. ¦ N=nr 284 s. 3
+1946-25799 ~ ; Górski Konrad
+   T=Górski Konrad
+1946-25800 ~ ; Spór o Darwina  (Do redaktora Odrodzenia). Odrodź, nr I l s. 12
+   T=Spór o Darwina  (Do redaktora Odrodzenia). Odrodź, nr I l ¦ N=s. 12
+1946-25807 ~ z.s.: L.I.L.N. działa. Wieś nr 3 s. 8 [not. o Ludowym Instytucie Literacko-Naukowym w Solicacli na Dolnym Śląsku]
+   T=z.s.: L.I.L.N. działa ¦ C=Wieś ¦ N=nr 3 s. 8 ¦ Z=[not. o Ludowym Instytuci…li na Dolnym Śląsku]
+1946-25815 ~ Tekst programu: ogólne wiadomości o książce, piśmiennictwie i stylu
+   T=Tekst programu: ogólne wi…śmiennictwie i stylu
+1946-25816 ~ Uwagi ogólne
+   T=Uwagi ogólne
+1946-25817 ~ Część 1. Książka w szkole powszechnej: I. Poszanowanie książki. II. Powstanie, obieg oraz zawartość książek i czasopism. III. Posługiwanie się książką, umiejętność dotarcia do książki. IV. Znaczenie książki, czytelnictwo i rola bibliotek. V. Prasa i jej rodzaje. Umiejętność czytania gazet
+   T=Część 1. Książka w szkole…tność czytania gazet
+1946-25818 ~ Część II. Utwór literacki na niższym szczeblu nauczania (klasy I —V): I. Kształcenie wrażliwości estetycznej dziecka. II. Zabiegi przygotowawcze do poznawania językowego kształtu utworu
+   T=Część II. Utwór literacki…wego kształtu utworu
+1946-25819 ~ Część III. Utwór literacki na wyższym szczeblu nauczania (klasy VI —VIII): I. Język utworu literackiego. II. Utwory literackie i ich rodzaje. III. Elementy utworu literackiego [cytowany dla przykładu fragm. z „Zemsty” A. Fredry i „Pana Tadeusza” A. Mickiewicza]. IV. Wiersz.  Bec.: Libera Zdzisław: Cenna pomoc dla nauczyciela. Odrodź, nr 34 s. 12
+   T=Część III. Utwór literack…omoc dla nauczyciela ¦ C=Odrodź ¦ N=nr 34 s. 12
+1946-25822 ~ Jerschina Stanisław: Teoria literatury i rozbiór literacki w nowej szkole. Podręcznik dla nauczycieli i samouków. Przemyśl Tow. Polonistów' i „Nowe Horyzonty”, ss. 130, 1 nlb.
+   A=Jerschina Stanisław ¦ T=Teoria literatury i rozbi…' i „Nowe Horyzonty” ¦ N=ss. 130, 1
+1946-25824 ~ Czapczyński Tadeusz: Praca zespołowa na lekcjach języka polskiego. Polonista nr 2/3 s. 61 63
+   A=Czapczyński Tadeusz ¦ T=Praca zespołowa na lekcjach języka polskiego ¦ C=Polonista ¦ N=nr 2/3 s. 61
+1946-25827 ~ Instrukcja z dnia 8 marca 1946 r. (Nr. VI-350/46) w sprawie programu i metod nauczania jeżyka polskiego w roku szkolnym 1945/46 i 1946/47 we wszystkich klasach szkół powszechnych oraz gimnazjach i liceach ogólnokształcących i zawodowych na terenie Ziem Odzyskanych w okręgach szkolnych: Białostockim, Gdańskim, Mazurskim, Pomorskim, Poznańskim i śląskim. Dz. Urzęd. Min. Ośw. nr 2 s. 56 — 58
+   T=Instrukcja z dnia 8 marca…Poznańskim i śląskim ¦ C=Dz. Urzęd. Min. Ośw. ¦ N=nr 2 s. 56 — 58
+1946-25832 ~ Komunikat w sprawie wykazu zatwierdzonych podręczników i wydawnictw' szkolnych. Dz. Urzęd. Min. Ośw. nr 12 s. 575 582 [m. in. lista podręczników do języka polskiego]. Kulpa Jan: Książka a inne źródła wr nauczaniu języka polskiego. Por. dla Naucz, nr 4 s. 7 —17
+   T=Komunikat w sprawie wykaz…niu języka polskiego ¦ C=Por. dla Naucz ¦ N=nr 4 s. 7 —17
+1946-25833 ~ Kwas-kowska Wanda: Kilka uwag o nauce języka polskiego w' gimnazjach semestralnych. Polonista nr 1 s. 29 31. Kwaskowska W anda: Problem Warszawy na lekcjach języka polskiego.  Polonista nr 2/3 s. 85 — 86
+   A=Kwas-kowska Wanda ¦ T=Kilka uwag o nauce języka…ach języka polskiego ¦ C=Polonista ¦ N=nr 2/3 s. 85 — 86
+1946-25836 ~ Mirkowicz Arkadiusz: Z zagadnień nauczania języka polskiego w trzyletniej szkole średniej dla dorosłych. Polonista nr 2/3 s. 58- 61. 5879. Okólnik Nr 27 z dnia 15 inaja 1046 r. (VI-735/46) o podręcznikach szkolnych na rok szkolny 1946/47 oraz wydawnictwach poleconych do bibliotek szkolnych. Dz. Urzęd. Min. Ośw. nr 6 s. 236 — 240 [zawiera m. in. spis podręczników do nauki języka polskiego]
+   A=Mirkowicz Arkadiusz ¦ T=Z zagadnień nauczania jęz… bibliotek szkolnych ¦ C=Dz. Urzęd. Min. Ośw. ¦ N=nr 6 s. 236 — 240 ¦ Z=[zawiera m. in. spis podręczników do nauki języka polskiego]
+1946-25839 ~ Piechocki Jan: O książki najpotrzebniejsze. Ku Zwycięstwu nr 1 s. 7 [o braku podręczników do języka polskiego i historii literatury]
+   A=Piechocki Jan ¦ T=O książki najpotrzebniejsze. Ku Zwycięstwu ¦ N=nr 1 s. 7 ¦ Z=[o braku podręczników do …historii literatury]
+1946-25848 ~ Żurawicka Janina
+   T=Żurawicka Janina
+1946-25852 ~ Program przejściowy nauczania języka polskiego w gimnazjach ogólnokształcących na Ziemiach Odzyskanych na rok szkolny 1946/47. Dz. Urzęd. Min. Ośw. nr lis. 491 — 497
+   T=Program przejściowy naucz…w. nr lis. 491 — 497
+1946-25853 ~ Rynduch Zbigniew: Postawa nauczyciela języka polskiego wobec właściwości językowych na Ziemiach Zachodnich. Praca Szk. R. 18
+   A=Rynduch Zbigniew ¦ T=Postawa nauczyciela język…ch. Praca Szk. R. 18
+1946-25863-2 ~ Wrzosek A.: Instytut Śląski w Katowicach, Kai. Górniczy s. 263 — 264 [prace naukowe Instytutu, m. in. w dziedzinie czasopiśmiennictwa i literatury].  Kasa im. Mianowskiego
+   A=Wrzosek A. ¦ T=Instytut Śląski w Katowicach, Kai. Górniczy ¦ N=s. 263 — 264 ¦ Z=[prace naukowe Instytutu,…nictwa i literatury]
+1946-25864-1 ~ [Inc.] W dn. 18, 19 i 20 A III b. r. w Warszawie odbył się zjazd... Kwart. Hist. v.. 3/4 s. 755 [not. o wznowieniu działalności].  Łódzkie Towarzystwo Naukowe
+   T=[Inc.] W dn. 18, 19 i 20 …Kwart. Hist. v.. 3/4 ¦ N=s. 755 ¦ Z=[not. o wznowieniu działalności]
+1946-25865 ~ Dylik Jan: Powstanie Łódzkiego Towarzystwa Naukowego na tle kulturalnego rozwoju środowiska. Spraw. Łódź. T. V. nr ] s. 3—11
+   A=Dylik Jan ¦ T=Powstanie Łódzkiego Towar…. Spraw. Łódź. T. V. ¦ C=nr ] ¦ N=s. 3—11
+1946-25870 ~ IŁ L.: Biblioteka Polskiej Akademii Umiejętności. Bibliotekarz nr 1/2 s. 25
+   T=IŁ L.: Biblioteka Polskiej Akademii Umiejętności ¦ C=Bibliotekarz ¦ N=nr 1/2 s. 25
+1946-25886-1 ~ Sprawozdanie z czynności Towarzystwa Filologicznego za czas od 4 czerwca 1939 do 30 czerwca 1946 r. Eos z. 1/2 s. 247 —251.
+   T=Sprawozdanie z czynności … czerwca 1946 r. Eos ¦ N=z. 1/2 s. 247 —251
+1946-25888 ~ [Śmiełowski Teodor] (s): Posiedzenie To w. Naukowego im. J. Kasprowicza. Gl. Wlkp. nr  Tb  81 b. 5 [not.]
+   A=[Śmiełowski Teodor] (s) ¦ T=Posiedzenie To w. Naukowe…lkp. nr  Tb  81 b. 5 ¦ Z=[not.]
+1946-25892 ~ Leopold Wanda: Oddział Towarzystwa Literackiego im. A. Mickiewicza we Wrocławiu. Odra nr 42 s. 6 Polonistyka Wrocławska 1945 —1946
+   A=Leopold Wanda ¦ T=Oddział Towarzystwa Liter…iewicza we Wrocławiu ¦ C=Odra ¦ N=nr 42 s. 6
+1946-25897 ~ 60-lccic T-wa Literackiego im. Adama Mickiewicza. G. Lubcl. nr 270 s. 4.
+   T=60-lccic T-wa Literackiego im. Adama Mickiewicza. G. Lubcl ¦ N=nr 270 s. 4
+1946-25901 ~ Sprawozdanie z działalności Towr. Naukowego w' Toruniu za lata 1945 i 1946. Zapiski T. N. w Tor. z. 1/4 s. 96—99
+   T=Sprawozdanie z działalnoś… Zapiski T. N. w Tor ¦ N=z. 1/4 s. 96—99
+1946-25915 ~ Pelczar M.: Wznowienie działalności Towarzystwa Przyjaciół Nauki i Sztuki wr Gdańsku. Arko na nr 3 s. [20].  Wrocławskie Towarzystwo Naukowe 5901. Inauguracyjne zebranie publiczne z dnia 10 czerwca 1946. Spraw. Wroc. T. N. s. 49 [spraw.]
+   A=Pelczar M. ¦ T=Wznowienie działalności T…dnia 10 czerwca 1946 ¦ C=Spraw. Wroc. T. N. ¦ N=s. 49 ¦ Z=[spraw.]
+1946-25926 ~ ; Wędkiewicz Stanisław. Ż. 7V. nr 2 s. 114 —116
+   T=Wędkiewicz Stanisław. Ż. 7V. ¦ N=nr 2 s. 114 —116
+1946-25936 ~ [Peters Stanisław] (cs-pe): Czego domagają się polo-niści-akademicy. Dz. Pol. nr 307 s. 9
+   T=[Peters Stanisław] (cs-pe…polo-niści-akademicy ¦ C=Dz. Pol. ¦ N=nr 307 s. 9
+1946-25937 ~ [Peters Stanisław ] (es-pe): Obrady zjazdu polonistów-akademików w Krakowie. Dz. Pol. nr 301 s. 8
+   T=[Peters Stanisław ] (es-p…kademików w Krakowie ¦ C=Dz. Pol. ¦ N=nr 301 s. 8
+1946-25945 ~ Pelc Jerzy: Zjazd naukowo-literacki im. B. Prusa. Ż. N. nr 9 10 s. 273 — 277
+   A=Pelc Jerzy ¦ T=Zjazd naukowo-literacki im. B. Prusa. Ż. N. nr 9 10 ¦ N=s. 273 — 277
+1946-25948 ~ T-wo Literackie im. Adama Mickiewicza (1886 — 1946). Zjazd naukowo-literacki im. B. Prusa. N. i Szt. nr 4 s. 128
+   T=T-wo Literackie im. Adama…teracki im. B. Prusa ¦ C=N. i Szt. ¦ N=nr 4 s. 128
+1946-25951 ~ Zgoizelski Czesław: Zjazd naukowo literacki im. B. Prusa. Tyg. Powsz. nr 42 s. 10
+   A=Zgoizelski Czesław ¦ T=Zjazd naukowo literacki im. B. Prusa ¦ C=Tyg. Powsz. ¦ N=nr 42 s. 10
+1946-25953 ~ /jazd naukowo-literacki im. B. Prusa. Dz. Pol. nr 135 s. 3 [zapowiedź].
+   T=/jazd naukowo-literacki im. B. Prusa ¦ C=Dz. Pol. ¦ N=nr 135 s. 3 ¦ Z=[zapowiedź]
+1946-25955 ~ Zjazd naukowo-literacki imienia B. Prusa  i H. Sienkiewicza. Jedność Nar. nr 69 s. 5
+   T=Zjazd naukowo-literacki imienia B. Prusa  i H. Sienkiewicza ¦ C=Jedność Nar. ¦ N=nr 69 s. 5
+1946-25957 ~ Zjazd naukowo-lite-racki im. B. Prusa. Polonista nr 4/6 s. 133 — 134.
+   T=Zjazd naukowo-lite-racki im. B. Prusa ¦ C=Polonista ¦ N=nr 4/6 s. 133 — 134
+1946-25963 ~ Zob. 4741 Adamczewski Stanisław: Etyka pisarska Prusa (Odczyt wygłoszony na inauguracyjnym zebraniu Zjazdu Naukowo-Literackiego im. Bolesława Prusa w’ Warszawie dnia 29 września 1946 r.). Zob. 4741 Kulczycka-Saloni Janina: Stan badań nad Prusem (Odczyt wvgloszony na Sekcji I Zjazdu Naukowo-Literackicgo im. Bolesława Prusa w Warszawie, dnia 29 września 1946 r.).
+   A=Adamczewski Stanisław ¦ T=Etyka pisarska Prusa (Odc…29 września 1946 r.)
+1946-25971 ~ Porównanie wypada niekorzystnie. K. Codz. nr 201 s. [refleksje z wystawy Prus —Sienkiewicz]
+   T=Porównanie wypada niekorzystnie ¦ C=K. Codz. ¦ N=nr 201 ¦ Z=[refleksje z wystawy Prus —Sienkiewicz]
+1946-25975-1 ~ [Francie Ailim] W. F.: Wystawa prac slawistycznych w Studium Słowiańskim U. J. Dz. Pol. nr 60 s. 5
+   A=[Francie Ailim] W. F. ¦ T=Wystawa prac slawistycznych w Studium Słowiańskim U. J. ¦ C=Dz. Pol. ¦ N=nr 60 s. 5
+1946-25977 ~ [Grabowski Tadeusz Stanisław]: Rozwój idei słowiańskiej w Polsce. Ż. Slotu, nr 9/111 s. 295 — 297 [slowianofilska i słowianoznawcza działalność Warszawskiego Towarzystwa Przyjaciół Nauk (1800—1831)
+   T=[Grabowski Tadeusz Stanis…j w Polsce. Ż. Slotu ¦ N=nr 9/111 s. 295 — 297 ¦ Z=[slowianofilska i słowian…iół Nauk (1800—1831)
+1946-25979 ~ Grabowski T. St.: Slovanskć otazky v drivejśim a dncŚnim Polsku. Slouansky Prehled s. 377 — 383
+   T=Grabowski T. St.: Slovans…śim a dncŚnim Polsku ¦ C=Slouansky Prehled ¦ N=s. 377 — 383
+1946-25982 ~ Mazon Andre: Slavonic studies in France. The Slauonic and East European Reuiew T. 25 nr 64 s. 206—213
+   A=Mazon Andre ¦ T=Slavonic studies in Franc…East European Reuiew ¦ N=T. 25 nr 64 s. 206—213
+1946-25987 ~ R.: Chystane polske prace z klasicke a slovanske filologie. Listy FiloLtgicke nr 4/5 s. 220 — 221 [zapowiedzi prac]
+   A=R. ¦ T=Chystane polske prace z k…e. Listy FiloLtgicke ¦ N=nr 4/5 s. 220 — 221 ¦ Z=[zapowiedzi prac]
+1946-25988 ~ Studium Słowiańskie U. J. Dz. Pol. nr 58 s. 4 [o rozwoju studium słowiańskiego U. J. wr okresie powojennym]
+   T=Studium Słowiańskie U. J. ¦ C=Dz. Pol. ¦ N=nr 58 s. 4 ¦ Z=[o rozwoju studium słowia… okresie powojennym]
+1946-26001 ~ Hierowski Zdzisław: Biblioteka „Zarania Śląskiego". OJra nr 30 s. 7
+   A=Hierowski Zdzisław ¦ T=Biblioteka „Zarania Śląskiego". OJra ¦ N=nr 30 s. 7
+1946-26005 ~ Burhardt Stefan, Mossakowski Józef: Z prehistorii Uniwersytetu Mikołaja Kopernika w Toruniu. Graf, oprać, i winietami ozdobił Zygfryd Gardzielewski wg pomysłów Stefana Burhardta. Toruń Sumptem Min. łnf. i Prop. S. Matuszewskiego, ss. 45, 1 nlh.
+   A=Burhardt Stefan ¦ A=Mossakowski Józef ¦ T=Z prehistorii Uniwersytet…ów Stefana Burhardta ¦ M=Toruń ¦ P=Sumptem Min. łnf. i Prop. S. Matuszewskiego ¦ F=ss. 45, 1
+1946-26006 ~ Dąbrowski Stefan: Uniwersytet Poznański 1939 —1945. (Okupacja niemiecka i odbudowa po wojnie). Przemówienie sprawozdawcze J. M. Rektora Uniwersytetu Poznańskiego Prof. Dra... na uroczystej inauguracji 2-go roku akademickiego 1945/46 w auli Uniwersytetu. Poznań Księg. Akademicka, ss. 70. Zawiera m. i.: Lista zmarłych i poległych pod okupacją niemiecką pracowników naukowych i funkcjonariuszy U. P
+   A=Dąbrowski Stefan ¦ T=Uniwersytet Poznański 193… w auli Uniwersytetu ¦ M=Poznań ¦ P=Księg. Akademicka ¦ F=ss. 70
+1946-26021 ~ [Boruń Krzysztof, Jędrzejewski Tadeusz] (kb i tj): Wędrówka po uniwersytecie (Wywiad z przedstawicielami uczelni toruńskiej im. Mikołaja Kopernika). I. K. P. nr 26 s. 3 —4 [m. in. wypowiedź Konrada Górskiego i jego karykatura]
+   T=[Boruń Krzysztof, Jędrzej… Mikołaja Kopernika) ¦ C=I. K. P. ¦ N=nr 26 s. 3 —4 ¦ Z=[m. in. wypowiedź Konrada Górskiego i jego karykatura]
+1946-26027 ~ Rogaliński
+   T=Rogaliński
+1946-26029 ~ Zakrzewski, Lipski, Czarniecki, Cieszkowski, Libelt, Metzig, Wegner i in.: działalność U. P. w latach 1919—1939]
+   T=Zakrzewski, Lipski, Czarn… w latach 1919—1939]
+1946-26034 ~ Kol-buszewski Stanisław: Kolumna duchów nad nami. Odra nr 42 s. 2 Polonistyka wrocławska 1945—1946
+   A=Kol-buszewski Stanisław ¦ T=Kolumna duchów nad nami ¦ C=Odra ¦ N=nr 42 s. 2
+1946-26035 ~ Koło polonistów i slawistów Uniwersytetu Wrocławskiego w r. 1945/46. Odra nr 42 s. 5 Polonistyka Wrocławska 1945 —1946. [bilans rocznej pracy koła]
+   T=Koło polonistów i slawist…wskiego w r. 1945/46 ¦ C=Odra ¦ N=nr 42 s. 5 ¦ Z=[bilans rocznej pracy koła]
+1946-26036 ~ Koło Polonistów na K. U. L
+   T=Koło Polonistów na K. U. L
+1946-26037 ~ u szerzy zamiłowanie do literatury i języka ojczystego. G. Lubel. nr 164 s. 5 [działalność]
+   T=u szerzy zamiłowanie do literatury i języka ojczystego ¦ C=G. Lubel. ¦ N=nr 164 s. 5 ¦ Z=[działalność]
+1946-26043-1 ~ Obsada katedr Uniwersytetu Mikołaja Kopernika. Jednodniówka UMK s. 3 — 4 [m. in. skład Wydziału Humanistycznego]
+   T=Obsada katedr Uniwersytet…ka. Jednodniówka UMK ¦ N=s. 3 — 4 ¦ Z=[m. in. skład Wydziału Humanistycznego]
+1946-26047 ~ [Polkowna Halina] (ha-po): Wrocławska po  lonistyka. Odra nr 8 s. 3 [o rozwoju powojennym]
+   T=[Polkowna Halina] (ha-po): Wrocławska po  lonistyka ¦ C=Odra ¦ N=nr 8 s. 3 ¦ Z=[o rozwoju powojennym]
+1946-26050 ~ Szewczyk Wilhelm: [Inc.] By kształt polskiego słowa... Odra nr 42 s. 2 Polonistyka Wrocławska 1945 —1946 [słowo w stępne do artykułów i utworów profesorów i uczniów wrocławskiej polonistyki]
+   A=Szewczyk Wilhelm ¦ T=[Inc.] By kształt polskiego słowa... ¦ C=Odra ¦ N=nr 42 s. 2 ¦ Z=[słowo w stępne do artyku…awskiej polonistyki]
+1946-26055 ~ Veda a vysoke Śkoly v Polsku. Slovansky Pfehleds. 548— 551
+   T=Veda a vysoke Śkoly v Polsku. Slovansky Pfehleds. 548— 551
+1946-26056 ~ Wojtkowski Andrzej: Katolicki Uniwersytet Lubelski. Ateneum kapl. z. 3—5
+   A=Wojtkowski Andrzej ¦ T=Katolicki Uniwersytet Lubelski. Ateneum kapl. z. 3—5
+1946-26063 ~ ; Kreczmar Jerzy: Losy lwowskiej biblioteki teatralnej. Odrodź, nr 15 s. 9 Korespondencja [uzupełnienia art. J. Kollcra i W. Halina]
+   A=Kreczmar Jerzy ¦ T=Losy lwowskiej biblioteki teatralnej ¦ C=Odrodź ¦ N=nr 15 s. 9 ¦ Z=[uzupełnienia art. J. Kollcra i W. Halina]
+1946-26069 ~ Zob. 5181 listy z Teatru
+   T=listy z Teatru
+1946-26070 ~ Zob. 5182 Łódź Teatralna. Zob. 5215 Scena i Widownia Warszawska. Zob. 5228 Świetlica
+   T=Łódź Teatralna. Zob. 5215… Zob. 5228 Świetlica
+1946-26086 ~ Eile H.: Ostatnia premiera. Przekrój nr 51 s. 21 Rozmaitości [o przedstawieniach w teatrach warszawskich w pierwszym tygodniu września 1939 r.]
+   A=Eile H. ¦ T=Ostatnia premiera ¦ C=Przekrój ¦ N=nr 51 s. 21 ¦ Z=[o przedstawieniach w tea…iu września 1939 r.]
+1946-26091 ~ Flukow^ski S.: Szekspir na powojennych scenach polskich. Naprzód nr 120 s. 5
+   T=Flukow^ski S.: Szekspir na powojennych scenach polskich ¦ C=Naprzód ¦ N=nr 120 s. 5
+1946-26093 ~ Grzybowska Krystyna: „Kościuszko” w teatrze. Program Teatru Rapsodycznego (Kraków) sez. 1945/46 [o popularności i powodzeniu dramatu na scenach krakowskich]
+   A=Grzybowska Krystyna ¦ T=„Kościuszko” w teatrze. P…Kraków) sez. 1945/46 ¦ Z=[o popularności i powodzeniu dramatu na scenach krakowskich]
+1946-26101 ~ Kontakt naszych artystów z artystami ZSRR,  580  Teatr nr 4 s. 79 [not. o kontaktach S. Jaracza, J. Osterwy i W. Brydzińskiego z K. Stanisławskim w czasie pierwszej wojny światowej].
+   T=Kontakt naszych artystów z artystami ZSRR,  580  Teatr ¦ N=nr 4 s. 79 ¦ Z=[not. o kontaktach S. Jar…zej wojny światowej]
+1946-26103 ~ Krasnowiecki ^.: W drodze do Polski. Woln. nr 53 s. 5 [o początkach polskiego teatru wojskowego w ZSRR w czasie II wojny światowej]
+   T=Krasnowiecki ^.: W drodze do Polski ¦ C=Woln. ¦ N=nr 53 s. 5 ¦ Z=[o początkach polskiego t… II wojny światowej]
+1946-26110 ~ Na-tanson Wojciech] W. N.: Zelwerowicz o „Weselu”. Listy z Teatru nr 8 s. 8 — 10 [wywiad z A. Zelwerowiczem
+   T=Na-tanson Wojciech] W. N.: Zelwerowicz o „Weselu” ¦ C=Listy z Teatru ¦ N=nr 8 s. 8 — 10 ¦ Z=[wywiad z A. Zelwerowiczem
+1946-26138 ~ Terlecki Tymon: Le cheatre. Pologne s. 713- 735  i odb.: Neuchatcl. [Zab.] [w latach 1919—1939j
+   A=Terlecki Tymon ¦ T=Le cheatre ¦ C=Pologne ¦ N=s. 713- 735 ¦ Z=[w latach 1919—1939j
+1946-26152 ~ Nowiński St.: „Królowa przedmieścia” — jubilatką
+   A=Nowiński St. ¦ T=„Królowa przedmieścia” — jubilatką
+1946-26161 ~ Teatr Wojska Polskiego
+   T=Teatr Wojska Polskiego
+1946-26162 ~ Kałużyński Zygmunt: W Lub-  Wlerczyńskl: Polska blbl. liter 1940  linie 1944 r
+   A=Kałużyński Zygmunt ¦ T=W Lub-  Wlerczyńskl: Polska blbl. liter 1940  linie 1944 r
+1946-26163 ~ Sukolicz-Wroczyński Jan: Znad Oki do Łodzi — szlakiem Teatru Wojska Polskiego
+   A=Sukolicz-Wroczyński Jan ¦ T=Znad Oki do Łodzi — szlakiem Teatru Wojska Polskiego
+1946-26164 ~ v.: Teatr Wojska Polskiego
+   A=v. ¦ T=Teatr Wojska Polskiego
+1946-26167 ~ Piechocki Jan: Rodowód teatru polskiego
+   A=Piechocki Jan ¦ T=Rodowód teatru polskiego
+1946-26182 ~ Kudliński Tadeusz: Teatr rapsodyczny
+   A=Kudliński Tadeusz ¦ T=Teatr rapsodyczny
+1946-26183 ~ Osterwa Juliusz: Pięciolecie
+   A=Osterwa Juliusz ¦ T=Pięciolecie
+1946-26184 ~ (r): Teatr Rapsodyczny
+   A=(r) ¦ T=Teatr Rapsodyczny
+1946-26187 ~ ; [Redakcja] rdc: W krainie bełkotu. Kuźn. nr 26 s. 12 Noty [polemika z art. K. Adwentowicza]
+   T=[Redakcja] rdc ¦ C=W krainie bełkotu. Kuźn. ¦ N=nr 26 s. 12 ¦ Z=[polemika z art. K. Adwentowicza]
+1946-26190 ~ Grzybowska Krystyna: Teatr w ślepym zaułku. Odrodź, nr 31 s. 7 — 8  77  [o ograniczenie elementów plastycznych w teatrze i podporządkowanie ich słowu]
+   A=Grzybowska Krystyna ¦ T=Teatr w ślepym zaułku ¦ C=Odrodź ¦ N=nr 31 s. 7 — 8 ¦ Z=[o ograniczenie elementów…ądkowanie ich słowu]
+1946-26193 ~ Kudliński Tadeusz: Możliwości Teatru Religijnego u nas. Program Teatru Rapsodycznego (Kraków) sez. 1945/46
+   A=Kudliński Tadeusz ¦ T=Możliwości Teatru Religij…Kraków) sez. 1945/46
+1946-26204 ~ ; Flukowski Stefan: Recytacja sprawa zasadnicza. Listy z Teatru nr 1 s. 10 [kontynuacja ankiety zaczętej w Afiszu Starego Teatru]:, Dobrowolski Władysław J.: Łatwe do zadania... Listy z Teatru nr 1 s. 11
+   A=Flukowski Stefan ¦ T=Recytacja sprawa zasadnic… Łatwe do zadania... ¦ C=Listy z Teatru ¦ N=nr 1 s. 11
+1946-26209 ~ ; Ciecierski Jan: Jak mówić wiersze? (Odpowiedź Jana Ciecierskiego). Listy z Teatru nr 8 s. 11 12
+   A=Ciecierski Jan ¦ T=Jak mówić wiersze? (Odpowiedź Jana Ciecierskiego) ¦ C=Listy z Teatru ¦ N=nr 8 s. 11
+1946-26215 ~ Stawowski Józef: Teatr w świetlicy. Zbiór wskazówek technicznych z rysunkami. [Okł. proj.] (Z. Czaczko, A. Święty). Warszawa E. Kuthan, ss. 22, 1 nlb. Biblioteczka Teatralna, nr 1
+   A=Stawowski Józef ¦ T=Teatr w świetlicy. Zbiór …uthan, ss. 22, 1 nlb ¦ C=Biblioteczka Teatralna ¦ N=nr 1
+1946-26217 ~ A. S. Oświata Rolnicza nr 8/9 s. 408 — 409
+   T=A. S. Oświata Rolnicza ¦ N=nr 8/9 s. 408 — 409
+1946-26241 ~ ; braki artystyczne tzw. rewii], — Wł. Sław.: Nasz teatr (Gawęda druga). Gromada nr 12/13 s. 27 — 31 [o sztuce aktorskiej i organizowaniu widowiska].  KRYTYKA TEATRALNA  OGÓLNE
+   T=braki artystyczne tzw. re…teatr (Gawęda druga) ¦ C=Gromada ¦ N=nr 12/13 s. 27 — 31 ¦ Z=[o sztuce aktorskiej i organizowaniu widowiska]
+1946-26248 ~ Ankieta „O nową recenzję teatralną”. I. Edward Csató. II. Józef Słotwiń-ski. Teatr nr 4 s. 18 — 31
+   T=Ankieta „O nową recenzję …I. Józef Słotwiń-ski ¦ C=Teatr ¦ N=nr 4 s. 18 — 31

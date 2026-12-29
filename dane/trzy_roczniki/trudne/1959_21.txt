@@ -1,0 +1,460 @@
+1959-17872 ~ 4765
+   T=4765
+1959-17875 ~ Exegi monumentum... Tłum. Z. Przy górski. Filom. 126:303
+   T=Exegi monumentum... ¦ R=Tłum. ¦ W=Z. Przy ¦ C=Filom. ¦ N=126:303
+1959-17876 ~ List do Pizonów. Tłum. J. Gawroński. Meander 10: :501—11
+   T=List do Pizonów ¦ R=Tłum. ¦ W=J. Gawroński
+1959-17877 ~ Mercun, fucunde nepos Atlantis
+   T=Mercun, fucunde nepos Atlantis
+1959-17881 ~ Spokój. Tłum. Z. Przy górski. Filom. 125:260-1.
+   T=Spokój ¦ R=Tłum. ¦ W=Z. Przy ¦ C=Filom. ¦ N=125:260-1
+1959-17884 ~ Bailey C.: Titi Lucreti Cari De Rerum Natura Libri sex. Oxford 1947. Reo.: [Krokie-wicz A. Eos 1951 t. XLV
+   A=Bailey C. ¦ T=Titi Lucreti Cari De Reru…x. Oxford 1947. Reo. ¦ Z=[Krokie-wicz A. Eos 1951 t. XLV
+1959-17889-1 ~ NAEVIUS CNAEUS  477 2. Cn. Naevii Bel li Punici carminis quae supersunt. Wyd. 1. Ed., prolegomenon capita duo  praemisit L. Strzelecki. Wratislaviae, Ossol., ss. 111, tab., bibliogr. PAN. Komitet Nauk o Kult. Antycznej. Arch. Filol. 2.  NONIUS A1ARCELLUS
+   T=NAEVIUS CNAEUS  477 2. Cn…minis quae supersunt ¦ E=Wyd. 1. ¦ T=Ed., prolegomenon capita …Wratislaviae, Ossol. ¦ N=ss. 111
+1959-17895 ~ Potoczek S. Progr.T.Slowackiego (Kr.).  Żołnierz samochwał. Reo.t.zob. 5633.
+   T=Potoczek S. Progr.T.Slowa…wał. Reo.t.zob. 5633
+1959-17896 ~ Fedra. Wyd. 1. Tłum. A. Świderkówna. Oprać. W. Strzelecki. Wrocł., Ossol., ss. LXXXV, 107, bibliogr. BN II 118.
+   T=Fedra ¦ E=Wyd. 1. ¦ R=Tłum. ¦ W=A. Świderkówna ¦ M=Wrocł. ¦ P=Ossol. ¦ F=ss. LXXXV, 107, bibliogr.
+1959-17900 ~ Dzieła. [W-wa] 1957.
+   T=Dzieła. [W-wa] 1957
+1959-17906 ~ Nowa serbska proza. Wstęp i wybór J. Młyńk 1958.
+   T=Nowa serbska proza ¦ R=Wstęp i wybór ¦ W=J. Młyńk
+1959-17907-1 ~ 4781. Grabowski T.S., Pogonowski J.: Slavi-ca w Polskiej Bibliografii Literackiej zespołu S. Wierczyńskiego za lata 1944—1949. ]. Literatura łużycka. Pani, sio w. s. 179—82 i nadb
+   A=Grabowski T.S. ¦ A=Pogonowski J. ¦ T=Slavi-ca w Polskiej Bibli…łużycka. Pani, sio w ¦ N=s. 179—82
+1959-17914 ~ Biernacka
+   T=Biernacka
+1959-17916 ~ Przyboś J. Przegl.  Wyd. 1. [Zebrał i] tłum. R. Stiller. Ilustr. J. kult. 21:5.
+   T=Przyboś J. Przegl ¦ E=Wyd. 1. ¦ Z=[Zebrał i] ¦ R=tłum. ¦ W=R. Stiller ¦ C=kult. ¦ N=21:5
+1959-17922 ~ Bajki murzyńskie. Tłum, [z niem.] W. Morokini, J.J. Szczepański. Układ graf. B. Biernat. Kr., WL., ss. 201, tabl. 9
+   T=Bajki murzyńskie. Tłum, […ni, J.J. Szczepański ¦ R=Układ graf. ¦ W=B. Biernat ¦ M=Kr. ¦ P=WL. ¦ F=ss. 201, tabl. 9
+1959-17931 ~ Adorno T.W.: Noten zur Literatur. Frankfurt a/ Main 1958.
+   A=Adorno T.W. ¦ T=Noten zur Literatur. Frankfurt a/ Main 1958
+1959-17933 ~ Bertram E.: Moglichkeiten. Pfullingen 1958.
+   A=Bertram E. ¦ T=Moglichkeiten. Pfullingen 1958
+1959-17934 ~ Karst R. Twórcz. 1:167—8.  47 95. Deutscher Geist zwischen gestem und morgen. Bilanz der kulturellen Entwicklung seit 1945. Stuttgart 1954.
+   T=Karst R. Twórcz. 1:167—8.…ntwicklung seit 1945 ¦ M=Stuttgart ¦ D=1954
+1959-17936 ~ Friedmann H., Mann O.: Deutsche  Literatur im zwanzigsten Jahrhundert. Heidelberg 1956.
+   A=Friedmann H. ¦ A=Mann O. ¦ T=Deutsche  Literatur im zw…ert. Heidelberg 1956
+1959-17938 ~ 4797, Jahresring 57/58. Ein Querschnitt durch die deutsche Literatur und Kunst der Ge-genwart. Bearbeitet von R. de Le Roi, L. Grotę, J. Moras, H. Rinn. Stuttgart
+   T=Jahresring 57/58. Ein Que…, H. Rinn. Stuttgart
+1959-17941 ~ Kuhn II.: Gattungsprobleme der mittel-hochdeutschen Literatur. Miinchen 1956.
+   T=Kuhn II.: Gattungsproblem…ratur. Miinchen 1956
+1959-17943 ~ Pascal R.: The German Sturm und Drang. Manchester 1953.
+   A=Pascal R. ¦ T=The German Sturm und Drang. Manchester 1953
+1959-17946-1 ~ Inst. Śl. w Opolu. Komunikaty, nr 39. [Na prawach rkpsul.  1802. Szyrocki M.: Die deutsche Literatur von der zweiten Halfte des 15. bis zum Ausgang des 17. Jahrhunderts. Geschichte der deutschen Literatur von Z. Zygulski und M. Szyrocki. T.2. WTocł. 1958.
+   T=Inst. Śl. w Opolu. Komunikaty ¦ N=nr 39 ¦ Z=[Na prawach rkpsul.  1802…i. T.2. WTocł. 1958.
+1959-17947-1 ~ 1803. Zygulski Z., Szyrocki M.: Geschichte der deutschen Literatur. Wyd. 1. T. 3: Z. Zygulski: Die deutsche Literatur. Vom Ausgang des 17. Jahrhunderts bis zu Schillers Tod. WrocL, PWN, ss. 319. bibliogr. Skrypt dla studentów filol. niem.
+   A=Zygulski Z. ¦ A=Szyrocki M. ¦ T=Geschichte der deutschen Literatur ¦ E=Wyd. 1. ¦ T=T. 3: Z. Zygulski: Die de…lers Tod. WrocL, PWN ¦ N=ss. 319
+1959-17956 ~ Karst R.: U Pisarzy Niemiec Zachodnich. Zoln.pol. 6:9, .18 [o ,,Grupie 47”]- - [Karst R.] r: Uniwersytecka wiedza o literaturze i krytyka. Twórcz. 11:174—5
+   A=Karst R. ¦ T=U Pisarzy Niemiec Zachodn…iteraturze i krytyka ¦ C=Twórcz. ¦ N=11:174—5
+1959-17963 ~ Nagroda im. Henryka Manna. Z. lit. 27:11 not.
+   T=Nagroda im. Henryka Manna ¦ C=Z. lit. ¦ N=27:11
+1959-17977 ~ Urbanowicz M.: Polska w literaturze niemieckiej na Śląsku w I połowie XIX w. Zesz. n. Uniw. Wrocł. (Germ. Wrat.) 20:23—45
+   A=Urbanowicz M. ¦ T=Polska w literaturze niem…. Uniw. Wrocł. (Germ ¦ C=Wrat.) ¦ N=20:23—45
+1959-17981 ~ Rogalski A.: Proza rosyjska w swych szczytowych osiągnięciach a Niemcy i literatura niemiecka.  ANDRES STEF\N
+   A=Rogalski A. ¦ T=Proza rosyjska w swych sz…ecka.  ANDRES STEF\N
+1959-17981-2 ~ ANTOLOGIE
+   T=ANTOLOGIE
+1959-17983 ~ [Utwory pisarzy:] J. Hecher, D. Brecht, R. Drews, S. Hennlin, H. Kahlau, Kuba, H. Leonard, G. Maurer, T. Pappe, R. Schwachhofer, P. Schwarz. K. Stitzer. M. Streubel, E. Weinert, W. Wey-  rauch, P. Wiens, F. Wolf, M. Zimmering
+   T=[Utwory pisarzy:] J. Hech…. Wolf, M. Zimmering
+1959-17984 ~ [Tłum.:] W.L. Brudziński, S.J. Lec, W. Lewik, J. Miller, J. Ro-żenek, A. Słucki, A.M. Swinarski, W. Wirpsza, E. Wolf, S. Wygodzki.
+   T=[Tłum.:] W.L. Brudziński,…E. Wolf, S. Wygodzki
+1959-17985 ~ Żal doskonały. Tłum. T. Szafrański. Ż i MyśZ 7/8:36-41.
+   T=Żal doskonały ¦ R=Tłum. ¦ W=T. Szafrański ¦ N=7/8:36-41
+1959-17998 ~ Pędziński Z. Gl.szczec. 44 Dod.lit
+   T=Pędziński Z. Gl.szczec. 44 Dod.lit
+1959-18001 ~ Odjazd za godzinę. Rec.t.zob. 5760.
+   T=Odjazd za godzinę. Rec.t.zob. 5760.
+1959-18002 ~ Pod drzwiami. Tłum. E.Naganow-  ski. Dial. 5:53—84 [z not.biogr. od red.
+   T=Pod drzwiami. Tłum. E.Naganow-  ski ¦ C=Dial. ¦ N=5:53—84 ¦ Z=[z not.biogr. od red.
+1959-18007 ~ Kriegsfibel. [Fragm.]. Tłum. A. Wirth. Polit. 2:4; Tyg.zach. 36:6
+   T=Kriegsfibel ¦ Z=[Fragm.] ¦ R=Tłum. ¦ W=A. Wirth ¦ C=Tyg.zach. ¦ N=36:6
+1959-18017 ~ Wygnanie poetów. Nowe epoki. Do wahającego się. (.Jestem tym, który pisze sztuki. . . II. Aby nauczyć się ukazywania. . . Tłum. A. Wirth. Nowa Kult. 27:1.
+   T=Wygnanie poetów. Nowe epo… się ukazywania. . . ¦ R=Tłum. ¦ W=A. Wirth ¦ C=Nowa Kult. ¦ N=27:1
+1959-18019 ~ Historie pana Keunera. Tłum. [F. Istner] FI. Arg. 39:12
+   T=Historie pana Keunera. Tłum. [F. Istner] FI. ¦ C=Arg. ¦ N=39:12
+1959-18023 ~ Axer E. Progr.T.W spółcz. (W-wa)
+   T=Axer E. Progr.T.W spółcz. (W-wa)
+1959-18024 ~ Dort B.: Realizm epicki B. Zesz. teor
+   A=Dort B. ¦ T=Realizm epicki B. Zesz. teor
+1959-18027 ~ Ihering H. P rogr.T.W ę gierki (Białystok)
+   T=Ihering H. P rogr.T.W ę gierki (Białystok)
+1959-18030 ~ ; Kałużyński Z. Polit. 14:6, Szydłowski R., 17:10
+   T=Kałużyński Z. Polit. 14:6, Szydłowski R. ¦ N=17:10
+1959-18034 ~ Słapiński Z.: B. na scenacn polskich.P rzegl.zach. 1:145—55 —dtrittmatter E.: U B. w terminie. Tłum J.Segel. Walka Ml. 35:4  [fragm.wspomn.]
+   A=Słapiński Z. ¦ T=B. na scenacn polskich.P … E.: U B. w terminie ¦ R=Tłum ¦ W=J.Segel ¦ C=Walka Ml. ¦ N=35:4 ¦ Z=[fragm.wspomn.]
+1959-18037 ~ Der u n a u h a 11 s a m e Aufstieg des Arturo U i. Heidicke M. Gł. szczec, 97 Dod.lit
+   T=Der u n a u h a 11 s a m …. szczec, 97 Dod.lit
+1959-18038 ~ Reo.t.i rad.in.sztuk zob. 5592, 5604, 5687, 5746, 5748, 5750, 5826.
+   T=Reo.t.i rad.in.sztuk zob.…46, 5748, 5750, 5826
+1959-18042 ~ ; streszcz. szkicu F. Schwieferta z Maskę und Kothum 1958 nr 4].
+   T=streszcz. szkicu F. Schwieferta z Maskę und Kothum ¦ N=1958 nr 4
+1959-18064 ~ Mądrość głupca albo Śmierć i apoteoza Jana Jakuba Rousseau. [Pow.J. Wyd. 1. Tłum. J. Friihling. W-wa, Czyt., ss. 437.
+   T=Mądrość głupca albo Śmierć i apoteoza Jana Jakuba Rousseau ¦ Z=[Pow.J. Wyd. 1. Tłum. J. Friihling. W-wa, Czyt., ss. 437.
+1959-18066 ~ Wojna Żydowska [Josephus. Roman- I'rilogie. T. 1: Der jiidische Krieg. T. 2: Die Sóhne. T.3: Das gelobte Land]. T. 1—3. Tłum. J. Friihling. Wiersze tłum. W. Lewik. W-wa, PIW, wyd.l, ss.483
+   T=Wojna Żydowska [Josephus.…elobte Land]. T. 1—3 ¦ R=Tłum. ¦ W=J. Friihling ¦ R=tłum. ¦ W=W. Lewik ¦ M=W-wa ¦ P=PIW ¦ E=wyd.l ¦ F=ss.483
+1959-18068 ~ ; ss. 442.  •4841. P: Sukces. [Pow
+   N=ss. 442 ¦ Z=[Pow
+1959-18070 ~ Walka byków. I łum. R. Karst. Arg. 5:7 [z not. tłum., 6:7 i J.Friih-linga, 7:11]
+   T=Walka byków. I łum. R. Karst ¦ C=Arg. ¦ N=5:7 ¦ Z=[z not. tłum., 6:7 i J.Friih-linga, 7:11]
+1959-18071 ~ Wojna żydowska. [Pow
+   T=Wojna żydowska ¦ Z=[Pow
+1959-18073 ~ Dołęgowski A. 3:5,7
+   A=Dołęgowski A. ¦ N=3:5,7
+1959-18076 ~ Friihling J.: Odszedł L.F. Przegl. kult. 6:6
+   A=Friihling J. ¦ T=Odszedł L.F. ¦ C=Przegl. kult. ¦ N=6:6
+1959-18082 ~ Dial.  2:155—6 [sprost., 3:166]” — Wojna żydowska. Greń Z. Dz.pol. 307:3
+   T=Dial.  2:155—6 [sprost., 3:166]” — Wojna żydowska ¦ A=Greń Z. ¦ C=Dz.pol. ¦ N=307:3
+1959-18084 ~ Powinowactwa z wyboru. [Wyd. 2]. Iłum. W. Markowska. Posłowie T. Manna tłum. J. Błoński. W-wa, PIW, ss.335.
+   T=Powinowactwa z wyboru. [W…a. Posłowie T. Manna ¦ R=tłum. ¦ W=J. Błoński ¦ M=W-wa ¦ P=PIW ¦ F=ss.335
+1959-18087 ~ Kirchner P., Ziemann R.: Fahrten nach Weimar. Slawische Gaste bei Goethe. Weimar 1958.
+   A=Kirchner P. ¦ A=Ziemann R. ¦ T=Fahrten nach Weimar. Slawische Gaste bei Goethe. Weimar 1958
+1959-18088 ~ Buddensieg H. htickiewicz~Rldtler 12:225-7
+   T=Buddensieg H. htickiewicz~Rldtler ¦ N=12:225-7
+1959-18090 ~ Powinowactwa z wyboru. Geerdts H.J.: Goethes Roman ,,Die Wahl verwandtschaften”. Weimar 1958.
+   A=Geerdts H.J. ¦ T=Goethes Roman ,,Die Wahl verwandtschaften”. Weimar 1958
+1959-18094 ~ Die Blechtrommel. [Pow
+   T=Die Blechtrommel ¦ Z=[Pow
+1959-18096 ~ Most. Gł.rob. 306 /308-312 [cd. w r. 1960].
+   T=Most. Gł.rob. 306 /308-312 ¦ Z=[cd. w r. 1960]
+1959-18098 ~ Ucieczka. [Pow.]. Wyd. l.Tłum. S. Kalt-man. W-wa, KiW., ss. 152.
+   T=Ucieczka. [Pow.]. Wyd. l ¦ R=Tłum. ¦ W=S. Kalt-man ¦ M=W-wa ¦ P=KiW. ¦ F=ss. 152
+1959-18100-1 ~ HANSEN KONRAD
+   T=HANSEN KONRAD
+1959-18100-3 ~ HARLAN THOMAS CHR1STOPII
+   T=HARLAN THOMAS CHR1STOPII
+1959-18100-4 ~ 1851. P: Ich selbst und kein Engel. Dt.poln» Hefte 4:38—42.  48 55. Ich selbst und kein Engel. Dramatische Chronik aus dem Warschauer Ghetto. Lubieński H.I. Wiad. 18:5
+   T=Ich selbst und kein Engel…em Warschauer Ghetto ¦ A=Lubieński H.I. ¦ C=Wiad. ¦ N=18:5
+1959-18109 ~ Kowalska J.: H. a Francja. Spraw»PAN (Kr.) VII-XII: 172-5
+   A=Kowalska J. ¦ T=H. a Francja. Spraw»PAN (Kr.) VII-XII: 172-5
+1959-18118 ~ Dziadek do orzechów. Wyd. 5. Na    podst. tłum. J.Kramsztyka oprać. K.Kuliczkow-ska. Ilustr. J. M. Szancer. W-wa, NK, ss. 76, tabl. 8, portr.
+   T=Dziadek do orzechów ¦ E=Wyd. 5. ¦ T=Na    podst ¦ R=tłum. ¦ W=J.Kramsztyka ¦ R=Ilustr. ¦ W=J. M. Szancer ¦ M=W-wa ¦ P=NK ¦ F=ss. 76, tabl. 8, portr.
+1959-18118-1 ~ 1865. Dzieła wybrane. Wyd. 1. Opowieści Fantastyczne [ Phantasiestiicke in Callots Manier]. [Wybór:] W. Kopaliński. Plum. F. Faleński, J. Ficowski, J.Kleczyński i in. Oprać.graf. A. Heidrich. W-wa, Czyt., ss. 471.
+   T=Dzieła wybrane ¦ E=Wyd. 1. ¦ T=Opowieści Fantastyczne [ …ać.graf. A. Heidrich ¦ M=W-wa ¦ P=Czyt. ¦ F=ss. 471
+1959-18119 ~ Buddensieg II.: E.T.A.H. und Polen (Chopin zu Eh ren). Mickiewic z-Bldtter 12: 145—91
+   T=Buddensieg II.: E.T.A.H. und Polen (Chopin zu Eh ren) ¦ C=Mickiewic z-Bldtter ¦ N=12: 145—91
+1959-18121-1 ~ JUNGK ROBERT właśc. nazw. Baum Robert
+   T=JUNGK ROBERT właśc. nazw. Baum Robert
+1959-18125-2 ~ K1RST HANS HELLMUT  48 73.08/15. T. 1: Awanturnicza rev\olta bombardiera Ascha. F.2: Osobliwe przygody wojenne żołnierza Ascha. T. 3: Niebezpieczny tryumf końcowy żołnierza Ascha. Tłum. J. Friih-ling. W-wa, MON, ss. 346
+   T=K1RST HANS HELLMUT  48 73…cowy żołnierza Ascha ¦ R=Tłum. ¦ W=J. Friih-ling ¦ M=W-wa ¦ P=MON ¦ F=ss. 346
+1959-18129 ~ 08/15. Korczak J.M. SI.L. 295/6: 4.
+   T=08/15. Korczak J.M. SI. ¦ C=L. ¦ N=295/6: 4
+1959-18130 ~ Azja odmieniona. Wyd. L Tłum. W.Ro-gowicz. W-wa. MON, ss. 248.
+   T=Azja odmieniona. Wyd. L ¦ R=Tłum. ¦ W=W.Ro-gowicz ¦ M=W-wa ¦ P=MON ¦ F=ss. 248
+1959-18131 ~ Klasycy dziennikarstwa. Arcydzieła sztuki dziennikarskiej. Wybór i układ. . . Tłum.  [z różnych jęz.l Z. Bieńkowski i in. Osmań-czyk E.: Słowo wstępne. W-wa, MON, ss.522.
+   T=Klasycy dziennikarstwa. A…ór i układ. . . Tłum ¦ Z=[z różnych jęz.l Z. Bieńk…. W-wa, MON, ss.522.
+1959-18136 ~ Koziełek G.: Die Lyrik des Opitz-schiilers Ch.K. Zesz. n. Uniw. Hrocł. (Germ. Wrat.) 20:157—73 [z tekstami wierszy].
+   A=Koziełek G. ¦ T=Die Lyrik des Opitz-schii…. Uniw. Hrocł. (Germ ¦ C=Wrat.) ¦ N=20:157—73 ¦ Z=[z tekstami wierszy]
+1959-18137 ~ Galos A.: Niemiecki polonofil — L.K. SoK 2:217-25.
+   A=Galos A. ¦ T=Niemiecki polonofil — L.K. SoK ¦ N=2:217-25
+1959-18137-1 ~ LANGGASSER ELISABETH
+   T=LANGGASSER ELISABETH
+1959-18139 ~ Pędziński Z. Gl.szczec. 273 Dod.lit
+   T=Pędziński Z. Gl.szczec. 273 Dod.lit
+1959-18141-1 ~ LE FORT GERTRUD
+   T=LE FORT GERTRUD
+1959-18141-2 ~ 1882. W: Poeta. Hum. A. Dołęgowski. Ż.lit. 2:6.  LEDIG GERT
+   T=Poeta. Hum. A. Dołęgowski ¦ C=Ż.lit. ¦ N=2:6
+1959-18142 ~ Prawo pięści. Tłum. I. Dąmbska. Dz.lódz. 2 — 10 [początek w 1958 r.J.
+   T=Prawo pięści ¦ R=Tłum. ¦ W=I. Dąmbska ¦ Z=[początek w 1958 r.J.
+1959-18145 ~ ; ss.547, portr. 1
+   N=ss.547
+1959-18146 ~ ; ss.637, portr. 1
+   N=ss.637
+1959-18148-1 ~ LORBEER HANS
+   T=LORBEER HANS
+1959-18155 ~ Poddany. Wyd. 2. Tłum. M.Wołczacka, •J.Marecka. W-wa, Czyt., ss.505. [Wyd. 1 pt. Podwładny].
+   T=Poddany ¦ E=Wyd. 2. ¦ R=Tłum. ¦ W=M.Wołczacka ¦ M=W-wa ¦ P=Czyt. ¦ F=ss.505 ¦ Z=[Wyd. 1 pt. Podwładny]
+1959-18161 ~ Pędziński Z. Gł.szczec. 97 Dod. lit.
+   T=Pędziński Z. Gł.szczec. 97 Dod. lit
+1959-18162 ~ Buddenbrookowie. Dzieje upadku rodziny. Wyd. 4 [powojenne]. T. 1—2. Iłum. E. Libro-wiczowa. W-wa, Czyt., ss. 387
+   T=Buddenbrookowie. Dzieje upadku rodziny ¦ E=Wyd. 4 ¦ T=[powojenne]. T. 1—2. Iłum. E. Libro-wiczowa ¦ M=W-wa ¦ P=Czyt. ¦ F=ss. 387
+1959-18169 ~ Zawistowska D.: ,,Słaby* człowiek  T.M. IF/ęź 9:65—80
+   A=Zawistowska D. ¦ T=Słaby* człowiek  T.M. IF/ęź ¦ N=9:65—80
+1959-18170 ~ Żygulski Z.: Garść wspomnień. Zesz. n. Uniw. Wrocł. (Germ. Wrat.) 20: 7 — 13
+   A=Żygulski Z. ¦ T=Garść wspomnień. Zesz. n. Uniw. Wrocł. (Germ ¦ C=Wrat.) ¦ N=20: 7 — 13
+1959-18175 ~ Wirpsza W. Gł.szczec. 116 Dod.lit
+   T=Wirpsza W. Gł.szczec. 116 Dod.lit
+1959-18176 ~ Listy. [Karst R.]rk. Twórcz. 1:175—7 [sprawa rkpsów]. ~ Lotta w Weimarze. Bereza H. Orka 16:7
+   T=Listy. [Karst R.]rk. Twór…. ~ Lotta w Weimarze ¦ A=Bereza H. ¦ C=Orka ¦ N=16:7
+1959-18179 ~ Pędziński Z. Gł.szczec. 44 Dod. lit
+   T=Pędziński Z. Gł.szczec. 44 Dod. lit
+1959-18181 ~ O s t a t n i e nowele. [Greń Z.,1 (z.g.). Ż.lit. 3:10
+   T=O s t a t n i e nowele ¦ Z=[Greń Z.,1 (z.g.). Ż.lit. 3:10
+1959-18188 ~ Pędziński Z. Gł. szczec. 44 Dod. lit
+   T=Pędziński Z. Gł. szczec. 44 Dod. lit
+1959-18194 ~ Czy wiesz dlaczego? [Szafrański T.lT.Sz. Z. i Myśli/8:126.
+   T=Czy wiesz dlaczego? ¦ Z=[Szafrański T.lT.Sz. Z. i Myśli/8:126.
+1959-18196 ~ 4897 [Podkowiński M.] (mp). Tryb.L. 172:2
+   T=4897 [Podkowiński M.] (mp) ¦ C=Tryb.L. ¦ N=172:2
+1959-18199 ~ Werke in drei Banden. Miinchen 1954 - 56. [Rudzki J.l J.R. Studia filoz. 2:197-9.
+   T=Werke in drei Banden. Miinchen 1954 - 56 ¦ Z=[Rudzki J.l J.R. Studia filoz. 2:197-9.
+1959-18200 ~ Dużyk J., Małecki J.: Niemiec — miłośnik literatury polskiej. U i ad. 17:4.
+   A=Dużyk J. ¦ A=Małecki J. ¦ T=Niemiec — miłośnik literatury polskiej. U i ad ¦ N=17:4
+1959-18202 ~ Szyrocki M.: Einige Bemerkungen zu einer Opitz-Buch-Besprechung. Zesz.n. Uniw. Wrocł. (Germ. Wrat.) 12:83—7 [odpow. na reo. J. G. Boeckha w Deutsche Literaturzeitung 1957 z. 12
+   A=Szyrocki M. ¦ T=Einige Bemerkungen zu ein…. Uniw. Wrocł. (Germ ¦ C=Wrat.) ¦ N=12:83—7 ¦ Z=[odpow. na reo. J. G. Boe…urzeitung 1957 z. 12
+1959-18205 ~ Haie und Kleine Fische (Rekiny i płotki). [Pow
+   T=Haie und Kleine Fische (Rekiny i płotki) ¦ Z=[Pow
+1959-18209 ~ Der Doktor von Ti t ino w. Wy-godzki S« Polit. 16:9.
+   T=Der Doktor von Ti t ino w. Wy-godzki S« Polit ¦ N=16:9
+1959-18219 ~ Kochaj bliźniego. [Pow.J. Wyd. 1. Tłum. E. Wolf. W-wa, Czyi., ss. 427.
+   T=Kochaj bliźniego ¦ Z=[Pow.J. Wyd. 1. Tłum. E. Wolf. W-wa, Czyi., ss. 427.
+1959-18220 ~ Trzej towarzysze. LPow.l. Tłum. Z. Grabowski. W-wa, Czyi., ss. 553.  491] . P. Kochaj bliźniego. Tłum. E. Wolf. G.pozn. 35—163
+   T=Trzej towarzysze. LPow.l ¦ R=Tłum. ¦ W=Z. Grabowski ¦ M=W-wa ¦ P=Czyi. ¦ F=ss. 553
+1959-18221 ~ ; Tryb.rob. 1—53 [początek w r. 1958]
+   T=Tryb.rob. 1—53 ¦ Z=[początek w r. 1958]
+1959-18223 ~ [Karst R.] rk. Nowe Książ. 23 [okł.j z fot.]
+   T=[Karst R.] rk. Nowe Książ. 23 ¦ Z=[okł.j z fot.]
+1959-18251 ~ Marcel G.: R
+   A=Marcel G. ¦ T=R
+1959-18252 ~ świadek spraw ducha. Tłum. P. Lubicz. Ż. i Myśl 11/12:18-30
+   T=świadek spraw ducha ¦ R=Tłum. ¦ W=P. Lubicz ¦ C=Ż. i Myśl ¦ N=11/12:18-30
+1959-18255 ~ Nowe Książ. 11 [okł.
+   T=Nowe Książ. 11 ¦ Z=[okł.
+1959-18268 ~ Tygrysy Himalajów. W najwyższych górach świata. [Wyd. 1 i 2]. Tłum. J.B. Saloni i J. Strzelecki. Przerywniki Z. Jurakowska--Nowicka. W-wa, Sport i Turyst., ss. 311, tabl. 15, portr. 5, rys.
+   T=Tygrysy Himalajów. W najwyższych górach świata ¦ Z=[Wyd. 1 i 2] ¦ R=Tłum. ¦ W=J.B. Saloni ¦ W=J. Strzelecki ¦ M=W-wa ¦ P=Sport i Turyst. ¦ F=ss. 311, tabl. 15, portr. 5, rys.
+1959-18270 ~ Engel bert Reinecke.[Karst Rjrk. Twórcz. 8:186-8.
+   T=Engel bert Reinecke ¦ Z=[Karst Rjrk. Twórcz. 8:186-8.
+1959-18271 ~ Przew.katoL Tłum. B. Jabłońska
+   T=Przew.katoL ¦ R=Tłum. ¦ W=B. Jabłońska
+1959-18276 ~ Piprek J.: Twórczość poetycka V.S. von S. Zesz. n. Uniw. Wrocł. (Germ. Wrat.) 12:3—56 [z fragm. tekstów
+   A=Piprek J. ¦ T=Twórczość poetycka V.S. von S. Zesz. n. Uniw. Wrocł. (Germ ¦ C=Wrat.) ¦ N=12:3—56 ¦ Z=[z fragm. tekstów
+1959-18279 ~ Dytyramb. Tłum. T. Bocheński. Pożegnanie Hektora z Andromachą. Tłum. A. A. Cesarz. Kam. 22:3.
+   T=Dytyramb ¦ R=Tłum. ¦ W=T. Bocheński ¦ R=Tłum. ¦ W=A. A. Cesarz ¦ C=Kam. ¦ N=22:3
+1959-18289 ~ Zob.  2901 Falkowski Z.: Przede wszystkim Sienkiewicz.
+   T=Zob.  2901 Falkowski Z.: Przede wszystkim Sienkiewicz
+1959-18300 ~ Luliński D. Tryb.L. 266:1 r Wagner F. Tyg.zach. 41:5.
+   T=Luliński D. Tryb.L. 266:1 r Wagner F. ¦ C=Tyg.zach. ¦ N=41:5
+1959-18305 ~ Zwei Worte tóten. [Greń Zj strum. Z.lit. 28:11.
+   T=Zwei Worte tóten ¦ Z=[Greń Zj strum. Z.lit. 28:11.
+1959-18307 ~ Till Eulenspiegel. Wyd. 1. Wybrała i oprao. M. Małecka. W-wa, PZWS, ss. 18.
+   T=Till Eulenspiegel ¦ E=Wyd. 1. ¦ T=Wybrała i oprao. M. Małecka ¦ M=W-wa ¦ P=PZWS ¦ F=ss. 18
+1959-18313 ~ Para małżonków opowiada kawał. Tłum. J. Friihling. A/agUyg. 2:4—5
+   T=Para małżonków opowiada kawał ¦ R=Tłum. ¦ W=J. Friihling ¦ N=2:4—5
+1959-18315 ~ Tłum. Z. Rybicka: Brat Gabiliana. Tryb.rob. 146:6J Opowiadania meksykańskie. [Z tego cyklu:] Podróż na błękitnym łabędziu. Zwierc. 17:5,14 [z notjj Rozmowa podczas deszczu. Zwierc. 37:5—6 J Ton ta. Tryb.rob. 236:6.
+   R=Tłum. ¦ W=Z. Rybicka ¦ C=Zwierc. ¦ N=17:5,14 ¦ Z=[z notjj Rozmowa podczas …ta. Tryb.rob. 236:6.
+1959-18319 ~ Nad dalekim cichym fiordem. Tłum. J. Mortk o wieżowa. Ilustr. L. Maciąg. W-wa, NK, wyd. 2 powojenne, ss. 140.
+   T=Nad dalekim cichym fiordem ¦ R=Tłum. ¦ W=J. Mortk ¦ R=Ilustr. ¦ W=L. Maciąg ¦ M=W-wa ¦ P=NK, wyd. 2 powojenne ¦ F=ss. 140
+1959-18320 ~ . . .A lasy wiecznie śpiewają. [Pow.]. Wyd. 2 [powojenne]. Tłum. H. Goldmann. Pozn.,
+   T=A lasy wiecznie śpiewają ¦ Z=[Pow.] ¦ E=Wyd. 2 ¦ Z=[powojenne] ¦ R=Tłum. ¦ W=H. Goldmann
+1959-18320-1 ~ 4947. [Kowalkowski A.] Al.K. Progr. T. Ziemi Pom. (Bydg.)
+   T=[Kowalkowski A.] Al.K. Progr. T. Ziemi Pom. (Bydg.)
+1959-18322-1 ~ 4948. Furia. [Lovell J.l (t.k.). Ż.lit, 43:10
+   T=Furia ¦ Z=[Lovell J.l (t.k.). Ż.lit, 43:10
+1959-18323 ~ Latające talerze lądują na ziemi. Teuschert J.l ,,Wędrowne ptaki” i ,,Latające talerze . Tłum. A. Kowalkowski. Progr.T. Ziemi Pom. (Bydg.) 15 [fragm.art.]
+   T=Latające talerze lądują n…i ,,Latające talerze ¦ R=Tłum. ¦ W=A. Kowalkowski ¦ Z=[fragm.art.]
+1959-18324 ~ Weisenborn G.: Słowo od autora. Progi. T. Ziemi Pom. (Bydg.) 15 [z fot.]
+   A=Weisenborn G. ¦ T=Słowo od autora. Progi. T. Ziemi Pom. (Bydg.) 15 ¦ Z=[z fot.]
+1959-18327-1 ~ WIECHERT ERNST
+   T=WIECHERT ERNST
+1959-18328 ~ ; Warmia i Maz. 1—4.
+   T=Warmia i Maz. 1—4
+1959-18328-1 ~ 4951. Aurich P.: Polnische ,,Entdeckung” des „Masuren-Dichters’* E.W. Der Wegweiser r. 12. s. 89 [Bibliogr. dt. Ztschr.}
+   A=Aurich P. ¦ T=Polnische ,,Entdeckung” d… Der Wegweiser r. 12 ¦ N=s. 89 ¦ Z=[Bibliogr. dt. Ztschr.}
+1959-18337-1 ~ ZILLIC1I HEINRICH
+   T=ZILLIC1I HEINRICH
+1959-18337-3 ~ ZWEIG ARNOLD
+   T=ZWEIG ARNOLD
+1959-18337-5 ~ NORWESKA  WP, ss. 353. Ser. Dzieł Pisarzy Skandynawskich. [Cz. 1 trylogii
+   T=NORWESKA  WP ¦ N=ss. 353 ¦ Z=[Cz. 1 trylogii
+1959-18348 ~ Zaczarowana kreda. Wyd. 1. Spolszczył J. Giebułtowicz. Uustr. H. i G. Rechowiczowie. W-wa, NK, ss. 118
+   T=Zaczarowana kreda ¦ E=Wyd. 1. ¦ T=Spolszczył J. Giebułtowicz. Uustr. H. i G. Rechowiczowie ¦ M=W-wa ¦ P=NK ¦ F=ss. 118
+1959-18351 ~ Fruhling J.: H.I. w walce o prawdę.
+   A=Fruhling J. ¦ T=H.I. w walce o prawdę
+1959-18355 ~ Szams i Togra. Machalski F. Zesz* n. UJ 21 Pr.hist
+   T=Szams i Togra. Machalski F. Zesz* n. UJ 21 Pr.hist
+1959-18357 ~ The history of the worldcon-queror. Tłum. J.A.Boyle. Cambridge 1958. Składanek B. PrzegLorient* 1:64—5.
+   T=The history of the worldcon-queror ¦ R=Tłum. ¦ W=J.A.Boyle ¦ A=Składanek B. ¦ C=PrzegLorient* ¦ N=1:64—5
+1959-18359 ~ Giebułtowicz J.: ,,Hosmersholm” na tle twórczości H.I. Progr* T. Bogusławskiego (Kai.)
+   A=Giebułtowicz J. ¦ T=Hosmersholm” na tle twórc…ogusławskiego (Kai.)
+1959-18363 ~ Reo.t.zob. 5619, 5685, 5768.  UNDSET SIGRID
+   T=Reo.t.zob. 5619, 5685, 5768.  UNDSET SIGRID
+1959-18369 ~ Gennati Ata i: Nima zęndegani va atar-e u az. • . Teheran 1955.
+   T=Gennati Ata i: Nima zęnde…az. • . Teheran 1955
+1959-18371 ~ Ru baj a ty. Spolszczył K. A. Jaworski. Kam* 7:5.   VALLEJOCESAR kielich . . . Tłum. I.Niemojowski. Nowa Kult*
+   T=Ru baj a ty. Spolszczył K. A. Jaworski ¦ C=Kam* ¦ N=7:5
+1959-18372 ~ Hiszpanio, oddal ode mnie ten [z not.].  LITERA TURA PORTUGALSKA  ALCOFORADO MARIANA EęA DE QUEIROZ JOSE MARIA
+   T=Hiszpanio, oddal ode mnie…E QUEIROZ JOSE MARIA
+1959-18373 ~ Listy miłosne. Tłum, [z franc.] i wstęp 4975. P: Słodki cud. Tłum. W. Truszkowski.  S. Przybyszewski. Ilustr. A. Trój anowska. W-wa, PIW, wyd. 1, ss.68. [Ser. Jednorożca.] —
+   T=Listy miłosne. Tłum, [z franc.] i wstęp 4975. P: Słodki cud ¦ R=Tłum. ¦ W=W. Truszkowski ¦ R=Ilustr. ¦ W=A. Trój ¦ M=W-wa ¦ P=PIW ¦ E=wyd. 1 ¦ F=ss.68 ¦ Z=[Ser. Jednorożca.]
+1959-18384 ~ Leopold W. Polit
+   T=Leopold W. Polit
+1959-18387-2 ~ MACHADO DE ASSIS JOAQUIM MARIA
+   T=MACHADO DE ASSIS JOAQUIM MARIA
+1959-18387-3 ~ 4976. Dom Casmurro. [Pow.J. Wyd. 1. Tłum. J. Wrzoskowa. W-wa, PIW, ss. 299.  A RUMUŃSKA  CARAGIALE ION LUCA
+   T=Dom Casmurro ¦ Z=[Pow.J. Wyd. 1. Tłum. J. Wrzoskowa. W-wa, PIW, ss. 299.
+1959-18391 ~ Bunt. Tłum. R». Florans. W-wa, Czyt., wyd. 1, ss. 501.
+   T=Bunt. Tłum. R». Florans ¦ M=W-wa ¦ P=Czyt. ¦ E=wyd. 1 ¦ F=ss. 501
+1959-18394 ~ Żelazne wrota na Dunaju i inne opowiadania. Wyd. ]. Tłum, i wstęp J. Wrzoskowa. Ilustr. J. Treutler W-wa, NK, ss. 142.  LITERATURA STAROSŁOWIAŃSKA  ŻYWOTY KONSTANTYNA I METODEGO
+   T=Żelazne wrota na Dunaju i inne opowiadania. Wyd. ] ¦ R=Tłum, i wstęp ¦ W=J. Wrzoskowa ¦ R=Ilustr. ¦ W=J. Treutler ¦ M=W-wa ¦ P=NK ¦ F=ss. 142
+1959-18395 ~ Żywoty Konstantyna i Metodego. Obszerne. Wyd. 1. Tłum., wstęp i objaśn., dod. zrekonstruowanych tekstów staro-cerkiewno-
+   T=Żywoty Konstantyna i Metodego. Obszerne ¦ E=Wyd. 1. ¦ T=Tłum., wstęp i objaśn., d…tów staro-cerkiewno-
+1959-18398 ~ Kraksa. Historia jeszcze możliwa.  słów.: T. Lehr-Spławiński. Indeks wyrazów staro-cerkiewno-słow. J. Zamoścmska-Kucałowa.  Pozn., Inst, Zach., ss. XL, 152. Bibl. Tekstów Hist.,4
+   T=Kraksa. Historia jeszcze … Zamoścmska-Kucałowa ¦ M=Pozn. ¦ P=Inst, Zach. ¦ F=ss. XL, 152.
+1959-18400-1 ~ Wyd. 1. Tłum. A. Wirtli. Ilustr. G. Rechowicz. W-wa, PIW, ss. 83. Ser. Jednorożca.
+   T=Wyd. 1 ¦ R=Tłum. ¦ W=A. Wirtli ¦ R=Ilustr. ¦ W=G. Rechowicz ¦ M=W-wa ¦ P=PIW ¦ F=ss. 83
+1959-18403 ~ Sędzia   i jego kat. Dum. T. Jętkiewicz. Dookoła świata 293:5—17
+   T=Sędzia   i jego kat. Dum. T. Jętkiewicz ¦ C=Dookoła świata ¦ N=293:5—17
+1959-18410 ~ [Kwiecińska Z.] (z), Tryb.L, 42:8
+   T=[Kwiecińska Z.] (z) ¦ C=Tryb.L ¦ N=42:8
+1959-18414 ~ Ukleja J.: D. w Polsce. Gł.szczec, 116 DocLlit.
+   A=Ukleja J. ¦ T=D. w Polsce. Gł.szczec, 116 DocLlit
+1959-18432-2 ~ Wojdarski B. Spójrz, 87[89]:3
+   T=Wojdarski B. Spójrz, 87[89]:3
+1959-18435 ~ Romulus Wielki. Kelera J. Progr.T. Rozm. (WrocL) 1958/59
+   T=Romulus Wielki. Kelera J. Progr.T. Rozm. (WrocL) 1958/59
+1959-18436 ~ Pianko G. Meander 6:304^-7
+   A=Pianko G. ¦ C=Meander ¦ N=6:304
+1959-18440 ~ Rec.t. i tel. in. sztuk zob. 5607 , 568 5, 5697, 5828.
+   T=Rec.t. i tel. in. sztuk zob. 5607 , 568 5, 5697, 5828
+1959-18445 ~ Santa Cruz. Rec.tel.zob. 5828.
+   T=Santa Cruz. Rec.tel.zob. 5828
+1959-18452 ~ [Natanson W.] W.N.: Redaktor W.W. w Polsce. Twórcz. 6:182—3 [o rep. W.W. z Pol.].
+   A=[Natanson W.] W.N. ¦ T=Redaktor W.W. w Polsce ¦ C=Twórcz. ¦ N=6:182—3 ¦ Z=[o rep. W.W. z Pol.]
+1959-18459 ~ Legendy Chrystusowe. Tłum. M. Zarę-  bina. Oprac. graf. T. Michaluk . W-wa, Pax, wyd. 1, ss. 199
+   T=Legendy Chrystusowe. Tłum. M. Zarę-  bina ¦ R=Oprac. graf. ¦ W=T. Michaluk ¦ M=W-wa ¦ P=Pax ¦ E=wyd. 1 ¦ F=ss. 199
+1959-18474 ~ Loewenthal R.: The Turkic languages and literatures of Central Asia. A bibliography. Sf — Gravenhage 1957.
+   A=Loewenthal R. ¦ T=The Turkic languages and …Sf — Gravenhage 1957
+1959-18483 ~ Nowa Kult*: Tłum. M. Łabęcka-Koecherowa: Baju baj ... Kapryśna w tym roku pogoda..., 3:1, 5
+   T=Nowa Kult ¦ R=Tłum. ¦ W=M. Łabęcka-Koecherowa ¦ N=3:1, 5
+1959-18505 ~ Seres J.: Pisarze ludowi, chłopi, inteligencja. Zesz. teor
+   A=Seres J. ¦ T=Pisarze ludowi, chłopi, inteligencja. Zesz. teor
+1959-18507 ~ Sóter I.: Wokół problemu pisarzy ludowych na Węgrzech. Zes z.teor
+   A=Sóter I. ¦ T=Wokół problemu pisarzy ludowych na Węgrzech. Zes z.teor
+1959-18509 ~ Tóth D.: Problemy historii literatury na Węgrzech. Zesz. teor
+   A=Tóth D. ¦ T=Problemy historii literatury na Węgrzech. Zesz. teor
+1959-18514 ~ ; Ż.lit. 36.T1 [za r. 1959
+   T=Ż.lit. 36.T1 ¦ Z=[za r. 1959
+1959-18517 ~ Ballady siedmiogrodzkie. Wyd. 1. Tłum, z rum. i węg., oprać., wstęp i koment. L. Kaltenbergh. Oprać, ^af. R. Osadczy. W-wa, LSW, ss. 149.
+   T=Ballady siedmiogrodzkie ¦ E=Wyd. 1. ¦ T=Tłum, z rum. i węg., opra…rać, ^af. R. Osadczy ¦ M=W-wa ¦ P=LSW ¦ F=ss. 149
+1959-18520 ~ Niki. Z przedm. G. Herling-Grudziń-skiego. [Pow.]. Paryż, Inst. Lit., ss. 93. Bibl. Kultury, 47. [IB].
+   T=Niki. Z przedm. G. Herling-Grudziń-skiego ¦ Z=[Pow.] ¦ M=Paryż ¦ P=Inst. Lit. ¦ F=ss. 93 ¦ Z=[IB]
+1959-18521 ~ Jaskółczy dom. Tłum. S. Średnicki. Ilustr. L. Csajaghy. Budapeszt, 1958 [właśc. 1959] Corvina, k. 16 nlb. [/B].
+   T=Jaskółczy dom ¦ R=Tłum. ¦ W=S. Średnicki ¦ R=Ilustr. ¦ W=L. Csajaghy ¦ M=Budapeszt ¦ D=1958 ¦ Z=[/B]
+1959-18527 ~ Panie profesorze... [ Fan Ar tir kArem]. Wyd. ]. Tłum. E.M. Sperlingowa. Illes E.: Ka-rinthy 1888—1938.[Posłowie]. Ilustr. J. Wilkoń. W-wa, NK, ss. 113.
+   T=Panie profesorze... [ Fan Ar tir kArem]. Wyd. ] ¦ R=Tłum. ¦ W=E.M. Sperlingowa ¦ R=Ilustr. ¦ W=J. Wilkoń ¦ M=W-wa ¦ P=NK ¦ F=ss. 113
+1959-18529 ~ Eureka. Tłum. [L. Beck] Sk. Karuz. 4:6
+   T=Eureka. Tłum. [L. Beck] Sk. ¦ C=Karuz. ¦ N=4:6
+1959-18534 ~ Tik-tak. Tłum. S. Średnicki. Ilustr. A.F
+   T=Tik-tak ¦ R=Tłum. ¦ W=S. Średnicki
+1959-18536 ~ Tłum. M. Jachimowicz: Akord zamykający. Odra 35:6} Marc Chagall. Nasz Znak 2/3:11— 2,* Na zakręcie. Odra 35:6 [z not.  tłum.].
+   R=Tłum. ¦ W=M. Jachimowicz ¦ C=Odra ¦ N=35:6 ¦ Z=[z not.  tłum.]
+1959-18537 ~ Uparciuszek. Fłum. M. Wisłowska. Ilustr. L.Csajńghy. Budapeszt, Corvina, k. 16. nlb. [/B].
+   T=Uparciuszek. Fłum. M. Wisłowska ¦ R=Ilustr. ¦ W=L.Csajńghy ¦ Z=[/B]
+1959-18546 ~ La commedia delParte. Storia e testo a cura di V. Pandolfi. Firenze T. 1—2: 1957, T. 3—4: 1958.
+   T=La commedia delParte. Sto…e T. 1—2: 1957, T. 3 ¦ N=4: 1958
+1959-18548 ~ fenenti A.: II senso della morte e 1 amore della vita nel Rinascimento (Francie e Italia). 1957.
+   T=fenenti A.: II senso dell…ncie e Italia). 1957
+1959-18552 ~ Włoskie nagrody literackie. Ż.lik 11:11 [not.]
+   T=Włoskie nagrody literackie. Ż.lik ¦ N=11:11 ¦ Z=[not.]
+1959-18558 ~ Innamorati G.: Tradizione e invenzione
+   A=Innamorati G. ¦ T=Tradizione e invenzione
+1959-18558-1 ~ 5043. P: Statystyka w monarchii austro--węgierskiej. 1’łum. J. Szauder. Prawo i Z. 13:8.
+   T=Statystyka w monarchii au…j. 1’łum. J. Szauder ¦ C=Prawo i Z. ¦ N=13:8
+1959-18560-1 ~ SZEPES MARIA
+   T=SZEPES MARIA
+1959-18560-4 ~ 5048. W: Gdzie znaleźć można pięć bram siostro miła? I łum. W. Wirpsza. Wiatr. 11:1
+   T=Gdzie znaleźć można pięć …a? I łum. W. Wirpsza ¦ C=Wiatr. ¦ N=11:1
+1959-18561 ~ Przez most . . . Tłum. Thanh-Le. Tryb.lit. 17:2
+   T=Przez most . . . Tłum. Thanh-Le. ¦ C=Tryb.lit. ¦ N=17:2
+1959-18564 ~ Niebo z kamienia. Wyd. 1. Tłum. Z. Ernst. Ilustr. autora. W-wa, NK, ss. 199.
+   T=Niebo z kamienia ¦ E=Wyd. 1. ¦ R=Tłum. ¦ W=Z. Ernst ¦ M=W-wa ¦ P=NK ¦ F=ss. 199
+1959-18569 ~ Pamiętniki. [Fragm.:] 4rg. 28:6—7
+   T=Pamiętniki. [Fragm.:] 4rg ¦ N=28:6—7
+1959-18570 ~ ; Tyg.zach. 19—34 [sprost. red., 35:7].
+   T=Tyg.zach. 19—34 ¦ Z=[sprost. red., 35:7]
+1959-18571 ~ Niebo i ziemia. [Pow.]. Wyd. 1. Tłum, [z franc.] S. Zgórska. W-wa, Pax, ss.466
+   T=Niebo i ziemia ¦ Z=[Pow.] ¦ E=Wyd. 1. ¦ T=Tłum, [z franc.] S. Zgórska ¦ M=W-wa ¦ P=Pax ¦ F=ss.466
+1959-18575 ~ Boska komedia. Tłum. E. Porębowicz. Wstęp i red. M. Brahmer. Przyp. J. Gałuszka. W-wa, PIW, wyd. 1, ss.618, tabl. 4, portr. 1, bibliogr. Bibl. Poezji i Prozy.
+   T=Boska komedia ¦ R=Tłum. ¦ W=E. Porębowicz ¦ R=Wstęp i red. ¦ W=M. Brahmer ¦ M=W-wa ¦ P=PIW ¦ E=wyd. 1 ¦ F=ss.618, tabl. 4, portr. 1, bibliogr.
+1959-18588 ~ Brahmer M. Progr. T* im*Żeromskiego (Radom)
+   T=Brahmer M. Progr. T* im*Żeromskiego (Radom)
+1959-18590 ~ Rec.t.sztuk zob. 5626, 5628, 5633, 5685.
+   T=Rec.t.sztuk zob. 5626, 5628, 5633, 5685
+1959-18591 ~ Brahmer M. Progr.T*Dramat* (W-wa) [z portr.]
+   T=Brahmer M. Progr.T*Dramat* (W-wa) ¦ Z=[z portr.]
+1959-18598 ~ Pan X . . . Przekr* 719:14.
+   T=Pan X . . . ¦ C=Przekr* ¦ N=719:14
+1959-18600 ~ Wybór. Tłum. J. Ple-ziowa. Wybór i przyp. M. Plezia. W-wa 1955.
+   T=Wybór ¦ R=Tłum. ¦ W=J. Ple-ziowa ¦ M=W-wa ¦ D=1955
+1959-18601 ~ Plezia M. Aus der altertums* Arbeit Volkspolens s. 91— 8.
+   T=Plezia M. Aus der altertums* Arbeit Volkspolens ¦ N=s. 91— 8
+1959-18602 ~ Kwiatki świętego Franciszka z Asyżu. Wyd. 2 [powojenne]. Tłum, i wstęp: L. Staff. Oprać, graf. A. Kilian. W-wa, Pax, ss. 385, tabl. 12.
+   T=Kwiatki świętego Franciszka z Asyżu ¦ E=Wyd. 2 ¦ Z=[powojenne] ¦ R=Tłum, i wstęp ¦ W=L. Staff ¦ M=W-wa ¦ P=Pax ¦ F=ss. 385, tabl. 12
+1959-18604 ~ Maneli M. N.M
+   T=Maneli M. N.M
+1959-18605 ~ niezrozumiany teoretyk polityki. Prawo i Z* 14, 16, 19, 21 [z portr.].
+   T=niezrozumiany teoretyk polityki. Prawo i Z* 14, 16, 19, 21 ¦ Z=[z portr.]
+1959-18607 ~ ; Przekr. 760-766/768 [z not.
+   T=Przekr. 760-766/768 ¦ Z=[z not.
+1959-18622 ~ Opowiadania rzymskie. [Kasiński W.J.] W.J.K. Ź. i Myil 7/8: 117—9
+   T=Opowiadania rzymskie. [Kasiński W.J.] W.J.K. Ź. i Myil ¦ N=7/8: 117—9
+1959-18630 ~ Tłum. Z. Ern stów a: Podbój piątej C. Nowa Wieś (Dod.) 8:1,3
+   R=Tłum. ¦ W=Z. Ern ¦ C=Nowa Wieś (Dod.) ¦ N=8:1,3
+1959-18641 ~ Ściegienny A. ŻJtalol* 48[45]:4
+   T=Ściegienny A. ŻJtalol* 48[45]:4
+1959-18648 ~ WS. Znak 60:802-5.
+   T=WS. ¦ C=Znak ¦ N=60:802-5
+1959-18650 ~ Wietrzna Góra (List do Dionizego da Borgo San Sepolcro, 1336. De rebus Familia-ribus l.IV, epist. 1). Tłum. J. Parandowski. Źródła do Dziej* Kult* fiz* [2] :3—9 [z portr.].
+   T=Wietrzna Góra (List do Di…ibus l.IV, epist. 1) ¦ R=Tłum. ¦ W=J. Parandowski ¦ Z=[z portr.]
+1959-18651 ~ Opera quae extant omnia . • • [Fragm.]. Tłum. K. Augustyniak. Źródła do Dziej* Kult* fiz* [2] :60—9 [z not. biogr.].
+   T=Opera quae extant omnia . ¦ Z=[Fragm.] ¦ R=Tłum. ¦ W=K. Augustyniak ¦ Z=[z not. biogr.]
+1959-18662 ~ ; Spójrz* 88[90]:3
+   T=Spójrz* 88[90]:3
+1959-18684 ~ O wychowaniu dzieci. [Fragm.]. Tłum, z niem. K. Łebkowski. Źródła do Dziej* Kult* fiz* [2]:23—59 [z not. biogr.].
+   T=O wychowaniu dzieci. [Fra…Kult* fiz* [2]:23—59 ¦ Z=[z not. biogr.]
+1959-18685 ~ Tłum. M. Orzechowska: Kochanka Grami ^iy. Panor* (Dod.) 28:2, 4
+   R=Tłum. ¦ W=M. Orzechowska ¦ C=Panor* (Dod.) ¦ N=28:2, 4
+1959-18691 ~ Książeczki rozkoszne o poczciwym wychowaniu dziatek. [Fragm.]. Tłum. M. Kwiatkowski. ŹródŁa do Dziej* Kult* fiz* [2]: 10—22 [z not. biog*.].
+   T=Książeczki rozkoszne o poczciwym wychowaniu dziatek ¦ Z=[Fragm.] ¦ R=Tłum. ¦ W=M. Kwiatkowski ¦ Z=[z not. biog*.]
+1959-18695 ~ Literatura Radziecka (Moskwa) nr 1—12 [zawiera: przekł. z lit. radź, oraz art. krytyków i historyków lit. radź. dot. nast. pisarzy: M. Au&zoy, G. Baklanov, V. Berestov, M. Birze, P. Bronka, A. Ćakovskij, E. DoroS, K. Fedin, N. Gogol, M. Gor*kij, D. Granin, N. Gri-baÓev, Ch. Guljam, L. Gulyga, M. Ibrahimov, M. Il*in, I. Il*inskij A. Ivanov, 1. Izjurov, B. JampoFskij, Ju. Janovs’kyjr A. Kalinin, Ju. Kapusto, A. Kazancev, V. Koćetov, A. Kopt-jaeva, B. Kostjukovskij, D. Kovalov, V. Koźev-nikov, Ju. Krymov, L. Lichodeev, P. Luknickij, E. Machtum-Kuli, A. Marjamoy, K. Nikitin, P. Nilin, I. Osipov, V. Panova, B. Pasternak, K. Paustovskij, P. Pavlenko, E. Permjak, O. Pi-sarżevskij, N. Pogodin, R. Pogodin, B. Polevoj, S. RaŚidoy, V. Rozoy, A. Saar, N. Safarov, A. Sera£imovió, S. Smirnov, Ju. Smolyć, A. Sarov, E. Śeveleva, M. Solochov, N. Tarasenkoya, L.N. Tołstoj, A. Tverskoj, S. Vinogradskaja, A. Zlobin, M. Zestev].
+   T=Literatura Radziecka (Moskwa) ¦ N=nr 1—12 ¦ Z=[zawiera: przekł. z lit. …. Zlobin, M. Zestev]
+1959-18704 ~ ; Losicki A. G.pozn. 249:3: [Madany E.] (em). Tryb.Uu 7:2
+   T=Losicki A. G.pozn. 249:3: [Madany E.] (em). Tryb.Uu ¦ N=7:2
+1959-18709 ~ Jakimenko A.G.: Besedy o sovetskoj literaturę: Vo vremja vojny. Jęz.ros. 2:8—12, O poslevoennoj literaturę, 3:5—11
+   A=Jakimenko A.G. ¦ T=Besedy o sovetskoj litera…levoennoj literaturę ¦ N=3:5—11
+1959-18712 ~ ; Spójrz. 93 [95]:3
+   T=Spójrz. 93 [95]:3
+1959-18714 ~ [Nowakowski R.] (r.n.): Liryka a ,,zimna wojna*. Asie-jew przeciw rzemieślnikom w poezji. ŁliU 51:11
+   A=[Nowakowski R.] (r.n.) ¦ T=Liryka a ,,zimna wojna*. …nikom w poezji. ŁliU ¦ N=51:11
+1959-18716 ~ Pisarze radzieccy o literaturze (Odpowiedzi na ankietę ,,Nowej Kultury**)* W. Inber, L. Martynow, W. Niekrasow. Nowa Kulu 45:3
+   T=Pisarze radzieccy o liter…rtynow, W. Niekrasow ¦ C=Nowa Kulu ¦ N=45:3
+1959-18717 ~ Stawiński J.: O prawdziwe kryteria literatury socjalistycznej. PoliU 2:4
+   A=Stawiński J. ¦ T=O prawdziwe kryteria literatury socjalistycznej. PoliU ¦ N=2:4
+1959-18718 ~ Zagórska M.: Współczesna dramaturgia radziecka.  Progr. T. im. Mickiewicza (Częst.).
+   A=Zagórska M. ¦ T=Współczesna dramaturgia r…Mickiewicza (Częst.)
+1959-18719 ~ Russkaja literatura. Wypisy dla kl. 9. [Autorzy!: W. Gałecki i in. Wyd. 10. W-wa 1960 [wlaśc.] 1959, PZWS, ss. 194. Druk, z matryc wyd. 9.
+   T=Russkaja literatura. Wypisy dla kl. 9 ¦ Z=[Autorzy!: W. Gałecki i in. ¦ E=Wyd. 10. ¦ M=W-wa ¦ D=1960
+1959-18720 ~ Russkaja literatura. Wypisy dla kl. 11. [Autorzy]: W. Gałecki i in. Wyd. 11 popr. i uzup. W-wa 1960 [właśo.] 1959, PZWS, ss. 251, 1 nlb. Druk, z matryc wyd. 10.
+   T=Russkaja literatura. Wypi…zy]: W. Gałecki i in ¦ E=Wyd. 11 popr. i uzup. ¦ M=W-wa ¦ D=1960
+1959-18726 ~ /Kaltenbergh L.: Żywe regiony. Przyjaźń 26:9 [regionalizm w lit. radź.]
+   T=/Kaltenbergh L.: Żywe regiony ¦ C=Przyjaźń ¦ N=26:9 ¦ Z=[regionalizm w lit. radź.]
+1959-18728 ~ Zaborska A>: 42-a rocznicą wielkiej Rewolucji Październikowej (Literatura piękna). Pr.świetL 9:39—44 [mat.bibliogr.]
+   T=Zaborska A>: 42-a rocznic… (Literatura piękna) ¦ C=Pr.świetL ¦ N=9:39—44 ¦ Z=[mat.bibliogr.]
+1959-18731 ~ Nowiny radzieckie. Nowa Kult. 1-22, 26-51 52
+   T=Nowiny radzieckie. Nowa Kult. 1-22, 26-51 52
+1959-18733 ~ śliwowski R-: Z radzieckiej prasy literackiej. Twdrcz. 4:150—3, 6:166—9
+   T=śliwowski R-: Z radzieckiej prasy literackiej ¦ C=Twdrcz. ¦ N=4:150—3 ¦ N=6:166—9
+1959-18764 ~ Kirsanow S. Zesz.teor
+   T=Kirsanow S. Zesz.teor
+1959-18769 ~ Kru6kovskij L.: Mnogoobrazie i edinstvo. inostrannaja literatura (ros.) 8:177—80 [//?]• —
+   T=Kru6kovskij L.: Mnogoobra…ja literatura (ros.) ¦ N=8:177—80
+1959-18773 ~ ; Zesz.teor
+   T=Zesz.teor
+1959-18775 ~ ,,Polityka”: Impresje pozjazdowe. PoliU 24:1—2 [wywiad z Z. Fedeckim]
+   T=Polityka”: Impresje pozjazdowe. PoliU ¦ N=24:1—2 ¦ Z=[wywiad z Z. Fedeckim]
+1959-18779 ~ Riurikow B. Zesz.teor
+   T=Riurikow B. Zesz.teor
+1959-18785 ~ ; Zesz.teor
+   T=Zesz.teor
+1959-18794 ~ Bajki ludów nadbałtyckich. Wyd. 2. Tłum, z ros. J. Kopeć, [lustr. J. Makowski. W-wa, NK, ss. 184, tabl. 4.
+   T=Bajki ludów nadbałtyckich ¦ E=Wyd. 2. ¦ T=Tłum, z ros. J. Kopeć ¦ Z=[lustr. J. Makowski. W-wa, NK, ss. 184, tabl. 4.
+1959-18795 ~ Myśliwy Charibu. Baśnie wschodnie. Zebrał i oprać. A. Brindarow. Wyd. 3. Tłum, z ros. H. Powiadowska-Kowalewska. Ilustr. J. Skarżyński. W-wa, NK, ss. 130.
+   T=Myśliwy Charibu. Baśnie w… oprać. A. Brindarow ¦ E=Wyd. 3. ¦ T=Tłum, z ros. H. Powiadowska-Kowalewska ¦ R=Ilustr. ¦ W=J. Skarżyński ¦ M=W-wa ¦ P=NK ¦ F=ss. 130
+1959-18796 ~ Na radzieckiej estradzie. Materiały dla amatorskich zespołów i grup artystycznych. Tłum., wstęp i uwagi poi. W-wa, ss. 48, nuty. TPPR.  Od redakcji
+   T=Na radzieckiej estradzie.…., wstęp i uwagi poi ¦ M=W-wa ¦ F=ss. 48, nuty.
+1959-18797 ~ [Utwory antorów:] M. Aliger, M. Artisz-czew, W. Bachnow, M. Czerwiński, W. Gałkowski, M, Gindin, W. Iwanow, A. Karasiew, J. Kostiukowski, M. Lewitin, L. Łagin, W. Majakowski, L. Martynow, W. Mass, & Narinian, S. Rewzin, G. Rjabkin, R. Rożdiestwienski, M. Rylenkow, K. Ryżów, J. Utkin, N. Wiediszew, [Tłumacze:] Z.J. Bolek, W. Boruński, A« Cesarz, W. Dąbrowski, W. Grodzieńska. L. Lewin, T. Motylski, J. Putrament, A. Stern, J. Szymański, Cz. Tarczyński, A. Ważyk
+   T=[Utwory antorów:] M. Alig…Tarczyński, A. Ważyk
+1959-18798 ~ Z ludowego humoru ukraińskiego
+   T=Z ludowego humoru ukraińskiego

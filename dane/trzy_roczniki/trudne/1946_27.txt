@@ -1,0 +1,460 @@
+1946-30513 ~ Wie-szok H.
+   A=Wie-szok H.
+1946-30514 ~ ; Przyjaźń jest twórcza.  Fontanna Bakczyseraju [Bachćiseraj-skij fon tan]
+   T=Przyjaźń jest twórcza.  Fontanna Bakczyseraju ¦ Z=[Bachćiseraj-skij fon tan]
+1946-30516 ~ Omów, i
+   T=Omów, i
+1946-30521 ~ [Szczepański Jan Alfred] (jaszcz): Ważny fakt kulturalny. Dz. PoJ. nr 102 s. 4 [o tłumaczeniach J. Tuwima z jęz. rosyjskiego]
+   A=[Szczepański Jan Alfred] (jaszcz) ¦ T=Ważny fakt kulturalny. Dz. PoJ. ¦ N=nr 102 s. 4 ¦ Z=[o tłumaczeniach J. Tuwima z jęz. rosyjskiego]
+1946-30525 ~ Zob. 3315 Zukovskij Va-silij A.: Do umarłego (Pamięci Aleksandra Puskina). [W.].  RACHMANOY L. [PAXMAH0B JL]  Zob. 6353 Gomolicki Leon: Nad czym pracują pisarze radzieccy.  RUBINSTEIN [PyBHHCTEHH]  Szlak samurajów’ [Tropa Samuraev]
+   Z=[Tropa Samuraev] ¦ T=Zukovskij Va-silij A.: Do…H]  Szlak samurajów’
+1946-30538 ~ Rec. f.: Promiński Marian: Odrodź. nr 9 s. 10 Kronika filmowa.  Dni i noce [Dni i noći]
+   T=Rec. f. ¦ C=Promiński Marian: Odrodź. ¦ N=nr 9 s. 10
+1946-30549 ~ Omów, i
+   T=Omów, i
+1946-30555 ~ Mikołaj Tichonow — bojownik i poeta. Dz. Poiesz. nr 20 s. 2
+   T=Mikołaj Tichonow — bojownik i poeta. Dz. Poiesz ¦ N=nr 20 s. 2
+1946-30558 ~ PRUTKOY KOZ’MA  TOŁSTOJ AŁEKSEJ N. [TOJICTOtt AJIEKCEfl H.]
+   T=PRUTKOY KOZ’MA  TOŁSTOJ AŁEKSEJ N. ¦ Z=[TOJICTOtt AJIEKCEfl H.]
+1946-30566 ~ ; z fot.]. Rubach Ludomir: Lew Niko-łajewicz Tołstoj (W 36 rocznicę zgonu). Przyjaźń nr 10 s. 8 —9 [z portr. L. T. wykonanym przez Iwana Kramskiego]. Zob. 682 Gerhard Jan: Główna kwatera. [Fragm.:] W oczach Niemców (Pamięci Lwa Tołstoja). [P.].  Anna Karenina
+   T=z fot.]. Rubach Ludomir: …W 36 rocznicę zgonu) ¦ C=Przyjaźń ¦ N=nr 10 s. 8 —9 ¦ Z=[z portr. L. T. wykonanym… Lwa Tołstoja). [P.]
+1946-30571 ~ Omów, i
+   T=Omów, i
+1946-30582 ~ Poezja polska w przekładzie rosyjskim. Tryb. Rob. nr 13 s. 5  Wielbiciel Polski. Pol. Zbrój, nr 14 s. 4.
+   T=Poezja polska w przekładz…5  Wielbiciel Polski ¦ C=Pol. Zbrój ¦ N=nr 14 s. 4
+1946-30593 ~ 60-lecie towarzystwa teatralnego. IPoln. nr 79 s. 3
+   T=60-lecie towarzystwa teatralnego. IPoln ¦ N=nr 79 s. 3
+1946-30601 ~ ; sprostowanie w nrze 3 s. 69], —
+   T=sprostowanie w nrze 3 ¦ N=s. 69
+1946-30623 ~ Zarzecki Włodzimierz: Artystyczny Teatr Stanisławskiego w Moskwie. Rob. Poni. nr 72 s. 4
+   A=Zarzecki Włodzimierz ¦ T=Artystyczny Teatr Stanisławskiego w Moskwie. Rob. Poni ¦ N=nr 72 s. 4
+1946-30630 ~ Teatr im. W achtangowa. Simonow' Ruben: Teatr im. Wachtangowa. Woln. nr 281 s. 4.
+   T=Teatr im. W achtangowa. S…eatr im. Wachtangowa ¦ C=Woln. ¦ N=nr 281 s. 4
+1946-30639 ~ Ree.: Pasynkow M.: Piewca Białorusi. Woln. nr 237 s. 4 [z fot. J. K.].
+   T=Ree.: Pasynkow M.: Piewca Białorusi ¦ C=Woln. ¦ N=nr 237 s. 4 ¦ Z=[z fot. J. K.]
+1946-30643 ~ Pamięci tych, co odeszli... Myśl Karaimska T. 1 1945/40 s. 139 — 149 piot. o śmierci A. M. na s. 141].
+   T=Pamięci tych, co odeszli.…. o śmierci A. M. na ¦ N=s. 141
+1946-30644 ~ Pamięci tych, co odeszli... Myśl Karaimska T. 1 1945/46 s. 139 —149 [na s. 140 not. o śmierci S. R.].
+   T=Pamięci tych, co odeszli... Myśl Karaimska T. 1 ¦ N=1945/46 s. 139 —149 ¦ Z=[na s. 140 not. o śmierci S. R.]
+1946-30645 ~ Yasaris B.: Poezja Bytu Niepodległego. Silna s. 255 — 257 [o literaturze dwudziestolecia międzywojennego].
+   A=Yasaris B. ¦ T=Poezja Bytu Niepodległego. Silna ¦ N=s. 255 — 257 ¦ Z=[o literaturze dwudziestolecia międzywojennego]
+1946-30646 ~ Ł.: Szkic o poezji łotewskiej. Situa s. 253-254.  LIT. TURKMEŃSKA  HISTORIA LITERATURY  MAMEDYELI [pseud. KEMINE] [MAME-4BEJIPI - KEMHHE]
+   A=Ł. ¦ T=Szkic o poezji łotewskiej. Situa ¦ N=s. 253-254
+1946-30647 ~ Opowiadanie o poecie Keinine. ll7oln. nr 63 s. 4.
+   T=Opowiadanie o poecie Keinine. ll7oln ¦ N=nr 63 s. 4
+1946-30648 ~ Teatry Turkmenii radzieckiej. IFb/n. nr 258 s. 4.  WlerezyiWki PoImUm blbl. Utvr.  LIT. UKRAIŃSKA  OGÓLNE
+   T=Teatry Turkmenii radzieckiej. IFb/n ¦ N=nr 258 s. 4
+1946-30655 ~ ; [Go-łubiew Antoni] ag.: „Guślarz” ballada Adama Mickiewicza. Tyg. Powsz. nr 18 s. 8 Bez ogródek [sprostowanie rzekomego autorstwa A. Mickiewicza]
+   A=[Go-łubiew Antoni] ag. ¦ T=„Guślarz” ballada Adama Mickiewicza ¦ C=Tyg. Powsz. ¦ N=nr 18 s. 8 ¦ Z=[sprostowanie rzekomego autorstwa A. Mickiewicza]
+1946-30658 ~ Słobodnik Włodzimierz: Wielki poeta uzbecki — Aliszer Nawoi. Rob. nr 26 [mylnie 25] s. 0.  90  LIT, AMERYKAŃSKA (STANY ZJEDNOCZONE)  HISTORIA LITERATURY  OGÓLNE
+   A=Słobodnik Włodzimierz ¦ T=Wielki poeta uzbecki — Aliszer Nawoi. Rob. nr 26 ¦ Z=[mylnie 25] ¦ N=s. 0
+1946-30668 ~ ; James Oliver Curwood [Wstęp do wyd.] Łowcy wilków. Zob. 3359 Ejsmond Julian [Wstęp do wyd.] Włóczęgi północy.  CZASOPIŚMIENNICTWO
+   T=James Oliver Curwood [Wst…  CZASOPIŚMIENNICTWO
+1946-30673 ~ [Rubach Ludomir, Parzyńska Mirosława] (el-mir): Pisarz, który pokochał człowieka. Z. Warsz. nr 6 s. 2
+   T=[Rubach Ludomir, Parzyńsk…y pokochał człowieka ¦ C=Z. Warsz. ¦ N=nr 6 s. 2
+1946-30687 ~ Nowicka-Pawlinowa Elżbieta: Syn słońca i śniegów. Śieiat nr 10 s. 1 — 2
+   A=Nowicka-Pawlinowa Elżbieta ¦ T=Syn słońca i śniegów. Śieiat ¦ N=nr 10 s. 1 — 2
+1946-30699 ~ Fenncr Phyllis. The New York Times Book Review November 17 s. 26 New Books for Younger Readers [z ilustr.]. [Gould Davis Mary] MGD: Little Polish Girl. The Saturday Review of Literaturę nr 50 s. 28.   Przeminęło z wiatrem [Gone with the Wind]
+   T=Fenncr Phyllis. The ¦ M=New York ¦ P=Times Book Review November 17 ¦ F=s. 26
+1946-30701 ~ In honour of George Rapall Noyes. The Slavonic and East European Review T. 24 nr 63 s. 193 —195 [odznaczenie R. G. N. orderem Polonia Restituta].  0’NEILL EUGENE GLADSTONE
+   T=In honour of George Rapal…East European Review ¦ N=T. 24 nr 63 s. 193 —195 ¦ Z=[odznaczenie R. G. N. ord…ILL EUGENE GLADSTONE
+1946-30704 ~ ; J. W.: U literatów.
+   A=J. W. ¦ T=U literatów
+1946-30708 ~ Brani Irving: Poland and Russia in 1945. The New Republic nr 9 s. 323 — 324
+   A=Brani Irving ¦ T=Poland and Russia in 1945. The New Republic ¦ N=nr 9 s. 323 — 324
+1946-30710 ~ Gale Woolbert Robert. Foreign Affairs nr 3 s. 559 [not.].  Getting Democracy in Poland
+   T=Gale Woolbert Robert. Foreign Affairs ¦ N=nr 3 s. 559 ¦ Z=[not.]
+1946-30711 ~ Omów.: Helfman Elizabeth S.: Rebut-tal on Poland. The Atlantic Monthly nr 2 s. 30— 31 [list do wydawcy w związku z art. A. L. S. zamieszczonym w numerze październikowym (1945) The Atlantic Monthly].
+   Q=Omów.: ¦ A=Helfman Elizabeth S. ¦ T=Rebut-tal on Poland. The Atlantic Monthly ¦ N=nr 2 s. 30— 31 ¦ Z=[list do wydawcy w związk…he Atlantic Monthly]
+1946-30716 ~ USA. Listy z Teatru nr 2/3 s. 19 20 [not.]. USA. Teatr eksperymen-  talny w Hollywood. Listy z Teatru nr 5 s. 19-  20
+   T=USA. Listy z Teatru nr 2/…-  talny w Hollywood ¦ C=Listy z Teatru ¦ N=nr 5 s. 19
+1946-30719 ~ Bcntley Phyllis: Kilka uwag o technice narracyjnej
+   A=Bcntley Phyllis ¦ T=Kilka uwag o technice narracyjnej
+1946-30727 ~ Lewin Ronald: Steny na pióra (Tribune 10 V 1946). Tłum. Utis. Twórcz. z. 7/8 s. 278-280 [o troskach materialnych pisarzy angielskich]
+   A=Lewin Ronald ¦ T=Steny na pióra (Tribune 10 V 1946). Tłum. Utis ¦ C=Twórcz. ¦ N=z. 7/8 s. 278-280 ¦ Z=[o troskach materialnych pisarzy angielskich]
+1946-30734 ~ ; streszcz. art. z Novoe Premia]. Rychliński Jerzy Bogdan: Czytelnik i autor w Anglii. Warsz. nr 3 s. 6
+   T=streszcz. art. z Novoe Pr…nik i autor w Anglii ¦ C=Warsz. ¦ N=nr 3 s. 6
+1946-30739 ~ Watson Graham: Angielskie troski księgarskie (Spectator 26 IV 1946). Tłum. Utis. Twórcz. z. 6 s. 154 —156
+   A=Watson Graham ¦ T=Angielskie troski księgar…IV 1946). Tłum. Utis ¦ C=Twórcz. ¦ N=z. 6 s. 154 —156
+1946-30745 ~ Zob. 6519 Wion-czek Mieczysław: Noty o muzach nad Tamizą.  Kontakty kulturalne z Polską , Zob. 3953 (Kontakty literatury i kultury polskiej z zagranicą — Anglia)
+   A=Wion-czek Mieczysław ¦ T=Noty o muzach nad Tamizą.… zagranicą — Anglia)
+1946-30746 ~ Zob. 5769 (Życie literackie — Kontakty z zagranicą. Anglia).   Orzeł morski [The Sea EagleJ. Tłum. Maria Fiderer.
+   R=Tłum. ¦ W=Maria Fiderer ¦ Z=[The Sea EagleJ. ¦ T=(Życie literackie — Konta…lia).   Orzeł morski
+1946-30754 ~ Mroczkowski Przemysław : G. K. Chesterton. Tyg. Powsz. nr 30 s. 1,  4
+   A=Mroczkowski Przemysław ¦ W=G. K. Chesterton ¦ C=Tyg. Powsz. ¦ N=nr 30 s. 1
+1946-30763 ~ Omów.: Jedlicz Marian: Ziemia jest kulista. Dziś i Jutro nr 10 s. 4.  Obrona niedorzeczności [The Defen-dant]
+   Q=Omów.: J ¦ T=edlicz Marian: Ziemia jest kulista ¦ C=Dziś i Jutro ¦ N=nr 10 s. 4
+1946-30764 ~ Omów.: Jedlicz Marian: Ziemia jest kulista. Dziś i Jutro nr 10 s. 4.   Morska świnka [Guinea Pig]
+   Q=Omów.: J ¦ T=edlicz Marian: Ziemia jest kulista ¦ C=Dziś i Jutro ¦ N=nr 10 s. 4
+1946-30766 ~ Omów.: Koller Jerzy. Program Teatru Śląskiego im. St. Wyspiańskiego (Katowice) sez. 1945/46 s. 3,6
+   Q=Omów.: ¦ T=Koller Jerzy. Program Tea…kiego (Katowice) sez ¦ N=1945/46 s. 3,6
+1946-30767 ~ Rec. t. zob. 5962 (Bielsko-Cieszyn. Teatr Polski), 5968 (Bydgoszcz. Teatr Powszechny TUR), 5974 (Częstochowa. Teatr Miejski), 6004 (Katowice. Teatr kląski im. S. Wyspiańskiego), 6019 (Kryków. Teatr Miejski Stary), 6040 (Lublin. Teatr Miejski), 6049 (Łódź. Teatr Kameralny Domu Żołnierza Wojska Polskiego), 6075 (Poznań. Teatr Polski), 6078 (Przemyśl. Teatr „Fredreum”), 6082 (Rzeszów*. Teatr Ziemi Rzeszowskiej), 6094 (Szczecin. Teatr Polski), 6133 (Wrocław. Teatr Dolnośląski).
+   T=(Bielsko-Cieszyn. Teatr P…. Teatr Dolnośląski)
+1946-30769 ~ Dąbrowska Maria: Conradowskie pojęcie wierności. JFarsfc. nr 1 s. 2 — 4 [polemika z art. J.
+   A=Dąbrowska Maria ¦ T=Conradowskie pojęcie wierności. JFarsfc ¦ N=nr 1 s. 2 — 4 ¦ Z=[polemika z art. J
+1946-30777 ~ Jacyna Felix M.: Dlaczego Konrad pisa] po angielsku ? Tyg. Warsz. nr 9 s. 7
+   A=Jacyna Felix M. ¦ T=Dlaczego Konrad pisa] po angielsku ? ¦ C=Tyg. Warsz. ¦ N=nr 9 s. 7
+1946-30785 ~ ; J. W.: U literatów
+   A=J. W. ¦ T=U literatów
+1946-30786 ~ Zob. 6880 Kott Jan: Mitologia i realizm. [Bozdz.] O laickim tragizmie (Conrad i Malraux): Tragizm i maski tragizmu. Podróż do kresów doświadczenia. Tragiczne widowisko. Przeciwko heroizmowi. Historia miarą człowieka
+   A=Kott Jan ¦ T=Mitologia i realizm. [Boz…oria miarą człowieka
+1946-30800 ~ Omów.: Ficowski Jerzy: Stulecie „Opowieści wigilijnych”. G. L. nr 310 s. 4.  Świerszcz za kominem [The Cricket on the Hearth]  Rec. t. zob. 5974 (Częstochowa. Teatr Miejski), 6007 (Kielce. Teatr Województwa Kieleckiego), 6014 (Kraków. Teatr Kameralny TUR), 6038 (Lublin. Teatr Domu Żołnierza), 6054 (Łódź. Teatr Powszechny TUR), 6063 (Opole. Teatr Ziemi Opolskiej).   France is a Star
+   Q=Omów.: ¦ A=Ficowski Jerzy ¦ T=Stulecie „Opowieści wigilijnych” ¦ C=G. L. ¦ N=nr 310 s. 4
+1946-30805 ~ Morison Walter: Oliver Elton as a translator. The Sławonie and East European Reriew T. 24 nr 63 s. 6 — 9
+   A=Morison Walter ¦ T=Oliver Elton as a transla…East European Reriew ¦ N=T. 24 nr 63 s. 6 — 9
+1946-30806 ~ Pares Bernard: Oliver Elton. The Staranie and East European Reriew T. 24 nr 63 s. 5 [z fot. O. E.].   Dach [The Roof]
+   A=Pares Bernard ¦ T=Oliver Elton. The Staranie and East European Reriew ¦ N=T. 24 nr 63 s. 5 ¦ Z=[z fot. O. E.]
+1946-30810 ~ Krzyżanowski Julian: Monica M.Gard-ner. Pam. Lit. ł. 1/2 s. 159 —162.   Czerwona rzeka [Blood Relations]. Zęby smoka. Tłum. Bolesława Kopelówna.
+   A=Krzyżanowski Julian ¦ T=Monica M.Gard-ner. Pam. Lit. ł. 1/2 ¦ N=s. 159 —162
+1946-30837 ~ Suchodolski Bogdan. Oświata i Kult, nr 1 s. 55 — 57.  LOFTING HUGH  Doktór Dolittle i jego zwierzęta [The Story of Doctor Dolittle]  Zob. 3453 Walpole Hugo: Z przedmowy do oryginału angielskiego.  MAC CARTHY JUSTIN HUNTLEY  Król włóczęgów [The Yagabond King]  Rec. t. zob. 6019 (Kraków. Teatr Miejski Stary), 6051 (Łódź. Teatr Komedia Muzyczna „Lutnia”), 6102 (Toruń. Teatr Ziemi Pomorskiej).  MAUGHAM WILLIAM SOMERSET  Święty płomień [The Sacred Flame]  Rec. t. zob. 5996 (Jarosław. Teatr Miasta Jarosławia im. M. Bałuckiego), 6082 (Rzeszów. Teatr Ziemi Rzeszowskiej), 6086 (Sopot. Teatr Dramatyczny Województwa Gdańskiego).  Then and No w
+   A=Suchodolski Bogdan ¦ C=Oświata i Kult ¦ N=nr 1 s. 55 — 57
+1946-30841 ~ Rec. t. zob. 5974 (Częstochowa. Teatr Miejski), 5983 (Gdynia. Teatr Miejski „Komedia*’), 6026 (Kraków. Teatr Powszechny im. Żołnierza Polskiego), 6049 (Łódź. Teatr Kameralny Domu Żołnierza Wojska Polskiego), 6061 (Olsztyn. Teatr Miejski im. S. Jaracza), 6082 (Rzeszów. Teatr Ziemi Rzeszowskiej), 6097 (Świdnica. Teatr Miejski), 6125 (Warszawa. Teatr Powszechny), 6133 (Wrocław. Teatr Dolnośląski).   Russia"s Neighbour-The New Pol and
+   T=(Częstochowa. Teatr Miejs…bour-The New Pol and
+1946-30843 ~ The New Polami. The Times Literary Supplement nr 2, 34 J s. 611.   Czerwone róże dla mnie [Red Roses for Me]
+   T=The New Polami. The Times Literary Supplement nr 2, 34 J ¦ N=s. 611
+1946-30851 ~ Ot wino wski Stefan: O J. B. Priestley’u i jego sztuce. Teatry Krakowskie s. [6 — 7]
+   T=Ot wino wski Stefan: O J.… Teatry Krakowskie s ¦ Z=[6 — 7]
+1946-30853 ~ Rec. t. zob. 6014 (Kraków. Teatr Kameralny TUR).  Pan inspektor przyszedł i An Inspector calls]
+   T=(Kraków. Teatr Kameralny … An Inspector calls]
+1946-30856 ~ Omów, i
+   T=Omów, i
+1946-30869 ~ nawiązuje do art. W. Natansona pt.: Utylitaryzm w Zdroju]
+   T=nawiązuje do art. W. Natansona pt.: Utylitaryzm w Zdroju]
+1946-30877 ~ Kulikowski Mieczysław: Shakespeare na scenach polskich
+   A=Kulikowski Mieczysław ¦ T=Shakespeare na scenach polskich
+1946-30890 ~ • Zob. 4828 Sitnicki Zygmunt: Sienkiewicz a „Troilus i Kressyda” Shakespeare’a.  Wieczór Trzech Króli [Twelfth Night or What you will]
+   T=Zob. 4828 Sitnicki Zygmun…Wieczór Trzech Króli ¦ Z=[Twelfth Night or What you will]
+1946-30891 ~ Omów.: Kollcr Jerzy: Teatralność „Wieczoru Trzech Króli”. Program Teatru Śląskiego im. St. Wyspiańskiego (Katowice) sez. 1945/46 s. 13, 15
+   Q=Omów.: ¦ A=Kollcr Jerzy ¦ T=Teatralność „Wieczoru Trz…kiego (Katowice) sez ¦ N=1945/46 s. 13, 15
+1946-30892 ~ Szewczyk Wilhelm: O poe-tyckosci „Wieczoru Trzech Króli”. Program Teatru Śląskiego im. St. Wyspiańskiego (Katowice) sez. 1945/46 s. 3—5
+   A=Szewczyk Wilhelm ¦ T=O poe-tyckosci „Wieczoru …kiego (Katowice) sez ¦ N=1945/46 s. 3—5
+1946-30893 ~ Rec. t. zob. 5974 (Częstochowa. Teatr Miejski), 6004, (Katowice.  Wierczyóski: Polska blbl. liter. IM  Teatr Śląski im. S. Wyspiańskiego), 6075 (Poznań. Teatr Polski).
+   T=(Częstochowa. Teatr Miejs…oznań. Teatr Polski)
+1946-30894 ~ Topolski Feliks: Portrait of G[eorge] Bfernard] S[haw]. [32 drawings]. Introduction by Hesketh Pearson. London Eyre & Spottis-woode, ss. 12. [C. B. Ind., Zab.].
+   A=Topolski Feliks ¦ T=Portrait of G[eorge] Bfer…n by Hesketh Pearson ¦ M=London ¦ P=Eyre & Spottis-woode ¦ F=ss. 12 ¦ Z=[C. B. Ind., Zab.]
+1946-30897 ~ [Brodzki Józef] (br): „G. B. S
+   A=[Brodzki Józef] (br) ¦ T=„G. B. S
+1946-30904 ~ [Lemański Julian] J. Z. [właśc. J. L.] Shaw w anegdocie. Śreiat i Ż. nr 15 s. VII [z karykaturą G. B. S.]
+   T=[Lemański Julian] J. Z. […egdocie. Śreiat i Ż. ¦ N=nr 15 ¦ Z=[z karykaturą G. B. S.]
+1946-30915 ~ Swinarski Artur Marya: Notatki o G. B. Shaw. Żołnierz Pol. nr 31 s. 4 [z fot. G. B. S.]
+   A=Swinarski Artur Marya ¦ T=Notatki o G. B. Shaw ¦ C=Żołnierz Pol. ¦ N=nr 31 s. 4 ¦ Z=[z fot. G. B. S.]
+1946-30921 ~ 90-letni G. B. Shaw. Rob, nr 290 s. 4
+   T=90-letni G. B. Shaw ¦ C=Rob ¦ N=nr 290 s. 4
+1946-30928 ~ Rec. t. zob. 6049 (Łódź. Teatr Kameralny Domu Żołnierza Wojska Polskiego), 6102 (Toruń. Teatr Ziemi Pomorskiej).  Nowa umowa małżeńska [Getting Mar-ried]  Rec. t. zob. 6014 (Kraków. Teatr Kameralny TUR).  Pigmalion
+   T=(Łódź. Teatr Kameralny Do…lny TUR).  Pigmalion
+1946-30930 ~ Rec. t. zob.: 5974 (Częstochowa. Teatr Miejski), 5996 (Jarosław. Teatr Miasta Jarosławia im. M. Bałuckiego), 6007 (Kielce. Teatr Województwa Kieleckiego), 6061 (Olsztyn. Teatr Miejski im. S. Jaracza), 6133 (Wrocław. Teatr Dolnośląski).  Po co daleko szukać  Rec. t. zob.: 5994 (Inowrocław. Teatr Miejski), 6052 (Łódź. Teatr Na Pięterku), 6121 (Warszawa. Teatr Mały).  Uczeń diabła [The Devil’s Disciple]  Rec. t.: zob. 5974 (Częstochowa. Teatr Miejski), 6047 (Łódź. Teatr im. Wojska Polskiego), 6128 (Warszawa. Teatr Rozmaitości).  Wywiady
+   T=Rec. t. zob.: 5974 (Częst…zmaitości).  Wywiady
+1946-30934 ~ „Przetrzymam wszystko” — mówi jubilat Shaw. Dz. Pol. nr 204 s. 3.  SHERIDAN RICHARD BRINSLEY  Szkoła obmowy [The School for Scandal] Rec. t. zob. 6107 (Warszawa. Państwowy Teatr Polski).  SIIIPP HORACE  Długa droga do domu [Long Road Home]
+   T=„Przetrzymam wszystko” — mówi jubilat Shaw ¦ C=Dz. Pol. ¦ N=nr 204 s. 3
+1946-30935 ~ Omów.: Powieść o Romncy’u. Przegl. Artyst. nr 8/9 s. 12
+   Q=Omów.: ¦ T=Powieść o Romncy’u. Przegl. Artyst ¦ N=nr 8/9 s. 12
+1946-30937 ~ Omów.: Brodzki Józef: Bomba atomowa z roku 1930 (Książki, które przewidziały). Ż. Wdrsz. nr 170 s. 3.   The Love Gamę Comedy
+   Q=Omów.: ¦ A=Brodzki Józef ¦ T=Bomba atomowa z roku 1930…ewidziały). Ż. Wdrsz ¦ N=nr 170 s. 3
+1946-30944 ~ Krótka wiadomość o życiu i pismach J. Swifta według Walter Scotta. Przekrój nr 45  s. [12 — 13] [z portr. J. S.]
+   T=Krótka wiadomość o życiu …według Walter Scotta ¦ C=Przekrój ¦ N=nr 45 ¦ Z=[z portr. J. S.]
+1946-30958 ~ Helsztyński Stanisław: Po zgonie H. G. Wellsa. Odrodź, nr 39 s. 6—7 [z portr. H. G. W.]
+   A=Helsztyński Stanisław ¦ T=Po zgonie H. G. Wellsa ¦ C=Odrodź ¦ N=nr 39 s. 6—7 ¦ Z=[z portr. H. G. W.]
+1946-30977 ~ Nowowiejski Kazimierz: Na śmierć H. G. Wellsa 1866 — 1946. K
+   A=Nowowiejski Kazimierz ¦ T=Na śmierć H. G. Wellsa 1866 — 1946. K
+1946-30980 ~ ; tk: II. G. Wells. Odrodź, nr 39 s. 10
+   A=tk ¦ T=II. G. Wells ¦ C=Odrodź ¦ N=nr 39 s. 10
+1946-30982 ~ Pietkiewicz Józef: Herbert George Wells (1866 —1946). Echo (Warszawa) nr 1 s. 34—35 [przedruk z Przeglądu Socjalistycznego]
+   A=Pietkiewicz Józef ¦ T=Herbert George Wells (1866 —1946). Echo (Warszawa) ¦ N=nr 1 s. 34—35 ¦ Z=[przedruk z Przeglądu Socjalistycznego]
+1946-30985 ~ Rzeszewski Marian: Dzieło i wpływ H. G. Wells’a. Gl. Katol. nr 48 s. 382
+   A=Rzeszewski Marian ¦ T=Dzieło i wpływ H. G. Wells’a ¦ C=Gl. Katol. ¦ N=nr 48 s. 382
+1946-30990 ~ Strumph-Wojtkiewicz Stanisław: Herbert G. Wells (1866—1946). Związkowiec nr 23 s. 10
+   A=Strumph-Wojtkiewicz Stanisław ¦ T=Herbert G. Wells (1866—1946) ¦ C=Związkowiec ¦ N=nr 23 s. 10
+1946-30992 ~ Umarł H. G. Wells. Dziś i Jutro nr 33 s. 6
+   T=Umarł H. G. Wells ¦ C=Dziś i Jutro ¦ N=nr 33 s. 6
+1946-30997 ~ Przekrój nr 43 s. [8] [fot.].  Anticipations of the Reaction of me-chanical and scientific Progress upon human Life and Thought
+   C=Przekrój ¦ N=nr 43 ¦ Z=[fot.]
+1946-30999 ~ Omów.: Giżycki Jerzy: Filmowa uto  pia H. G. Wellsa. Film nr 4 s. 2 [z portr. H. G. W. rys. G. Orłowski].  Granice umysłu ludzkiego [Mind at the End of its Tether]
+   Q=Omów.: ¦ A=Giżycki Jerzy ¦ T=Filmowa uto  pia H. G. Wellsa ¦ C=Film ¦ N=nr 4 s. 2 ¦ Z=[z portr. H. G. W. rys. G. Orłowski]
+1946-31017 ~ Jesteśmy tu znowu, dzieci! (Dzieje pantominy). Gl. Anglii nr 8/9 s. 14 [z fot. z przedstawień], — (M.): Anglia. Teatr nr 1/2 s. 96—98 [stan i repertuar teatrów londyńskich]
+   T=Jesteśmy tu znowu, dzieci…ień], — (M.): Anglia ¦ C=Teatr ¦ N=nr 1/2 s. 96—98
+1946-31022 ~ Paul Catherine
+   T=Paul Catherine
+1946-31029 ~ Zob. 6566 Iłowski Stanisław
+   T=łowski Stanisław
+1946-31030 ~ ; Teatr Szeskpirow-ski (Z dziejów teatru).  LIT. AUSTRIACKA  HISTORIA LITERATURY  OGÓLNE
+   T=Teatr Szeskpirow-ski (Z d…A LITERATURY  OGÓLNE
+1946-31035 ~ Austria. Listy z Teatru nr 2/3 s. 20 Austria. Teatr nr 1/2 s. 103 —104 [stan i reper-[not.]
+   T=Austria. Listy z Teatru nr 2/3 s. 20 Austria ¦ C=Teatr ¦ N=nr 1/2 s. 103 —104 ¦ Z=[stan i reper-[not.]
+1946-31036 ~ Kydryński Juliusz: List teatralny tuar teatrów wiedeńskich].  z Austrii. Naprzód nr 20 s. 4
+   A=Kydryński Juliusz ¦ T=List teatralny tuar teatrów wiedeńskich].  z Austrii ¦ C=Naprzód ¦ N=nr 20 s. 4
+1946-31037 ~ Max Reinhardt.  LIT. BELGIJSKA  HISTORIA LITERATURY  OGÓLNE  Kontakty kulturalne z Polską  Zob. 3954 (Kontakty literatury i kultury polskiej z zagranicą — Belgia).  DE COSTER CHARLES THfiODORE HENRI  Dyl Sowizdrzał [La legendo de Thyl Uylenspiegel],  Zob. 3497 Rolland Romain: Przedmowa [do wyd.].  MAETERLINCK MAURICE  Burmistrz Stylmondu [Le bourgmestre de Stilmonde]  Rec. t. zob. 6004 (Katowice. Teatr Śląski im. S. Wyspiańskiego).  Niebieski ptak [L’oiseau bleu]  Rec. t. zob. 6031 (Kraków. Teatr RTPD „Wesoła Gromadka”).  VERHAEREN fiMILE
+   T=Max Reinhardt.  LIT. BELG…).  VERHAEREN fiMILE
+1946-31041 ~ Petko Ju. Todorov: Slavjanite i bal-garskata literatura. Literaturnii statii. Sofija (Hemus) 1944
+   T=Petko Ju. Todorov: Slavja… Sofija (Hemus) 1944
+1946-31051 ~ Zob. 3170 Erenburg IPja: Notatki z podróży. [P.]
+   Z=[P.] ¦ T=Erenburg IPja: Notatki z podróży
+1946-31052 ~ Zob. 5908 VIII witciór slcviamki v KiLkcvie.
+   T=witciór slcviamki v KiLkcvie
+1946-31053 ~ Odrodź, nr 34 s. 10 Kronika ilustrowana [fot. Ch. B.].
+   C=Odrodź ¦ N=nr 34 s. 10 ¦ Z=[fot. Ch. B.]
+1946-31057 ~ ei. Ż. Slow, nr 9/11 s. 321.
+   T=ei ¦ C=Ż. Slow ¦ N=nr 9/11 s. 321
+1946-31061 ~ Gronie cka Janina: Bułgaria. Teatr li 3 s. €€—C8 [stan italiu Lulgaitkngo].  LIT. CHILIJSKA  MISTRAL GABRIELA [właśc. nazw. G0-DOY DE ALCAYAGA LUCILA]
+   T=Gronie cka Janina: Bułgar…KA  MISTRAL GABRIELA ¦ Z=[właśc. nazw. G0-DOY DE ALCAYAGA LUCILA]
+1946-31064 ~ L. II.: Kobieta laureatką Nobla. Gl. Rob. nr 90 s. 6
+   T=L. II.: Kobieta laureatką Nobla ¦ C=Gl. Rob. ¦ N=nr 90 s. 6
+1946-31071 ~ Przekrój nr 43 s. [2] [fot. G. M.].  LIT. CHIŃSKA  HISTORIA LITERATURY  OGÓLNE
+   C=Przekrój ¦ N=nr 43 ¦ Z=[fot. G. M.]
+1946-31077 ~ Z. S.: Chiński teatr wędrowny. Dz. L. nr 293 [283] s. 8.  LITERATURY: CZESKA I SŁOWACKA  HISTORIA LITERATURY  OGÓLNE
+   A=Z. S. ¦ T=Chiński teatr wędrowny. Dz. L. nr 293 ¦ Z=[283] ¦ N=s. 8
+1946-31078 ~ Szyjkowski Marian: Polska ucast v ce-skem narodnim obrozeni. Z rukopisu pfeloźil Josef Becka. Ćast 3: Romantismus. Praha Nakl. Slovanskeho Ustayu v komisi Firmy „Orbis”, ss. 2 nlb., IV, 5-289, 1 nlb. Prace Slowanskćho Ustavu v Praze, svazek 19.
+   A=Szyjkowski Marian ¦ T=Polska ucast v ce-skem na… Ćast 3: Romantismus ¦ M=Praha ¦ P=Nakl. Slovanskeho Ustayu v komisi Firmy „Orbis” ¦ F=ss. 2
+1946-31085 ~ Kronika zagraniczna. Dz. I ol. nr 237 s. 5, nr 251 s. 5 [kiótkie not. o rcwyih wydawnictwach, życiu literackim i pisarzach  czeskich i słowackich], —
+   T=Kronika zagraniczna. Dz. I ol ¦ N=nr 237 s. 5 ¦ N=nr 251 s. 5 ¦ Z=[kiótkie not. o rcwyih wy…eskich i słowackich]
+1946-31087 ~ ; z fot.]. Reychman Jan: Czeskie straty na polu kultury. Odrodź, nr 5 s. 7 [podane także nazwiska literatów]
+   T=z fot.]. Reychman Jan: Czeskie straty na polu kultury ¦ C=Odrodź ¦ N=nr 5 s. 7 ¦ Z=[podane także nazwiska literatów]
+1946-31100 ~ B. M. Ż. Słoto. nr 4/5 s. 151 [omów, nr 1—2]
+   W=B. M. Ż. Słoto ¦ N=nr 4/5 s. 151 ¦ Z=[omów, nr 1—2]
+1946-31113 ~ (Kos): Pisarze czescy o zadaniach nowej literatury. Dz. Fol. nr 203 e. 3 [Zjazd Pisarzy Czukich]
+   T=(Kos): Pisarze czescy o zadaniach nowej literatury. Dz. Fol ¦ N=nr 203 ¦ Z=[Zjazd Pisarzy Czukich]
+1946-31137 ~ Zagórski Jerzy: U literatów i w’ teatrze. Listy z Ttatiu nr 2/3 s. 6—7 [wspomnienie z pcLjtu w Iiadic]
+   A=Zagórski Jerzy ¦ T=U literatów i w’ teatrze. Listy z Ttatiu ¦ N=nr 2/3 s. 6—7 ¦ Z=[wspomnienie z pcLjtu w Iiadic]
+1946-31138 ~ Zcb. 5U<0 An-  drzejewski Jerzy: Miesiąc w Czechosłowacji. III Spotkania kulturalne.  LIT. CZESKA  BASS EDUARD [właśc. nazw. SCHMIDT EDUARD]
+   T=Zcb. 5U<0 An-  drzejewski… CZESKA  BASS EDUARD ¦ Z=[właśc. nazw. SCHMIDT EDUARD]
+1946-31146 ~ Zob. 5700 [Lutogniewski Tadeusz] (t. lut.): Czwartek literacki w obłokach mistycyzmu.   Gedanium sive Dantiscum...
+   A=[Lutogniewski Tadeusz] (t. lut.) ¦ T=Czwartek literacki w obło…um sive Dantiscum...
+1946-31156 ~ tłumacz „Króla Ducha” J. Słowackiego], — Szyjkowski Marian: Polski trud Adolfa Cemego. Dz. Pol. nr 128 s. 4.  DRDA JAN  Zob. 5770 Goście czescy w Zarządzie Głównym PZZ
+   T=tłumacz „Króla Ducha” J. …i trud Adolfa Cemego ¦ C=Dz. Pol. ¦ N=nr 128 s. 4
+1946-31157 ~ Goście z Czechosłowacji.  HAŁAS FRANTIŚEK  Zob. 5770 Andrzejewski Jerzy: Miesiąc w Czechosłowacji
+   T=Goście z Czechosłowacji. …iąc w Czechosłowacji
+1946-31182 ~ [Śmigielski Henryk] H. S. I.K.P. tora „Bemol ).  nr 354 s. 11.  LIT. FRANCUSKA  HISTORIA LITERATURY  OGÓLNE
+   T=[Śmigielski Henryk] H. S. I.K.P. tora „Bemol ) ¦ N=nr 354 s. 11
+1946-31197 ~ [Malewska Hanna] H. M.: Wśród nowych książ< k francuskich. Znak nr 2 s. 239 — 246
+   A=[Malewska Hanna] H. M. ¦ T=Wśród nowych książ< k francuskich ¦ C=Znak ¦ N=nr 2 s. 239 — 246
+1946-31210 ~ ; 'o twóicicści Paul Walery i Alberta Camusa]
+   T='o twóicicści Paul Walery i Alberta Camusa]
+1946-31219 ~ Wojna Ryszard: Blaski i cienie współczesnej kultury francuskiej. Przegl. SofjAist. nr 6/7 s. 66 — 67 [także o literaturze]
+   A=Wojna Ryszard ¦ T=Blaski i cienie współczes…ej. Przegl. SofjAist ¦ N=nr 6/7 s. 66 — 67 ¦ Z=[także o literaturze]
+1946-31225 ~ Zob. 4233 Zagórski Jerzy: Wpływy kształtujące poezji francuskiej na polską.  Kontakty kulturalne z Polską  Zob. 3957 (Kontakty literatury i kultury polskiej z zagranicą — Francja)
+   A=Zagórski Jerzy ¦ T=Wpływy kształtujące poezj…zagranicą — Francja)
+1946-31226 ~ Zob. 5772 — 5773 (Życie literackie — Kontakty z zagranicą. Francja).  AMBRIERE FRANCIS  Zob. 5772 Breza Tadeusz: Francis Ambrieres wspomina Kraków  ANOUILH JEAN
+   T=5773 (Życie literackie — …Kraków  ANOUILH JEAN
+1946-31228-1 ~ Antygona [Antigone]  CĆ44. CnĆM.: Sitwcijk Wilhelm: Spór o ALt^gcnę 1S<6. Listy z 'Icatiu nr 1 s. 6—7  [spraw, z dyskusji nad wystawieniem Antygony w Czechach w 1946 r., reż. Antoni Kurs].  Pasażer bez bagażu [Le voyageur sans bagages]
+   T=Antygona [Antigone]  CĆ44…S<6. Listy z 'Icatiu ¦ N=nr 1 s. 6—7 ¦ Z=[spraw, z dyskusji nad wy…., reż. Antoni Kurs]
+1946-31232 ~ Rcc. t. zob.: 6004 (Katowice. Teatr Śląski im. S. Wyspiańskiego), 6019 (Kraków. Teatr Miejski Stary).  Spotkanie [Le rendez-vous de Senlis] Rec. t. 6049 (Łódź. Teatr Kameralny Domu Żołnierza Wojska Polskiego).   Les Mamelles de Tiresias
+   T=Rcc. t. zob.: 6004 (Katow…Mamelles de Tiresias
+1946-31234 ~ ; Gałczyński K. L: Odpowiedź Janowi Koltowi. Przekrój nr 71 s. 18.
+   T=Gałczyński K. L: Odpowiedź Janowi Koltowi ¦ C=Przekrój ¦ N=nr 71 s. 18
+1946-31239 ~ [Barnaś Tadeusz] T. B.: Nowości wydawnicze. Zuierc. nr 3 s. 6
+   A=[Barnaś Tadeusz] T. B. ¦ T=Nowości wydawnicze. Zuierc ¦ N=nr 3 s. 6
+1946-31245 ~ as: „Łączy nas wiara w człowicka”. Gł. L. nr £02 s. 8
+   A=as ¦ T=„Łączy nas wiara w człowicka”. Gł. L. nr £02 ¦ N=s. 8
+1946-31247 ~ ; AiątŁ m p Giń innej Francji lit(ia<k-(j. i.ci(j ii 3 s. 7 [vg  wywiadu z L. A. w czeskim tygodniku Kulturni Połitika
+   T=AiątŁ m p Giń innej Francji lit(ia<k-(j. i.ci(j ii 3 ¦ N=s. 7 ¦ Z=[vg  wywiadu z L. A. w czeskim tygodniku Kulturni Połitika
+1946-31259 ~ ; Wyka Kazimierz: Od Pogana do Balzaca, od Przybosia do Homera.  Komedia ludzka [La comćdie humaine] Zob. 3556 — 3560 Żeleński Tadeusz: [Wstęp do wyd.].
+   A=Wyka Kazimierz ¦ T=Od Pogana do Balzaca, od …560 Żeleński Tadeusz ¦ Z=[Wstęp do wyd.]
+1946-31263 ~ Rudzki Kazimierz: „Szalony dzień czyli Wesele Figara”. Kuin. nr 1 s. 7 [o perypetiach związanych z pierwszym wystawieniem sztuki w Paryżu i o najwcześniejszych wystawieniach jej w Polsce]
+   A=Rudzki Kazimierz ¦ T=„Szalony dzień czyli Wesele Figara”. Kuin ¦ N=nr 1 s. 7 ¦ Z=[o perypetiach związanych…eniach jej w Polsce]
+1946-31264 ~ Rec. t. zob. CCkl (lc<z. luti im. Vcjtka Polskie go), 6073 (IcŁi.iń. Ttali Ncwj).   Exercice d’un cnterre vif (Juin 1940 - Acńt 1944)
+   T=Rec. t. zob. CCkl (lc<z. …in 1940 - Acńt 1944)
+1946-31271 ~ ; Znak nr 2 s. 237—238.  BERR GEORGES, YERNEUIL LOUIS  Moja siostra i ja  Rec. t. zob. 5966 (Bydgoszcz. Teatr Polski), 6004 (Katowice. Teatr Śląski im. S. Wyspiańskiego), 6061 (Olsztyn. Teatr Miejski im. S. Jaracza), 6073 (Poznań. Teatr Nowy), 6094 (Szczecin. Teatr Polski), 6097 (Świdnica. Teatr Miejski), 6133 (Wrocław. Teatr Dolnośląski).  BIRABEAU ANDRĆ  Zbyt liczna rodzinka  Rec. t. zob. 6019 (Kraków. Teatr Miejski Stary).  BISSON ALEXANDRE  Podwójna buchalteria  Rec. t. zob. 6061 (Olsztyn. Teatr Miejski im. S. Jaracza), 6069 (Poznań. Teatr Komedia Muzyczna).  Wojna z żonami  Rec. t. zob. 6071 (Poznań. Teatr Mały Okręgowego Domu Żołnierza).  BLOY LĆON
+   C=Znak ¦ N=nr 2 s. 237—238
+1946-31277 ~ Rousseaux Andre: Ostatnie nagrody literackie we Francji. Tłum. H. B. K. Pop. nr 83 s. 5 [tłum, z Illustra-tion].   Qu’est-ce quc la littćrature?
+   A=Rousseaux Andre ¦ T=Ostatnie nagrody literackie we Francji. Tłum. H. B. ¦ C=K. Pop. ¦ N=nr 83 s. 5 ¦ Z=[tłum, z Illustra-tion]
+1946-31278 ~ Omów.: Rogalski Aleksander: Literatura i wiara. Gl. Katol. nr 5 s. 38.  CAILLAYET GASTON ARMAND DE, FLERS ROBERT DE  Król [Le roi]  Rec. t. zob. 6017 (Kraków. Teatr Miejski im. J. Słowackiego).  Ładna historia [La belle aventure]  Rec. t. zob. 5966 (Bydgoszcz. Teatr Polski) 6007 (Kielce. Teatr Województwa Kieleckiego)  Papa  Rec. t. zob. 6040 (Lublin. Teatr Miejski), 6088 (Sosnowiec. Teatr Miejski).  CAMUS ALBERT
+   Q=Omów.: ¦ A=Rogalski Aleksander ¦ T=Literatura i wiara ¦ C=Gl. Katol. ¦ N=nr 5 s. 38
+1946-31295-2 ~ COMPANEEZ JACQUES, NOfi YVAN Przyjaciel nadejdzie wieczorem 6666. Omów.: M.: Premiery M. T. D. Scena i Widów. Warsz. nr 2 s. 9—10
+   T=COMPANEEZ JACQUES, NOfi Y….: Premiery M. T. D. ¦ C=Scena i Widów. Warsz. ¦ N=nr 2 s. 9—10
+1946-31296 ~ Rec. t. zob. 6040 (Lublin. Teatr Miejski).   Cyd [Cid]
+   Z=[Cid] ¦ T=(Lublin. Teatr Miejski).   Cyd
+1946-31299 ~ nawiązanie do własnego art.: „Cyd” — „arcydzieło konwencjonalizmu” w Tygodniku Powszechnym nr 37 z 1945 r.
+   T=nawiązanie do własnego ar…ło konwencjonalizmu” ¦ C=w Tygodniku Powszechnym ¦ N=nr 37
+1946-31305 ~ Słomczewska Józefa. Rzeczy Ciekawe nr 4 s. 17-18.  CUREL FRANęOIS DE  Ziemia nieludzka [Terre inhumaine]  Rec. t. zob. 5966 (Bydgoszcz. Teatr Polski), 6007 (Kielce. Teatr Województwa Kieleckiego), 6040 (Lublin. Teatr Miejski).  CZASOPIŚMIENNICTWO
+   A=Słomczewska Józefa ¦ C=Rzeczy Ciekawe ¦ N=nr 4 s. 17-18 ¦ Z=[Terre inhumaine]
+1946-31310-1 ~ Waldorff Jerzy: Francuskie gazety. Przekrój nr 44 s. [17] [refleksje na temat treści gazety francuskiej].  Europę
+   A=Waldorff Jerzy ¦ T=Francuskie gazety ¦ C=Przekrój ¦ N=nr 44 ¦ Z=[refleksje na temat treści gazety francuskiej]
+1946-31316 ~ Omów.: Barowa Irena: Noc listopadowa 29 XI 1830. Żołn. Pol. nr 43 s. [10-11] [historia pieśni, tłumacze, muzyka
+   Q=Omów.: ¦ A=Barowa Irena ¦ T=Noc listopadowa 29 XI 1830. ¦ C=Żołn. Pol. ¦ N=nr 43 ¦ Z=[historia pieśni, tłumacze, muzyka
+1946-31320 ~ Orlicki Mikołaj: 350-letni jubileusz urodzin Kartezjusza. G. Rob. nr 92 s. 4   Mademoiselle  Rcc. t. zob. 6063 (Opole. Teatr Ziemi Opolskiej).  Stefek czyli Zbudzona dojrzałość  Rec. t. zob. 6207 (Olsztyn. Teatr Młodych im. J. Kajki).  Subretka
+   A=Orlicki Mikołaj ¦ T=350-letni jubileusz urodzin Kartezjusza ¦ C=G. Rob. ¦ N=nr 92 s. 4
+1946-31332 ~ Zob. 5682 Śmiełowski Teodor: Nowy sezon współpracy kulturalnej.  FLERS ROBERT DE - zob. CAILLAYET GASTON ARMAND DE, FLERS ROBERT DE  FLERS ROBERT DE, CROISSET FRANCIS DE  Powrotna fala  Rec. t. zob. 5962 (Bielsko — Cieszyn. Teatr Polski).  Powrót [Le retour]  Rcc. t. zob. 6040 (Lublin. Teatr Miejski), 6075 (Poznań. Teatr Polski).  FRANCE ANATOLE [właśc. nazw. THI-BAULT ANATOLE FRANęOIS]
+   A=Śmiełowski Teodor ¦ Z=[właśc. nazw. THI-BAULT ANATOLE FRANęOIS] ¦ T=Nowy sezon współpracy kul…ki).  FRANCE ANATOLE
+1946-31333 ~ France. Odrodź nr 2 s 5 [not. o podjętej we Francji rewizji poglądów na twórczość A. F.]
+   T=France ¦ C=Odrodź ¦ N=nr 2 ¦ Z=[not. o podjętej we Franc… na twórczość A. F.]
+1946-31339 ~ Hertz Paweł: Partia inteligencji francuskiej. Kuźn. nr 5 s. 6.   fiducation europćenne
+   A=Hertz Paweł ¦ T=Partia inteligencji francuskiej ¦ C=Kuźn. ¦ N=nr 5 s. 6
+1946-31346 ~ Rousseaux Andre: Ostatnie nagrody literackie we Francji. Tłum. H. B. K. Pop. nr 83 s. 5 [tłum, z Illustration]
+   A=Rousseaux Andre ¦ T=Ostatnie nagrody literackie we Francji. Tłum. H. B. ¦ C=K. Pop. ¦ N=nr 83 s. 5 ¦ Z=[tłum, z Illustration]
+1946-31350 ~ K.: „Yalerie” (Kobieca wersja „Skąpca” Moliera). Echo Krak, nr 288 s. 3.  GIDE ANDRfi  Zob. 6880 Kott Jan: Mitologia i realizm. [Rozdz.] Dramat pozorów (Andre Gidc): Laf-cadio i koniec świata. Model człowieka. Podróż do Afryki. O „Fałszerzach”. Podróż do ZSRR. Goethe lat międzywojennych [analiza twórczości A. G. na tle kryzysu powieści europejskiej ostatnich 50 lat].  GIRAUDOUX JEAN
+   A=K. ¦ T=„Yalerie” (Kobieca wersja „Skąpca” Moliera) ¦ C=Echo Krak ¦ N=nr 288 s. 3 ¦ Z=[analiza twórczości A. G.…ej ostatnich 50 lat]
+1946-31354 ~ Korzeniewski Bohdan: O klasycyzmie „Elek  try”: Czy odrodzenie klasycyzmu? Mit trojański w „Elektrze”. Tragizm sprawiedliwości integralnej. Program Teatru Wojska Polskiego — Scena Poetycka (Łódź) sez. 1945/46
+   A=Korzeniewski Bohdan ¦ T=O klasycyzmie „Elek  try”… (Łódź) sez. 1945/46
+1946-31355 ~ Rawicz Jerzy: Dlaczego zaraz... farsa? Jedność Nar. nr 36 s 3
+   A=Rawicz Jerzy ¦ T=Dlaczego zaraz... farsa? ¦ C=Jedność Nar. ¦ N=nr 36
+1946-31372 ~ ; Dyskusja w Klubie Pickwicka (St. R. Dobrowolski, L. Pasternak, W. Żółkiewska, H. Kowalska, L. Schiller, B. Korzeniewski, A. Ważyk). Kuźn. nr 9 s. 8 — 9 [wypowiedzi w dyskusji zorganizowanej przez Oddział Łódzki ZLP i Kuźnicę na temat wystawienia „Elektry” Giraudoux
+   T=Dyskusja w Klubie Pickwic…zeniewski, A. Ważyk) ¦ C=Kuźn. ¦ N=nr 9 s. 8 — 9 ¦ Z=[wypowiedzi w dyskusji zo… „Elektry” Giraudoux
+1946-31379 ~ Omów.: Breza Tadeusz: Ostatnia sztuka Giraudoux. Kuźn. nr 42 s. 4—5.  GONCOURT EDMOND DE  Zob. 5695 Odczyt Marii Dąbrowskiej.  HENNEQUIN MAURICE  Poskromienie żon  Rec. t. zob. 5996 (Jarosław. Teatr Miasta Jarosławia im. M. Bałuckiego).  Sobowtór [Le remplaęant]  Rec. t. zob. 5991 (Gorzów. Teatr Miejski im. J. Korzeniowskiego).  HENNEQUIN MAURICE, VEBER PIER-RE  Codziennie o piątej  Rec. t. zob. 6014 (Kraków. Teatr Kameralny TUR).  Dwadzieścia dni kozy [Vingt jours a l’ombre]  Rec. t. zob. 6092 (Szczecin. Teatr Mały).  JACOB MAX  Cornet a des
+   Q=Omów.: ¦ A=Breza Tadeusz ¦ T=Ostatnia sztuka Giraudoux ¦ C=Kuźn. ¦ N=nr 42 s. 4—5
+1946-31390 ~ Zob. 0880 Kott Jan: Mitologia i realizm. [Rozdz.] O laickim tragizmie (Conrad i Malraux): Tragizm i maski tragizmu. Podróż do kresów doświadczenia. Tragiczne widowisko. Przeciwko heroizmowi. Historia miarą człowieka.  MARCHAND LĆOPOLD - zob. ARMONT PAUL, MARCHAND LEOPOLD  MARITAIN JACQUES
+   A=Kott Jan ¦ T=Mitologia i realizm. [Roz…LD  MARITAIN JACQUES
+1946-31400 ~ Pietrzak Włodzimierz: Uwagi o Mauriac’u. Dziś i Jutro nr 7 s 1 [o koncepcji katolickiej F. M.]
+   A=Pietrzak Włodzimierz ¦ T=Uwagi o Mauriac’u ¦ C=Dziś i Jutro ¦ N=nr 7 ¦ Z=[o koncepcji katolickiej F. M.]
+1946-31405 ~ Helsztyński Stanisław: Anglia widziana oczami Maurois. Nowa Epoka nr 13/14 b. 8, 10
+   A=Helsztyński Stanisław ¦ T=Anglia widziana oczami Maurois ¦ C=Nowa Epoka ¦ N=nr 13/14
+1946-31408 ~ Helsztyński Stanisław: Pożyteczna lekcja historii. I. K. P. nr 115 s. 5.  MEILHAC HENRI, MILLAUD ALBERT  Nit ouch e  Rec. t. zob. 5959 (Białystok. Teatr Miejski), 5974 (Częstochowa. Teatr Miejski), 6026 (Kraków. Teatr Powszechny im. Żołnierza Polskiego).  MILLAUD ALBERT - zob. MEILHAC HENRI, MILLAUD ALBERT  MISTRAL FRĆDĆRIC
+   A=Helsztyński Stanisław ¦ T=Pożyteczna lekcja historii ¦ C=I. K. P. ¦ N=nr 115 s. 5
+1946-31412 ~ Prace i zamierzenia polskich autorów dramatycznych.  Lekarz mimo woli [Le medecin malgre lui]  Rec. t. zob. 5998 (Jelenia Góra. Wojewódzki Teatr Dolnośląski), 6071 (Poznań. Teatr Mały Okręgowego Domu Żołnierza), 6100 (Toruń. Teatr Domu Żołnierza).  Mąż pognębiony [Georges Dandin ou le mari confondu]
+   T=Prace i zamierzenia polsk…za).  Mąż pognębiony ¦ Z=[Georges Dandin ou le mari confondu]
+1946-31413 ~ Omów.: Czaplicka Alina: Premiery M. T. D. Scena i Widów. Warsz. nr 2 s. 10 — 11.  WierczyńMkl: Fotekn blbl. liter. 19iR  Skąpiec [L’avare]  Rec. t. zob. 5981 (Gdynia. Teatr Domu Marynarza Marynarki Wojennej).  Szelmostwa Skąp en a [Les fourberies de Scapin]  Rec. t. zob. 6054 (Łódź. Teatr Powszechny TUR).  Świętoszek [Tartuffe]
+   Q=Omów.: ¦ A=Czaplicka Alina ¦ T=Premiery M. T. D. ¦ C=Scena i Widów. Warsz. ¦ N=nr 2 s. 10 — 11
+1946-31417 ~ Rec. t. zob. 5968 (Bydgoszcz. Teatr Powszechny TUR), 6017 (Kraków. Teatr Miejski im. J. Słowackiego).  Uczone białogłowy [Les femmes savan-tes]
+   Z=[Les femmes savan-tes] ¦ T=(Bydgoszcz. Teatr Powszec….  Uczone białogłowy
+1946-31418 ~ Omów.: Duracz Anna. Świctl. nr 8 s. 31 Poradnik repertuarowy [omów, pod względem przydatności do wystawienia w świetlicy
+   Q=Omów.: ¦ T=Duracz Anna. Świctl ¦ N=nr 8 s. 31 ¦ Z=[omów, pod względem przydatności do wystawienia w świetlicy
+1946-31422 ~ Rousseaux Andre: Ostatnie nagrody literackie we Francji. Tłum. H. B. K.Pop. nr 83 s. 5 [z lllustration].
+   A=Rousseaux Andre ¦ T=Ostatnie nagrody literackie we Francji. Tłum. H. B. ¦ C=K.Pop. ¦ N=nr 83 s. 5 ¦ Z=[z lllustration]
+1946-31428 ~ ; fragm. pamiętnika na s. 142 —146].
+   T=fragm. pamiętnika na ¦ N=s. 142 —146
+1946-31430 ~ W miłości dla Boga i ludzi. Ziemia Pom. nr 328 s. 4.  PAGNOL MARCEL  Mariusz [Marius]  Rec. t. zob. 5998 (Jelenia Góra. Wojewódzki Teatr Dolnośląski), 6054 (Łódź. Teatr Powszechny), 6063 (Opole. Teatr Ziemi Opolskiej).  PfiGUY CHARLES  Zob. 6720 Saurat Denis: Ostatnia książka Romain Rollanda.  PEYRET-CHAPPUIS CHARLES DE  Nieboszczyk pan Pic [Feu Monsicur Pic]  Rec. t. zob. 5981 (Gdynia. Teatr Domu Marynarza Marynarki Wojennej), 6019 (Kraków. Teatr Miejski Stary).  POTTIER EUGfiNE
+   T=W miłości dla Boga i ludzi ¦ C=Ziemia Pom. ¦ N=nr 328 s. 4 ¦ Z=[Feu Monsicur Pic]
+1946-31431 ~ „Wyklęty powstań ludu ziemi...” (Historia „Międzynarodowej ” pieśni, której sława i melodia są dziełem robotników). Rob. nr 118 s. 16.  PROUST MARCEL  Zob. 5682 [Śmielowski Teodor] T. S.: Proust tematem wieczoru dyskusyjnego...  PUGET CLAUDE-ANDRŹ  Szczęśliwe dni [Les jours heureux]  Rec. t. zob. 5966 (Bydgoszcz. Tv atr Polski), 6102 (Toruń. Teatr Ziemi Pomorskiej).  RfiMY [właśc. nazw. RENAULT-ROU-LIER GILBERT]  Księga odwagi i lęku [Le livre du cou-rage et de la peur]
+   T=„Wyklęty powstań ludu zie… dziełem robotników) ¦ C=Rob. ¦ N=nr 118 s. 16
+1946-31433 ~ Finita Comoedie. Ruch Muz. nr 10 s. 28—29 [not. o cyklu dzieł R. R. poświęconych Beethovenowi], — (kgh): Niezłomny bojownik idei wolności i praw człowieka. Dz. Powsz. nr 136 s. 3
+   T=Finita Comoedie. Ruch Muz…ści i praw człowieka ¦ C=Dz. Powsz. ¦ N=nr 136 s. 3
+1946-31436 ~ Omów.: Saurat Denis: Ostatnia książka Romain Rollanda („The Listener”, 4 IV 1946). Tłum. Utis Twórcz. z. 5 s. 173 —175
+   Q=Omów.: ¦ A=Saurat Denis ¦ T=Ostatnia książka Romain Rollanda („The Listener”, 4 IV 1946) ¦ R=Tłum. ¦ W=Utis Twórcz ¦ N=z. 5 s. 173 —175
+1946-31437 ~ ; Red.: [Inc.] Artykuł powyższy... Twórcz. z. 5 s. 176—
+   T=Red.: [Inc.] Artykuł powyższy... ¦ C=Twórcz. ¦ N=z. 5 s. 176
+1946-31438 ~ Omów.: [Hertz Paweł] ph.: Kronika francuska. Kuźn. nr 6 s. 11.  ROSTAND EDMOND  Romantyczni [Les romanesques]  Rcc. t. zob. 5962 (Bielsko — Cieszyn. Teatr Polski), 6078 (Przemyśl. Teatr „Fredreum”).  ROUGET DE LISLE CLAUDE JOSEPH Marsylianka [La Marseillaise]
+   Q=Omów.: ¦ A=[Hertz Paweł] ph. ¦ T=Kronika francuska ¦ C=Kuźn. ¦ N=nr 6 s. 11 ¦ Z=[Les romanesques]
+1946-31450 ~ Rec. t, zob. 5966 (Bydgoszcz. Teatr Polski), 6063 Opole. Teatr Ziemi Opolskiej).
+   T=Rec. t, zob. 5966 (Bydgos…atr Ziemi Opolskiej)
+1946-31455 ~ Zob. 3309 Vinogradov Anatolij K.: Trzy barwy czasu. [P.].  TRIOLET ELSA  Kochankowie z Avignonu [Les amants d’Avignon]
+   Z=[Les amants d’Avignon] ¦ T=inogradov Anatolij K.: Tr…chankowie z Avignonu
+1946-31474 ~ Rec. t. zob. 6063 (Opole. Teatr Ziemi Opolskiej).  Już nigdy nie skłamię  Rec. t. zob. 6119 (Warszawa, Teatr „Jaskółka”).  YERNEUIL LOUIS - zob. BERR GEOR-GES, YERNEUIL LOUIS  YOLTAIRE FRANęOIS MARIE AROU-ET DE
+   T=(Opole. Teatr Ziemi Opols…OIS MARIE AROU-ET DE
+1946-31498 ~ Zob. 3772 Iwaszkiewicz Jarosław: Wizyta w Paryżu
+   T=waszkiewicz Jarosław: Wizyta w Paryżu
+1946-31511-1 ~ Copeau i L. Jouveta], —
+   T=Copeau i L. Jouveta]
+1946-31514 ~ Salacrou Armand: Przeznaczenie teatru.  Tłum. A. T. W. Twórcz. z. 9 s. 168—169 [streszczenie przemówienia A. Salacrou wygłoszonego na kongresie w Paryżu
+   A=Salacrou Armand ¦ T=Przeznaczenie teatru.  Tłum. A. T. W. ¦ C=Twórcz. ¦ N=z. 9 s. 168—169 ¦ Z=[streszczenie przemówieni…a kongresie w Paryżu
+1946-31520 ~ Jacoby Felix: Dic Fragmcnte der griechischen Historiker. Dritter Teil. Leiden 1940. Kommentar zu Nr 262 — 296, Leiden 1943
+   A=Jacoby Felix ¦ T=Dic Fragmcnte der griechi…2 — 296, Leiden 1943
+1946-31526-1 ~ Polska Akademia Umiejętności. Archiwum Filologiczne, nr 19.
+   T=Polska Akademia Umiejętności. Archiwum Filologiczne ¦ N=nr 19
+1946-31534 ~ Turyn A.: The manuscript tradition of the tragedies of Aeschylus. New York Polish Inst. of Arts & Sciences 1943
+   A=Turyn A. ¦ T=The manuscript tradition …Arts & Sciences 1943
+1946-31536 ~ Dain. Bulletin de TAssociation G. Budę N. S. I Paris s. 154 —156 [Ann. Phil.]
+   T=Dain. Bulletin de TAssociation G. Budę N. S. I ¦ M=Paris ¦ F=s. 154 ¦ Z=[Ann. Phil.]
+1946-31537 ~ Untersteincr. Paideia Rivista letteraria de informazione e orientamento Arona s. 300—301 [Ann. Phil.].  Zob. 5690 Sydow Marian: Toruń — życie literackie.  Oresteia ♦  Zob. 4873 (z): Autor toruński na scenie stołecznej.
+   T=Untersteincr. Paideia Riv…e orientamento Arona ¦ N=s. 300—301 ¦ Z=[Ann. Phil.]
+1946-31539 ~ Plezia Marian: De Andronici Rhodii studiis Aristotelicis. Kraków PAU, ss. 2 nlb., 63, 1 nlb. Polska Akademia Umiejętności. Archiwum Filologiczne, nr 20.
+   A=Plezia Marian ¦ T=De Andronici Rhodii studiis Aristotelicis ¦ M=Kraków ¦ P=PAU ¦ F=ss. 2
+1946-31542 ~ Przycbocki Gustaw: Historia listów św. Grzegorza z Nazjanzu. Kraków PAU, ss. 3 nlb., 44. Rozprawy Wydziału Filologicznego, t. 67, nr 3.   De s tat ibus
+   A=Przycbocki Gustaw ¦ T=Historia listów św. Grzegorza z Nazjanzu ¦ M=Kraków ¦ P=PAU ¦ F=ss. 3
+1946-31543 ~ Omów.: Kowalski Jerzy: Wydanie krytyczne Hermogenesa De statibus. Spraw. Wroc. T. 7V. s. 13.
+   Q=Omów.: ¦ A=Kowalski Jerzy ¦ T=Wydanie krytyczne Hermoge… Spraw. Wroc. T. 7V. ¦ N=s. 13
+1946-31550 ~ Epinicia. Ed. A. Turyn. New York Polish Inst. of Arts & Sciences 1944
+   T=Epinicia. Ed. A. Turyn. N…Arts & Sciences 1944
+1946-31553 ~ Maas. Classical Reuiew. Oxford s. 24 [Ann. Phil.].
+   T=Maas. Classical Reuiew. Oxford ¦ N=s. 24 ¦ Z=[Ann. Phil.]
+1946-31560 ~ Robertson. Classical Review s. 23 [Ann. Phil.].  Antygona
+   T=Robertson. Classical Review ¦ N=s. 23 ¦ Z=[Ann. Phil.]
+1946-31563 ~ ; Program P. Teatru im. St. Wyspiańskiego (Katowice) sez. 1946/47
+   T=Program P. Teatru im. St.…towice) sez. 1946/47
+1946-31565 ~ Rec. t. zob. 5978 (Gdańsk. Gdański Zespół Artystyczny), 6004 (Katowice. Teatr Śląski im. S. Wyspiańskiego), 5996 (Jarosław. Teatr Miasta Jarosławia im. M. Bałuckiego).  Edyp w Kolonie
+   T=(Gdańsk. Gdański Zespół A…go).  Edyp w Kolonie
+1946-31577 ~ [Gross Natan] Natan G.: Pieśń nowej Erec Izrael. SI. Ml. nr za czerwiec s. 8 [o pieśni ludowej palestyńskiej].
+   A=[Gross Natan] Natan G. ¦ T=Pieśń nowej Erec Izrael. SI. Ml. nr za czerwiec ¦ N=s. 8 ¦ Z=[o pieśni ludowej palestyńskiej]
+1946-31578 ~ F. R.: Chaim Arlosorow. SI. Ml. nr za grudzień s. 8 — 9 [wspomnienie pośmiertne
+   A=F. R. ¦ T=Chaim Arlosorow. SI. Ml. nr za grudzień ¦ N=s. 8 — 9 ¦ Z=[wspomnienie pośmiertne
+1946-31580 ~ Gross Natan: Lewi-Ben Amitaj — poeta kwucy. SI. Ml. nr za grudzień s. 14—15.
+   A=Gross Natan ¦ T=Lewi-Ben Amitaj — poeta kwucy. SI. Ml. nr za grudzień ¦ N=s. 14—15
+1946-31581 ~ [Gross Natan] Natan G.: Miejsce Bialika w poezji światowej. SI. Ml. nr za sierpień s. 16
+   A=[Gross Natan] Natan G. ¦ T=Miejsce Bialika w poezji światowej. SI. Ml. nr za sierpień ¦ N=s. 16
+1946-31582 ~ Szalom D.: Chaim Nachman Bialik poeta odrodzenia. SI. Ml. nr za sierpień s. 15 [z fot. H. N. B.]
+   A=Szalom D. ¦ T=Chaim Nachman Bialik poet…. Ml. nr za sierpień ¦ N=s. 15 ¦ Z=[z fot. H. N. B.]
+1946-31586 ~ Styś Stanisław: Nowy kościelny przekład psalmów. Ateneum Kapl. z. 1/2 s. 67 — 75, z. 3 s. 169 — 175 [omów.].
+   A=Styś Stanisław ¦ T=Nowy kościelny przekład psalmów. Ateneum Kapl ¦ N=z. 1/2 s. 67 — 75 ¦ N=z. 3 s. 169 — 175 ¦ Z=[omów.]
+1946-31587 ~ [Gross Natan] Natan: Rachel, poet-ka-chahica. SI. Ml. nr za wrzesień s. 8.
+   A=[Gross Natan] Natan ¦ T=Rachel, poet-ka-chahica. SI. Ml. nr za wrzesień ¦ N=s. 8
+1946-31589 ~ Rosjanka — hebrajską poetką. SI. Ml. sierpień s. 14.
+   T=Rosjanka — hebrajską poetką. SI. Ml. sierpień ¦ N=s. 14
+1946-31600-1 ~ CERVANTES SAAVEDRA MIGUEL DE  Don Kichot  Rec. t. zob. 6221 (Warszawa. Teatr Młodych).
+   T=CERVANTES SAAVEDRA MIGUEL…zawa. Teatr Młodych)
+1946-31600-2 ~ 6181. Grzegorzewski Jan: Don Kichot (Rys. tuszem). Arkona nr 11 s. 16.
+   A=Grzegorzewski Jan ¦ T=Don Kichot (Rys. tuszem) ¦ C=Arkona ¦ N=nr 11 s. 16
+1946-31606 ~ Kryszewski Włodzimierz: Opowieść  o dwóch ludziach, co świat poprawić chcieli (Erasmus Rotterdamus i Niccoló Machiavelli) GL Demokr. nr 28 s. 6.  HEIJERMANS HERMAN  Dzień Zaduszny  Rec. t. zob. 5966 (Bydgoszcz. Teatr Polski).  Nad morzem  Rec. t. zob. 5981 (Gdynia. Teatr Domu Marynarza Marynarki Wojennej).  Nadzieja  Rec. t. zob. 6040 (Lublin. Teatr Miejski).  LIT. INDYJSKA
+   A=Kryszewski Włodzimierz ¦ T=Opowieść  o dwóch ludziac…Niccoló Machiavelli) ¦ C=GL Demokr. ¦ N=nr 28 s. 6
+1946-31607 ~ Gawroński Andrzej: Początki dramatu indyjskiego a sprawa wpływów greckich. Z wstępem, uwagami i streszczeniem francuskim Eu  geniusza] Staszkiewicza. Kraków PAU, ss. 3 nlb., LXXII, 156. Prace Komisji Orientalistycz-nej, nr 35
+   A=Gawroński Andrzej ¦ T=Początki dramatu indyjski…iusza] Staszkiewicza ¦ M=Kraków ¦ P=PAU ¦ F=ss. 3
+1946-31608 ~ Tyt. również w jęz. franc.  LITERATURY JUGOSŁOWIAŃSKIE  HISTORIA LITERATURY  OGÓLNE
+   T=Tyt. również w jęz. franc…A LITERATURY  OGÓLNE
+1946-31614 ~ ; sprostowanie tłumaczenia: Listy do redakcji. Wieś nr 43 s. 8], —
+   T=sprostowanie tłumaczenia: Listy do redakcji ¦ C=Wieś ¦ N=nr 43 s. 8
+1946-31628 ~ ; [Meisel Witold] W. M.: Ivan Ma-zuranic — poeta chorwacki.  NAZOR YLADIMIR
+   A=[Meisel Witold] W. M. ¦ T=Ivan Ma-zuranic — poeta chorwacki.  NAZOR YLADIMIR
+1946-31629 ~ Bazielich Wiktor
+   T=Bazielich Wiktor
+1946-31634 ~ WF: 30-lecie śmierci Piotra Koćića. 2. Sloie. nr 9/11 s. 316 [not.].
+   A=WF ¦ T=30-lecie śmierci Piotra Koćića. 2. Sloie ¦ N=nr 9/11 s. 316 ¦ Z=[not.]
+1946-31636 ~ Papierkowski Stanisław: Yeljko Pe-trović — najwybitniejszy współczesny nowelista serbski. Wieś nr 45 s. 3.  LIT. KANADYJSKA  GREY OWL Zob. 3743 Hugh Eayrs: Przedmowa.  Pielgrzymi puszczy [Pilgrims of the wild]  LIT. ŁACIŃSKA STARO2YTNA  HISTORIA LITERATURY lucje wiersza saturnijskiego]
+   A=Papierkowski Stanisław ¦ T=Yeljko Pe-trović — najwyb…ny nowelista serbski ¦ C=Wieś ¦ N=nr 45 s. 3
+1946-31637 ~ Oświęcimski  OGÓLNE Stefan: Blaski i cienie Mecenatu państwowego
+   T=Oświęcimski  OGÓLNE Stefa…Mecenatu państwowego
+1946-31640 ~ ; Polska bibl. liter. 1940 04  Meander z. 9 s. 458—467
+   T=Polska bibl. liter. 1940 04  Meander ¦ N=z. 9 s. 458—467
+1946-31649 ~ Omów.: Morstin Ludwik Hieronim: Najpiękniejsze ody Horacego. Przekrój nr 43 s. [5],  Pieśń wiosenna
+   Q=Omów.: ¦ A=Morstin Ludwik Hieronim ¦ T=Najpiękniejsze ody Horacego ¦ C=Przekrój ¦ N=nr 43
+1946-31650 ~ Omów.: Morstin Ludwik Hieronim: Najpiękniejsze ody Horacego. Przekrój nr 43 s. [5].  IUYENALIS DECIMUS IUNIUS  Zob. 6806 Winniczuk Lidia: Społeczeństwo cesarstwa rzymskiego w liście i satyrze.  PLINIUS CAIUS CAECILIUS SECUN-DUS
+   Q=Omów.: ¦ A=Morstin Ludwik Hieronim ¦ T=Najpiękniejsze ody Horacego ¦ C=Przekrój ¦ N=nr 43
+1946-31654 ~ Przychocki Gustaw: Styl tragedyj Anneusza Sjneki. Kraków PAU, ss. 2 nlb., 64. Archiwum Filologiczne, nr 17.  TACITUS PUBLIUS CORNELIUS  Zob. 6880 Kott Jan: Mitologia i realizm. [Rozdz.] Przed końcem świata [omów. „Historii” i „Roczników” P. C. T.].  YERGILIUS MARO PUBLIUS  En ci da [Acneis]
+   A=Przychocki Gustaw ¦ T=Styl tragedyj Anneusza Sjneki ¦ M=Kraków ¦ P=PAU ¦ F=ss. 2 ¦ Z=[omów. „Historii” i „Roczników” P. C. T.]
+1946-31657 ~ Klima Leszek: Łużyce wrołają! Ilustr. na okł. Marcina Nowaka. [Toruń] Sgł. Spółdz. Księg. Naucz. Z. N. P., ss. 37, 2 nlb. [W rozdz.: Źródła przetrwania — omów literatury łużyckiej]
+   A=Klima Leszek ¦ T=Łużyce wrołają! Ilustr. n…ięg. Naucz. Z. N. P. ¦ N=ss. 37, 2 ¦ Z=[W rozdz.: Źródła przetrwania — omów literatury łużyckiej]
+1946-31662 ~ Rozdział II. Zarys dziejów. [W tekście pieśń ludowa:] Serbów korzyści. [W.]. Tłum. Romau Zmorski.  — Rozdział III. Dzieje germanizacji i odrodzenia narodowego Łużyc
+   T=Rozdział II. Zarys dziejó…wa:] Serbów korzyści ¦ Z=[W.] ¦ R=Tłum. ¦ W=Romau Zmorski
+1946-31663 ~ Rozdział IV. Język, zabytki językowe
+   T=Rozdział IV. Język, zabytki językowe
+1946-31664 ~ Rozdział V. Literatura, nauka i sztuka [wymienieni lub krótko omów, literaci:] Jan Rak z przydomkiem Aesti-campianus (XVI w.), Abraham Brancel (1656 — 1740), Jerzy Kórner (1718—1772), Gotthold Efraim Lessing (z pochodzenia Łużyczanin). Jurij Mjeń (1727—1785), Handrij Lubjenski (1790—1810), liandrij Zejlcf (1804 — 1872), Jan Arnośt Smole (1816 — 1881), Piotr Młóńk (1805-1887), Jan Radyserb-Wjela (1822-1907), Handrij Dućman (1836-1909), Herta Wićazec (1819-1885), Jan Ćesla (1840 — 1915), Karol August Fiedler (1835 — 1917), Kresćian Bohuwer Pful (1825—1889), Jan Bohu-wer Pjech, Jan Piotr Jordan, Michał Hornik (1833 — 1891), Jakub Bart Ćisinski (1856-1909), MikławS Andricki (1871-1908), Matej Urban (1846-), Józef Nowak, Jan SkAla (1889—), Jan Lajnert (1892 —), Jakub Lorenc Zaleski (1874-1939), Miklawś Domaśka (1869-), Marcin Nowak (1900—), Chrystian Fryderyk Stempel (1787— 1867), Jan Fryderyk TcSnar (1824-1898), Mato Kó^yk (1853 —), Jerzy Sauerwein (1831 —1904), Mina Witkojc (1893). [W rozdziale zamieszczone wiersze:] Zejhf Handrij: Naród nasz musi wiecznie trwać... [Trać dyrbi Serbstwo, zawostać]. Tłum. Lucyna Kochańska. Gdzie ojczysty Serbów kraj? [śto je Serbów wotcny kraj]. Tłum. Lucyna Kochańska. Łużycki kraj. Tłum. Karol Sękowski. Boże sedleszko. Tłum. Bronisław Grabowski. Mysi jesienna. Tłum. Karol Sękowski
+   T=Rozdział V. Literatura, n…si wiecznie trwać... ¦ Z=[Trać dyrbi Serbstwo, zawostać] ¦ R=Tłum. ¦ W=Lucyna Kochańska ¦ R=Tłum. ¦ W=Lucyna Kochańska ¦ R=Tłum. ¦ W=Karol Sękowski ¦ R=Tłum. ¦ W=Bronisław Grabowski ¦ R=Tłum. ¦ W=Karol Sękowski
+1946-31665 ~ Ćisinski Jakub Bart: O Boże, w pieczy swej miej Serbów moich! Tłum. Lucyna Kochańska. Budziszyn. Tłum. Karol Sękowski. Lubin. Tłum. Melania Parczewska. Omnia vana. Tłum. Karol Sękowski. Sprewa w Błotach. Tłum. Lucyna Kochańska
+   A=Ćisinski Jakub Bart ¦ T=O Boże, w pieczy swej miej Serbów moich! ¦ R=Tłum. ¦ W=Lucyna Kochańska ¦ R=Tłum. ¦ W=Karol Sękowski ¦ R=Tłum. ¦ W=Melania Parczewska ¦ R=Tłum. ¦ W=Karol Sękowski ¦ R=Tłum. ¦ W=Lucyna Kochańska
+1946-31666 ~ Skala Jan: Przeciw Wszechniemcom. Wolny przekład Bohdana Zakrzewskiego
+   A=Skala Jan ¦ T=Przeciw Wszechniemcom. Wolny przekład Bohdana Zakrzewskiego
+1946-31667 ~ Kósyk Mato: Ojczysta mowa. Tłum. Zdzisław Kunstman. Indianka. Tłum. Karol Sękowski. Kwiatki zimowe. Tłum. Karol Sękowski
+   A=Kósyk Mato ¦ T=Ojczysta mowa ¦ R=Tłum. ¦ W=Zdzisław Kunstman ¦ R=Tłum. ¦ W=Karol Sękowski ¦ R=Tłum. ¦ W=Karol Sękowski
+1946-31668 ~ Rozdział VI. Łużyczanie, a inne narody słowiańskie [m. in. o kontaktach literackich]
+   T=Rozdział VI. Łużyczanie, a inne narody słowiańskie ¦ Z=[m. in. o kontaktach literackich]
+1946-31669 ~ Rozdział VII. Łużyce — dzisiaj
+   T=Rozdział VII. Łużyce — dzisiaj
+1946-31670 ~ Uwagi bibliograficzne
+   T=Uwagi bibliograficzne
+1946-31671 ~ Zejlcf Andrzej: [W:] Rjana Łuźica (Łużycki hymn narodowy). Z górno-lużyckicgo tłum. Stanisław [Tadeusz Grabowski] Tau-Gama [tekst łużycki i polski, z muz. K. A. Kocota].
+   A=Zejlcf Andrzej ¦ T=[W:] Rjana Łuźica (Łużyck… Grabowski] Tau-Gama ¦ Z=[tekst łużycki i polski, z muz. K. A. Kocota]
+1946-31672 ~ Łuźycom wolność. Oki. proj. A. Muller, rys. w tekście wyk. Al. Krakowski. Poznań Wydawn. Zachodnie, ss. 76 1 nlb.  [M. in. art.:] Antoni Nawka: Twórczość łużycka.
+   T=Łuźycom wolność. Oki. pro…e wyk. Al. Krakowski ¦ M=Poznań ¦ P=Wydawn. Zachodnie ¦ F=ss. 76
+1946-31686 ~ ; fragm. z art. „Korka Szampańskiego” w nr 29 poznańskiego tygodnika Warta z 17 1 1875 r.].
+   T=fragm. z art. „Korka Szampańskiego” w ¦ N=nr 29
+1946-31689 ~ hem:  Sytuacja literatury niemieckiej. Odrodź, nr 32 s. 11 [zagadnienie dcnazyfikacji w powojennej literaturze niemiecku j]
+   T=hem:  Sytuacja literatury niemieckiej ¦ C=Odrodź ¦ N=nr 32 s. 11 ¦ Z=[zagadnienie dcnazyfikacj…raturze niemiecku j]
+1946-31691 ~ Podkowiński Marian
+   T=Podkowiński Marian
+1946-31697 ~ Rawicz J.: Czy winniśmy odrzucić literaturę niemiecką? Jedność Nar. nr If s. 3 [odróżnienie kultury niemieckiej i osiągnięć literackich od reżimu hitlerowskiego]
+   A=Rawicz J. ¦ T=Czy winniśmy odrzucić lit…? Jedność Nar. nr If ¦ N=s. 3 ¦ Z=[odróżnienie kultury niem…żimu hitlerowskiego]
+1946-31699 ~ Rogalski Aleksander: Czasopisma w Niemczech. Pionier (Dod.) nr 42 s. 1. '— Rogalski Aleksander: Literatura niemiecka po klęsce. Przegl. Zach, nr 9 s. 772 — 775
+   A=Rogalski Aleksander ¦ T=Czasopisma w Niemczech. P… niemiecka po klęsce ¦ C=Przegl. Zach ¦ N=nr 9 s. 772 — 775
+1946-31710 ~ Zob. 2948 Wyka Kazimierz: Faust na ruinach.   Naród bez przestrzeni [Volk ohne Raum].
+   A=Wyka Kazimierz ¦ Z=[Volk ohne Raum] ¦ T=Faust na ruinach.   Naród bez przestrzeni
+1946-31712 ~ Kuliczkowska Krystyna: W obronie „Kopciuszka" i królewny „Śnieżki”. Ż. Szk. nr U s. 247—277
+   A=Kuliczkowska Krystyna ¦ T=W obronie „Kopciuszka" i królewny „Śnieżki”. Ż. Szk. nr U ¦ N=s. 247—277
+1946-31717 ~ [Natanson Wojciech] W. N.: Sprawa G. Hauptmanna. Dz. Pol. nr 342 s. 4
+   A=[Natanson Wojciech] W. N. ¦ T=Sprawa G. Hauptmanna ¦ C=Dz. Pol. ¦ N=nr 342 s. 4
+1946-31722 ~ Odrodź, nr 29 s. 10 Kronika ilustrowana [fot. G. H.].  Tkacze [Die Weber]. Tłum. J. B.
+   C=Odrodź ¦ N=nr 29 s. 10 ¦ Z=[fot. G. H.]
+1946-31723 ~ Omów.: Duracz Anna. Świetl. nr 7 s. 30 Poradnik repertuarowy [omów, pod względem przydatności do użytku w świetlicy].
+   Q=Omów.: ¦ A=Duracz Anna ¦ C=Świetl. ¦ N=nr 7 s. 30 ¦ Z=[omów, pod względem przydatności do użytku w świetlicy]
+1946-31741 ~ ; [Szewczyk Wilhelm] wisz.: Krótkie spięcia
+   A=[Szewczyk Wilhelm] wisz. ¦ T=Krótkie spięcia
+1946-31742 ~ ; „Ulenspiegel”.  SCHUREK PAUL  Muzyka na ulicy [Stratenmusik]  Rec. t. zob. 5983 (Gdynia. Teatr Miejski „Komedia”), 6014 (Kraków. Teatr Kameralny TUR).  SEUME JOHANN GOTTFRIED  Zob. 4040 Cudzoziemiec o Bogusławskim i jego dziele.  WEISENDORN GtjNTHER  Zob. 6821 Podkowiński Marian: Humor zagraniczny
+   T=„Ulenspiegel”.  SCHUREK P…n: Humor zagraniczny
+1946-31743 ~ ; [Szewczyk Wilhelm] wisz: Krótkie spięcia
+   A=[Szewczyk Wilhelm] wisz ¦ T=Krótkie spięcia
+1946-31744 ~ ; „Ulenspiegel”.  TEATR
+   T=„Ulenspiegel”.  TEATR

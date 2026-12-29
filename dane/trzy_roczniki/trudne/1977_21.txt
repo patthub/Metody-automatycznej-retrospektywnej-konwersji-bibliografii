@@ -1,0 +1,460 @@
+1977-13520 ~ /Id.J (gi). Nwc 89:4 pot. o wyst. w Grudz.J
+   T=/Id.J (gi) ¦ C=Nwc ¦ N=89:4
+1977-13525 ~ Surdykowski J.: Horoskop. Prem. 1976.
+   A=Surdykowski J. ¦ T=Horoskop. Prem. 1976
+1977-13528 ~ Villon F.: Wielki testament. Tł. T. Boy Żeleński. Reż. E. Aniszczenko.
+   A=Villon F. ¦ T=Wielki testament ¦ R=Tł. ¦ W=T. Boy ¦ R=Reż. ¦ W=E. Aniszczenko
+1977-13541 ~ T 26:4 pot. tj
+   C=T ¦ N=26:4
+1977-13542 ~ Skowroński Z,: W czepku urodzona. Reż. M. Kaniewska.
+   T=Skowroński Z,: W czepku urodzona ¦ R=Reż. ¦ W=M. Kaniewska
+1977-13554 ~ Żeromski S.: Róża. Prem. 1975.
+   A=Żeromski S. ¦ T=Róża. Prem. 1975
+1977-13555 ~ /Łazarewicz M. L76 nr 49
+   T=/Łazarewicz M. ¦ C=L76 ¦ N=nr 49
+1977-13556 ~ ; na wiąz. J L 1:15 /wyjaśn. Wydz. Kult, i Szt. Urzędu Woj. w Wał brzy chuj.  Mała Scena
+   T=na wiąz ¦ C=J L ¦ N=1:15 ¦ Z=/wyjaśn. Wydz. Kult, i Szt. Urzędu Woj. w Wał brzy chuj.
+1977-13565 ~ /Id.J. TrWał 23:4 /wyw.
+   T=/Id.J. ¦ C=TrWał ¦ N=23:4 ¦ Z=/wyw.
+1977-13568 ~ /Id.J. TrL 62:8 /o postulatach widzówj
+   T=/Id.J. ¦ C=TrL ¦ N=62:8 ¦ Z=/o postulatach widzówj
+1977-13571 ~ T nr 10, 16, 18, 25 /obsady przedst.J.
+   C=T ¦ N=nr 10
+1977-13574 ~ /Haak J._7 JAH. TrWa/ 20:4
+   T=/Haak J._7 JAH. TrWa/ ¦ N=20:4
+1977-13576 ~ German A.: Protokół pewnego zebrania. Prem. 1976.
+   A=German A. ¦ T=Protokół pewnego zebrania. Prem. 1976
+1977-13582 ~ /Id.J. /25:3-4 /na marg. narady teatr, środowiska Wwy, X 1977j
+   T=/Id. ¦ C=J. / ¦ N=25:3-4 ¦ Z=/na marg. narady teatr, środowiska Wwy, X 1977j
+1977-13583 ~ /Bury S. EJ Polanica S. SłP 178:4 /omów. sez. 1976/77J
+   T=/Bury S. ¦ C=EJ Polanica S. SłP ¦ N=178:4 ¦ Z=/omów. sez. 1976/77J
+1977-13586 ~ /ld.J. Fk 49:10 /omów, aktualnej sytuacjij
+   T=/ld.J. ¦ C=Fk ¦ N=49:10 ¦ Z=/omów, aktualnej sytuacjij
+1977-13588 ~ Guttierez A. Excelsior (Kostaryka) dod. kult, z 8 X /koresp. z Wwy
+   T=Guttierez A. Excelsior (K…z 8 X /koresp. z Wwy
+1977-13589 ~ ; D 12:175J
+   T=D 12:175J
+1977-13590 ~ Kara L GH^ 72:7 /przegl. repert//
+   T=Kara L GH^ ¦ N=72:7 ¦ Z=/przegl. repert//
+1977-13592 ~ Kolińska K. Stoi nr 2, 7, 12, 17, 20, 25, 31, 34, 39, 43, 48, 50 /cykl „wycieczki do kultury”, zawierający przegl. repert. J
+   A=Kolińska K. ¦ C=Stoi ¦ N=nr 2
+1977-13594 ~ Kydryński L: Kurier Warszawski /'nr 1660, 1665, 1669, 1673, 1678, 1683, 1688, 1691, 1695, 1698, 1705 /cykl. fel. m. in. nt. życia teatr.J. Markiewicz A. NTr nr 93, 114, 136, 145, 171 /przegl. repert.J
+   T=Kydryński L: Kurier Warsz…. nt. życia teatr.J. ¦ A=Markiewicz A. ¦ C=NTr ¦ N=nr 93
+1977-13595 ~ /Id.J. NTr 125:5 /o sztukach E. Redlińskiego w repert.J
+   T=/Id.J. ¦ C=NTr ¦ N=125:5 ¦ Z=/o sztukach E. Redlińskiego w repert.J
+1977-13596 ~ /Id.J. NTr 158:4 /plany teatrów na sez. letnij
+   T=/Id.J. ¦ C=NTr ¦ N=158:4 ¦ Z=/plany teatrów na sez. letnij
+1977-13604 ~ /IdJ. ŻL 4:3 /o działaln. teatrów „dzielnicowych” w stolicyj
+   T=/IdJ. ¦ C=ŻL ¦ N=4:3 ¦ Z=/o działaln. teatrów „dzielnicowych” w stolicyj
+1977-13607 ~ /ld.J. NTr 247:5 /o braku teatru dla dzieci i młodz. w stolicyj
+   T=/ld.J. ¦ C=NTr ¦ N=247:5 ¦ Z=/o braku teatru dla dzieci i młodz. w stolicyj
+1977-13613 ~ Repert. Inwazja sex-tetu.
+   T=Repert. Inwazja sex-tetu
+1977-13616 ~ Repert. A kolor jego jest czerwony.
+   T=Repert. A kolor jego jest czerwony
+1977-13619 ~ Na początku były słówka.
+   T=Na początku były słówka
+1977-13622 ~ Piosenki pana Leona.
+   T=Piosenki pana Leona
+1977-13625 ~ Shakespeare W.: Opowieść zimowa.
+   A=Shakespeare W. ¦ T=Opowieść zimowa
+1977-13629 ~ (Z. W.). GłSz 112-6 /wyst. w Szczec._J
+   T=(Z. W.). GłSz 112-6 /wyst. w Szczec._J
+1977-13634 ~ /ld.J. TrL 186:8 /wy w.
+   T=/ld.J. ¦ C=TrL ¦ N=186:8 ¦ Z=/wy w.
+1977-13639 ~ Shakespeare W.: Chwila przed bitwą. Prem. 1976.
+   A=Shakespeare W. ¦ T=Chwila przed bitwą. Prem. 1976
+1977-13643 ~ T nr 5, 9 / obsady przedst.J.  dauer. Reż. J. Warmiński
+   C=T ¦ N=nr 5
+1977-13644 ~ Fredro A.: Śluby panień-skie. Prem. 1976.
+   A=Fredro A. ¦ T=Śluby panień-skie. Prem. 1976
+1977-13646 ~ /Konieczna R.J (rok). TrOd 75:3 //wyst. na III Opok Konfrontacjach Teatr.J
+   A=/Konieczna R.J (rok). ¦ C=TrOd ¦ N=75:3
+1977-13648 ~ Horyath O. von: A miłość nigdy się nie kończy... Prem. 1976.
+   T=Horyath O. von: A miłość nigdy się nie kończy... Prem. 1976
+1977-13650 ~ /^Szczepański J. A.J JASZCZ. Per 6:27
+   T=/^Szczepański J. ¦ C=A.J JASZCZ. Per ¦ N=6:27
+1977-13651 ~ Jasieński B.: Bal manekinów. Prem. 1975.
+   A=Jasieński B. ¦ T=Bal manekinów. Prem. 1975
+1977-13652 ~ Danecki R ExP 191:3 /wyst. w Pozn.J/
+   T=Danecki R ExP ¦ N=191:3 ¦ Z=/wyst. w Pozn.J/
+1977-13653 ~ /Kościelak Z.J (kos). GłWl 192:2 /wyst. w Pozn.J
+   T=/Kościelak Z. ¦ C=J (kos). GłWl ¦ N=192:2 ¦ Z=/wyst. w Pozn.J
+1977-13660 ~ /Bury S. E.j Polanica S. SłP 228:4
+   T=/Bury S. ¦ C=E.j Polanica S. SłP ¦ N=228:4
+1977-13662 ~ /IdJ. Ku^39:5 fnotj
+   T=/IdJ. ¦ C=Ku^ ¦ N=39:5 ¦ Z=fnotj
+1977-13672 ~ £ld.J. T 21:3-4
+   T=£ld ¦ C=J. T ¦ N=21:3-4
+1977-13676 ~ £Bury S. Ej Polanica S. SłP 61:4
+   T=£Bury S. ¦ C=Ej Polanica S. SłP ¦ N=61:4
+1977-13679 ~ Groński R MJ F. Z. R Szp 9:19
+   T=Groński R MJ F. Z. R Szp ¦ N=9:19
+1977-13685 ~ ^Szczepański J. Aj JASZCZ. Per 40:»&otJ
+   T=^Szczepański J. Aj JASZCZ. Per 40:»&otJ
+1977-13688 ~ TeP 9/10:28 fot.'t.J.  Scena 61
+   C=TeP ¦ N=9/10:28
+1977-13689 ~ Repert. Conrad J.: Korsarz. Prem. 1976.
+   A=Conrad J. ¦ T=Korsarz. Prem. 1976
+1977-13692 ~ Herbert Z.: Jaskinie filozofów. Prem. 1976.
+   A=Herbert Z. ¦ T=Jaskinie filozofów. Prem. 1976
+1977-13694 ~ Kroetz F. X.: Górna Austria. Tł. H. Kajzar. Układ tekstu i reż. M. Domański.
+   A=Kroetz F. X. ¦ T=Górna Austria ¦ R=Tł. ¦ W=H. Kajzar
+1977-13695 ~ £Bury S. EJ Polanica S. SłP 73:4
+   T=£Bury S. ¦ C=EJ Polanica S. SłP ¦ N=73:4
+1977-13699 ~ Markowski M.: Prywatne życie Piotrusia Pana. Wg J. Berri. Reż. J. Sienkiewicz. Sawa B. Pan 51:10—1 fspraw. z rozmowy z aut. sztuki
+   A=Markowski M. ¦ T=Prywatne życie Piotrusia Pana. Wg J. Berri ¦ R=Reż. ¦ W=J. Sienkiewicz ¦ A=Sawa B. ¦ C=Pan ¦ N=51:10—1 ¦ Z=fspraw. z rozmowy z aut. sztuki
+1977-13700 ~ ; z fot.J. Sułkowska A. NTr 168:5 ^głównie o autorze i sztucej
+   T=z fot.J. ¦ A=Sułkowska A. ¦ C=NTr ¦ N=168:5
+1977-13702 ~ £Bury S. EJ Polanica S. SłP 73:4. /Groński R M.J F. Z. K. Szg 48:18
+   T=£Bury S. ¦ C=EJ Polanica S. SłP ¦ N=73:4 ¦ Z=/Groński R M.J F. Z. K. Szg 48:18
+1977-13703 ~ Szydłowski R TrL 122:8
+   T=Szydłowski R TrL ¦ N=122:8
+1977-13704-1 ~ 10924. Repert. Ćechoy A.: Mewa. Tł. A. San-
+   A=Ćechoy A. ¦ T=Mewa. Tł. A. San-
+1977-13705 ~ ^Dyskusja
+   T=^Dyskusja
+1977-13706 ~ ; wypow.fj Holoubek G., Świderski J. Spisała T. Krzemień. KI 47:11 /z fot. dyskutantówj
+   T=wypow.fj Holoubek G., Świderski J. Spisała T. Krzemień ¦ C=KI ¦ N=47:11 ¦ Z=/z fot. dyskutantówj
+1977-13707 ~ jGucewicz Kj (peg). ExW 217:4  /_plany repert. na sez. 1977/78J
+   T=jGucewicz Kj (peg) ¦ C=ExW ¦ N=217:4 ¦ Z=/_plany repert. na sez. 1977/78J
+1977-13708 ~ Holoubek G. ŻW 201:7 Jwyw. o planach na sez. 1977/78
+   A=Holoubek G. ¦ C=ŻW ¦ N=201:7
+1977-13710 ~ T nr 6, 13, 25 /_obsady przedstj
+   C=T ¦ N=nr 6
+1977-13711 ~ 20-lecie teatru. £Bury S. E.J Polanica S. SłP 241:4 £spraw. z urocz. jubil.J
+   T=20-lecie teatru. £Bury S. ¦ C=E.J Polanica S. SłP ¦ N=241:4 ¦ Z=£spraw. z urocz. jubil.J
+1977-13722 ~ £ld.J. ŻW 236:1, 4 Jwyw.
+   T=£ld.J. ¦ C=ŻW ¦ N=236:1, 4
+1977-13728 ~ ; ZW 255:7 fwy w.
+   C=ZW ¦ N=255:7
+1977-13731 ~ T 25:24 /.not.J.
+   C=T ¦ N=25:24
+1977-13731-1 ~ Stany Zjednoczone. Rogowski Z. K. Stoi nr 2, 4, 5 Jrep. z tournóe
+   T=Stany Zjednoczone ¦ A=Rogowski Z. K. ¦ C=Stoi ¦ N=nr 2
+1977-13732 ~ ; wystaw. „Zemstę” A. FredryJ.  Jakubowska J. ŻWo[ 131:5
+   T=wystaw. „Zemstę” A. FredryJ.  Jakubowska J. ŻWo[ ¦ N=131:5
+1977-13744 ~ Sinko G. TJ3:5-7
+   T=Sinko G. TJ3:5-7
+1977-13745 ~ ^Szczepański J. Aj JASZCZ. Per 30:317- Zagórski J. KP 117:4
+   T=^Szczepański J. Aj JASZCZ. Per 30:317- Zagórski J. ¦ C=KP ¦ N=117:4
+1977-13747 ~ ; rys. A. PerzykJ. T 19:16
+   T=rys. A. PerzykJ. ¦ C=T ¦ N=19:16
+1977-13748 ~ ; TeP nr 12 okł. Jfot tj
+   C=TeP ¦ N=nr 12
+1977-13750 ~ Repert. Pin ter H.: Urodziny Stanleya. Tł. A. Tarn. Reż. Z. Zapasiewicz.
+   T=Repert. Pin ter H.: Urodziny Stanleya ¦ R=Tł. ¦ W=A. Tarn ¦ R=Reż. ¦ W=Z. Zapasiewicz
+1977-13751 ~ jBury S. EJ Polanica S. SłP 262:4
+   T=jBury S. ¦ C=EJ Polanica S. SłP ¦ N=262:4
+1977-13752 ~ Rostworowski K. H,: U mety. Prem. 1976.
+   T=Rostworowski K. H,: U mety. Prem. 1976
+1977-13755 ~ Głogowski IC K 4:10
+   T=Głogowski IC K ¦ N=4:10
+1977-13757 ~ Krzemień T. KJ 3:117^ Ost J. Barwy 1:14
+   T=Krzemień T. KJ 3:117^ Ost J. ¦ C=Barwy ¦ N=1:14
+1977-13759 ~ £ Szczepański J. Aj JASZCZ. Per 4:27
+   T=£ Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=4:27
+1977-13761-1 ~ 10928. Repert. Diderot D.: Kubuś Fatalista i jego Pan. Prem. 1976.
+   A=Diderot D. ¦ T=Kubuś Fatalista i jego Pan. Prem. 1976
+1977-13763 ~ jChynowski P.J (pa). ŻW 5:7
+   T=jChynowski P.J (pa) ¦ C=ŻW ¦ N=5:7
+1977-13774 ~ ^Szczepański J. A.J JASZCZ. Per 6:27
+   T=^Szczepański J. ¦ C=A.J JASZCZ. Per ¦ N=6:27
+1977-13777 ~ ; TeP 5/6:39 fot. t.J
+   C=TeP ¦ N=5/6:39
+1977-13779 ~ Kamiński J. N,: Zabobon czyli Krakowiacy i górale. Oprać, dram, i reż. L. Rene.
+   T=Kamiński J. N,: Zabobon c…dram, i reż. L. Rene
+1977-13780 ~ Bieniewski H. Stoi 50:7 także nt. 20-lecia teatruj
+   A=Bieniewski H. ¦ C=Stoi ¦ N=50:7
+1977-13791 ~ TeP 3:36-7 fot. t.J
+   C=TeP ¦ N=3:36-7
+1977-13793 ~ /_Bury S. E.J Polanica S. SłP 113:5
+   T=/_Bury S. ¦ C=E.J Polanica S. SłP ¦ N=113:5
+1977-13799 ~ jGroński R. M.J F. Z. K. Szp 20:18
+   T=jGroński R. M.J F. Z. K. ¦ C=Szp ¦ N=20:18
+1977-13802 ~ Występy w Kanadzie i~USA. Am 198:25-6
+   T=Występy w Kanadzie i~USA. ¦ C=Am ¦ N=198:25-6
+1977-13805 ~ Bałucki M,: Klub kawalerów.
+   T=Bałucki M,: Klub kawalerów
+1977-13809 ~ Repert. Barillet P., Gredy J. P.: Mieszkanie do wynajęcia. Prem. 1976.
+   A=Barillet P. ¦ A=Gredy J. P. ¦ T=Mieszkanie do wynajęcia. Prem. 1976
+1977-13811 ~ Rakowiecki J., Wittlin J.: Królewna Śnieżka. Wg H. i J. Grimm. Reż. R. Szejd
+   A=Rakowiecki J. ¦ A=Wittlin J. ¦ T=Królewna Śnieżka. Wg H. i J. Grimm ¦ R=Reż. ¦ W=R. Szejd
+1977-13815 ~ Natanson wTlw 180:7 fsprost. red., 181:7j
+   T=Natanson wTlw 180 ¦ C=7 fsprost. red. ¦ N=181:7j
+1977-13818 ~ ^Szczepański J. Aj JASZCZ. Per 42:29
+   T=^Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=42:29
+1977-13821 ~ T nr 3, 6, 13, 24 Jobsady przedst.J
+   C=T ¦ N=nr 3
+1977-13824 ~ /_Id.J. ŻW 254:7 Jwyw.
+   T=/_Id.J. ¦ C=ŻW ¦ N=254:7
+1977-13826 ~ Fredro A.: Damy i huzary.
+   A=Fredro A. ¦ T=Damy i huzary
+1977-13830 ~ Repert. Becgue H.: Paryżanka. Prem. 1976.
+   A=Becgue H. ¦ T=Paryżanka. Prem. 1976
+1977-13832 ~ ^Szczepański J. A.J  JASZCZ. Per 15:20
+   T=^Szczepański J. ¦ C=A.J  JASZCZ. Per ¦ N=15:20
+1977-13833 ~ TeP 9/10:42 ffoL tj
+   C=TeP ¦ N=9/10:42
+1977-13835 ~ //Chynowski Pj (pa). ŻW 105:7
+   T=//Chynowski Pj (pa) ¦ C=ŻW ¦ N=105:7
+1977-13844 ~ T 20:27 //fot. tj
+   C=T ¦ N=20:27
+1977-13845 ~ Magnier Ch.: Oskar. Prem. 1976.
+   A=Magnier Ch. ¦ T=Oskar. Prem. 1976
+1977-13850 ~ /Bury S. Ej Polanica S. SłP 61:4
+   T=/Bury S. ¦ C=Ej Polanica S. SłP ¦ N=61:4
+1977-13854 ~ TeP 9/10:51 //fot. t J.
+   C=TeP ¦ N=9/10:51
+1977-13856 ~ Jankowski B. M. T 18:12—3 //o działaln.
+   A=Jankowski B. M. ¦ C=T ¦ N=18:12—3
+1977-13863 ~ T nr 13 //obsady przedstj.
+   C=T ¦ N=nr 13
+1977-13864 ~ Repert Bal u czarnoksiężnika.
+   T=Repert Bal u czarnoksiężnika
+1977-13865 ~ //Groński R. M.J F. Z. Ki Szp 44:19
+   T=//Groński R. M.J F. Z. Ki Szp ¦ N=44:19
+1977-13866 ~ //Jankowski B. M J (bmj). TrL 246:8
+   T=//Jankowski B. M J (bmj) ¦ C=TrL ¦ N=246:8
+1977-13867 ~ Gershe L.: Motyle są wolne. Prem. 1976.
+   A=Gershe L. ¦ T=Motyle są wolne. Prem. 1976
+1977-13870 ~ Jonkajtys M.: Toast weselny.
+   A=Jonkajtys M. ¦ T=Toast weselny
+1977-13872 ~ Prokofey S.: Piotruś i wilk.
+   A=Prokofey S. ¦ T=Piotruś i wilk
+1977-13874 ~ Filier W.rPierwszy rok Teatru. Wwa, WAF, s. 119, ii., portr. /O budowie teatru i pierwszych premierach. Z licznymi fot. t. M.in. wypow. dyr. teatru T. Łomnickiego//
+   T=Filier W.rPierwszy rok Teatru ¦ M=Wwa ¦ P=WAF ¦ F=s. 119
+1977-13877 ~ Jordan J. NKs 7:66 //z foL T. Łomnickiego^
+   A=Jordan J. ¦ C=NKs ¦ N=7:66
+1977-13879 ~ //Dipont M.J (md). ŻW 294:7 /nota i gratulacje z okazji 500 przedstj
+   T=//Dipont M. ¦ C=J (md). ŻW ¦ N=294:7 ¦ Z=/nota i gratulacje z okazji 500 przedstj
+1977-13881 ~ Filier W. ExW12*4 /omów, działaln. w pierwszym rokuJ
+   T=Filier W. ExW12*4 /omów, działaln. w pierwszym rokuJ
+1977-13884 ~ Jakubowska L ŻWol 84:4
+   T=Jakubowska L ŻWol ¦ N=84:4
+1977-13888 ~ Łomnicki T. LitG  z 6 VII s. 15 //wyw. z dyr.
+   A=Łomnicki T. ¦ C=LitG ¦ N=z 6 VII s. 15
+1977-13892 ~ //Szczepański J J (JS). ExW 111:4 //not. inf. o spotk. zespołu z widzami w ramach imprezy ,,Karuzela Warszawska’J
+   T=//Szczepański J J (JS) ¦ C=ExW ¦ N=111:4
+1977-13893 ~ NTY 180:7 //o architekturze teatruJ
+   T=NTY ¦ N=180:7
+1977-13894 ~ T^ nr 9, 17 /obsady przedstj.
+   C=T^ ¦ N=nr 9
+1977-13895 ~ Repert. Breśan I.: Przedstawienie „Hamleta” we wsi Głucha Dolna. Tł. S. Kaszyński. Reż. K. Kutz. Krzyżagórski K. PgTNaWoli(Wwa^ z VI s. 8-9 //art przedpremJ
+   A=Breśan I. ¦ T=Przedstawienie „Hamleta” we wsi Głucha Dolna ¦ R=Tł. ¦ W=S. Kaszyński ¦ R=Reż. ¦ W=K. Kutz ¦ N=s. 8-9
+1977-13897 ~ //IdJ. Flj^ 15:7 //wyw.
+   T=//IdJ. Flj^ ¦ N=15:7
+1977-13899 ~ /IdJ. PgTNaWoli(Wwa) z VI s. 5
+   T=/IdJ. PgTNaWoli(Wwa) z VI ¦ N=s. 5
+1977-13901 ~ //Bury S. EJ Polanica S. ŚłP 163:4
+   T=//Bury S. ¦ C=EJ Polanica S. ŚłP ¦ N=163:4
+1977-13904 ~ Głogowski K K 29:10 fz rys. A. PerzykaJ
+   T=Głogowski K K ¦ N=29:10 ¦ Z=fz rys. A. PerzykaJ
+1977-13905 ~ //Groński R. M.J F. Z. K. Szp 31:17
+   T=//Groński R. M.J F. Z. K. ¦ C=Szp ¦ N=31:17
+1977-13913 ~ //Szczepański J. Aj JASZCZ. Per 40:29
+   T=//Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=40:29
+1977-13915 ~ Żurowski A. 1/20:5-6
+   A=Żurowski A. ¦ N=1/20:5-6
+1977-13916 ~ K 36:12 //rys. przedst. M. Rułkę jako Nauczyciela
+   C=K ¦ N=36:12
+1977-13918 ~ T 19:17, 20 //fot t.J
+   C=T ¦ N=19:17, 20
+1977-13919 ~ Buero Yallejo A.: Gdy rozum śpi. Prem. 1976.
+   T=Buero Yallejo A.: Gdy rozum śpi. Prem. 1976
+1977-13922 ~ Buchner G.: Leonce i Lena. Prem. 1976.
+   A=Buchner G. ¦ T=Leonce i Lena. Prem. 1976
+1977-13923 ~ Sielicki K. NWz 2:75-7. * German A.: Protokół pewnego zebrania. Prem. 1976. Bujas A. TrL 154:8 /wyst. w ŁomżyJ
+   T=Sielicki K. NWz 2:75-7. *…zebrania. Prem. 1976 ¦ A=Bujas A. ¦ C=TrL ¦ N=154:8 ¦ Z=/wyst. w ŁomżyJ
+1977-13926 ~ Niedoba A. TrR 261:3 //wyst. na VIII Ogólnopol. Festiwalu Dramaturgii Ros. i Radź, w Kat J. //Poniatowski W.J jot. Wcz 258:1—2 //wyst. w KatJ
+   T=Niedoba A. TrR 261:3 //wy…/Poniatowski W.J jot ¦ C=Wcz ¦ N=258:1—2
+1977-13927 ~ /Dyskusja po przedst.
+   T=/Dyskusja po przedst
+1977-13928 ~ ; wypow.J Hanin R., Łomnicki T., Robaczewski E., widzowie. P[ 12:16—7 /not. A. BaczewskaJ
+   T=wypow.J Hanin R., Łomnicki T., Robaczewski E., widzowie ¦ C=P[ ¦ N=12:16—7 ¦ Z=/not. A. BaczewskaJ
+1977-13929 ~ /Dyskusja nt. sztuki
+   T=/Dyskusja nt. sztuki
+1977-13932 ~ T 19:20 //fot tj
+   C=T ¦ N=19:20
+1977-13934 ~ //Bury S. EJ Polanica S. SłP 83:4
+   T=//Bury S. ¦ C=EJ Polanica S. SłP ¦ N=83:4
+1977-13937 ~ ^Groński R. M.J*F. Z. K. Szp 17:19
+   T=^Groński R. M.J*F. Z. K. ¦ C=Szp ¦ N=17:19
+1977-13945 ~ T 13:3 fot. t.J.
+   C=T ¦ N=13:3
+1977-13946 ~ Teatr Narodowy. Założony w roku 1765. Kronika sezonu 1976/77. Red. E. Rymkiewicz i W. Maj. £Wwa 1977J.  Zespół Teatru Narodowego w sezonie 1976/77
+   T=Teatr Narodowy. Założony w roku 1765. Kronika sezonu 1976/77 ¦ R=Red. ¦ W=E. Rymkiewicz ¦ W=W. Maj ¦ M=Wwa ¦ D=1977 ¦ P=J.
+1977-13947 ~ Ważniejsze  wydarzenia w sezonie 1976/77
+   T=Ważniejsze  wydarzenia w sezonie 1976/77
+1977-13948 ~ Z kronik żałobnej fwspomn. pośm. o A. Dzwonkowskim]
+   T=Z kronik żałobnej fwspomn. pośm. o A. Dzwonkowskim]
+1977-13949 ~ ^Obsady przedst., fot. L, bibliogr. rec. tj
+   T=^Obsady przedst., fot. L, bibliogr. rec. tj
+1977-13950 ~ Zespół £bibliogr. oprać, dot aktorów teatru}
+   T=Zespół £bibliogr. oprać, dot aktorów teatru}
+1977-13951 ~ Zespół Teatru Narodowego w sezonie 1977/78}
+   T=Zespół Teatru Narodowego w sezonie 1977/78}
+1977-13952 ~ Dane statystyczne o Teatrze Narodowym i Teatrze Małym - sezon 1976/77.
+   T=Dane statystyczne o Teatr…ałym - sezon 1976/77
+1977-13955 ~ £ldj (peg). ExW 243:4 /"plany repert. na sez. 1977/78J —
+   T=£ldj (peg) ¦ C=ExW ¦ N=243:4 ¦ Z=/"plany repert. na sez. 1977/78J
+1977-13957 ~ Markiewicz A. NTr 28:5 fprzegl. repert.7
+   A=Markiewicz A. ¦ C=NTr ¦ N=28:5
+1977-13962 ~ - T nr 4, 13 /.obsady przedst J
+   C=T ¦ N=nr 4
+1977-13964 ~ Rostockij B. TeatraTnaja Źizn’ (ZSRR; ros.) 6:20-1 LlJ
+   T=Rostockij B. TeatraTnaja Źizn’ (ZSRR; ros.) ¦ N=6:20-1
+1977-13967 ~ Repert. Ćechoy A.: Płatonow. Prem. 1976.
+   A=Ćechoy A. ¦ T=Płatonow. Prem. 1976
+1977-13968 ~ £Bury S. EJ Polanica S. SłP 15:4
+   T=£Bury S. ¦ C=EJ Polanica S. SłP ¦ N=15:4
+1977-13972 ~ /_Groński R. M J F. Z.< K. Szp 8:17 £not. satj
+   T=/_Groński R. M J F. Z.< K. ¦ C=Szp ¦ N=8:17 ¦ Z=£not. satj
+1977-13976 ~ Kral A. W7. T^ 5:5-7
+   T=Kral A. W7 ¦ C=T^ ¦ N=5:5-7
+1977-13980 ~ Pysiak K.ZJ7:20
+   T=Pysiak K.ZJ7:20
+1977-13981 ~ Schiller A. KI 5:11, Opolem.:j Rutkowska M., 9:15
+   T=Schiller A. KI 5:11, Opolem.:j Rutkowska M. ¦ N=9:15
+1977-13986 ~ K nr 26, 31, 33 frys. przedst. aktorów
+   C=K ¦ N=nr 26
+1977-13989 ~ ; TęP nr 5/6 okł., 7:34—5 £fot. t._}
+   T=TęP nr 5/6 okł. ¦ N=7:34—5 ¦ Z=£fot. t._}
+1977-13993 ~ Głogowski K. K^ 25:10 /^z rys. A. PerzykaJ
+   A=Głogowski K. ¦ C=K^ ¦ N=25:10
+1977-13994 ~ /^Groński R. M.J F. Z?IG Szp 25:17
+   T=/^Groński R. M.J F. Z?IG Szp ¦ N=25:17
+1977-13996 ~ Jakub IG Raz 38:43-4
+   T=Jakub IG Raz ¦ N=38:43-4
+1977-14006 ~ /}Szcze-pański J. A.J JASZCZ. Per 34:28
+   T=/}Szcze-pański J. ¦ C=A.J JASZCZ. Per ¦ N=34:28
+1977-14009 ~ ^Zielińska Ej (zew). KP 102:3 /.fotorep. z prób przedstJ
+   A=^Zielińska Ej (zew). ¦ C=KP ¦ N=102:3
+1977-14010 ~ T 19:15 fot tj
+   C=T ¦ N=19:15
+1977-14011 ~ Mickiewicz. Cz. 1. Młodość. Prem. 1976.
+   T=Mickiewicz. Cz. 1. Młodość. Prem. 1976
+1977-14014 ~ Wyspiański S.: Wesele. Prem. 1974.
+   A=Wyspiański S. ¦ T=Wesele. Prem. 1974
+1977-14015 ~ Małachów ski A. IG 16:15T- T 1:20, 25:3 £fot. tj  Teatr Mały
+   T=Małachów ski A. IG 16:15T- T ¦ N=1:20 ¦ N=25:3 ¦ Z=£fot. tj  Teatr Mały
+1977-14018 ~ /“Bury S. EJ Polanica S. SłP 257:4
+   T=/“Bury S. ¦ C=EJ Polanica S. SłP ¦ N=257:4
+1977-14029 ~ /^Szczepański J. Aj JASZCZ. Per 49:29
+   T=/^Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=49:29
+1977-14031 ~ (Z. G.). golW 51:10
+   T=(Z. G.). golW ¦ N=51:10
+1977-14032 ~ Ta Gabriela... Na podst. sztuki T. Karren ,Pani Gabriela” oprać. 1. Eichlerówna. Reż. A. Łapicki. Eichlerówna I. TrL 82:6 /}wyw.
+   T=Ta Gabriela... Na podst. …prać. 1. Eichlerówna ¦ R=Reż. ¦ W=A. Łapicki ¦ A=Eichlerówna I. ¦ C=TrL ¦ N=82:6
+1977-14033 ~ ; rozm. E. KielakJ — JdJ. Z 14:12 /}wyw.
+   T=rozm. E. KielakJ — JdJ. ¦ C=Z ¦ N=14:12
+1977-14034 ~ ; rozm. M. GarlickaJ — /}IdJ. ŻW 167:7 £wyw. m. in. nt. G. Zapolskiej
+   T=rozm. M. GarlickaJ — /}IdJ. ¦ C=ŻW ¦ N=167:7 ¦ Z=£wyw. m. in. nt. G. Zapolskiej
+1977-14035 ~ ; rozm. P. ChynowskiJ — Łapicki A. Kul 3:4 fwywj
+   T=rozm. P. ChynowskiJ — Łapicki A. ¦ C=Kul ¦ N=3:4
+1977-14040 ~ /"Groński R. M.^ F. Z. K. Szg 7:18
+   T=/"Groński R. M.^ F. Z. K. ¦ C=Szg ¦ N=7:18
+1977-14041 ~ Krzemień T. K£5:l 1, /"
+   T=Krzemień T. K£5:l 1, /"
+1977-14042 ~ nawiąz. J Iłowski S., 7:15
+   T=nawiąz. J Iłowski S. ¦ N=7:15
+1977-14047 ~ /^Szczepański J. Aj JASZCZ. Per 18:28
+   T=/^Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=18:28
+1977-14050 ~ T 19:15 fot. tj.
+   C=T ¦ N=19:15
+1977-14052 ~ Repert. Sophokles: Antygona. Adapt. J. Markowski. Reż. W. Gruza.
+   T=Repert. Sophokles: Antygona ¦ R=Adapt. ¦ W=J. Markowski ¦ R=Reż. ¦ W=W. Gruza
+1977-14054 ~ T nr 8, 13 £ obsady przedst J.  Scena Duża
+   C=T ¦ N=nr 8
+1977-14055 ~ Repert. Arbuzoy A.: Staroświecka komedia. Prem. 1976.
+   A=Arbuzoy A. ¦ T=Staroświecka komedia. Prem. 1976
+1977-14056 ~ /^Lewandowski J., Wyszyński Rj. DzZ 258:2 £wyst. na VIII Ogólnopol. Festiwalu Dramaturgu Ros. i Radź, w KatJ Podolska M. TrR 260:3 £wyst. w KatJ
+   T=/^Lewandowski J., Wyszyński Rj. ¦ C=DzZ ¦ N=258:2 ¦ Z=£wyst. na VIII Ogólnopol.… 260:3 £wyst. w KatJ
+1977-14061 ~ ^Szczepański J. A.J JASZCZ. Pe£ 34:28
+   T=^Szczepański J. ¦ C=A.J JASZCZ. Pe£ ¦ N=34:28
+1977-14063 ~ Broniewski W.: Po tamtej stronie radości. Oprać, dram, i reż. Z. Listkiewicz.
+   A=Broniewski W. ¦ T=Po tamtej stronie radości… reż. Z. Listkiewicz
+1977-14064 ~ jBury S. E.J Polanica S. SłP 257:4
+   T=jBury S. ¦ C=E.J Polanica S. SłP ¦ N=257:4
+1977-14069 ~ jBury S. E.J Polanica S. SłP 279:4
+   T=jBury S. ¦ C=E.J Polanica S. SłP ¦ N=279:4
+1977-14071 ~ £ld.J. Kul 51:5
+   T=£ld.J. ¦ C=Kul ¦ N=51:5
+1977-14077 ~ £Filler W.J ALFA Szp 47:19
+   A=£Filler W.J ALFA Szp ¦ N=47:19
+1977-14078 ~ Szypulski A: Życie seksualne białych myszek. Prem. 1976.
+   T=Szypulski A: Życie seksualne białych myszek. Prem. 1976
+1977-14083 ~ Kotarbiński L WMł 6:27
+   T=Kotarbiński L WMł ¦ N=6:27
+1977-14085 ~ Repert. Wyspiański S.: Akropolis. Prem. 1976.
+   A=Wyspiański S. ¦ T=Akropolis. Prem. 1976
+1977-14087 ~ £Gucewicz K.J (peg). ExW 260:4 Jplany repert. na sez. 1977/78J
+   T=£Gucewicz K. ¦ C=J (peg). ExW ¦ N=260:4
+1977-14091 ~ Md. 7. TrL 159:6 Jwyw.
+   T=Md. 7 ¦ C=TrL ¦ N=159:6
+1977-14094 ~ ;rozm. A. PiątekJ. Mineyko B., Żelazkiewicz M. D 10:142—52 £na podst. przygoL ks. „A ja się nie zgadzam !”J
+   T=rozm. A. PiątekJ. ¦ A=Mineyko B. ¦ A=Żelazkiewicz M. ¦ C=D ¦ N=10:142—52 ¦ Z=£na podst. przygoL ks. „A ja się nie zgadzam !”J
+1977-14099 ~ Repert. Bukowski J.: Ot tak. Opieka reż. J. Machulski.
+   A=Bukowski J. ¦ T=Ot tak. Opieka reż. J. Machulski
+1977-14101 ~ Gawlik J. P.: Egzamin. Prem. 1976.
+   A=Gawlik J. P. ¦ T=Egzamin. Prem. 1976
+1977-14112 ~ £ld.J. PolW 24:6-7 Jz 6 fot.J
+   T=£ld.J. ¦ C=PolW ¦ N=24:6-7 ¦ Z=Jz 6 fot.J
+1977-14123 ~ Natanson W. ŻW 289:7 Jsprost., 293:7J
+   A=Natanson W. ¦ C=ŻW ¦ N=289:7
+1977-14125 ~ £Gucewicz K.J (peg). ExW 219:4 £plany repert. na sez. 1977/78J
+   T=£Gucewicz K. ¦ C=J (peg). ExW ¦ N=219:4 ¦ Z=£plany repert. na sez. 1977/78J
+1977-14129 ~ T nr 5, 25 £ obsady przedst.J.  Teatr Polski
+   C=T ¦ N=nr 5
+1977-14132 ~ Bryll E.: Janosik, czyli Na szkle malowane. Prem. 1970. (bor). ŻW 7:2 JnoL z okazji 500 przedst.J
+   A=Bryll E. ¦ T=Janosik, czyli Na szkle malowane. Prem. 1970. (bor) ¦ C=ŻW ¦ N=7:2
+1977-14133 ~ Zakrzeński J. TrL 5:8 fwyw.
+   A=Zakrzeński J. ¦ C=TrL ¦ N=5:8
+1977-14138 ~ «■ 37:1 2 Jrys. przedst. J.  Zakrzeńskiego w roli Janosika
+   N=37:1
+1977-14140 ~ Fredro A: Pan Jowialski. Prem. 1967.
+   T=Fredro A: Pan Jowialski. Prem. 1967
+1977-14143 ~ Iwaszkiewicz J.: Maskarada. Oprać, tekstu i reż. 1. Gogolewski.
+   A=Iwaszkiewicz J. ¦ T=Maskarada. Oprać, tekstu i reż. 1. Gogolewski
+1977-14147 ~ Fik ML Tw 6:133-5
+   T=Fik ML Tw ¦ N=6:133-5
+1977-14152 ~ £ Groński R. M.J F. Z?K. Szp 6:18
+   T=£ Groński R. M.J F. Z?K. ¦ C=Szp ¦ N=6:18
+1977-14154 ~ Kłossowicż J. L 4:13 Jsprost. aut. rec., 5:13j
+   T=Kłossowicż J. L 4:13 Jsprost. aut ¦ C=rec. ¦ N=5:13j
+1977-14155 ~ jKolińska K.J (Kol). Sto£ 9:8-9 £nota z fotorep. J. SielskiegoJ
+   T=jKolińska K.J (Kol) ¦ C=Sto£ ¦ N=9:8-9 ¦ Z=£nota z fotorep. J. SielskiegoJ
+1977-14160 ~ ^Szczepański J. A.J JASZCZ. Per 8:26
+   T=^Szczepański J. ¦ C=A.J JASZCZ. Per ¦ N=8:26
+1977-14171 ~ Śuksin V.: Przy pełni księżyca. Adapt. V. lvanov. Tł. G. Strumiłło-Miłosz. Reż. A.  Kowalczyk.
+   A=Śuksin V. ¦ T=Przy pełni księżyca. Adapt. V. lvanov ¦ R=Tł. ¦ W=G. Strumiłło-Miłosz
+1977-14176 ~ KeUner L/T 26:9-10. “ Kłossowicz J. £43:11
+   T=KeUner L/T 26 ¦ C=9-10. “ Kłossowicz J. £ ¦ N=43:11
+1977-14181 ~ K nr 30, 32, 34, 35, 38 /rys. pizedst. aktorów
+   C=K ¦ N=nr 30
+1977-14183 ~ Repert. Bor dowieź M, Z.: Specjalność zakładu. Prem. 1976.
+   T=Repert. Bor dowieź M, Z.: Specjalność zakładu. Prem. 1976
+1977-14188 ~ TeP 7:25 //fot. tj — Rittner T.: Lato. Reż. K. Meissner.
+   C=TeP ¦ N=7:25
+1977-14194 ~ /.'Bury S. E.J Polanica S. SJP 83:4
+   T=/.'Bury S. ¦ C=E.J Polanica S. SJP ¦ N=83:4
+1977-14197 ~ //Szczepański J. Aj JASZCZ. Per 22:27
+   T=//Szczepański J. ¦ C=Aj JASZCZ. Per ¦ N=22:27
+1977-14199 ~ TeP 11:28 fot t J?
+   C=TeP ¦ N=11:28
+1977-14200 ~ Hubner Z. GPm 74:5 wyw. z dyr. nt współpracy z Dobrzyń sko-Kujawskim To w. Kult, we Włocławku
+   A=Hubner Z. ¦ C=GPm ¦ N=74:5
+1977-14205 ~ T nr 1, 7, 17 fobsady przedst J
+   C=T ¦ N=nr 1
+1977-14208 ~ Głowacki J.: Mecz. Reż. A. Trzos--RastawieckL Głowacki. J. SzM 41:6 /"wyw. z aut
+   A=Głowacki J. ¦ T=Mecz. Reż. A. Trzos--RastawieckL Głowacki. J. ¦ C=SzM ¦ N=41:6 ¦ Z=/"wyw. z aut
+1977-14210 ~ Krzemień T. KI 9:11 frep. z realJ
+   A=Krzemień T. ¦ C=KI ¦ N=9:11
+1977-14215 ~ /IdJ. Kul 11:4
+   T=/IdJ. ¦ C=Kul ¦ N=11:4
+1977-14216 ~ fldj- PolW 19:9
+   T=fldj- PolW ¦ N=19:9
+1977-14217 ~ /Groński R. MJ R Z. IG Szp 11:18
+   T=/Groński R. MJ R Z. IG Szp ¦ N=11:18
+1977-14227 ~ TeP 7:20, 11:22 //fot. tj
+   C=TeP ¦ N=7:20 ¦ N=11:22

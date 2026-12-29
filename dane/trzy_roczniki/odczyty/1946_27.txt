@@ -1,0 +1,194 @@
+1946-30514 ~ T=Przyjaźń jest twórcza
+1946-30516 ~ Q=Omów, i
+1946-30521 ~ A=[Szczepański Jan Alfred] (jaszcz) ¦ T=Ważny fakt kulturalny ¦ C=Dz. PoJ. ¦ N=nr 102 s. 4 ¦ Z=[o tłumaczeniach J. Tuwima z jęz. rosyjskiego]
+1946-30525 ~ A=Zukovskij Va-silij A. ¦ T=Do umarłego (Pamięci Aleksandra Puskina) ¦ A=Gomolicki Leon ¦ T=Nad czym pracują pisarze radzieccy
+1946-30538 ~ Q=Rec. f.: ¦ A=Promiński Marian ¦ C=Odrodź. ¦ N=nr 9 s. 10
+1946-30549 ~ Q=Omów, i
+1946-30555 ~ T=Mikołaj Tichonow — bojownik i poeta ¦ C=Dz. Poiesz. ¦ N=nr 20 s. 2
+1946-30558 ~ -
+1946-30566 ~ Z=z fot.] ¦ A=Rubach Ludomir ¦ T=Lew Niko-łajewicz Tołstoj (W 36 rocznicę zgonu) ¦ C=Przyjaźń ¦ N=nr 10 s. 8 —9 ¦ Z=[z portr. L. T. wykonanym przez Iwana Kramskiego] ¦ A=Gerhard Jan ¦ T=Główna kwatera. [Fragm.:] W oczach Niemców (Pamięci Lwa Tołstoja)
+1946-30571 ~ Q=Omów, i
+1946-30582 ~ T=Poezja polska w przekładzie rosyjskim ¦ C=Tryb. Rob. ¦ N=nr 13 s. 5 ¦ T=Wielbiciel Polski ¦ C=Pol. Zbrój ¦ N=nr 14 s. 4
+1946-30593 ~ T=60-lecie towarzystwa teatralnego ¦ C=IPoln. ¦ N=nr 79 s. 3
+1946-30601 ~ Z=sprostowanie w nrze 3 s. 69]
+1946-30623 ~ A=Zarzecki Włodzimierz ¦ T=Artystyczny Teatr Stanisławskiego w Moskwie ¦ C=Rob. Poni. ¦ N=nr 72 s. 4
+1946-30630 ~ A=Simonow' Ruben ¦ T=Teatr im. Wachtangowa ¦ C=Woln. ¦ N=nr 281 s. 4
+1946-30639 ~ Q=Ree.: ¦ A=Pasynkow M. ¦ T=Piewca Białorusi ¦ C=Woln. ¦ N=nr 237 s. 4 ¦ Z=[z fot. J. K.]
+1946-30643 ~ T=Pamięci tych, co odeszli... ¦ C=Myśl Karaimska ¦ N=T. 1 1945/40 s. 139 — 149 ¦ Z=piot. o śmierci A. M. na s. 141]
+1946-30644 ~ T=Pamięci tych, co odeszli... ¦ C=Myśl Karaimska ¦ N=T. 1 1945/46 s. 139 —149 ¦ Z=[na s. 140 not. o śmierci S. R.]
+1946-30645 ~ A=Yasaris B. ¦ T=Poezja Bytu Niepodległego ¦ C=Silna ¦ N=s. 255 — 257 ¦ Z=[o literaturze dwudziestolecia międzywojennego]
+1946-30646 ~ A=Ł. ¦ T=Szkic o poezji łotewskiej ¦ C=Situa ¦ N=s. 253-254
+1946-30647 ~ T=Opowiadanie o poecie Keinine ¦ C=ll7oln. ¦ N=nr 63 s. 4
+1946-30648 ~ T=Teatry Turkmenii radzieckiej ¦ C=IFb/n. ¦ N=nr 258 s. 4
+1946-30658 ~ A=Słobodnik Włodzimierz ¦ T=Wielki poeta uzbecki — Aliszer Nawoi ¦ C=Rob. ¦ N=nr 26 [mylnie 25] s. 0
+1946-30668 ~ T=James Oliver Curwood ¦ Z=[Wstęp do wyd.] ¦ T=Łowcy wilków ¦ A=Ejsmond Julian ¦ Z=[Wstęp do wyd.] ¦ T=Włóczęgi północy
+1946-30673 ~ A=[Rubach Ludomir, Parzyńska Mirosława] (el-mir) ¦ T=Pisarz, który pokochał człowieka ¦ C=Z. Warsz. ¦ N=nr 6 s. 2
+1946-30687 ~ A=Nowicka-Pawlinowa Elżbieta ¦ T=Syn słońca i śniegów ¦ C=Śieiat ¦ N=nr 10 s. 1 — 2
+1946-30699 ~ A=Fenncr Phyllis ¦ C=The New York Times Book Review ¦ N=November 17 s. 26 ¦ Z=[z ilustr.] ¦ A=[Gould Davis Mary] MGD ¦ T=Little Polish Girl ¦ C=The Saturday Review of Literaturę ¦ N=nr 50 s. 28
+1946-30701 ~ T=In honour of George Rapall Noyes ¦ C=The Slavonic and East European Review ¦ N=T. 24 nr 63 s. 193 —195 ¦ Z=[odznaczenie R. G. N. orderem Polonia Restituta]
+1946-30708 ~ A=Brani Irving ¦ T=Poland and Russia in 1945 ¦ C=The New Republic ¦ N=nr 9 s. 323 — 324
+1946-30710 ~ A=Gale Woolbert Robert ¦ C=Foreign Affairs ¦ N=nr 3 s. 559 ¦ Z=[not.]
+1946-30711 ~ Q=Omów.: ¦ A=Helfman Elizabeth S. ¦ T=Rebut-tal on Poland ¦ C=The Atlantic Monthly ¦ N=nr 2 s. 30— 31 ¦ Z=[list do wydawcy w związku…(1945) The Atlantic Monthly]
+1946-30716 ~ T=USA ¦ C=Listy z Teatru ¦ N=nr 2/3 s. 19 20 ¦ Z=[not.] ¦ T=USA. Teatr eksperymen-  talny w Hollywood ¦ C=Listy z Teatru ¦ N=nr 5 s. 19-  20
+1946-30727 ~ A=Lewin Ronald ¦ T=Steny na pióra (Tribune 10 V 1946) ¦ R=Tłum. ¦ W=Utis ¦ C=Twórcz. ¦ N=z. 7/8 s. 278-280 ¦ Z=[o troskach materialnych pisarzy angielskich]
+1946-30734 ~ Z=streszcz. art. z Novoe Premia] ¦ A=Rychliński Jerzy Bogdan ¦ T=Czytelnik i autor w Anglii ¦ C=Warsz. ¦ N=nr 3 s. 6
+1946-30739 ~ A=Watson Graham ¦ T=Angielskie troski księgarskie (Spectator 26 IV 1946) ¦ R=Tłum. ¦ W=Utis ¦ C=Twórcz. ¦ N=z. 6 s. 154 —156
+1946-30745 ~ A=Wion-czek Mieczysław ¦ T=Noty o muzach nad Tamizą
+1946-30746 ~ T=Orzeł morski ¦ Z=[The Sea EagleJ ¦ R=Tłum. ¦ W=Maria Fiderer
+1946-30754 ~ A=Mroczkowski Przemysław ¦ T=G. K. Chesterton ¦ C=Tyg. Powsz. ¦ N=nr 30 s. 1,  4
+1946-30763 ~ Q=Omów.: ¦ A=Jedlicz Marian ¦ T=Ziemia jest kulista ¦ C=Dziś i Jutro ¦ N=nr 10 s. 4
+1946-30764 ~ Q=Omów.: ¦ A=Jedlicz Marian ¦ T=Ziemia jest kulista ¦ C=Dziś i Jutro ¦ N=nr 10 s. 4
+1946-30766 ~ Q=Omów.: ¦ A=Koller Jerzy ¦ C=Program Teatru Śląskiego im. St. Wyspiańskiego (Katowice) ¦ N=sez. 1945/46 s. 3,6
+1946-30767 ~ -
+1946-30769 ~ A=Dąbrowska Maria ¦ T=Conradowskie pojęcie wierności ¦ C=JFarsfc. ¦ N=nr 1 s. 2 — 4 ¦ Z=[polemika z art. J.
+1946-30805 ~ A=Morison Walter ¦ T=Oliver Elton as a translator ¦ C=The Sławonie and East European Reriew ¦ N=T. 24 nr 63 s. 6 — 9
+1946-30806 ~ A=Pares Bernard ¦ T=Oliver Elton ¦ C=The Staranie and East European Reriew ¦ N=T. 24 nr 63 s. 5 ¦ Z=[z fot. O. E.]
+1946-30810 ~ A=Krzyżanowski Julian ¦ T=Monica M.Gard-ner ¦ C=Pam. Lit. ¦ N=ł. 1/2 s. 159 —162 ¦ T=Czerwona rzeka ¦ Z=[Blood Relations] ¦ T=Zęby smoka ¦ R=Tłum. ¦ W=Bolesława Kopelówna
+1946-30841 ~ -
+1946-30843 ~ T=The New Polami ¦ C=The Times Literary Supplement ¦ N=nr 2, 34 J s. 611
+1946-30851 ~ A=Ot wino wski Stefan ¦ T=O J. B. Priestley’u i jego sztuce ¦ C=Teatry Krakowskie ¦ N=s. [6 — 7]
+1946-30853 ~ -
+1946-30856 ~ Q=Omów, i
+1946-30869 ~ Z=nawiązuje do art. W. Natansona pt.: Utylitaryzm w Zdroju]
+1946-30890 ~ A=Sitnicki Zygmunt ¦ T=Sienkiewicz a „Troilus i Kressyda” Shakespeare’a
+1946-30891 ~ Q=Omów.: ¦ A=Kollcr Jerzy ¦ T=Teatralność „Wieczoru Trzech Króli” ¦ C=Program Teatru Śląskiego im. St. Wyspiańskiego (Katowice) ¦ N=sez. 1945/46 s. 13, 15
+1946-30892 ~ A=Szewczyk Wilhelm ¦ T=O poe-tyckosci „Wieczoru Trzech Króli” ¦ C=Program Teatru Śląskiego im. St. Wyspiańskiego (Katowice) ¦ N=sez. 1945/46 s. 3—5
+1946-30893 ~ -
+1946-30894 ~ A=Topolski Feliks ¦ T=Portrait of G[eorge] Bfernard] S[haw] ¦ Z=[32 drawings] ¦ R=Introduction by ¦ W=Hesketh Pearson ¦ M=London ¦ P=Eyre & Spottis-woode ¦ F=ss. 12 ¦ Z=[C. B. Ind., Zab.]
+1946-30904 ~ A=[Lemański Julian] J. Z. [właśc. J. L.] ¦ T=Shaw w anegdocie ¦ C=Śreiat i Ż. ¦ N=nr 15 s. VII ¦ Z=[z karykaturą G. B. S.]
+1946-30928 ~ -
+1946-30930 ~ -
+1946-30935 ~ Q=Omów.: ¦ T=Powieść o Romncy’u ¦ C=Przegl. Artyst. ¦ N=nr 8/9 s. 12
+1946-30937 ~ Q=Omów.: ¦ A=Brodzki Józef ¦ T=Bomba atomowa z roku 1930 (Książki, które przewidziały) ¦ C=Ż. Wdrsz. ¦ N=nr 170 s. 3
+1946-30944 ~ T=Krótka wiadomość o życiu i pismach J. Swifta według Walter Scotta ¦ C=Przekrój ¦ N=nr 45  s. [12 — 13] ¦ Z=[z portr. J. S.]
+1946-30977 ~ A=Nowowiejski Kazimierz ¦ T=Na śmierć H. G. Wellsa 1866 — 1946
+1946-30982 ~ A=Pietkiewicz Józef ¦ T=Herbert George Wells (1866 —1946) ¦ C=Echo (Warszawa) ¦ N=nr 1 s. 34—35 ¦ Z=[przedruk z Przeglądu Socjalistycznego]
+1946-30997 ~ C=Przekrój ¦ N=nr 43 s. [8] ¦ Z=[fot.]
+1946-31017 ~ T=Jesteśmy tu znowu, dzieci! (Dzieje pantominy) ¦ C=Gl. Anglii ¦ N=nr 8/9 s. 14 ¦ Z=[z fot. z przedstawień] ¦ A=(M.) ¦ T=Anglia ¦ C=Teatr ¦ N=nr 1/2 s. 96—98 ¦ Z=[stan i repertuar teatrów londyńskich]
+1946-31022 ~ A=Paul Catherine
+1946-31029 ~ A=Iłowski Stanisław
+1946-31030 ~ T=Teatr Szeskpirow-ski (Z dziejów teatru)
+1946-31035 ~ T=Austria ¦ C=Listy z Teatru ¦ N=nr 2/3 s. 20 ¦ T=Austria ¦ C=Teatr ¦ N=nr 1/2 s. 103 —104 ¦ Z=[stan i reper- ¦ Z=[not.]
+1946-31037 ~ T=Max Reinhardt ¦ A=Rolland Romain ¦ T=Przedmowa ¦ Z=[do wyd.]
+1946-31041 ~ W=Petko Ju. Todorov ¦ T=Slavjanite i bal-garskata literatura. Literaturnii statii ¦ M=Sofija ¦ P=Hemus ¦ D=1944
+1946-31051 ~ A=Erenburg IPja ¦ T=Notatki z podróży
+1946-31052 ~ T=VIII witciór slcviamki v KiLkcvie
+1946-31057 ~ A=ei. ¦ C=Ż. Slow ¦ N=nr 9/11 s. 321
+1946-31061 ~ A=Gronie cka Janina ¦ T=Bułgaria ¦ C=Teatr ¦ N=li 3 s. €€—C8 ¦ Z=[stan italiu Lulgaitkngo]
+1946-31064 ~ A=L. II. ¦ T=Kobieta laureatką Nobla ¦ C=Gl. Rob. ¦ N=nr 90 s. 6
+1946-31071 ~ C=Przekrój ¦ N=nr 43 s. [2] ¦ Z=[fot. G. M.]
+1946-31077 ~ A=Z. S. ¦ T=Chiński teatr wędrowny ¦ C=Dz. L. ¦ N=nr 293 [283] s. 8
+1946-31078 ~ A=Szyjkowski Marian ¦ T=Polska ucast v ce-skem narodnim obrozeni ¦ R=Z rukopisu pfeloźil ¦ W=Josef Becka ¦ T=Ćast 3: Romantismus ¦ M=Praha ¦ P=Nakl. Slovanskeho Ustayu v komisi Firmy „Orbis” ¦ F=ss. 2 nlb., IV, 5-289, 1 nlb.
+1946-31085 ~ T=Kronika zagraniczna ¦ C=Dz. I ol. ¦ N=nr 237 s. 5 ¦ N=nr 251 s. 5 ¦ Z=[kiótkie not. o rcwyih…czeskich i słowackich]
+1946-31087 ~ Z=z fot.] ¦ A=Reychman Jan ¦ T=Czeskie straty na polu kultury ¦ C=Odrodź ¦ N=nr 5 s. 7 ¦ Z=[podane także nazwiska literatów]
+1946-31100 ~ A=B. M. ¦ C=Ż. Słoto. ¦ N=nr 4/5 s. 151 ¦ Z=[omów, nr 1—2]
+1946-31113 ~ A=(Kos) ¦ T=Pisarze czescy o zadaniach nowej literatury ¦ C=Dz. Fol. ¦ N=nr 203 e. 3 ¦ Z=[Zjazd Pisarzy Czukich]
+1946-31137 ~ A=Zagórski Jerzy ¦ T=U literatów i w’ teatrze ¦ C=Listy z Ttatiu ¦ N=nr 2/3 s. 6—7 ¦ Z=[wspomnienie z pcLjtu w Iiadic]
+1946-31138 ~ A=An-  drzejewski Jerzy ¦ T=Miesiąc w Czechosłowacji
+1946-31146 ~ A=[Lutogniewski Tadeusz] (t. lut.) ¦ T=Czwartek literacki w obłokach mistycyzmu
+1946-31156 ~ Z=tłumacz „Króla Ducha” J. Słowackiego] ¦ A=Szyjkowski Marian ¦ T=Polski trud Adolfa Cemego ¦ C=Dz. Pol. ¦ N=nr 128 s. 4 ¦ T=Goście czescy w Zarządzie Głównym PZZ
+1946-31157 ~ T=Goście z Czechosłowacji ¦ A=Andrzejewski Jerzy ¦ T=Miesiąc w Czechosłowacji
+1946-31182 ~ A=[Śmigielski Henryk] H. S. ¦ C=I.K.P. ¦ N=nr 354 s. 11
+1946-31210 ~ Z='o twóicicści Paul Walery i Alberta Camusa]
+1946-31219 ~ A=Wojna Ryszard ¦ T=Blaski i cienie współczesnej kultury francuskiej ¦ C=Przegl. SofjAist. ¦ N=nr 6/7 s. 66 — 67 ¦ Z=[także o literaturze]
+1946-31225 ~ A=Zagórski Jerzy ¦ T=Wpływy kształtujące poezji francuskiej na polską
+1946-31226 ~ A=Breza Tadeusz ¦ T=Francis Ambrieres wspomina Kraków
+1946-31228-1 ~ T=Antygona ¦ Z=[Antigone] ¦ Q=CnĆM.: ¦ A=Sitwcijk Wilhelm ¦ T=Spór o ALt^gcnę 1S<6 ¦ C=Listy z 'Icatiu ¦ N=nr 1 s. 6—7 ¦ Z=[spraw, z dyskusji nad wystawieniem…1946 r., reż. Antoni Kurs]
+1946-31232 ~ -
+1946-31234 ~ A=Gałczyński K. L ¦ T=Odpowiedź Janowi Koltowi ¦ C=Przekrój ¦ N=nr 71 s. 18
+1946-31239 ~ A=[Barnaś Tadeusz] T. B. ¦ T=Nowości wydawnicze ¦ C=Zuierc. ¦ N=nr 3 s. 6
+1946-31245 ~ A=as ¦ T=„Łączy nas wiara w człowicka” ¦ C=Gł. L. ¦ N=nr £02 s. 8
+1946-31247 ~ T=AiątŁ m p Giń innej Francji ¦ C=lit(ia<k-(j. i.ci(j ¦ N=ii 3 s. 7 ¦ Z=[vg  wywiadu z L. A. w czeskim tygodniku Kulturni Połitika
+1946-31259 ~ A=Wyka Kazimierz ¦ T=Od Pogana do Balzaca, od Przybosia do Homera ¦ A=Żeleński Tadeusz ¦ Z=[Wstęp do wyd.]
+1946-31263 ~ A=Rudzki Kazimierz ¦ T=„Szalony dzień czyli Wesele Figara” ¦ C=Kuin. ¦ N=nr 1 s. 7 ¦ Z=[o perypetiach związanych…wystawieniach jej w Polsce]
+1946-31264 ~ -
+1946-31277 ~ A=Rousseaux Andre ¦ T=Ostatnie nagrody literackie we Francji ¦ R=Tłum. ¦ W=H. B. ¦ C=K. Pop. ¦ N=nr 83 s. 5 ¦ Z=[tłum, z Illustra-tion]
+1946-31295-2 ~ T=Przyjaciel nadejdzie wieczorem ¦ Q=Omów.: ¦ A=M. ¦ T=Premiery M. T. D. ¦ C=Scena i Widów. Warsz. ¦ N=nr 2 s. 9—10
+1946-31296 ~ -
+1946-31299 ~ Z=nawiązanie do własnego art.: „Cyd”…Powszechnym nr 37 z 1945 r.
+1946-31305 ~ A=Słomczewska Józefa ¦ C=Rzeczy Ciekawe ¦ N=nr 4 s. 17-18
+1946-31310-1 ~ A=Waldorff Jerzy ¦ T=Francuskie gazety ¦ C=Przekrój ¦ N=nr 44 s. [17] ¦ Z=[refleksje na temat treści gazety francuskiej]
+1946-31316 ~ Q=Omów.: ¦ A=Barowa Irena ¦ T=Noc listopadowa 29 XI 1830 ¦ C=Żołn. Pol. ¦ N=nr 43 s. [10-11] ¦ Z=[historia pieśni, tłumacze, muzyka
+1946-31332 ~ A=Śmiełowski Teodor ¦ T=Nowy sezon współpracy kulturalnej
+1946-31333 ~ T=France ¦ C=Odrodź ¦ N=nr 2 s 5 ¦ Z=[not. o podjętej we Francji rewizji poglądów na twórczość A. F.]
+1946-31346 ~ A=Rousseaux Andre ¦ T=Ostatnie nagrody literackie we Francji ¦ R=Tłum. ¦ W=H. B. ¦ C=K. Pop. ¦ N=nr 83 s. 5 ¦ Z=[tłum, z Illustration]
+1946-31350 ~ A=K. ¦ T=„Yalerie” (Kobieca wersja „Skąpca” Moliera) ¦ C=Echo Krak ¦ N=nr 288 s. 3 ¦ A=Kott Jan ¦ T=Mitologia i realizm. [Rozdz.] Dramat…Goethe lat międzywojennych ¦ Z=[analiza twórczości A. G. na tle…europejskiej ostatnich 50 lat]
+1946-31354 ~ A=Korzeniewski Bohdan ¦ T=O klasycyzmie „Elek  try”: Czy…sprawiedliwości integralnej ¦ C=Program Teatru Wojska Polskiego — Scena Poetycka (Łódź) ¦ N=sez. 1945/46
+1946-31355 ~ A=Rawicz Jerzy ¦ T=Dlaczego zaraz... farsa? ¦ C=Jedność Nar. ¦ N=nr 36 s 3
+1946-31379 ~ Q=Omów.: ¦ A=Breza Tadeusz ¦ T=Ostatnia sztuka Giraudoux ¦ C=Kuźn. ¦ N=nr 42 s. 4—5 ¦ T=Odczyt Marii Dąbrowskiej
+1946-31390 ~ A=Kott Jan ¦ T=Mitologia i realizm. [Rozdz.] O laickim…Historia miarą człowieka
+1946-31400 ~ A=Pietrzak Włodzimierz ¦ T=Uwagi o Mauriac’u ¦ C=Dziś i Jutro ¦ N=nr 7 s 1 ¦ Z=[o koncepcji katolickiej F. M.]
+1946-31405 ~ A=Helsztyński Stanisław ¦ T=Anglia widziana oczami Maurois ¦ C=Nowa Epoka ¦ N=nr 13/14 b. 8, 10
+1946-31412 ~ T=Prace i zamierzenia polskich autorów dramatycznych
+1946-31417 ~ -
+1946-31418 ~ Q=Omów.: ¦ A=Duracz Anna ¦ C=Świctl. ¦ N=nr 8 s. 31 ¦ Z=[omów, pod względem przydatności do wystawienia w świetlicy
+1946-31422 ~ A=Rousseaux Andre ¦ T=Ostatnie nagrody literackie we Francji ¦ R=Tłum. ¦ W=H. B. ¦ C=K.Pop. ¦ N=nr 83 s. 5 ¦ Z=[z lllustration]
+1946-31428 ~ Z=fragm. pamiętnika na s. 142 —146]
+1946-31430 ~ T=W miłości dla Boga i ludzi ¦ C=Ziemia Pom. ¦ N=nr 328 s. 4 ¦ A=Saurat Denis ¦ T=Ostatnia książka Romain Rollanda
+1946-31431 ~ T=„Wyklęty powstań ludu ziemi...” (Historia…są dziełem robotników) ¦ C=Rob. ¦ N=nr 118 s. 16 ¦ A=[Śmielowski Teodor] T. S. ¦ T=Proust tematem wieczoru dyskusyjnego...
+1946-31433 ~ T=Finita Comoedie ¦ C=Ruch Muz. ¦ N=nr 10 s. 28—29 ¦ Z=[not. o cyklu dzieł R. R. poświęconych Beethovenowi] ¦ A=(kgh) ¦ T=Niezłomny bojownik idei wolności i praw człowieka ¦ C=Dz. Powsz. ¦ N=nr 136 s. 3
+1946-31436 ~ Q=Omów.: ¦ A=Saurat Denis ¦ T=Ostatnia książka Romain Rollanda („The Listener”, 4 IV 1946) ¦ R=Tłum. ¦ W=Utis ¦ C=Twórcz. ¦ N=z. 5 s. 173 —175
+1946-31437 ~ A=Red. ¦ T=[Inc.] Artykuł powyższy... ¦ C=Twórcz. ¦ N=z. 5 s. 176
+1946-31438 ~ Q=Omów.: ¦ A=[Hertz Paweł] ph. ¦ T=Kronika francuska ¦ C=Kuźn. ¦ N=nr 6 s. 11
+1946-31450 ~ -
+1946-31455 ~ A=Vinogradov Anatolij K. ¦ T=Trzy barwy czasu
+1946-31474 ~ -
+1946-31498 ~ A=Iwaszkiewicz Jarosław ¦ T=Wizyta w Paryżu
+1946-31511-1 ~ Z=Copeau i L. Jouveta]
+1946-31514 ~ A=Salacrou Armand ¦ T=Przeznaczenie teatru ¦ R=Tłum. ¦ W=A. T. W. ¦ C=Twórcz. ¦ N=z. 9 s. 168—169 ¦ Z=[streszczenie przemówienia A. Salacrou wygłoszonego na kongresie w Paryżu
+1946-31520 ~ A=Jacoby Felix ¦ T=Dic Fragmcnte der griechischen Historiker. Dritter Teil ¦ M=Leiden ¦ D=1940 ¦ T=Kommentar zu Nr 262 — 296 ¦ M=Leiden ¦ D=1943
+1946-31526-1 ~ -
+1946-31534 ~ A=Turyn A. ¦ T=The manuscript tradition of the tragedies of Aeschylus ¦ M=New York ¦ P=Polish Inst. of Arts & Sciences ¦ D=1943
+1946-31536 ~ A=Dain ¦ C=Bulletin de TAssociation G. Budę ¦ N=N. S. I Paris s. 154 —156 ¦ Z=[Ann. Phil.]
+1946-31537 ~ A=Untersteincr ¦ C=Paideia Rivista letteraria de informazione e orientamento Arona ¦ N=s. 300—301 ¦ Z=[Ann. Phil.] ¦ A=Sydow Marian ¦ T=Toruń — życie literackie ¦ A=(z) ¦ T=Autor toruński na scenie stołecznej
+1946-31539 ~ A=Plezia Marian ¦ T=De Andronici Rhodii studiis Aristotelicis ¦ M=Kraków ¦ P=PAU ¦ F=ss. 2 nlb., 63, 1 nlb.
+1946-31542 ~ A=Przycbocki Gustaw ¦ T=Historia listów św. Grzegorza z Nazjanzu ¦ M=Kraków ¦ P=PAU ¦ F=ss. 3 nlb., 44
+1946-31543 ~ Q=Omów.: ¦ A=Kowalski Jerzy ¦ T=Wydanie krytyczne Hermogenesa De statibus ¦ C=Spraw. Wroc. T. 7V. ¦ N=s. 13
+1946-31550 ~ T=Epinicia ¦ R=Ed. ¦ W=A. Turyn ¦ M=New York ¦ P=Polish Inst. of Arts & Sciences ¦ D=1944
+1946-31553 ~ A=Maas ¦ C=Classical Reuiew ¦ N=s. 24 ¦ Z=[Ann. Phil.]
+1946-31560 ~ A=Robertson ¦ C=Classical Review ¦ N=s. 23 ¦ Z=[Ann. Phil.]
+1946-31563 ~ C=Program P. Teatru im. St. Wyspiańskiego (Katowice) ¦ N=sez. 1946/47
+1946-31565 ~ -
+1946-31577 ~ A=[Gross Natan] Natan G. ¦ T=Pieśń nowej Erec Izrael ¦ C=SI. Ml. ¦ N=nr za czerwiec s. 8 ¦ Z=[o pieśni ludowej palestyńskiej]
+1946-31578 ~ A=F. R. ¦ T=Chaim Arlosorow ¦ C=SI. Ml. ¦ N=nr za grudzień s. 8 — 9 ¦ Z=[wspomnienie pośmiertne
+1946-31580 ~ A=Gross Natan ¦ T=Lewi-Ben Amitaj — poeta kwucy ¦ C=SI. Ml. ¦ N=nr za grudzień s. 14—15
+1946-31581 ~ A=[Gross Natan] Natan G. ¦ T=Miejsce Bialika w poezji światowej ¦ C=SI. Ml. ¦ N=nr za sierpień s. 16
+1946-31582 ~ A=Szalom D. ¦ T=Chaim Nachman Bialik poeta odrodzenia ¦ C=SI. Ml. ¦ N=nr za sierpień s. 15 ¦ Z=[z fot. H. N. B.]
+1946-31586 ~ A=Styś Stanisław ¦ T=Nowy kościelny przekład psalmów ¦ C=Ateneum Kapl. ¦ N=z. 1/2 s. 67 — 75 ¦ N=z. 3 s. 169 — 175 ¦ Z=[omów.]
+1946-31587 ~ A=[Gross Natan] Natan ¦ T=Rachel, poet-ka-chahica ¦ C=SI. Ml. ¦ N=nr za wrzesień s. 8
+1946-31589 ~ T=Rosjanka — hebrajską poetką ¦ C=SI. Ml. ¦ N=sierpień s. 14
+1946-31600-1 ~ -
+1946-31607 ~ A=Gawroński Andrzej ¦ T=Początki dramatu indyjskiego a sprawa wpływów greckich ¦ R=Z wstępem, uwagami i streszczeniem francuskim ¦ W=Eu  geniusza] Staszkiewicza ¦ M=Kraków ¦ P=PAU ¦ F=ss. 3 nlb., LXXII, 156
+1946-31608 ~ -
+1946-31614 ~ Z=sprostowanie tłumaczenia: Listy do redakcji. Wieś nr 43 s. 8]
+1946-31628 ~ A=[Meisel Witold] W. M. ¦ T=Ivan Ma-zuranic — poeta chorwacki
+1946-31629 ~ A=Bazielich Wiktor
+1946-31634 ~ A=WF ¦ T=30-lecie śmierci Piotra Koćića ¦ C=2. Sloie. ¦ N=nr 9/11 s. 316 ¦ Z=[not.]
+1946-31636 ~ A=Papierkowski Stanisław ¦ T=Yeljko Pe-trović — najwybitniejszy współczesny nowelista serbski ¦ C=Wieś ¦ N=nr 45 s. 3 ¦ W=Hugh Eayrs ¦ T=Przedmowa
+1946-31637 ~ A=Oświęcimski  OGÓLNE Stefan ¦ T=Blaski i cienie Mecenatu państwowego
+1946-31640 ~ C=Meander ¦ N=z. 9 s. 458—467
+1946-31649 ~ Q=Omów.: ¦ A=Morstin Ludwik Hieronim ¦ T=Najpiękniejsze ody Horacego ¦ C=Przekrój ¦ N=nr 43 s. [5]
+1946-31650 ~ Q=Omów.: ¦ A=Morstin Ludwik Hieronim ¦ T=Najpiękniejsze ody Horacego ¦ C=Przekrój ¦ N=nr 43 s. [5] ¦ A=Winniczuk Lidia ¦ T=Społeczeństwo cesarstwa rzymskiego w liście i satyrze
+1946-31654 ~ A=Przychocki Gustaw ¦ T=Styl tragedyj Anneusza Sjneki ¦ M=Kraków ¦ P=PAU ¦ F=ss. 2 nlb., 64 ¦ A=Kott Jan ¦ T=Mitologia i realizm. [Rozdz.] Przed końcem świata ¦ Z=[omów. „Historii” i „Roczników” P. C. T.]
+1946-31657 ~ A=Klima Leszek ¦ T=Łużyce wrołają! ¦ R=Ilustr. na okł. ¦ W=Marcina Nowaka ¦ M=[Toruń] ¦ P=Sgł. Spółdz. Księg. Naucz. Z. N. P. ¦ F=ss. 37, 2 nlb. ¦ Z=[W rozdz.: Źródła przetrwania — omów literatury łużyckiej]
+1946-31662 ~ T=Serbów korzyści ¦ R=Tłum. ¦ W=Romau Zmorski
+1946-31663 ~ -
+1946-31664 ~ A=Zejhf Handrij ¦ T=Naród nasz musi wiecznie trwać... ¦ Z=[Trać dyrbi Serbstwo, zawostać] ¦ R=Tłum. ¦ W=Lucyna Kochańska ¦ T=Gdzie ojczysty Serbów kraj? ¦ Z=[śto je Serbów wotcny kraj] ¦ R=Tłum. ¦ W=Lucyna Kochańska ¦ T=Łużycki kraj ¦ R=Tłum. ¦ W=Karol Sękowski ¦ T=Boże sedleszko ¦ R=Tłum. ¦ W=Bronisław Grabowski ¦ T=Mysi jesienna ¦ R=Tłum. ¦ W=Karol Sękowski
+1946-31665 ~ A=Ćisinski Jakub Bart ¦ T=O Boże, w pieczy swej miej Serbów moich! ¦ R=Tłum. ¦ W=Lucyna Kochańska ¦ T=Budziszyn ¦ R=Tłum. ¦ W=Karol Sękowski ¦ T=Lubin ¦ R=Tłum. ¦ W=Melania Parczewska ¦ T=Omnia vana ¦ R=Tłum. ¦ W=Karol Sękowski ¦ T=Sprewa w Błotach ¦ R=Tłum. ¦ W=Lucyna Kochańska
+1946-31666 ~ A=Skala Jan ¦ T=Przeciw Wszechniemcom ¦ R=Wolny przekład ¦ W=Bohdana Zakrzewskiego
+1946-31667 ~ A=Kósyk Mato ¦ T=Ojczysta mowa ¦ R=Tłum. ¦ W=Zdzisław Kunstman ¦ T=Indianka ¦ R=Tłum. ¦ W=Karol Sękowski ¦ T=Kwiatki zimowe ¦ R=Tłum. ¦ W=Karol Sękowski
+1946-31668 ~ -
+1946-31669 ~ -
+1946-31670 ~ -
+1946-31671 ~ A=Zejlcf Andrzej ¦ T=Rjana Łuźica (Łużycki hymn narodowy) ¦ R=Z górno-lużyckicgo tłum. ¦ W=Stanisław [Tadeusz Grabowski] Tau-Gama ¦ Z=[tekst łużycki i polski, z muz. K. A. Kocota]
+1946-31672 ~ T=Łuźycom wolność ¦ R=Oki. proj. ¦ W=A. Muller ¦ R=rys. w tekście wyk. ¦ W=Al. Krakowski ¦ M=Poznań ¦ P=Wydawn. Zachodnie ¦ F=ss. 76 1 nlb. ¦ W=Antoni Nawka ¦ T=Twórczość łużycka
+1946-31686 ~ Z=fragm. z art. „Korka Szampańskiego”…Warta z 17 1 1875 r.]
+1946-31689 ~ A=hem ¦ T=Sytuacja literatury niemieckiej ¦ C=Odrodź ¦ N=nr 32 s. 11 ¦ Z=[zagadnienie dcnazyfikacji…literaturze niemiecku j]
+1946-31691 ~ A=Podkowiński Marian
+1946-31697 ~ A=Rawicz J. ¦ T=Czy winniśmy odrzucić literaturę niemiecką? ¦ C=Jedność Nar. ¦ N=nr If s. 3 ¦ Z=[odróżnienie kultury niemieckiej…od reżimu hitlerowskiego]
+1946-31699 ~ A=Rogalski Aleksander ¦ T=Czasopisma w Niemczech ¦ C=Pionier (Dod.) ¦ N=nr 42 s. 1 ¦ A=Rogalski Aleksander ¦ T=Literatura niemiecka po klęsce ¦ C=Przegl. Zach ¦ N=nr 9 s. 772 — 775
+1946-31710 ~ A=Wyka Kazimierz ¦ T=Faust na ruinach
+1946-31712 ~ A=Kuliczkowska Krystyna ¦ T=W obronie „Kopciuszka" i królewny „Śnieżki” ¦ C=Ż. Szk. ¦ N=nr U s. 247—277
+1946-31722 ~ C=Odrodź ¦ N=nr 29 s. 10 ¦ Z=[fot. G. H.] ¦ T=Tkacze ¦ Z=[Die Weber] ¦ R=Tłum. ¦ W=J. B.
+1946-31742 ~ T=„Ulenspiegel” ¦ T=Cudzoziemiec o Bogusławskim i jego dziele ¦ A=Podkowiński Marian ¦ T=Humor zagraniczny
+1946-31744 ~ T=„Ulenspiegel”

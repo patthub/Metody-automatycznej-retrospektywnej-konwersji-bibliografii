@@ -1,0 +1,460 @@
+1959-14132-1 ~ Bransolety. Pomt 23:4
+   T=Bransolety. Pomt ¦ N=23:4
+1959-14138 ~ Tęsknota. Dzt l. 175:4
+   T=Tęsknota. Dzt l ¦ N=175:4
+1959-14141 ~ Zachód słońca* Dz. Z. 69 : 4.
+   T=Zachód słońca* Dz. Z. ¦ N=69 : 4
+1959-14142 ~ Do ziemi. Zórz. 8:11
+   T=Do ziemi ¦ T=Zórz ¦ N=8:11
+1959-14143 ~ Krawat. Nony Suiat 59:1
+   T=Krawat ¦ T=Nony Suiat ¦ N=59:1
+1959-14150 ~ [Śmierć przychodzi co miesiąc] Srnrt prichazi każd£ mesie. Detcktivni hra o 3 dćj-stvich. [Tłuni.l M. Janiśova. Praha, Dilia, ss . 62.
+   T=[Śmierć przychodzi co mie…i hra o 3 dćj-stvich ¦ Z=[Tłuni.l M. Janiśova. Praha, Dilia, ss . 62.
+1959-14150-1 ~ [IB, Ind. Trans.].  WALDORFF JERZY  3 420. [Szczepański J. A.] J. A. Szcz.: Krucjata pana W. Tryb. L. 153:4
+   T=[IB, Ind. Trans.].  WALDO…z.: Krucjata pana W. ¦ C=Tryb. L. ¦ N=153:4
+1959-14153 ~ Część III: Elektronowy mózg. Święcie płonący.. • Krótka relacja ze siów w Rososze. Zima w Ko sosze.
+   T=Część III: Elektronowy mó…sze. Zima w Ko sosze
+1959-14158 ~ Czytelnik — istota nieznana. Gdgł. 27:4,11 [o własnej twórcz .].  3 425 .Blaszany kogut. Bicm ack a B . Nowe Książ. 11:670—2
+   T=Czytelnik — istota niezna…ogut. Bicm ack a B . ¦ C=Nowe Książ. ¦ N=11:670—2
+1959-14161 ~ Wino półsłodkic. Kuncewicz P. Wspótcz. 11:4.   3 426. W: Agitator. Odgł. 18:3
+   T=Wino półsłodkic. Kuncewic…  3 426. W: Agitator ¦ C=Odgł. ¦ N=18:3
+1959-14166 ~ Wyka J. Wiatr. 4:1, 3.  34 28. Śmierć na gruszy. Baranowski L . Teatr 7:21
+   T=Wyka J. Wiatr. 4:1, 3.  34 28. Śmierć na gruszy ¦ A=Baranowski L . ¦ C=Teatr ¦ N=7:21
+1959-14173 ~ Ziemilski A. Ź. W-wy 80:4.   342^. Morcinek G.: Jan Wantuła. Wyd. 1. Kat., SI., ss. 61, tabl. 2], portr. 2. Zasłużeni Ludzie Śląska
+   T=Ziemilski A. Ź. W-wy 80:4.   342^. Morcinek G.: Jan Wantuła ¦ E=Wyd. 1. ¦ M=Kat. ¦ P=SI. ¦ F=ss. 61, tabl.
+1959-14174 ~ Rcc.: Błachut W.  ci 51/52:14
+   T=Rcc.: Błachut W.  ci ¦ N=51/52:14
+1959-14180 ~ Hubal czy cy . Wyd. 1 [krajowej. W-wa, Pax , ss . 165 , tabl. 6 , portr., errata.  343 2. Na tropach Smętka. Rys. K. Ferster. W-wa, Czyt., wyd. 2, ss. 440, portr., bibliogr.
+   T=Hubal czy cy ¦ E=Wyd. 1 ¦ Z=[krajowej. W-wa, Pax , ss…0, portr., bibliogr.
+1959-14181 ~ Westerplatte. Wyd. 1—3 [krajowe]. W-wa, pax , ss . 108 , tabl • 3 , p] an 1 .
+   T=Westerplatte. Wyd. 1—3 [krajowe]. W-wa ¦ C=pax ¦ N=ss . 108
+1959-14182 ~ Ziele na kraterze. Wyd. nowo. W-wa, Fax , wyd . 2, ss. 561 , tabl. 11, fot.
+   T=Ziele na kraterze. Wyd. nowo ¦ M=W-wa ¦ P=Fax ¦ E=wyd . 2 ¦ F=ss. 561 , tabl. 11, fot.
+1959-14184 ~ Antoni Bombik. Kier. 10—17
+   T=Antoni Bombik. Kier. 10—17
+1959-14190 ~ Jak służyłem carowi. Żołn, poi. 32—34
+   T=Jak służyłem carowi. Żołn, poi. 32—34
+1959-14192 ~ Józef Gąsior. Sł. powsz. 2—14, 16 [pocz. w r. 1958]
+   T=Józef Gąsior. Sł. powsz. 2—14, 16 ¦ Z=[pocz. w r. 1958]
+1959-14194 ~ Legitymacja nr 90. Dz. poi, 260 , 262—4
+   T=Legitymacja ¦ N=nr 90
+1959-14199 ~ Nasza kamienica. Przęśl, kult, 51/5216
+   T=Nasza kamienica. Przęśl, kult, 51/5216
+1959-14202 ~ Odgruzowanie. [Z tego cyklu]. Kraj 9 — 12
+   T=Odgruzowanie. [Z tego cyklu]. Kraj 9 — 12
+1959-14203 ~ Pionierzy. Kier, 18—26
+   T=Pionierzy. Kier, 18—26
+1959-14204 ~ Podżegacz z kanadyjskim paszportem. 7 Dni w Pol, nr spccj. s. 34—5
+   T=Podżegacz z kanadyjskim paszportem. 7 Dni w Pol, nr spccj ¦ N=s. 34—5
+1959-14206 ~ Popas w Nowym Orleanie. Przekr, 7328—9 [z fot.]
+   T=Popas w Nowym Orleanie. Przekr, 7328—9 ¦ Z=[z fot.]
+1959-14214 ~ W obronie brunetki. Z. IF-uy 160:3
+   T=W obronie brunetki. Z. IF-uy ¦ N=160:3
+1959-14215 ~ Walka z kalendarzem c. k. policji. Dz. poi. 1424
+   T=Walka z kalendarzem c. k. policji. Dz. poi. 1424
+1959-14216 ~ Wspomnienie o kołdunach. 7yg. powsz. 528
+   T=Wspomnienie o kołdunach. 7yg. powsz. 528
+1959-14217 ~ Z ,,Lziejów kampanii saperskiej”. Kier. 35: 1, 8—9, [sprost.:] Nowakowski W., 37:11
+   T=Z ,,Lziejów kampanii sape…ost.:] Nowakowski W. ¦ N=37:11
+1959-14218 ~ Zielone róże. Nowa Kult. 325
+   T=Zielone róże. Nowa Kult. 325
+1959-14224 ~ [Erdmanowa Z.] Z.E. Z, i Mykl 7/8:107—10
+   T=[Erdmanowa Z.] Z.E. Z, i Mykl ¦ N=7/8:107—10
+1959-14226 ~ Pobóg-Malinowski W.: Warszawskie edycje W. Orzeł Bioty 33/34:5, [sprost.:] Wyrwa J., 39:4
+   A=Pobóg-Malinowski W. ¦ T=Warszawskie edycje W. Orz… [sprost.:] Wyrwa J. ¦ N=39:4
+1959-14230 ~ ; Stoi. 124
+   T=Stoi. 124
+1959-14237 ~ Wieczory autorskie. W Elblągu: Gillow R. Panor. Pćln. 19:15 [z fot.]
+   T=Wieczory autorskie. W Elblągu: Gillow R. Panor. Pćln ¦ N=19:15 ¦ Z=[z fot.]
+1959-14238 ~ W Szczecinie: Hipoccntau-rus. Gł. szczec. 97 Lod. lit.
+   T=W Szczecinie: Hipoccntau-rus. Gł. szczec. 97 Lod. lit
+1959-14240 ~ W' Warszawie: (Ibis). Z, |F-u?y  71:1, 72:5
+   T=W' Warszawie: (Ibis). Z, |F-u?y ¦ N=71:1 ¦ N=72:5
+1959-14247 ~ Monte Cassino. [ Roscn-Zawadzki K. Nowe Drogi 1958 nr 10
+   T=Monte Cassino ¦ Z=[ Roscn-Zawadzki K. Nowe Drogi 1958 nr 10
+1959-14249 ~ ; cd. polem.:] Roscn-Zawadzki K. Nowe Drogi 1:172—3
+   T=cd. polem.:] ¦ A=Roscn-Zawadzki K. ¦ C=Nowe Drogi ¦ N=1:172—3
+1959-14251 ~ Oracki T. Kom. maz. 3:341—4
+   T=Oracki T. Kom ¦ C=maz. ¦ N=3:341—4
+1959-14256 ~ [Brocki Z.] (zb) . Dz. bałt, 165:6,[polcm . :] Wańkowicz M., 189:5
+   T=[Brocki Z.] (zb) . Dz. bałt, 165:6,[polcm . :] Wańkowicz M. ¦ N=189:5
+1959-14259 ~ Skaradziński B- powsz,  35:7.
+   T=Skaradziński B- powsz ¦ N=35:7
+1959-14260 ~ 3439 . P : Płomyk'. Krzemienieckie słowiki, 25:769—71 [o J. Słowackim]
+   T=Płomyk'. Krzemienieckie słowiki ¦ N=25:769—71 ¦ Z=[o J. Słowackim]
+1959-14262 ~ Zamarły las. Szt. Mł. 196, 198, 20 2[nagr. na konk. ,,Iskier” i Szt. Mt.].
+   T=Zamarły las. Szt. Mł. 196, 198, 20 2 ¦ Z=[nagr. na konk. ,,Iskier” i Szt. Mt.]
+1959-14263 ~ Pokoj na poddaszu. Oprać, graf. L. Janecka. W-wa, MON, wyd. 4, ss1. 97, tabl • 4.
+   T=Pokoj na poddaszu. Oprać, graf. L. Janecka ¦ M=W-wa ¦ P=MON ¦ E=wyd. 4
+1959-14264 ~ 3441 . [Poprostu miłość] Prosto ljubov. Roman. [Tłum.] M. Pryhara. Kyiv, Dcrzlitvy-dav. URSR, ss . 121 . [IB, Ind. Trans.].
+   T=[Poprostu miłość] Prosto … Dcrzlitvy-dav. URSR ¦ N=ss . 121 ¦ Z=[IB, Ind. Trans.]
+1959-14265 ~ [Szlakiem pęzygod] Kalandos ut. Regony . [Tłum.] Sebók E., Kondor L. rajzaival. Budapcst, Mora Ferenc Konyvkiadó, ss. 172. Ifjusśgi Kiskónyvtar, 43. [1B9 Ind. Trans,]  •
+   T=[Szlakiem pęzygod] Kaland…ra Ferenc Konyvkiadó ¦ N=ss. 172
+1959-14268 ~ [Ludzie] Ljudi: Granica. Nocleg. Dezinfekcija. Na Oskole. [Więźniowie] Plennye. [Otwarcie stadionu] Otkrytie stadiona. [Dziad  16 - Poltto bibliografia Uuraeka t9S9  Efim] Ded Efim. [W jesienny wieczór] V o sen ni j den’. [Potrójny skok] Trojnoe saTto. [Goście] Gosti. [Stefan] Stępa. Tłum. E.Vasilcvskaja. Znam ja (ros.) 6:6 -^44 [/fi]
+   T=[Ludzie] Ljudi: Granica. …osti. [Stefan] Stępa ¦ R=Tłum. ¦ W=E.Vasilcvskaja ¦ N=6:6 ¦ Z=[/fi]
+1959-14269 ~ ; [Z tego cyklu:] Trojitc salto. Tłum. L.Duśkova. Svet sovetu (czes.) 39:12 [/fi]
+   T=[Z tego cyklu:] Trojitc salto ¦ R=Tłum. ¦ W=L.Duśkova ¦ N=39:12 ¦ Z=[/fi]
+1959-14270 ~ [Mur]. Tłum. M.Grinis. Svyturys (litewskie) 2:20-2 [Pol.ZSRR]
+   Z=[Mur] ¦ R=Tłum. ¦ W=M.Grinis ¦ N=2:20-2 ¦ Z=[Pol.ZSRR]
+1959-14271 ~ [0 świcie]. Tłum. M.Taubcridze. Sabcota kali (gruz.) 3:5-7 [Pol.ZSRR].  3 446 ....Ze padliście w b o j u ... D zi ar nowska J. Li te rat urna hazeta 4:4 [Pol.ZSRR]
+   Z=[0 świcie] ¦ R=Tłum. ¦ W=M.Taubcridze ¦ N=4:4
+1959-14273 ~ Krcmcnak B. Slou.Prehl. 7:255
+   T=Krcmcnak B. Slou ¦ C=Prehl. ¦ N=7:255
+1959-14274 ~ lonkonogova S. Lit.radz. 2:163—4
+   T=lonkonogova S. ¦ C=Lit.radz. ¦ N=2:163—4
+1959-14276 ~ Tłum, ros.: Moskva 1959. Gerasimova V. Pravda (ros.) z 29 III [/fi]
+   T=Tłum, ros. ¦ M=Moskva ¦ D=1959 ¦ P=Gerasimova ¦ Z=[/fi]
+1959-14278-1 ~ WASILEWSKI MAREK ANTONI pseud. Żuk 3447. W: . Barwy. [Fragm.:] Czarno. Złoto. Fioletowo. Z. i Myśl 1/2:60—1
+   T=WASILEWSKI MAREK ANTONI p…no. Złoto. Fioletowo ¦ C=Z. i Myśl ¦ N=1/2:60—1
+1959-14279 ~ ; Zlato. Tłum. O.F.Babler. Lidova demokracie (czes.) z 28 VI [/fi]
+   T=Zlato ¦ R=Tłum. ¦ W=O.F.Babler ¦ Z=[/fi]
+1959-14280 ~ ...eLegia do hokeja. Sł.pows z. 27:6
+   T=eLegia do hokeja ¦ C=Sł.pows z. ¦ N=27:6
+1959-14284 ~ Bohater solunskiogo frontu. Panor. (Dod.) z 4 I s.l—3
+   T=Bohater solunskiogo frontu. Panor. (Dod.) z 4 I s.l—3
+1959-14286 ~ Prica na jednoj stranici. Tłum. V. Vagman. Stvaranje (jugosł.) 1:49 —50 [/fi]
+   T=Prica na jednoj stranici ¦ R=Tłum. ¦ W=V. Vagman ¦ N=1:49 —50 ¦ Z=[/fi]
+1959-14290 ~ Czterdzieści lat powodzenia. Przebieg mojego życia. Wyd.l. [Oprać.] E.Kiemicki i F. Pajączkowski. WrocŁ, Ossol., ss.495, portr.l.
+   T=Czterdzieści lat powodzenia. Przebieg mojego życia ¦ E=Wyd.l. ¦ T=[Oprać.] E.Kiemicki i F. Pajączkowski. WrocŁ, Ossol. ¦ N=ss.495
+1959-14303 ~ [Kołysanka dla konających] Uspa-vanka za umiruce. Rukovet 9/10:449—50 [C7»/«]
+   T=[Kołysanka dla konających] Uspa-vanka za umiruce. Rukovet ¦ N=9/10:449—50 ¦ Z=[C7»/«]
+1959-14305 ~ Na ścmiywku. Ilustr. R.Zebrok. Czeski Cieszyn, Sekcja Lit
+   T=Na ścmiywku ¦ R=Ilustr. ¦ W=R.Zebrok
+1959-14308 ~ Nad Wartą: Erotyk, 9:7, 12:6
+   T=Nad Wartą: Erotyk ¦ N=9:7 ¦ N=12:6
+1959-14310 ~ ; Kolorowa Madonna, 26
+   T=Kolorowa Madonna, 26
+1959-14312 ~ ; Niepokój. Pijak, 26
+   T=Niepokój ¦ T=Pijak, 26
+1959-14320 ~ Nad Wartą: Jesienne refleksje, 11:7
+   T=Nad Wartą: Jesienne refleksje ¦ N=11:7
+1959-14323 ~ Orka: Nie potrącaj kamieni, 29:9
+   T=Orka: Nie potrącaj kamieni ¦ N=29:9
+1959-14324 ~ ; Nie znam . • . 37:2.
+   T=Nie znam . ¦ N=37:2
+1959-14327 ~ Warszawa na starej fotografii  i dziś. Stok 32, 34, 41, 45, 51/52 [polem.: Kułaki J., 39:19
+   T=Warszawa na starej fotogr…2, 34, 41, 45, 51/52 ¦ Z=[polem.: Kułaki J., 39:19
+1959-14328 ~ ; odpow.:] 47:23.
+   A=odpow. ¦ N=47:23
+1959-14329 ~ Piosenka na rok 1949. Układ graf. J. Jaworowski. W-wa, k.2 nlb.
+   T=Piosenka na rok 1949 ¦ R=Układ graf. ¦ W=J. Jaworowski
+1959-14331 ~ ; Dejiny. Tłum. J.Pilar. Hlas revqluce (czes.) 13:5 [IB]
+   T=Dejiny ¦ R=Tłum. ¦ W=J.Pilar ¦ N=13:5 ¦ Z=[IB]
+1959-14335 ~ Mac Gregor — Hastie Roy: Adam Ważyk. Ein literarisches Portrat. Die Kultur R.7:1958/59 124:11 [Bibliogr^dt. Ztschr^]
+   T=Mac Gregor — Hastie Roy: …rtrat. Die Kultur R. ¦ N=7:1958/59 ¦ N=124:11 ¦ Z=[Bibliogr^dt. Ztschr^]
+1959-14336 ~ ; Twentieth Century z IX
+   T=Twentieth Century z IX
+1959-14345 ~ [Rudzia] Rotfellchen. 1 Auflage. [Tłum.] M.Grycz-Liebgen. Dustr. J.Grabiański. W-wa, NK, ss.43. [Toż: tłumxos. M.Abkina].
+   T=[Rudzia] Rotfellchen. 1 A… Dustr. J.Grabiański ¦ M=W-wa ¦ P=NK ¦ F=ss.43 ¦ Z=[Toż: tłumxos. M.Abkina]
+1959-14347 ~ Szpil,*. Nieprzekonany, 26:4
+   T=Szpil,*. Nieprzekonany ¦ N=26:4
+1959-14349 ~ , ,, Szukamy nowych satyryków”]
+   T=Szukamy nowych satyryków”]
+1959-14360 ~ 3478, Badcni S.: Piewca dosytu. W lad. 26:2
+   A=Badcni S. ¦ T=Piewca dosytu. W lad ¦ N=26:2
+1959-14363 ~ Węgierski do Rogalińskiego prosząc o pożyczenie kolaski. Slavjanskij Archiv s. 195—8 [z koment. Bobrik N. P.: Ncopubliko-vannoe stichotvorenic T. K. V.].  3 480. Aleksandrowicz A.: O poecie, który możnym się nie kłaniał (N icudany mecenat A. K. Czartoiyskiego). Kam, 4/5:5, 8 [z portr.]
+   T=Węgierski do Rogalińskieg…. K. Czartoiyskiego) ¦ C=Kam ¦ N=4/5:5, 8
+1959-14368 ~ Z ballady o Edwardzie Raczyńskim . . 24:8, [sprost.: 1960 nr 5:11],
+   T=Z ballady o Edwardzie Raczyńskim . . ¦ N=24:8 ¦ Z=[sprost.: 1960 nr 5:11]
+1959-14369 ~ W Chockowic. [Fragm. pow.]. Gł. szczec, 181 Dod. lit.
+   T=W Chockowic. [Fragm. pow.]. Gł. szczec, 181 Dod. lit
+1959-14371 ~ Czeski muzyk Smetana... Imieniny miłośnika paradoksu. Literatura. Panor, (Dod.) [3]:2
+   T=Czeski muzyk Smetana... I… Panor, (Dod.) [3]:2
+1959-14373 ~ 3488 . P
+   T=P
+1959-14376 ~ Helena w stroju ni edbałem czyli Królewskie opowieści pana Piecyka. Wyd. 3. Ilustr. A. Uniechowski. Wr-wa, Czyt., ss. 136, Bibl. Satyry .
+   T=Helena w stroju ni edbałe…owieści pana Piecyka ¦ E=Wyd. 3. ¦ R=Ilustr. ¦ W=A. Uniechowski ¦ C=Czyt. ¦ N=ss. 136
+1959-14382 ~ ; Expr, wiecz, 1/2, 16, 28, 34, 45 [46] , 52 , 58 , 70 , 75/77 , 79 , 82, 142, 148, 154, 166, 173, 184, 195 , 201, 225 , 237 , 243, 249, 261, 279, 285, 291, 303, 306/308
+   T=Expr, wiecz, 1/2, 16, 28,…5, 291, 303, 306/308
+1959-14394 ~ ; Ogn. 8, 10 , 14, 15, 17, 18, 19, 23 , 25 , 27 , 30 , 32 , 33 , 36 , 38 , 41, 43-52
+   T=Ogn. 8, 10 , 14, 15, 17, … 36 , 38 , 41, 43-52
+1959-14395 ~ ; Przekr. 727-728/730
+   T=Przekr. 727-728/730
+1959-14407 ~ Ma-niuś Kitajec i jego ferajna. Przekr. 756—766/768 [cd• w r. 1960].
+   T=Ma-niuś Kitajec i jego ferajna. Przekr. 756—766/768 ¦ Z=[cd• w r. 1960]
+1959-14409 ~ ; [polem.:] Jaworowski J. Expr. wiecz. 1023, Wieczorkiewicz B., 106:5
+   Q=[polem.:] ¦ T=Jaworowski J. Expr. wiecz. 1023, Wieczorkiewicz B. ¦ N=106:5
+1959-14410 ~ ; Miller J. N. W. naucz. 27:3
+   T=Miller J. N. W. naucz ¦ N=27:3
+1959-14411-1 ~ [Urbańczyk S.] S. U.: Kiytycznie o języku W. Jęz. poi. 3:232, [Banaszkowski P..] P. B., 5:384, [Urbańczyk S.] S. U., 5:384-5
+   A=[Urbańczyk S.] S. U. ¦ T=Kiytycznie o języku W. Ję…[Urbańczyk S.] S. U. ¦ N=5:384-5
+1959-14416 ~ Wywiady. [Janowska J •] I. J. Expr. wiecz. 141:3
+   T=Wywiady. [Janowska J •] I. J. ¦ C=Expr. wiecz. ¦ N=141:3
+1959-14417 ~ Łnbędzki W. K. lubel. 1/25 [z fot.]
+   T=Łnbędzki W. K. lubel. 1/25 ¦ Z=[z fot.]
+1959-14424 ~ ; K. szczec. 123
+   T=K. szczec. 123
+1959-14427 ~ Współcz.: Galbulki, 21:12: Groteska w pięciu częściach, 16:12
+   T=Współcz.: Galbulki, 21:12: Groteska w pięciu częściach ¦ N=16:12
+1959-14428 ~ ; Linoskoczek, 9,:12
+   T=Linoskoczek, 9,:12
+1959-14431 ~ Z chaty rozśpiewanej. Współcz. 1-24.
+   T=Z chaty rozśpiewanej. Współcz. 1-24
+1959-14439 ~ Epizod z życia artysty. Rec. rad. zob. 5826.
+   T=Epizod z życia artysty. Rec. rad. zob. 5826
+1959-14440 ~ 3501 . Chopin. [Tłum, z ang.] G. Móker. [Wstęp:] A. Rubinstein. Paris, ss. XXVII, 416, portr. Club des óditeuns. 90. Hommes et faits dc 1’histoire, 25. [/#]•
+   T=Chopin. [Tłum, z ang.] G. Móker. [Wstęp:] A. Rubinstein ¦ M=Paris ¦ F=ss. XXVII, 416, portr.
+1959-14441 ~ Poezje zebrane. Londyn, Wydawn. Wiadomości (Londyn) i Pol. Inst. Nauk. (Nowy Jork) , ss . 592. [ZR] •
+   T=Poezje zebrane ¦ M=Londyn ¦ P=Wydawn. Wiadomości (Londyn) i Pol. Inst. Nauk. (Nowy Jork) ¦ F=ss . 592 ¦ Z=[ZR]
+1959-14442 ~ Selccted poems. Ed. by C. Mills and L. Krzyżanowski. Introduction by D. Davie. New York, Voyages Press, ss. 45, portr. 1. [ZB].
+   T=Selccted poems. Ed. by C.…oduction by D. Davie ¦ M=New York ¦ P=Voyages Press ¦ F=ss. 45, portr. 1 ¦ Z=[ZB]
+1959-14452 ~ ; Paryż, wrzesień 1959. [Z tego cyklu:] Bourg-la-Rcine. Nic dojechał [na śmierć J. Lechonia]. Pierwsza audiencja. Pogody, pogody. Policjanci gwiżdzą. Przewodnik. Sen-lis. W dzień. U nocy. Wystawa dalii, 48:1
+   T=Paryż, wrzesień 1959. [Z … nocy. Wystawa dalii ¦ N=48:1
+1959-14457 ~ Budzę się w nocy . Wak ing at nigjit. Tłum. E. Mc hall. Tłum. M. Wojciechowska. [Nasze miasto] Our town • Ogn. 18:4—5.
+   T=Budzę się w nocy . Wak ing at nigjit ¦ R=Tłum. ¦ W=E. Mc ¦ R=Tłum. ¦ W=M. Wojciechowska ¦ N=18:4—5
+1959-14458 ~ P : Ogn. : Wiosna oceanu , 18:4 [ z fot.]
+   T=Ogn. : Wiosna oceanu ¦ N=18:4 ¦ Z=[ z fot.]
+1959-14460 ~ Uiad. : Szkicownik amerykański. [Z tego cyklu:] Audu-bon, malarz ptaków, 2:2
+   T=Uiad. : Szkicownik ameryk…u-bon, malarz ptaków ¦ N=2:2
+1959-14463 ~ ; Święto duchów. W poszukiwaniu minionego czasu ,12 2.
+   T=Święto duchów. W poszukiwaniu minionego czasu ,12 2
+1959-14464 ~ Tydz. poi.: ,,Hiroszima — moja miłość”, 44:8
+   T=Tydz. poi.: ,,Hiroszima — moja miłość” ¦ N=44:8
+1959-14466 ~ Uiad.: [List w sprawie pam. W. Lednickiego] , 19:6
+   T=Uiad.: [List w sprawie pam. W. Lednickiego] ¦ N=19:6
+1959-14469 ~ Bychowski G.: Cztery wiersze. U iad. 16:4 [Oda, Pożyczone z Eluanda, Pustynia Gobi, Strofa]
+   A=Bychowski G. ¦ T=Cztery wiersze. U iad ¦ N=16:4 ¦ Z=[Oda, Pożyczone z Eluanda, Pustynia Gobi, Strofa]
+1959-14471 ~ II iad. 34:6 [fot. K. W. z żoną, M. Dan ile w iczową, Z. Nowakowskim i in .]
+   T=II iad ¦ N=34:6 ¦ Z=[fot. K. W. z żoną, M. Da… Nowakowskim i in .]
+1959-14473 ~ ; Nowakowski Z. Oz. poi. i Żołn. 175:2
+   T=Nowakowski Z. Oz. poi. i Żołn ¦ N=175:2
+1959-14482 ~ Poezje zebrane. Bober J., Sławoj Składkcwski. 23:6
+   T=Poezje zebrane. Bober J., Sławoj Składkcwski ¦ N=23:6
+1959-14486 ~ Koncert Jankiela. IFiesci 47:5—6
+   T=Koncert Jankiela. IFiesci ¦ N=47:5—6
+1959-14487 ~ Miłość wśród płonących wzgórz. [Fragm.: G. kr. 5:3
+   T=Miłość wśród płonących wzgórz ¦ Z=[Fragm.: G. kr. 5:3
+1959-14489 ~ Wrześniowe liście. Mieści 6—8, 10—11.
+   T=Wrześniowe liście. Mieści 6—8, 10—11
+1959-14517 ~ Tajemnica drugiego brzegu. Żołn, poi. 33-43.
+   T=Tajemnica drugiego brzegu. Żołn, poi. 33-43
+1959-14518 ~ Orka: Za te wieki ..., 18:6
+   T=Orka: Za te wieki ... ¦ N=18:6
+1959-14520 ~ Inspekcja. Sztuka w jednym akcie, ss. 29.
+   T=Inspekcja. Sztuka w jednym akcie ¦ N=ss. 29
+1959-14520-1 ~ Bibl-czka Report. Pr. świetl., 16 [wkładka do nr 12 Pr. swietl.\.
+   T=Bibl-czka Report. Pr. świetl., 16 ¦ Z=[wkładka do nr 12
+1959-14522 ~ Szpil.: Dialog karnawałowy, 6:7
+   T=Szpil.: Dialog karnawałowy ¦ N=6:7
+1959-14532 ~ Moje wspomnienia o życiu towarzyskim w Warszawie. Oprać. Z. Lewinówna pod red. J. W.Gomulickiego. W-wa, PIW, ss.593, portr. 17. Bibl. Pam. Pol. i Obcych. [M.in.: Dodatek: Władysław Syrokomla. Adam Pług. Romuald Drucki--Podbereski. Dionizy Skarżyński. Józef Bogdan Dziekoński. Albert Gryf. Edward Żeligowski]
+   T=Moje wspomnienia o życiu … Oprać. Z. Lewinówna ¦ R=pod red. ¦ W=J. W.Gomulickiego ¦ M=W-wa ¦ P=PIW ¦ F=ss.593, portr. 17 ¦ Z=[M.in.: Dodatek: Władysła…. Edward Żeligowski]
+1959-14541 ~ Ludzie w pociągu. Archip. 3—5,7
+   T=Ludzie w pociągu. Archip. 3—5,7
+1959-14547 ~ Poemat niedoskonały. [Wiersze]. Ilustr. H.Poulain. [Łódż],WL, ss.35. Bibl. Poetów 1959. Bajka o dziwnym mieście. Chciałbym wejść... Dalekie miasto. Choć wiem że mogę... Ja wiem... List. Noce szpitalne. Zdarzenie z barmanką Dziewczyna z ,,H ono ratki*’. O tym co jest (L. Wite żakowi). Ktoś mnie poił... Odyseusz. Gestem śmiesznym... Bez twoich ust... Zaproszenie do podróży. Pochwała władz miejskich (pamięci A.Bursy). Prośba. Nie urodziłem się... Jeśli ujmiesz.. . Spacer łódzki. Poemat niedoskonały. W pudełku...
+   T=Poemat niedoskonały ¦ Z=[Wiersze] ¦ R=Ilustr. ¦ W=H.Poulain ¦ N=ss.35
+1959-14548 ~ Odgł.\ Odys, 31:3
+   T=Odgł.\ Odys ¦ N=31:3
+1959-14553 ~ Wiad
+   T=Wiad
+1959-14554 ~ . Brzoza, 51/52:2
+   T=Brzoza ¦ N=51/52:2
+1959-14556 ~ Nowa Kuli.: Gdy ktoś wygina... 32:1
+   T=Nowa Kuli.: Gdy ktoś wygina... ¦ N=32:1
+1959-14561 ~ Zołn.pol.: Cztery wiersze do syna. [Z tego cyklu:] Płaszcz, 9:9$ — Gdy znów po latach... 14:18
+   T=Zołn.pol.: Cztery wiersze…dy znów po latach... ¦ N=14:18
+1959-14581 ~ Nowe formy w malarstwie i inne pisma estetyczne. Wybór, słowo wstępne i przyp. J.Leszczyński. [W-wa], PWN, wyd.l, ss.370, tabl.l, porti.2, ilustr., bibliogr.
+   T=Nowe formy w malarstwie i…ki. [W-wa], PWN, wyd ¦ C=l ¦ N=ss.370
+1959-14582 ~ [Listy]. Tłum, [z nicm.] S.Jaworska. Tworcz. 10:95—102 [do R. i S. Jaworskich z 1910 r.
+   T=[Listy]. Tłum, [z nicm.] S.Jaworska ¦ C=Tworcz. ¦ N=10:95—102 ¦ Z=[do R. i S. Jaworskich z 1910 r.
+1959-14588 ~ Kłossowicz J.: Teoria i dramaturgia Witkacego. Diak 12:81—93
+   A=Kłossowicz J. ¦ T=Teoria i dramaturgia Witkacego. Diak ¦ N=12:81—93
+1959-14599 ~ Rec.t.sztuk 5716.
+   T=Rec.t.sztuk 5716
+1959-14602 ~ Smosarski J.. S.W
+   T=Smosarski J.. S.W
+1959-14603 ~ poeta zapomniany (próba stanu badań). Polonista 8:20—30.
+   T=poeta zapomniany (próba stanu badań) ¦ C=Polonista ¦ N=8:20—30
+1959-14606 ~ Dzika jabłoneczka. Wieści 12—51/52
+   T=Dzika jabłoneczka ¦ T=Wieści 12—51/52
+1959-14607 ~ Niedzielne słonko poczytaj potomkom. Dz.pok 3, 9, 15, 21, 27, 33, 39, 45, 51, 57, 63, 69, 74, 80, 86, 92, 104, 110, 116, 122
+   T=Niedzielne słonko poczytaj potomkom ¦ T=Dz.pok 3, 9, 15, 21, 27, …, 104, 110, 116, 122
+1959-14609-1 ~ Z lutni recenzenta. Z.lit. 5:12 [rec. satyr. KJ.Gałczyńskiego, T.Klona, M.Promińskiego, J .Makarczyka], 7:12 [H .Poś wia-towskiej, L.Auredcn], 9:12 [M.Samozwanicc, M. Białoszewskiego], 11:12 [T.Manna, T.Kosteckiego], 13:16 [J.Kamyczka, M.Nowakowskiego], 15:12 [l.lredyńskiego].
+   T=Z lutni recenzenta. Z.lit…ka, M.Nowakowskiego] ¦ N=15:12
+1959-14610 ~ Bcłch S.: P.W. jako historyk i jego wpływ na Długosza. Teki hist. (Londyn) s.75— 101 i odb
+   A=Bcłch S. ¦ T=P.W. jako historyk i jego… Teki hist. (Londyn) ¦ N=s.75— 101
+1959-14616 ~ Wiktor J. Kier. 13/14:10,15.   , 3550. Księga z Thurloc Square. Londyn, B.  Swiderski. [lB\.
+   A=Wiktor J. ¦ C=Kier. ¦ N=13/14:10,15
+1959-14617 ~ Księga Thurloe Squarc. Tydz.pol. 8-11, 13, 15.
+   T=Księga Thurloe Squarc. Tydz.pol. 8-11, 13, 15
+1959-14618 ~ Ból. Niemiec. Więdnące kwiaty. Zwierzę. Żabie skoki. Tyg.powsz. 32:4.
+   T=Ból. Niemiec. Więdnące kwiaty. Zwierzę. Żabie skoki ¦ C=Tyg.powsz. ¦ N=32:4
+1959-14619 ~ Wiatr.: Czerwcowa noc, 5:4
+   T=Wiatr.: Czerwcowa noc ¦ N=5:4
+1959-14622 ~ Droga. Toruńx Pom. 7:6.
+   T=Droga ¦ T=Toruńx Pom ¦ N=7:6
+1959-14631 ~ Pejzaże: Burza. Miasto w nocy. Pole bitwy. Ordery. Cmentarz. Wróżba. Nad rzeką. Szczęście. Człowiek umiera. Zmęczenie. W świątyni. Erotyk. Pejzaż wieczorny. Wniosek. Egzekucja. J sienne liście
+   T=Pejzaże: Burza. Miasto w …cja. J sienne liście
+1959-14632 ~ [Proza poet.:] Wnioski liryczne: M rzyciel. Nasza droga. Syzyf. Ostatnia droga. Kometa. Ręce. Kąpiel patrioty. Gorejący krzak. Bajka o wielkim mieście. Samotność. Lekcja. Zabawa. Niedopałek.
+   T=[Proza poet.:] Wnioski li…. Zabawa. Niedopałek
+1959-14639 ~ Kosiński R. 7.. lit. 9:10
+   T=Kosiński R. 7.. ¦ C=lit. ¦ N=9:10
+1959-14642 ~ ; sprost. 6:39],
+   T=sprost ¦ N=6:39
+1959-14643 ~ Szpil.: Na Kasieńkę, 43:12
+   T=Szpil.: Na Kasieńkę ¦ N=43:12
+1959-14646 ~ Moja kochanka. Moja sztuka. Teatr. Progr.T.ftałt. (Koszal.).
+   T=Moja kochanka. Moja sztuka. Teatr. Progr.T.ftałt. (Koszal.)
+1959-14647 ~ Szedłem tędy. [Wiersze]. Lubi., ss.62. Bibl. Kameny.  I: Parafraza. Zakochanym. Do skrzypaczki (W.Wiłkomirskiej). Zal. Samotność. Jaskółki. Toast (B.Hesse-- Bukowski ej). Pejzaż morski. Wspomnienie z Kazimierza. Widok z Lublina. Dojrzewanie. Opowieść o moim przyjacielu. Ballada o chłopcu z kawiarni ,,Pod czarcią łapą”
+   T=Szedłem tędy. [Wiersze]. Lubi. ¦ N=ss.62
+1959-14648 ~ II: Na wydanie narodowe dzieł Adama Mickiewicza. Rozmyślania. Smutek. Za wcześnie. Moje stulecie
+   A=II ¦ T=Na wydanie narodowe dzieł…eśnie. Moje stulecie
+1959-14649 ~ Ul: Rok 1948. Po klęsce. Meldunek partyzanta. Wiara. Śmierć Chrystusa powstania. Polska wolna.
+   T=Ul: Rok 1948. Po klęsce. …stania. Polska wolna
+1959-14650 ~ Kult, i Ż.: Ballada o Wiśle, 23:1
+   T=Kult, i Ż.: Ballada o Wiśle ¦ N=23:1
+1959-14658 ~ Jahresver-zeichnis des deutschen Schrifttums s.66 [not. o wyd. tłum. niem.].
+   T=Jahresver-zeichnis des deutschen Schrifttums ¦ N=s.66 ¦ Z=[not. o wyd. tłum. niem.]
+1959-14659 ~ Opowiadania podolskie. Wyd.l. Wiersz T.S.Eliota w przekł.W.Dulęby. W-wa, PIW, ss.236.  [Ded.:] Marii Dulęba. Sylwester. Atak serca. Wyrąbane dęby. Nenufary. Latający ptak. Diabeł. Kwiat mimozy. Wrzeciono. Wiry. Pancylia. Ze snu sen. Niebieska poczta. Dumka. Menuet. Demon secesji. Bura-czycha. Pan z Bahwy.
+   T=Opowiadania podolskie ¦ E=Wyd.l. ¦ T=Wiersz T.S.Eliota w przekł.W.Dulęby ¦ M=W-wa ¦ P=PIW ¦ F=ss.236 ¦ Z=[Ded.:] Marii Dulęba. Syl…czycha. Pan z Bahwy.
+1959-14678 ~ Kier.: Bohater, 18:10
+   T=Kier.: Bohater ¦ N=18:10
+1959-14685 ~ [Księżyc i gałąź] Mesie a vetevka. Tłum. O.F.Bablcr. Lidova demokracie (czes.) z 12 IV [IE].
+   T=[Księżyc i gałąź] Mesie a vetevka ¦ R=Tłum. ¦ W=O.F.Bablcr ¦ Z=[IE]
+1959-14686 ~ Widzę stąd Sudety. [Opow .] . Wyd. 1. □prac. graf. J. Hałas. Wrocł., Ossol., ss. 112.  Grzech Antoniego Grudy. Szafa gra. Gospodarz Kmiecik i ja. Przywiązany do krowy.
+   T=Widzę stąd Sudety ¦ Z=[Opow .] ¦ E=Wyd. 1. ¦ T=□prac. graf. J. Hałas ¦ M=Wrocł. ¦ P=Ossol. ¦ F=ss. 112
+1959-14687 ~ Odra: Bogusiak poszedł na grzyby, 17:7
+   T=Odra: Bogusiak poszedł na grzyby ¦ N=17:7
+1959-14691 ~ Gorsza od innych. Kraj 1:12- — Kundel z m/s ,,Batory”. Morze 12:7
+   T=Gorsza od innych. Kraj 1:12- — Kundel z m/s ,,Batory” ¦ C=Morze ¦ N=12:7
+1959-14717 ~ Śmieszek.  • t  Świat 22:13
+   T=Śmieszek.  • t  Świat ¦ N=22:13
+1959-14718 ~ Świt nad Nową Hutą. [Poe-mat-Fragm.]. Tłum. W. Laperaszwil i. Lite-raturuli gazeti (gruz.) z 25 X [Pol. ZSRR]
+   T=Świt nad Nową Hutą ¦ Z=[Poe-mat-Fragm.] ¦ R=Tłum. ¦ W=W. Laperaszwil ¦ Z=[Pol. ZSRR]
+1959-14722 ~ [Z pozycji siły] Z posice siły . Tłum. M. Hołub. Yesmlr (czes .) 7:3 okf. [/#] •
+   T=[Z pozycji siły] Z posice siły ¦ R=Tłum. ¦ W=M. Hołub ¦ N=7:3
+1959-14724 ~ [Kapusta] Lc choux. [Na etapie] L’ćtape. [Smak wolności] Lc gout de la liberte. [Szósty dzień] Le sixieme jour. [W chowanego] Cachc-cache. [Zegarek] La montre. Tłum. G. Desir. Preuves 98:23—7 [z not. biogr.].
+   T=[Kapusta] Lc choux. [Na e… [Zegarek] La montre ¦ R=Tłum. ¦ W=G. Desir ¦ N=98:23—7 ¦ Z=[z not. biogr.]
+1959-14725 ~ List z Warszawy. Wiatr. 1—10
+   T=List z Warszawy. Wiatr. 1—10
+1959-14727 ~ [Rec. film.]. Film 8, 22, 24, 31 , 33, 41 , 42
+   T=[Rec. film.]. Film 8, 22, 24, 31 , 33, 41 , 42
+1959-14730 ~ Morderca jest wśród nas. St. poi. 266—309 [cd. w r. 1960
+   T=Morderca jest wśród nas. St. poi. 266—309 ¦ Z=[cd. w r. 1960
+1959-14733 ~ Tryb, lit.: Helena, 17:1-3
+   T=Tryb, lit.: Helena ¦ N=17:1-3
+1959-14735 ~ Dortmundzkie opowieści. Wyd. 1. W-wa , Czyt., ss« 156. [Kwiatek. Nieznajomy wróg jakiś]
+   T=Dortmundzkie opowieści ¦ E=Wyd. 1. ¦ T=W-wa , Czyt., ss« 156 ¦ Z=[Kwiatek. Nieznajomy wróg jakiś]
+1959-14736 ~ Rec •: Sadcowski W • Nowe Książ. 9:533 -4.  WOŹNICKA ZOFIA pseud. Filipinka Nieboga
+   T=Rec •: Sadcowski W • Nowe Książ ¦ N=9:533 -4
+1959-14740 ~ 7Xe żony. Otka 21:8—9 [z art. J • Sobieraja].
+   T=7Xe żony ¦ T=Otka ¦ N=21:8—9 ¦ Z=[z art. J • Sobieraja]
+1959-14742 ~ Kowale. [Pow.]. W-wa, Czyt., ss 318
+   T=Kowale. [Pow.]. W-wa, Czyt., ss 318
+1959-14746 ~ Gdyby można w dni kilka... Kaszebe’12 Dod• Pomorania.
+   T=Gdyby można w dni kilka... ¦ T=Kaszebe’12 Dod• Pomorania
+1959-14749 ~ ; w zw» z opow. J. Radzyminskiej Kam. 1958 nr 14] .
+   T=w zw» z opow. J. Radzyminskiej Kam ¦ N=1958 nr 14
+1959-14754 ~ 3601 . Porwanie Brctt Macroft. Wyd. 1. Kat •, SI., ss . 402 .  »
+   T=Porwanie Brctt Macroft ¦ E=Wyd. 1. ¦ T=Kat •, SI. ¦ N=ss . 402
+1959-14755 ~ Śmiertelny pościg. A. lubel. 223/225—346
+   T=Śmiertelny pościg. A. lubel. 223/225—346
+1959-14756 ~ ; Tragiczny pościg* Gł. szczec. 307—311 [cd. w r. 1960
+   T=Tragiczny pościg* Gł. szczec. 307—311 ¦ Z=[cd. w r. 1960
+1959-14758 ~ 3603 . P o rwan ic Brctt Macroft. [Ku-bikowski Z •] . Odra 39:1 2.
+   T=P o rwan ic Brctt Macroft ¦ Z=[Ku-bikowski Z •] ¦ C=Odra ¦ N=39:1
+1959-14760 ~ Pieśń o wyzwolonym kraju. Nowa ffieś (DodJ 29:1
+   T=Pieśń o wyzwolonym kraju. Nowa ffieś (DodJ ¦ N=29:1
+1959-14761 ~ Pieśń wolności. Gł. Wybrz. 108-3
+   T=Pieśń wolności ¦ T=Gł. Wybrz ¦ T=108-3
+1959-14764 ~ 3606 . P : ,,Hande hoch". Żołn. poi. 1—13 [pocz. w r. 1958]
+   T=Hande hoch". Żołn. poi. 1—13 ¦ Z=[pocz. w r. 1958]
+1959-14765 ~ Jan i Maria. Tryb. maz. 104—5
+   T=Jan i Maria. Tryb. maz. 104—5
+1959-14767 ~ Jan i Marija. [Kłamstwo] Loz. Tłum. P. Merkina, V. Oskockij. Inostrannaja Literatura (ros.) 7:70—97 [IB]
+   T=Jan i Marija. [Kłamstwo] Loz ¦ R=Tłum. ¦ W=P. Merkina ¦ W=V. Oskockij ¦ N=7:70—97 ¦ Z=[IB]
+1959-14780 ~ Koźniewski K.: W
+   A=Koźniewski K. ¦ T=W
+1959-14781 ~ pisarz komunistów . Polit. 3:7
+   T=pisarz komunistów ¦ C=Polit. ¦ N=3:7
+1959-14798 ~ Pusty pl ac. Rcc. rad. zob. 5826.
+   T=Pusty pl ac. Rcc. rad. zob. 5826
+1959-14803 ~ 3611 . Duchy poetów podsłuchane. Prze-ry wn . Z . Darówska • Kr •, WL , ss . 144.  [Parodie autorów:] 1: J. Kochanowski, M. Sęp SJzarzyńi , Sz. Zimorowicz, J . A. Morsztyn, W. Koch o w sk i, I, Krasicki, F. D. K ni a żnin, J. Szymanowski, S. Trembecki (Pani J. i L. H. Morstinom)
+   T=Duchy poetów podsłuchane.… Darówska • Kr •, WL ¦ N=ss . 144 ¦ Z=[Parodie autorów:] 1: J. …. i L. H. Morstinom)
+1959-14804 ~ II: A. Mickiewicz, J. Słowacki, C. K. Norwid, B. Zaleski, M. Konopnicka, A. Asnyk
+   A=II ¦ T=A. Mickiewicz, J. Słowack…Konopnicka, A. Asnyk
+1959-14805 ~ III: K. Tetmajer, J. Kasprowicz, T. Miciśski, W. Berent, B. Ostrowska, T. Żeleński (Boy)
+   A=III ¦ T=K. Tetmajer, J. Kasprowic…a, T. Żeleński (Boy)
+1959-14806 ~ IV: B. Leśmian, L. Staff, L. H. Morstin, J. Wittlin, J. Tuwim, T. Peiper, J. Liebert, J. Czechowicz, J. Łobodowski
+   A=IV ¦ T=B. Leśmian, L. Staff, L. …owicz, J. Łobodowski
+1959-14807 ~ V: W. Broniewski, K. 1. Gałczyński, Cz. Miłosz, Z. Bieńkowski, T. Różewicz, R. Bratny, T. Kubiak, J. Harasymowicz, M. Białoszewski, Z. Herbert
+   T=V: W. Broniewski, K. 1. G…oszewski, Z. Herbert
+1959-14808 ~ [Szkice lit.] VI: Sanie Filipa. Tabakiera. Gosc Karola .
+   T=[Szkice lit.] VI: Sanie Filipa. Tabakiera. Gosc Karola
+1959-14809 ~ Życie na niby. Szkice z lat 1939— 1945. Wyd. 2 poszerz. W-wa, KiW, ss. 282.
+   T=Życie na niby. Szkice z lat 1939— 1945 ¦ E=Wyd. 2 ¦ T=poszerz ¦ M=W-wa ¦ P=KiW ¦ F=ss. 282
+1959-14815 ~ Zob • 169 IX
+   T=Zob • 169 IX
+1959-14822 ~ Pohoń. IFów'. 16:3.
+   T=Pohoń. IFów' ¦ N=16:3
+1959-14823 ~ Ziemak S. : Miłość M. W. Orka 48:13.     36 20. Grabowska W. ^iad. 48 [43] :5[wspomn.
+   A=Ziemak S. ¦ T=Miłość M. W. ¦ C=Orka ¦ N=48:13
+1959-14827 ~ Dzieła zebrane. Red. zespołowa pod kier. L. Płoszewsk iego. T. 5, 7-8. Kr., WL . T. 5: Wyzwolenie, ss. 255, tabl . 9, portr. 2
+   T=Dzieła zebrane. Red. zesp…L . T. 5: Wyzwolenie ¦ N=ss. 255
+1959-14828 ~ T. 7: Akropolis. Achilleis, ss. 427, tabl. 15, portr. 1
+   T=T. 7: Akropolis. Achilleis ¦ N=ss. 427
+1959-14829 ~ T. 8 : Noc listopadowa, ss. 315, tabl. 11, portr. 1.
+   T=T. 8 : Noc listopadowa ¦ N=ss. 315
+1959-14831 ~ Wesele. Dramat w 3 aktach. Objasn. T. Podoska . Kr ., WL , ss . 299.
+   T=Wesele. Dramat w 3 aktach. Objasn. T. Podoska . Kr ., WL ¦ N=ss . 299
+1959-14832 ~ Wesele. Dramat w 3 aktach. Objasn. T. Podoska. Rydel L.: [List]. Żeleński T.: Plotka o Weselu Wyspiańskiego. Kr., WL , ss. 297.
+   A=Rydel L. ¦ T=[List]. Żeleński T.: Plotka o Weselu Wyspiańskiego ¦ M=Kr. ¦ P=WL ¦ F=ss. 297
+1959-14833 ~ Wyzwolenie Dramat w 3 aktach. Objasn. T. Podoska. Kr., WL, ss. 218, tabl. 9 , portr. 2.
+   T=Wyzwolenie Dramat w 3 aktach. Objasn. T. Podoska ¦ M=Kr. ¦ P=WL ¦ F=ss. 218, tabl. 9 , portr. 2
+1959-14834 ~ Bunsch-Praźmowska M. : Szkicowni-ki młodzieńcze Stanisława Wyspiańskiego 1876— 1891. Wyd.#l. Wrocł., OssoL, ss. 82, tabl. 214, portr. Źródła do Dziejów Sztuki Pol . , t. 9
+   A=Bunsch-Praźmowska M. ¦ T=Szkicowni-ki młodzieńcze …o 1876— 1891. Wyd.#l ¦ M=Wrocł. ¦ P=OssoL ¦ F=ss. 82, tabl. 214, portr.
+1959-14836 ~ [Szperling S.] S. S. Kier. 22:5.  36 28. Nelken 11.: Stanisław Wyspiański. Wyd. 2. Układ graf. J. Kowalewski. W'-wa, Arkady , ss. 33 , tabl • 34, portr.
+   T=[Szperling S.] S. S. Kier…Stanisław Wyspiański ¦ E=Wyd. 2. ¦ R=Układ graf. ¦ W=J. Kowalewski ¦ N=ss. 33
+1959-14837 ~ Iwórczość plastyczna. Oprać. G. Puchalski. Ser 1: Zielnik . Kr., WL, wyd. 1, tabl. 25 z objasn., bibliogr* + [Plan wydawn.] kolumn 6 na 1 k
+   T=Iwórczość plastyczna. Oprać. G. Puchalski. Ser 1: Zielnik ¦ M=Kr. ¦ P=WL ¦ E=wyd. 1
+1959-14839 ~ Waśkowski A.: Kraków w twórczości Wyspiańskiego. Wyd. 2. Układ graf.: W. Cho-micz. Kr., Wydawn. Artyst
+   A=Waśkowski A. ¦ T=Kraków w twórczości Wyspiańskiego ¦ E=Wyd. 2. ¦ R=Układ graf. ¦ W=W. Cho-micz
+1959-14840 ~ Graf. , ss. 72, portr.
+   T=Graf. ¦ N=ss. 72
+1959-14841 ~ Zimmer Sz. K.: Stanisław Wyspiański. A Biographical Sketch . [Tłum .] H . M • Zimmer. Ch i ca go-Essen . Nakł. autora, ss. 90, ilustr
+   A=Zimmer Sz. K. ¦ T=Stanisław Wyspiański. A B…Essen . Nakł. autora ¦ N=ss. 90
+1959-14842 ~ Rcc.: Folkicrski W. Myśl poi. 16:2 — (s) . Orzeł Biały 11:5.
+   T=Rcc.: Folkicrski W. Myśl poi. 16:2 — (s) ¦ C=Orzeł Biały ¦ N=11:5
+1959-14846 ~ Jastrun M.: Kopiec W. Nowa Kult. 43:5—6
+   A=Jastrun M. ¦ T=Kopiec W. ¦ C=Nowa Kult. ¦ N=43:5—6
+1959-14847 ~ Lichten-baum J. Sofrim ha-amim. Masot. Tcl-Aviv, Niw., s. 268—74 [fi. Lou]
+   T=Lichten-baum J. Sofrim ha-amim. Masot. Tcl-Aviv, Niw. ¦ N=s. 268—74 ¦ Z=[fi. Lou]
+1959-14848 ~ Nowakowski J.: 0 niektórych cechach struktury dzieła W. Spraw. PAN (Kr.) I—VI: 31—3
+   A=Nowakowski J. ¦ T=0 niektórych cechach stru…PAN (Kr.) I—VI: 31—3
+1959-14850 ~ Waśkowski A.: Religijność S. W. Za i przeciw 51/52:6
+   A=Waśkowski A. ¦ T=Religijność S. W. ¦ C=Za i przeciw ¦ N=51/52:6
+1959-14853 ~ Akropolis. Rec.t.zob. 565 9
+   T=Akropolis. Rec.t.zob. 565 9
+1959-14860 ~ Rec.t.zob. 5685.  36 34. Kult. Rok jubileuszowy. Wróblewski A. Enc.współc z. 1:28—30 [omó w.imprez]
+   Z=[omó w.imprez] ¦ T=36 34. Kult. Rok jubileus…nc.współc z. 1:28—30
+1959-14866 ~ Wystawa objazdowa. Zawo-dziński J.: Stanisław Wyspiański. Wystawa objazdowa. [Katalog]. W-wa 1958 [właśc.] 1959 „Arkady”, ss.16, tabl.7, portr.9, bibliogr. Stów. Historyków Sztuki.
+   A=Zawo-dziński J. ¦ T=Stanisław Wyspiański. Wystawa objazdowa ¦ Z=[Katalog] ¦ M=W-wa ¦ D=1958
+1959-14867 ~ Cegłowski. Tłum. S.Karasiavov. Strsel (ros.) 716 [Szpil. 47:10].
+   T=Cegłowski ¦ R=Tłum. ¦ W=S.Karasiavov ¦ Z=[Szpil. 47:10]
+1959-14870 ~ Fraszki opolskie. Stoimy pochyleni... Kai. o poi. s.3, 105.
+   T=Fraszki opolskie. Stoimy pochyleni... Kai. o poi ¦ N=s.3, 105
+1959-14876 ~ Tryb.rob. : Dedykuję sobie, 38:6
+   T=Tryb.rob. : Dedykuję sobie ¦ N=38:6
+1959-14877 ~ ; Naprzeciw zwycięskich przeczuć... 116:9
+   T=Naprzeciw zwycięskich przeczuć... ¦ N=116:9
+1959-14879 ~ [Wolność]. Tfum. A.Kerim. Azerbajdźan 4:173 [Pol.ZSRR]
+   T=[Wolność]. Tfum. A.Kerim. Azerbajdźan ¦ N=4:173 ¦ Z=[Pol.ZSRR]
+1959-14882 ~ Balik gospodarski. Kop alko Z.: Wieczór kuglarzy (Notka reżysera). Progr^T.Fredry (Gniezno)
+   T=Balik gospodarski. Kop al…r^T.Fredry (Gniezno)
+1959-14884 ~ Fi r cyk w zalotach. Zob. 5585
+   T=Fi r cyk w zalotach. Zob. 5585
+1959-14886 ~ Kult, i Ź.: Do widzenia, 47:1
+   T=Kult, i Ź.: Do widzenia ¦ N=47:1
+1959-14894 ~ Modlitwa. Ż.katoL 52[50]:l.
+   T=Modlitwa. Ż.katoL 52[50]:l
+1959-14896 ~ Ironie: Przestawianie zegarków. Przez rzeczkę. Kaprys. Sen i jawa. Dążenia. Wakacje. Wypłosz. Nazwy, Towarzyszka podróży. Narodziny tajemnicy
+   T=Ironie: Przestawianie zeg… Narodziny tajemnicy
+1959-14897 ~ Bilanse: Erynie. Roland. Wieczór i kamień. Czyściec. Piekło. Niebo. Neandertalczyk. Harasymowiczowi. Kisielewskiemu. Rachunek. Dwadzieścia dwa lala razem
+   T=Bilanse: Erynie. Roland. …eścia dwa lala razem
+1959-14898 ~ [Proza poeL:] Dwanaście rysunków: Sztuka. Stroiński. Prowincja. Biała książka. Zabawy dziecięce. Roding. Jarzębina na wirażu. Strup. Anlivirus i Stradivarius. Mecz piłki latającej. Uliczka złoczyńców. Krakowski szron.
+   T=[Proza poeL:] Dwanaście r…ców. Krakowski szron
+1959-14907 ~ ; Tłum. M.Bureszidze. Literatur ul i gazeti (gruz.) z 28 X [Pol.ZSRR]
+   R=Tłum. ¦ W=M.Bureszidze ¦ Z=[Pol.ZSRR]
+1959-14909 ~ Trypryk dantejski: 1—3. /Vo-wa Kult. 34:1
+   T=Trypryk dantejski: 1—3. /Vo-wa Kult ¦ N=34:1
+1959-14917 ~ [Wicher wolności] Seventy daysjTłum.] J.Welsh. London, Hamilton, ss.223. Panther books, 889. [/R, Ind. Trans.].
+   T=[Wicher wolności] Seventy daysjTłum.] J.Welsh ¦ M=London ¦ P=Hamilton ¦ F=ss.223 ¦ Z=[/R, Ind. Trans.]

@@ -1,0 +1,221 @@
+1959-20598 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=l, 10, 12, 24
+1959-20609 ~ Z=[Fot. z przedst L ¦ C=Teatr ¦ N=5:28
+1959-20625 ~ A=Lope de Vega
+1959-20648 ~ A=[Byrski T. ¦ T=Do Redakcji „Słowa Tygodnia” ¦ C=Sł.Tyg. ¦ N=1958 nr. 48
+1959-20650 ~ A=Czaplarska [. ¦ T=Współpraca z czeskim zespołem ¦ C=Z.radom. ¦ N=23:6
+1959-20654 ~ A=Beaumarchais P.de ¦ T=Wesele Figara ¦ A=Czaplarska I. ¦ C=Z.radom. ¦ N=268:6
+1959-20658 ~ A=Dickens Ch. ¦ T=Świerszcz za kominem ¦ A=Babinicz W. ¦ C=St.Tyg. ¦ N=36:1-2
+1959-20660 ~ A=Garcia Lorca F. ¦ T=Miłość don Perlimplina ¦ A=Gawlik J.P. ¦ C=St.Tyg. ¦ N=22:1—2
+1959-20662 ~ A=Goldoni C. ¦ T=Zakochani ¦ A=Gawlik J.P. ¦ C=Sł.lyg. ¦ N=19:3
+1959-20665 ~ A=Marivaux P. de ¦ T=Igraszki trafu i miłości ¦ A=Gawlik J.P. ¦ C=Sł.Tyg. ¦ N=2:1
+1959-20666 ~ A=Maupassanl G. de ¦ T=Znak ¦ R=Adapt. scen. ¦ W=J. Marso ¦ A=Musset A. de ¦ T=Ka-prys. Trzeba sie zdecydować ¦ A=(icz.) ¦ C=Z.radom. ¦ N=28:6
+1959-20668 ~ A=Szymkowicz-Gombrowicz J ¦ C=radom. ¦ N=46:6
+1959-20680 ~ A=Wouk II. ¦ T=Huragan ¦ A=Gawlik J.P. ¦ C=Sł.Tyg. ¦ N=20:1— —2
+1959-20683 ~ A=Aleksandrowicz T. ¦ C=Progr. T. Bałt. (Koszal.) ¦ Z=[osiągnięcia]
+1959-20692 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=2, 5, 8, 9, 11, 15, 19, 22
+1959-20693 ~ A=Beaumarchais P. de ¦ T=Cyrulik sewilski ¦ A=Slipińska J. ¦ C=Gł.Tyg. ¦ N=21:2 ¦ Q=[polem.:] ¦ A=Aleksandrowicz T. ¦ N=23:1 — 2 ¦ T=O kulturę w kulturze ¦ N=23:1—2
+1959-20703 ~ A=Musset A. de ¦ T=Świecznik ¦ A=Prorok L. ¦ C=Odra ¦ N=44:8
+1959-20723 ~ A=[Zbijewska K.] Kr. Zb. ¦ C=Dz.pol. ¦ N=109:3 ¦ Z=[o stworzenie sceny dla szkół] ¦ N=222:3 ¦ Z=[proj. festiwali teatr, oraz wystawy Słowackiego]
+1959-20735 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=4, 5, 9, 10, 12, 17, 19, 20
+1959-20737 ~ A=Jędrzejczyk O. ¦ C=Teatr ¦ N=15:17—18 ¦ Q=[sprost.] ¦ N=18:24
+1959-20784 ~ C=Dz.pol. ¦ N=133:6 ¦ Z=[wywiad z reż. B. Dąbrowskim i S.Zaczykiem — przed premierąk ¦ A=Zapolska G. ¦ T=Panna Maliczew-ska ¦ A=Greń Z. ¦ C=Ż.lit. ¦ N=16:8 ¦ Q=[sprost.] ¦ N=18:10
+1959-20788 ~ Z=[Obsady przedst.] ¦ C=leatr ¦ N=6, 20, 24
+1959-20814 ~ A=Wouk II. ¦ T=Huragan na Caine ¦ A=[Bury S.E.] Polanica S. ¦ C=St.powsz. ¦ N=2:4
+1959-20834 ~ Z=[Obsady przedstj ¦ C=Teatr ¦ N=5, 7, 12, 17, 19, 24
+1959-20842 ~ C=Progr. T. Rapsod ¦ A=Mickiewicz A. ¦ T=Pan Tadeusz ¦ A=[Jabłonkówna L.J l.j. ¦ C=Teatr ¦ N=24:23
+1959-20849 ~ Q=nawiąz.:] ¦ A=Kurczab J. ¦ N=224:8
+1959-20851 ~ T=Róże dla Safony ¦ Z=(Wiersze M. Pawlikowskiej-Jasnorzewskiej) ¦ A=Flaszen L. ¦ C=Echo Kr. ¦ N=l\'.3\ ¦ A=Jędrzejczyk O. ¦ C=G./cr. ¦ N=68:6
+1959-20854 ~ A=Słowacki J. ¦ T=Beniowski ¦ A=Jędrzejczyk G. ¦ C=G.kr. ¦ N=104:5
+1959-20857 ~ A=Flers R. de ¦ A=Caillavet G. de ¦ T=Ładna historia ¦ A=Mikulski Z. ¦ C=Kult, i Z. ¦ N=31:2 ¦ Z=[wyst. w Lubi.]
+1959-20867 ~ Z=[Obsady przedstj ¦ C=Teatr ¦ N=6, 17, 19, 20
+1959-20905 ~ A=Beckett S. ¦ T=Ostatnia taśma Krappa ¦ A=Lau J. ¦ C=Jrg. ¦ N=10:6
+1959-20907 ~ A=Krasiński Z. ¦ T=Nieboska komedia ¦ A=Flaszen L. ¦ C=Echo Kr. ¦ N=296:3 ¦ A=Greń Z. ¦ C=Z.lit. ¦ N=49:5
+1959-20908 ~ A=Mas liński J. ¦ C=G.kr. ¦ N=236:5
+1959-20914 ~ A=Lope de Vega ¦ T=Pies ogrodnika ¦ A=Sinko G. ¦ C=Nowa Kult. ¦ N=32:6
+1959-20918 ~ T=15 lat lubelskiego Teatru Dramatycznego (1944—1959) ¦ R=Red. ¦ W=M. Bechczyc-Rudnicka ¦ A=J. Torończyk ¦ T=[Przedmowa] ¦ M=Lubi. ¦ P=Państw. Teatr im. J. Osterwy ¦ F=ss. 64, portr.
+1959-20923 ~ -
+1959-20936 ~ A=Broszkiewicz J. ¦ T=Jonasz i błazen ¦ A=Komeluk W. ¦ C=Kult, i Z. ¦ N=18:1 ¦ Q=[sprost.:] ¦ N=19:2
+1959-20944 ~ A=Marivaux P.de ¦ T=Igraszki trafu i miłości ¦ A=[Chabros H.] (ch). ¦ C=K.lubel. ¦ N=335:2
+1959-20947 ~ A=Molina T.de ¦ T=Zielony Gil ¦ A=Komeluk W. ¦ C=Kult, i Z. ¦ N=6:1
+1959-20963 ~ Q=[polem.:] ¦ A=Korneluk W. ¦ C=Szt.L. ¦ N=z 12 VII
+1959-20970 ~ A=Kral A.ft. ¦ C=Teatr ¦ N=10:8— — 10
+1959-20990 ~ T=Na jubileusz „Pstrąga” ¦ C=0d$. ¦ N=12:10
+1959-20995 ~ A=Wajda J.C. ¦ C=Od nowa ¦ N=nr specj. s. 8
+1959-20997 ~ T=Panowie, świat jest zielony ¦ A=Grabowska A. ¦ C=GErob. ¦ N=115:3
+1959-20999 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=4, 7, 11, 13, 21
+1959-21002 ~ A=Dickens Ch. ¦ T=Świerszcz za kominem ¦ A=Orłowski W. ¦ C=GLrob. ¦ N=288 : :3
+1959-21003 ~ A=Flers R.de ¦ A=Caillavet G.de ¦ T=Ładna historia ¦ A=Jagoszewski M. ¦ C=Dz.łódz. ¦ N=216:3
+1959-21006 ~ A=Perzyn sk i W. ¦ T=Lekkomyślna siostra ¦ A=Grabowska A. ¦ C=GL rob. ¦ N=4:3
+1959-21009 ~ A=Tołstoj L. ¦ T=Wojna i pokój ¦ R=Adapt. scen. ¦ W=E. Piscator ¦ W=A. Neumana ¦ W=G. Priifer ¦ A=Grabowska A. ¦ C=Gł.rob. ¦ N=132:3
+1959-21022 ~ A=Piwińska M. ¦ C=Teatr ¦ N=7:13—6 ¦ Q=[polem.:] ¦ A=Czarski J. ¦ N=11:13
+1959-21025 ~ A=Bałucki M. ¦ T=Klub kawalerów ¦ A=Kussal S. ¦ C=St.Tyg. ¦ N=3:3 ¦ Z=[wyst. w Kielcach]
+1959-21028 ~ A=[Jagoszewski M.] M.J. ¦ C=Dz.tódz. ¦ N=25:3 ¦ Z=[repert.]
+1959-21031 ~ A=Molina T.de ¦ T=Zielony Gil ¦ A=Jagoszewski M. ¦ C=Dz.łódz. ¦ N=52:3
+1959-21042 ~ T=Le dbcieme anniver-saire du Theatre ,,Nowy a Łódź ¦ C=Thźótre en Pol. ¦ N=16:23—5 ¦ Z=[spraw. z uroczyst.
+1959-21050 ~ T=Zespól PTN w sezonie 1959—60 ¦ T=Repertuar PTN w sezonie 1958—1959 ¦ T=Wykaz ról aktorek i aktorów PTN w sezonie 1958—1959 ¦ C=Nasza Scena ¦ N=1:18— —36
+1959-21053 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=3, 10, 20, 21, 23
+1959-21055 ~ Z=wypowiadają się: W. Sokorski, J. Swiderski] ¦ N=11:1—2 ¦ Z=[J. Iwaszkiewicz, A. Hanuszkiewicz, R. Szydłowski] ¦ N=12:6 ¦ Z=[J. Szaniawski, Z. Greń] ¦ N=13:2 ¦ Z=[K. Puzyna, J.
+1959-21055-1 ~ Z=Przyboś] ¦ N=14:2, 5 ¦ Z=[J. Kłosiński, J.
+1959-21055-2 ~ Z=Putrament, W. Rymkiewicz] ¦ N=16:6 ¦ Z=[podsumowanie]
+1959-21064 ~ Z=[Fot. z przedst.] ¦ C=Teatr ¦ N=4:1
+1959-21071 ~ A=Greń Z ¦ C=Ż.lit. ¦ N=27:3
+1959-21075 ~ Q=[polem.:] ¦ A=Czanerle M. ¦ C=Teatr ¦ N=15:12, 18:4-6, 19:5-8 ¦ A=Szczepański J.A. ¦ N=23: :13—5 ¦ A=Czanerle M. ¦ N=23:15-6, 24:16-7
+1959-21076 ~ A=Korzeniewski B. ¦ T=Od inscenizatora ¦ C=Progr.T.Nowego (Łódź)
+1959-21077 ~ A=Kott J. ¦ C=Dial. ¦ N=9:131—7 ¦ Q=[polem.:] ¦ A=Skwarczyńska S. ¦ N=12:122—8 ¦ Z=[również polem, z rec. M. Czanerle i L. Jabłonkówny] ¦ A=Kott J. ¦ N=12:128
+1959-21091 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=11 ¦ Z=[wkładka]
+1959-21093 ~ A=Musset A.de ¦ T=Nie igra się z miłością ¦ A=Kaszyński S. ¦ C=Odgł. ¦ N=46:8
+1959-21098 ~ N=11
+1959-21106 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=5 ¦ Z=[wkładka]
+1959-21123 ~ T=Nasze kontakty z Jugosławią ¦ C=Progr. T.Powsz. (Łódź)
+1959-21124 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=1, 2, 8, 21, 24
+1959-21134 ~ A=Hall W. ¦ T=Błękitny patrol ¦ A=Kozłowicz Z.J. ¦ C=DzAódz. ¦ N=297:3
+1959-21141 ~ A=Piwińska M. ¦ C=Teatr ¦ N=7:13—6 ¦ Q=[sprost.:] ¦ N=11:13
+1959-21143 ~ A=Marivaux P.de ¦ T=Igraszki trafu i miłości ¦ A=Grabowska A. ¦ C=Gł.rob. ¦ N=121:3
+1959-21144 ~ A=Roksan di <5 D. ¦ T=Ostrożnie z małżeństwem ¦ A=Orłowski W. ¦ C=Gł.rob. ¦ N=169:3
+1959-21147 ~ A=Suderrnann II. ¦ T=Sobótki ¦ A=Ładosiówna I. ¦ T=Kilka słów reżysera sztuki ¦ C=Progr.T.Powsz. (Łódź)
+1959-21151 ~ A=Callegari G.P. ¦ T=Dziewczęta z fotografii ¦ A=[Bechc zyc-Rudnicka M.] m.b
+1959-21152 ~ A=r. ¦ C=Kam. ¦ N=18:7—8 ¦ Z=[wyst. w Lubi.]
+1959-21162 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=3, 8, 14, 20, 23
+1959-21172 ~ A=Her ling er J. ¦ T=10 lat Nowej Huty ¦ C=Walka ML ¦ N=25:4
+1959-21178 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=1, 4, 11, 22
+1959-21182 ~ A=Czanerle M. ¦ C=Teatr ¦ N=1:4^6
+1959-21195 ~ Z=[Fot. z przedst.] ¦ C=DiaL ¦ N=8 ¦ Z=[wkładka]
+1959-21210-1 ~ Z=Kotta w reź. przedst., polem.:] ¦ A=Kott J. ¦ N=3:21 ¦ A=Kaczyński F. ¦ N=7:24
+1959-21224 ~ A=Gillow R. ¦ C=Gt.Elbl. ¦ N=5:4
+1959-21231 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=7, 13, 21
+1959-21232 ~ T=X-lecie Teatru im. Stefana Jaracza w Elblągu. 1949-1959 ¦ M=Olsztyn ¦ F=ss. 30
+1959-21233 ~ T=X-lecie sceny elbląskiej ¦ A=[Kolendo J.l (jot). ¦ C=Warmia i Maz. ¦ N=10:24
+1959-21238 ~ A=Beaumarchais P. de ¦ T=Wesele Figara ¦ A=Janowicz S. ¦ C=Gt.Elbl. ¦ N=217:4 ¦ Z=[art. przedprem.]
+1959-21242 ~ A=Caillayet G. de ¦ A=Flers R. de ¦ T=Ładna historia ¦ A=Marek Sz. ¦ C=Z.olszt. ¦ N=127:6
+1959-21243 ~ A=[Panas H.] (Juidam. ¦ C=Warmia i Maz. ¦ N=6:30 ¦ A=Segiet J. ¦ C=Gt.olszt. ¦ N=134:9 ¦ Z=[Fot. z przedst.] ¦ C=Teatr ¦ N=18:27
+1959-21246 ~ A=lladżibekov U. ¦ T=Dziewczęta w zasłonach ¦ A=Kochanowska A. ¦ C=Archip. ¦ N=5:1,4 ¦ A=Marek Sz. ¦ C=Z.olszt. ¦ N=40:8 ¦ A=[Panas H.] Quidam. ¦ C=W armia i Maz. ¦ N=3:28—9 ¦ A=Radost M. ¦ C=K.pol. ¦ N=31:4
+1959-21247 ~ A=Manzari N. ¦ T=Nasze kochane dziatki ¦ A=Janowicz S. ¦ C=Gt.Elbl. ¦ N=279:4 ¦ A=Segiet J. ¦ C=Gt.olszt. ¦ N=248:9
+1959-21248 ~ A=Morstin L.H. ¦ T=Przygoda florencka ¦ A=Marek Sz. ¦ C=Z.olszt. ¦ N=81:8 ¦ A=[Panas H.] Quidam. ¦ C=Warmia i Maz. ¦ N=5:26 ¦ A=[Segiet J.l J.S. ¦ C=Archip. ¦ N=13:4 ¦ A=[Wach W.] Adams. ¦ C=St. na W armii ¦ N=15:5
+1959-21252 ~ A=Segiet J. ¦ C=Gt.olszt. ¦ N=224:9 ¦ Q=[polem.:] ¦ A=Józków R. ¦ N=236:9 ¦ Z=[w skrócie] ¦ N=242:9 ¦ Z=[w całości]
+1959-21253 ~ A=Shakespeare W. ¦ T=Romeo i Julia ¦ A=[Czerwiński M.] (Czer). ¦ C=Tryb.L. ¦ N=301:5 ¦ A=Marek Sz. ¦ C=Ż. olszt. ¦ N=262:6
+1959-21256 ~ A=Tołstoj L. ¦ T=Wojna i pokój ¦ R=Adapt. scen. ¦ W=A. Neumann ¦ W=E. Piscator ¦ W=G. Prueffer ¦ A=Janowicz S. ¦ C=Archip. ¦ N=15:4 ¦ Z=[art. przedprem.]
+1959-21268 ~ A=[Falkowski J.] F.J. ¦ C=IFspółcz. ¦ N=4:5 ¦ A=[Falkowski J.] J.F. ¦ N=6:11 ¦ Z=[sprawa egzystencji teatru]
+1959-21276 ~ T=Teatr eksperymentalny w Opolu ¦ C=Z.lit. ¦ N=38:11 ¦ Q=[sprost.:] ¦ A=Grotowski J. ¦ N=40:11
+1959-21278 ~ A=Zagórska B. ¦ C=Echo Kr. ¦ N=174:4 ¦ Q=[uzup.:] ¦ A=Grotowski J. ¦ N=203:3
+1959-21279 ~ Q=[polem.:] ¦ A=Gawlik J.P. ¦ C=Z.lit. ¦ N=40:10 ¦ A=Flaszen L. ¦ N=42:10
+1959-21288 ~ A=Lubecki W. ¦ C=Tryb.opol. ¦ N=256:3 ¦ Q=[polem.:] ¦ A=Chmielnicki S. ¦ N=265:3 ¦ A=[Lubecki W.] Wł.L. ¦ N=265:3
+1959-21294 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=12 ¦ Z=[wkładka]
+1959-21296 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=2, 6, 8, 14, 24
+1959-21326 ~ A=Stoniń-ski S ¦ C=Tyg.zach. ¦ N=46:8 ¦ Z=[proj. utworzenia klubu teatr.] ¦ Q=[odpow.:] ¦ A=Perz J. ¦ N=49:8
+1959-21328 ~ Q=nawiąz.:] ¦ A=(ad) ¦ N=50:9
+1959-21329-1 ~ T=Sprawa dyrekcji T.Byr-skiego ¦ A=Danowicz B. ¦ C=Nowa Kult. ¦ N=42:6—7 ¦ Q=[polem.:] ¦ A=Sitkowska A. ¦ N=46:7 ¦ Z=[z not. od redakcji]
+1959-21334 ~ Q=nawiąz.:] ¦ A=Okopiński M. ¦ N=43:11
+1959-21351 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=2, 6t 10, 15, 23
+1959-21378 ~ A=Zagórski J. ¦ C=/Gpo/. ¦ N=98:4
+1959-21383 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=2, 6, 10, 12, 15, 19, 23
+1959-21384 ~ A=Diirrenmatt F. ¦ T=Wizyta starszej pani ¦ A=[Danowicz B. ¦ C=Tyg. zach. ¦ N=1958 nr 26
+1959-21385 ~ Q=nawiąz.:] ¦ A=Danowicz B. ¦ N=12:6
+1959-21388 ~ A=Ibsen II. ¦ T=Nora ¦ A=Danowicz B. ¦ C=Tyg. zach. ¦ N=3:6
+1959-21396 ~ A=Maliszewski A. ¦ T=Droga do Czarnolasu ¦ A=Czanerle M. ¦ C=Teatr ¦ N=12: 14-5 ¦ A=Misiorny M. ¦ C=Tyg.zach. ¦ N=17:7
+1959-21418 ~ A=Paukszta E. ¦ C=Ezpr.pozn. ¦ N=63:3, 64:2
+1959-21419 ~ A=Skołuda C. ¦ C=Gt.wlkp. ¦ N=54:3—4 ¦ Q=[polem.:] ¦ A=Kunstrnan Z. ¦ N=56:4 ¦ A=Cygańska J. ¦ N=60:4 ¦ A=Misiorny M. ¦ N=60:4 ¦ A=Barski S. ¦ N=62:4 ¦ A=Michniak Cz. ¦ N=62:4 ¦ A=Danowicz B. ¦ N=65:4 ¦ Q=[sprost.:] ¦ N=68:4 ¦ A=Janaszak L. ¦ N=65:4 ¦ A=Machowska II. ¦ N=68:4 ¦ A=Sołyga W. ¦ N=68:4 ¦ A=Prorok L. ¦ N=71:4 ¦ A=Dzięciołowski W. ¦ N=76:4 ¦ A=Pollak R.
+1959-21420 ~ N=76:4 ¦ A=Wojcieszak R. ¦ N=76:4 ¦ A=Skołuda C. ¦ N=88:3—4 ¦ Z=[podsumowanie dyskusji]
+1959-21440 ~ A=[Kwiatkowski T.] Borę 11 L. ¦ T=Przedszkole miłości ¦ A=[Gąssowski Sz.J Rzadkowski T. ¦ C=G.pozn. ¦ N=124:3
+1959-21442 ~ A=Molnar F. ¦ T=Diabeł ¦ A=Młodziejowski J. ¦ C=Ezpr.pozn. ¦ N=43:3
+1959-21453 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=5, 7, 10, 14, 21
+1959-21457 ~ A=Garcia Lor ca F. ¦ T=Czarująca szewcowa ¦ A=Mirecki J. ¦ C=Now.Tyg. ¦ N=14:2
+1959-21463 ~ A=Stern A. ¦ T=Cudotwórca ¦ A=[Mirecki J.J J.Mir. ¦ C=Now.rzesz. ¦ N=250:4
+1959-21467 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=2, 3, 6, 12, 23
+1959-21476 ~ A=Wróblewski A. ¦ C=Teatr ¦ N=11:11— — 2
+1959-21477 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=9 ¦ Z=[wkładka]
+1959-21479 ~ A=Nash N.R. ¦ T=Zaklinacz deszczu ¦ A=Pierzchała J. ¦ C=Tryb.rob. ¦ N=9 [14]:7
+1959-21486 ~ A=Bursewicz J. ¦ C=GKszczec. ¦ N=181 Dod.lit. ¦ Z=[o powstanie teatru satyr.]
+1959-21495 ~ Z=spraw.]
+1959-21500 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=4^ 10, 12, 23
+1959-21509 ~ A=Pepel B. ¦ C=Gł. Tyg. ¦ N=9:2 ¦ A=Prorok L. ¦ C=Odra ¦ N=38:4
+1959-21524 ~ A=Misiorny M. ¦ C=Gi. szczec. ¦ N=51:2
+1959-21527 ~ A=Ghelderode M. de ¦ T=Czerwona magia ¦ T=Escurial ¦ A=[Jordan F.] (j). ¦ C=K.szczec. ¦ N=95:6
+1959-21528 ~ A=Giraudoux J. ¦ T=Amfitrion 38 ¦ A=Grabowski T. ¦ C=Gt.s zczec. ¦ N=181 Bod. lit.
+1959-21532 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=4, 10, 23
+1959-21537 ~ A=[Morawska H.] (mor). ¦ C=Gt.s zczec. ¦ N=261:3 ¦ Z=[art. przedprem.]
+1959-21542 ~ T=Kaprysy Marianny ¦ A=Misiorny M. ¦ C=GLszczec. ¦ N=Z73 Dod. lit
+1959-21552 ~ A=Jordan F. ¦ C=K.szczec. ¦ N=184 [183]:4
+1959-21566 ~ Z=Tor.]
+1959-21570 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=4, 10, 20, 23
+1959-21582 ~ A=Wouk II. ¦ T=Bunt na USS Caine ¦ A=Petrykowski T. ¦ C=Pom. ¦ N=21:6
+1959-21612 ~ A=[Porębski J.] (jp) ¦ C=Od nowa ¦ N=15:3
+1959-21615 ~ A=Waczków J. ¦ C=Od nowa ¦ N=nr specj. s. 9
+1959-21640 ~ A=Szydłowski R. ¦ C=Tryb.L. ¦ N=313:8
+1959-21646 ~ A=[Natan-son W.] W.N. ¦ C=Teatr ¦ N=12:11 ¦ A=Prutkowski J. ¦ N=17:23 ¦ Z=[list o zlikwidowaniu kabaretu]
+1959-21669 ~ A=[Żurek 11.] (żet). ¦ C=Szt.MŁ ¦ N=281:3
+1959-21672 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=2, 11, 13, 24
+1959-21685 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=3 ¦ Z=[wkładka]
+1959-21692 ~ A=Maupassanl G. de ¦ T=Prawo męża ¦ A=Syga T. ¦ C=Stoi. ¦ N=2:22
+1959-21718 ~ Z=[F ot. z przedst.] ¦ C=Teatr ¦ N=Ą-.Zl
+1959-21719 ~ T=Teatr Dramatyczny m. st. Warszawy dawniej Teatr Domu Wojska Polskiego. 19551958 ¦ R=Red. ¦ W=J. Kosiński ¦ M=W-wa ¦ F=ss. 227, poitr., tabl., plan, bibliogr. ¦ A=[Boniecka Ej (ebon). ¦ C=K.pol. ¦ N=220:4 ¦ Z=[plany repertj
+1959-21722 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=8, 11, 20
+1959-21724 ~ A=(ko) ¦ T=Spotkanie z autorami sukcesu ¦ C=Z. ¦ N=100:7
+1959-21748 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=5 ¦ Z=[wkładka]
+1959-21753 ~ A=Gozzi C. ¦ T=Księżniczka I u ran dot ¦ A=[Bratkowski J.] Skapen. ¦ C=Walka Mł. ¦ N=23:5
+1959-21755 ~ A=Drawicz A. ¦ C=5zLMł. ¦ N=132:2
+1959-21769 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=7 ¦ Z=[wkładka]
+1959-21773 ~ A=Czulinski J. ¦ C=Żotn.Woln. ¦ N=275:3
+1959-21791 ~ A=[Segiet J.] J.S. ¦ C=Gł.olszt. ¦ N=122:8 ¦ Z=[wyst. w Olszt.] ¦ A=Sinko G. ¦ C=Nowa Kult. ¦ N=1:6
+1959-21795 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=2 ¦ Z=[wkładka]
+1959-21802 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=5, 12, 23
+1959-21811 ~ A=Capek K ¦ T=R.IJ.R. ¦ A=Beylin K. ¦ C=Expr. wlecz. ¦ N=283:8
+1959-21837 ~ Z=[Fot. z przedst.J ¦ C=Dial. ¦ N=6 ¦ Z=[wkładka]
+1959-21838 ~ A=Ibsen II. ¦ T=Nora ¦ A=Szydłowski R. ¦ C=Tryb.L. ¦ N=304:4 ¦ Z=[rec. trans misji tel.]
+1959-21854 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=9 ¦ Z=[wkładka]
+1959-21865 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=4, 11, 22
+1959-21872 ~ A=Chmielewska T. ¦ C=Przyjaźń ¦ N=10: : 14—5 ¦ Z=[art. przed premierą] ¦ A=Karczewska-Markiewicz Z. ¦ C=Ż.W-wy ¦ N=51:8
+1959-21878 ~ A=Konopnicka M. ¦ T=O krasnoludkach i sierotce Marysi ¦ R=Adapt. scen. ¦ W=J. Majerski ¦ A=[Jastrzębska Z.]  (Z.J.). ¦ C=Sł.powsz. ¦ N=109:5 ¦ Z=[wyst. Scena Dziecięca] ¦ A=Kwiecińska Z. ¦ C=Tryb.L. ¦ N=133:4
+1959-21896 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=2, 8, 13, 17, 20
+1959-21911 ~ A=[Lilcjko J.J (Nil). ¦ C=Zwierc. ¦ N=47l4
+1959-21931 ~ Z=[Obsady przedst.J ¦ C=Teatr ¦ N=1, 5, 11, 14, 17, 22
+1959-21962 ~ A=Rittner 1. ¦ T=W małym domku ¦ A=Pi wińska M. ¦ C=Teatr ¦ N=4:10—1
+1959-21979 ~ A=Molina T.de ¦ T=Zielony Gil ¦ A=Beylin K. ¦ C=Expr.wiecz. ¦ N=301:8
+1959-21983 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=8, 11, 15, 21
+1959-21988 ~ A=Karczewska-Markiewicz Z. ¦ C=Z. ^•wy ¦ N=280:8
+1959-22009 ~ A=Garcia Lorca F. ¦ T=Czarująca szewcowa ¦ A=[Szczawiński J.J J.Sz. ¦ C=Z. i Mysi ¦ N=5/6:131
+1959-22021 ~ A=Natanson W. ¦ C=Teatr ¦ N=20:4—6 ¦ Q=[polem.:] ¦ A=Czanerle M. ¦ N=21:12—4 ¦ A=Gruda J. ¦ N=22:17-9 ¦ A=Natanson W. ¦ N=24:17—8
+1959-22028-1 ~ A=Kleist łl. ¦ T=Książę Homburg ¦ A=Misiołek E. ¦ C=Więź ¦ N=1:109—14
+1959-22029 ~ A=[Szczawiński J.] J.Sz. ¦ C=Z. i Myśl ¦ N=5/6:128—30 ¦ A=Moliere ¦ T=Szkoła zon ¦ A=Beylin K. ¦ C=Expr.wiecz. ¦ N=99:6
+1959-22049 ~ A=Szmidt A. ¦ C=ffspófcz. ¦ N=8:11
+1959-22052 ~ Z=[Fot. z przedst.] ¦ C=Teatr ¦ N=7:1 ¦ A=[Goliński L.] Gol.L. ¦ C=Tryb.L. ¦ N=312:4 ¦ A=Jastrzębska Z. ¦ C=Sł.powsz. ¦ N=259:4
+1959-22053 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=9, 10
+1959-22057 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=1, 11 ¦ Z=[wkładki]
+1959-22058 ~ A=Balicki S.W. ¦ C=Listy Teatru Pol. ¦ N=21: :29—31 ¦ Z=[repert.]
+1959-22059 ~ A=Balicki S.W. ¦ C=Ź. W-wy ¦ N=93/94: :10 ¦ Z=[w sprawie zmiany repert.]
+1959-22060 ~ A=Balicki S.W. ¦ T=Ilu jest aktorów w Teatrze Polskim ¦ C=Z. W-wy ¦ N=52:7 ¦ Q=[nawięz.:] ¦ A=[Kosińska M.] (k) ¦ N=62:7
+1959-22065 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=5, 12, 21, 23
+1959-22072 ~ A=Miller J.N. ¦ C=Gł.Pr. ¦ N=YH:Ą ¦ A=Ostrowski S. ¦ C=Stoi. ¦ N=39:17
+1959-22080 ~ A=Padwa W. ¦ C=Tryb.maz. ¦ N=262:4 ¦ A=Sieradzka Z. ¦ C=Gł.Pr. ¦ N=251:6
+1959-22142 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=10, 17, 20
+1959-22143 ~ A=Aristophanes ¦ T=Gromi-M.l ¦ A=ry S.EL] Polanica S. ¦ C=Sł.powsz. ¦ N=245:5
+1959-22146 ~ A=Karczewska-Mar kie wicz Z. ¦ C=Z. IT-izzy ¦ N=245:6
+1959-22190 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=8 ¦ Z=[wkładka]
+1959-22207 ~ A=C as o na A. ¦ T=Drzewa umierają stojąc ¦ A=Bąkowska E. ¦ C=Przyjąć. ¦ N=5:2 ¦ A=Jabłonków-na L. ¦ C=Teatr ¦ N=2:10—1 ¦ Z=[o grze M. Ćwiklińskiej]
+1959-22237 ~ A=Bryll E. ¦ A=Groch o-wiak S. ¦ C=Kspółcz. ¦ N=13:1, 4, 11 ¦ Q=[polem.:] ¦ A=Hanow-ski J. ¦ N=15:11
+1959-22242 ~ T=Zebyśmy tylko zdrowi byli ¦ A=[Bańkowska A.] A. Bań. ¦ C=StoZ. ¦ N=50:12—3
+1959-22245 ~ A=[Drozdowski B.] Kotwica. ¦ C=ITspófcz. ¦ N=23:2
+1959-22259 ~ A=Christie A. ¦ T=Świadek oskarżenia ¦ A=Beylin K. ¦ C=Expr. wiecz. ¦ N=304:3
+1959-22262 ~ A=Christie D. ¦ A=Christie C. ¦ T=Godziny grozy ¦ A=Beylin K. ¦ C=Expr.wiec z. ¦ N=102:6
+1959-22266 ~ A=Odojew-ski W. ¦ C=Teatr ¦ N=10:16 ¦ A=Sinko G. ¦ C=Nowa Kult ¦ N=19:6
+1959-22275 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=10, 13, 23
+1959-22276 ~ A=Brde£ka J. ¦ T=Jim strzela pierwszy ¦ A=Szydłowski R. ¦ C=Tryb. L. ¦ N=361:6
+1959-22314 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=6 ¦ Z=[wkładka]
+1959-22341 ~ Z=[Fot. z przedst.] ¦ C=Dial. ¦ N=10 ¦ Z=[wkładka ]
+1959-22347 ~ A=Płużański f. ¦ C=Tryb.maz. ¦ N=20:4
+1959-22351 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=4,7
+1959-22352 ~ T=Występy w Czechosłowacji ¦ A=[Fiśer J.] -jfś. ¦ C=Rude pr&vo (czes.) ¦ N=z 18 IX ¦ Z=[IB]
+1959-22355 ~ A=Fredro A. ¦ T=Pan Jowial-ski ¦ A=[Prochazka J.] jp. ¦ C=Svobodne slovo (czes.) ¦ N=z 15 IX ¦ Z=[ZB]
+1959-22358 ~ A=[Prochazka J.] jp. ¦ C=Svobodne slovo (czes.) ¦ N=z 15 IX ¦ Z=[wyst. w Pradze
+1959-22360 ~ A=Ruzićka I. ¦ C=Divadelnl noviny (czes.) ¦ N=3:5 ¦ Z=[ZB]
+1959-22361 ~ A=Bcaumarchais P. de ¦ T=Wesele Figara ¦ A=[Jastrzębska Z.] (Z.J.). ¦ C=Sł. powsz. ¦ N=118:4
+1959-22365 ~ A=Brecht B. ¦ T=Matka Courage ¦ A=[Boniecka E.l (ebon). ¦ C=K.pol. ¦ N=17:4
+1959-22375 ~ A=Isaksson F. ¦ C=Dagens Nyheter (szwedz.) ¦ N=z 23 V ¦ Z=[//?]
+1959-22378 ~ Z=[Obsady przedst.] ¦ C=Teatr ¦ N=7, 13, 16
+1959-22383 ~ Z=o pierwszym występie]
+1959-22391 ~ A=Karczewska-Markiewicz Z. ¦ C=Ź. ¦ N=122:8
+1959-22423 ~ A=[Rowiński A.] ( A. Row.). ¦ C=Expr.wiecz. ¦ N=65:5
+1959-22425 ~ A=Sartre J.P. ¦ T=Przy drzwiach zamkniętych ¦ A=[Beylin K.l (kar. beyl.). ¦ C=Expr. wlecz. ¦ N=151:6
+1959-22429 ~ A=[Węsierski B.] (Boh .W.). ¦ C=Expr.wiecz. ¦ N=301:8
+1959-22439 ~ A=[Tyszkowska KJ (kt). ¦ C=Sprawy i Ludzie ¦ N=5:1 ¦ Z=[plany teatrów] ¦ A=[Żywień-Garlińska II.] Agnieszka. ¦ C=Sprawy i Ludzie ¦ N=1:3 ¦ Z=[wywiad z J. Pierackim o klubie miłośników teatru ,,Złota Maska”]
+1959-22440 ~ T=Dyskusja o teatrze ¦ A=Karpiński R. ¦ C=Sprawy i Ludzie. ¦ N=1:1—2 ¦ A=Bielecki A. ¦ N=2:3 ¦ A=Kuszewski S. ¦ N=5:1 ¦ Z=[cd. dyskusji z r. 1958)
+1959-22441 ~ Z=[Obsady przedst-] ¦ C=Teatr ¦ N=5, 7, 9, 11, 20, 24
