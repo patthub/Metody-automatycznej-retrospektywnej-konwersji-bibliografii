@@ -8,7 +8,7 @@ from functools import lru_cache
 
 from rapidfuzz import fuzz, process
 
-from dane_wejsciowe import POZOSTALE, abbreviations
+from dane_wejsciowe import abbreviations, kody
 from gramatyka import norm
 
 # --- czasopisma ---
@@ -74,7 +74,7 @@ class Skroty:
     """Wykaz skrótów rocznika z wyszukiwaniem odpornym na OCR."""
 
     def __init__(self, year):
-        self.kody = year == '1977' or year in POZOSTALE and bool(POZOSTALE[year][3])  # zwarte kody wrażliwe na wielkość liter: ŻW to nie Zw
+        self.kody = bool(kody(year))  # zwarte kody wrażliwe na wielkość liter: ŻW to nie Zw
         self.year, self.znane, self.scisle, cel = year, {}, {}, defaultdict(set)
         for a, full in abbreviations(year):
             if norm(a) and 2 < len(full) < 160 and not re.search(r'\[\.\.\.\]| — ', full):

@@ -2,6 +2,7 @@
 import ast
 import csv
 import io
+import json
 import re
 import zipfile
 from pathlib import Path
@@ -79,6 +80,22 @@ def headings(raw):
         return []
     vals = ast.literal_eval(raw) if raw.startswith('[') and raw.rstrip().endswith("]") and raw[1:2] in '\'"' else [raw]
     return [re.sub(r'\s+', ' ', v).strip() for v in vals if v.strip()]
+
+
+WSZYSTKIE = sorted([*ROCZNIKI, *POZOSTALE], key=lambda y: (y[:4], y == '1977', y))  # „1977” to część II
+
+
+def pelne_imiona(year):
+    return (ROCZNIKI | POZOSTALE)[year][2]
+
+
+def kody(year):
+    """Zwarte kody czasopism („ŻL 5:4”); napis = wzorzec roku doklejonego do kodu."""
+    return year == '1977' or year in POZOSTALE and POZOSTALE[year][3]
+
+
+def rekordy(year):
+    return json.load(open((WYNIKI if year in ROCZNIKI else PELNY) / f'rekordy_{year}.json', encoding='utf-8'))
 
 
 PODZIAL = re.compile(r'\.\s?[—-]|(?=;(?![^(]*\)))|(?=\[?/odp\.?\]?)|(?=\[?/polem\.?\]?)|(?=\[?nawiąz\.?\]?)|(?=Rec\.?:)|(?=rec[.:]?:)')
