@@ -289,7 +289,7 @@ document.addEventListener("submit", e => {
 });
 addEventListener("popstate", pokaz);
 
-const json = f => fetch(`dane/${f}.json?v=4`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
+const json = f => fetch(`dane/${f}.json?v=5`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
 json("katalog").then(d => {
   E = d.podmioty; O = d.opisy;
   poKodzie = new Map(E.map((e, i) => [e[9], i])); poAdresie = new Map(O.map((r, k) => [adres(r), k]));
