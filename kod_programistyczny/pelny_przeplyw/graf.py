@@ -10,8 +10,9 @@ from collections import Counter, defaultdict
 
 from rapidfuzz import fuzz, process
 
-from dane_wejsciowe import REPO, ROCZNIKI, WYNIKI, abbreviations
+from dane_wejsciowe import REPO, ROCZNIKI, WYNIKI
 from gramatyka import EMISJA, L, NUM, U, norm
+from nazwy import MIEJSCA_OCR, NIE_MIEJSCE, NIE_OSOBA, SAMODZIELNE, Skroty, czysta_nazwa, instytucja, temat, wydawca
 from osoby import Index, initials, key, split_name
 
 BASE = 'https://retropbl.ibl.waw.pl/'
@@ -37,6 +38,10 @@ PRODUCENT = re.compile(r'\W*(?:PRF|TWF|WFD|SFR|Zespół|Zesp\.|Zespoły Film)')
 def miejscowosc(x):
     """Nazwa ujednolicona; literówki OCR („Miinchen”) po podobieństwie do znanych form."""
     k = key(x)
+    if k in NIE_MIEJSCE:
+        return None
+    if k in MIEJSCA_OCR:
+        return MIEJSCA_OCR[k]
     if k in MIEJSCA:
         return MIEJSCA[k]
     m = process.extractOne(k, [z for z in MIEJSCA if len(z) >= 5], scorer=fuzz.ratio, score_cutoff=80) if len(k) >= 5 else None
@@ -101,25 +106,30 @@ def source_authority():
 class Czasopisma:
     def __init__(self, rej):
         self.rej, (self.abbr, self.name) = rej, source_authority()
-        self.own, self.names = {}, [n for n in self.name if len(n) > 6]
-        for y in ROCZNIKI:
-            d = {}
-            for a, full in abbreviations(y):
-                if norm(a) and 2 < len(full) < 90:
-                    d.setdefault(norm(a), full)
-            self.own[y] = d
+        self.own, self.names = {y: Skroty(y) for y in ROCZNIKI}, [n for n in self.name if len(n) > 6]
         self.cache = {}
 
     def get(self, raw, year):
         core = re.sub(r'\s?\((?:Dod|dod)[^)]*\)', '', raw).strip(' .,*')
         core = re.sub(r'^\d{1,3}\s(?=[A-ZŻŚŁ])', '', core)  # doklejony numer strony
+        ogon = re.search(r'\.\s?(\w+)$', core)
+        if year == '1977' and ogon and ogon[1] in self.own[year].scisle:  # „Kucharski K. GR”: kodem jest tylko ostatni człon
+            core = ogon[1]
         k = norm(core)
         if not k:
             return None
-        if (year, k) not in self.cache:
-            own, how = self.own[year], 'wykaz'
-            full = own.get(k)
-            if not full and len(k) >= 5:
+        m = re.match(r'Progr\.?\s?(?=T)|Pg(?=T)', core)
+        if m:  # programy teatralne nie mają w wykazie osobnych skrótów
+            return self.rej.get('czasopismo', f'{year}:{k}', 'Program teatru: ' + core[m.end():], raw, year, sposob='program teatru')
+        scisle = self.own[year].scisle.get(core)
+        ck = (year, core if scisle else k)
+        if ck not in self.cache:
+            own, how = self.own[year].znane, 'wykaz'
+            full = scisle or own.get(k)
+            if not full and not (k in self.name or k in self.abbr):
+                full = self.own[year].blisko(core)
+                how = 'wykaz (przybliżone)' if full else how
+            if not full and len(k) >= 5 and not re.fullmatch(rf'[{U}][{L}]+', core):  # całe słowo („Gromada”) to raczej inny tytuł niż błąd OCR
                 m = process.extractOne(k, [x for x in own if len(x) >= 4], scorer=fuzz.ratio, score_cutoff=86)
                 full, how = (own[m[0]], 'wykaz (przybliżone)') if m else (None, how)
             doc = None
@@ -132,20 +142,19 @@ class Czasopisma:
                 e = self.name.get(norm(full))
                 doc = e[1] if e else None
             if not full:  # „Brzoza Jan. Tryb. Rob.” – do skrótu przykleił się poprzedni element
-                for m in re.finditer(r'[.\s]\s*(?=\w)', core):
+                for m in list(re.finditer(r'[.\s]\s*(?=\w)', core))[::-1 if year == '1977' else 1]:
                     x = norm(core[m.end():])
                     if len(x) > 1 and x in own and core[m.end()].isupper():
                         full, how = own[x], 'wykaz (przybliżone)'
                         break
             if full:
-                full = re.split(r'\s(?:Organ|Pismo|Tygodnik i|Miesięcznik)\s', full)[0].strip(' .,*•')
-                full = re.sub(r'(?<=\w{4}) y$', 'y', full)  # „Dziennik Ludow y”
-                m = None if doc else process.extractOne(norm(full), self.names, scorer=fuzz.ratio, score_cutoff=90)
+                full = full.strip(' .,*•')
+                m = None if doc else process.extractOne(norm(full), self.names, scorer=fuzz.ratio, score_cutoff=97 if 'niwersytet' in full else 90)
                 if m and self.name[m[0]][1]:
                     full, doc = self.name[m[0]]
-            self.cache[year, k] = (full, doc, how if full else 'nierozpoznane')
-        full, doc, how = self.cache[year, k]
-        return self.rej.get('czasopismo', norm(full) if full else f'{year}:{k}', full or core, raw, year, bn=doc,
+            self.cache[ck] = (full, doc, how if full else 'nierozpoznane')
+        full, doc, how = self.cache[ck]
+        return self.rej.get('czasopismo', norm(full) if full else k if len(k) > 5 else f'{year}:{k}', full or core, raw, year, bn=doc,
                             sposob=how if full or not re.search(r'[a-ząćęłńóśźż]{4}$', core) else 'tytuł z opisu')
 
 
@@ -180,33 +189,56 @@ class Osoby:
         return self.rej.get('osoba', k, f'{sur}, {first}', raw, year, sposob='z opisu')
 
     def heading(self, h, year, nr):
-        """Hasło WIELKIMI LITERAMI -> osoba z indeksu, instytucja, temat."""
-        base = re.split(r'\s?[\[(]|\s(?:krypt|pseud|pscud|właśc|zob)\b|\s[—–-]\s', h)[0].strip(' .,*')
+        """Hasło WIELKIMI LITERAMI -> [osoba z indeksu | instytucja | temat], dwie osoby przy haśle wspólnym; None = to nie hasło."""
+        h = re.sub(r'\)\s?(?=SEUD)', '[', re.sub(r'\s\.\s', ' ', h)).replace('TE ITR', 'TEATR')
+        h = re.sub(r'Ł[ÓO]D[TŻŹZ]\s+TEATR', 'ŁÓDŹ. TEATR', h)
+        h = re.sub(rf'^([{U}]+) - (?=[{U}]{{3}})', r'\1-', h)  # „ALUCHNA - EMELIANOW MARTA”
+        base = re.split(r'\s?[\[(]|\s(?:krypt|p?seud|pscud|właśc|zob)\b|\s[—–-]\s', h)[0].strip(' .,*')
         k = key(base)
         letters = [c for c in base if c.isalpha()]
         if len(k) < 4 or sum(c.isupper() for c in letters) < .8 * len(letters) or re.search(r'\d:\d|\d{3}', base):
             return None  # ogon opisu wzięty za hasło
+        if k in ('inni', 'ywww'):
+            return []  # podział wewnątrz działu, bez własnego hasła
+        if k in SAMODZIELNE:
+            return [self.rej.get('osoba', key(SAMODZIELNE[k]), SAMODZIELNE[k], None, year, sposob='hasło')]
+        para = [x.split() for x in base.split(',')]
+        if len(para) > 1 and all(2 <= len(x) <= 3 and len(x[0]) > 2 and key(x[1]) in self.imiona for x in para) and not NIE_OSOBA.search(base.title()):
+            return [p for x in para for p in self.heading(' '.join(x), year, nr) or []]
         n = int(re.match(r'\d+', nr)[0])
         near = [p for d in (0, 1, 2, 3) for p in self.ix[year].by_nr[n + d] if key(p[0]) not in ('teatr', 'zespol', 'panstwowy')]
-        best = max(((fuzz.ratio(key(p[0] + p[1]), k), p) for p in near), default=(0, None))
         words = base.split()
-        if best[0] >= 84 and not re.match(r'(?:ŻYCIE|TEATR|HISTORIA|LITERATURA|CZASOPI|ZAGADNIENIA|POEZJA|DRAMAT|KRYTYKA|TEORIA|FILM|RADIO)', base):
-            s, f = best[1]
-            return self.rej.get('osoba', key(s + f), f'{s}, {f}', base, year, sposob='indeks')
-        if k in ANTYCZNI:
-            return self.rej.get('osoba', k, base.capitalize(), None, year, sposob='hasło')
-        if k in MIEJSCA:
-            return self.rej.get('miejsce', key(MIEJSCA[k]), MIEJSCA[k], base, year)
-        if re.search(r'\.\s?(?:\w+\s)*TEATR|\.\s[A-ZŻŹĆŁÓŚ]{4,}', base) and 'TEATR' in base:
-            return self.rej.get('organizacja', k, base, None, year, sposob='hasło')
-        if TEMATYCZNE.search(base) or base.startswith(('LIT.', 'BIBLIA', 'TEATR ', 'ZESPOŁY', 'STANY ', 'PROGRAMY', 'INSCENIZACJA', 'UKŁAD ', 'ZWIĄZEK ')) or len(words) == 1 or len(words) > 4:
-            return self.rej.get('temat', k, base[0] + base[1:].lower(), None, year, sposob='hasło')
         title = [w[:1] + w[1:].lower() for w in words]
-        cand = {p for p in self.ix[year].by_name[key(title[0])] if fuzz.ratio(key(p[0] + p[1]), k) > 80}
+        s, f = czysta_nazwa(title[0], ' '.join(title[1:])) if len(words) > 1 else (title[0], '')
+        ks = key(s + f)
+        haslo = lambda t: [self.rej.get('temat', key(t), t, None, year, sposob='hasło')]
+        if key(words[0]) in MIEJSCA and words[0][-1] == ',':
+            return haslo(instytucja(base))  # „GDAŃSK, GDYNIA, SOPOT”
+        if NIE_OSOBA.search(' '.join(title)) or re.match(r'(?:ŻYCIE|TEATR|HISTORIA|LITERA|CZASOPI|ZAGADNIENIA|POEZJA|DRAMAT|KRYTYKA|TEORIA|FILM|RADIO|BIBLIA|UTERATURA)', base):
+            if re.search(r'\w[.,-]+\s?(?:\S+\s)*[„]?(?:TEAT|KABARET|ZESPÓŁ|SCENA|STUDIO|CYRK|ESTRADA|INSTYTUT)', base) or re.match(r'(?:STUDIO|TEATR|INSTYTUT|KLUB) ', base) and k not in ('teatrpolskiegoradia', 'teatrtelewizji', 'teatrifilm') and len(words) < 9:
+                t = instytucja(base)
+                return [self.rej.get('organizacja', key(t), t, base, year, sposob='hasło')]
+            return haslo(temat(base))
+        best = max(((fuzz.ratio(key(p[0] + p[1]), ks), p) for p in near), default=(0, None))
+        if best[0] >= 84:
+            s, f = best[1]
+            return [self.rej.get('osoba', key(s + f), f'{s}, {f}', base, year, sposob='indeks')]
+        if k in ANTYCZNI:
+            return [self.rej.get('osoba', k, base.capitalize(), None, year, sposob='hasło')]
+        if k in MIEJSCA:
+            return [self.rej.get('miejsce', key(MIEJSCA[k]), MIEJSCA[k], base, year)]
+        if re.search(r'\.\s?(?:\w+\s)*TEATR|\.\s[A-ZŻŹĆŁÓŚ]{4,}', base) and 'TEATR' in base:
+            t = instytucja(base)
+            return [self.rej.get('organizacja', key(t), t, base, year, sposob='hasło')]
+        if len(words) > 4 and any(key(w) in self.imiona for w in words[1:]) and not TEMATYCZNE.search(base) and not any(w.lower().strip('.,') in self.pospolite for w in words if len(w) > 3):
+            return [self.rej.get('osoba', key(s + f), f'{s}, {f}', base, year, sposob='hasło')]
+        if TEMATYCZNE.search(base) or base.startswith(('LIT.', 'ZESPOŁY', 'STANY ', 'PROGRAMY', 'INSCENIZACJA', 'UKŁAD ', 'ZWIĄZEK ')) or len(words) == 1 or len(words) > 4:
+            return haslo(temat(base))
+        cand = {p for p in self.ix[year].by_name[key(s)] if fuzz.ratio(key(p[0] + p[1]), ks) > 80}
         if not cand and any(w.lower().strip('.,') in self.pospolite for w in words[1:]):  # „DZIEJE GRZECHU”, „ZESPOŁY STUDENCKIE”
-            return self.rej.get('temat', k, base[0] + base[1:].lower(), None, year, sposob='hasło')
-        s, f = cand.pop() if len(cand) == 1 else (title[0], ' '.join(title[1:]))
-        return self.rej.get('osoba', key(s + f), f'{s}, {f}', base, year, sposob='rocznik' if cand else 'hasło')
+            return haslo(temat(base))
+        s, f = cand.pop() if len(cand) == 1 else (s, f)
+        return [self.rej.get('osoba', key(s + f), f'{s}, {f}', base, year, sposob='rocznik' if cand else 'hasło')]
 
 
 def utwory_wlasne(opisy, podmioty, stat):
@@ -223,7 +255,7 @@ def utwory_wlasne(opisy, podmioty, stat):
     for i, k in enumerate(klucze):
         okno = [znak[j] for j in range(max(0, i - 40), min(len(klucze), i + 41)) if klucze[j][0] == k[0]]
         h, os = poz[k]
-        obcy = lambda o: bool(o['podpis']) or bool(o['autorzy']) and not o.get('z_hasla')
+        obcy = lambda o: bool(o['podpis'] or o.get('utwor')) or bool(o['autorzy']) and not o.get('z_hasla')
         nazw = key(podmioty[h]['nazwa'].split(',')[0])[:5]
         o_nim = lambda o: bool(o['relacja'] or o.get('cytuje')) or any(nazw in key(t) for t in o['tytul']) or re.search(r'\[(?:fot|portr|rys|karyk|not)\.[^\]]*\b[A-ZŁŚŻ]\.\s?[A-ZŁŚŻ]\.', o['tekst']) is not None
         if sum(okno) / len(okno) < .35 or not (os[0]['tytul'] or os[0].get('z_hasla')) or obcy(os[0]) or o_nim(os[0]):
@@ -234,13 +266,48 @@ def utwory_wlasne(opisy, podmioty, stat):
                 druk = None
                 continue
             if not o.get('z_hasla'):
-                o['autorzy'], o['z_hasla'] = [h], True
+                o['autorzy'], o['z_hasla'] = [h, *o.pop('o_osobach', [])], True
                 o.pop('temat', None)
                 stat['utwory przypisane autorowi hasła'] += 1
             if o['tytul']:
                 druk = o['id']
             elif druk and o['tekst'].lstrip()[:1] == ';':
                 o['druk'] = druk
+
+
+def omawiany_utwor(text, ents):
+    """„Fredro Aleksander: Zemsta. Rec. t.: Brzoza Jan. Odra nr 3”: pozycja, od której zaczyna się opis recenzji (0 = brak)."""
+    e = sorted(ents)
+    for i, (a, b, l) in enumerate(e):
+        if l in ('CZASOPISMO', 'NUMER_CZASOPISMA'):
+            return 0
+        dalej = [x[2] for x in e[i + 1:]]
+        przed = [x[2] for x in e[:i]]
+        if 'TYTUL' in przed and 'CZASOPISMO' in [l, *dalej]:
+            if l == 'RODZAJ_DZIELA_ZALEZNEGO' and re.match(r'\W*Re[ce]', text[a:b]) or re.search(r'\bRe[ce]c?\.\s?(?:[tf]\w*\.?)?\s?:?\s*$', text[e[i - 1][1]:a]):
+                return a
+            if l == 'AUTOR' and 'AUTOR' in przed and przed[-1] == 'TYTUL' and dalej[:1] == ['CZASOPISMO']:
+                return a
+    return 0
+
+
+def scal_wydawcow(rej):
+    """Rzadkie zapisy wydawcy („E. Kuthan”, „E. Kuthana”) do najczęstszego podobnego; zwraca {stary id: nowy id}."""
+    w = sorted((x for x in rej.items.items() if x[1].get('sposob') == 'wydawca'), key=lambda x: -sum(x[1]['lata'].values()))
+    duze, swap = {}, {}
+    for k, p in w:
+        n = key(p['nazwa'])
+        m = process.extractOne(n, list(duze), scorer=fuzz.ratio, score_cutoff=90) if len(n) >= 7 else None
+        if m:
+            q = duze[m[0]]
+            swap[p['id']] = q['id']
+            q['warianty'][p['nazwa']] += 1
+            q['warianty'] += p['warianty']
+            q['lata'] += p['lata']
+            del rej.items[k]
+        else:
+            duze[n] = p
+    return swap
 
 
 def build():
@@ -250,25 +317,30 @@ def build():
     opisy, calostki, stat, nazwy = [], {}, Counter(), {}
     for year in ROCZNIKI:
         path = WYNIKI / f'rekordy_{year}.json'
-        heading, od, nr, last, journal, order = None, 0, None, None, None, Counter()
+        heading, druga, od, nr, last, journal, order = None, [], 0, None, None, None, Counter()
         for r in json.load(open(path, encoding='utf-8')):
             if r['nr'] != nr:
                 nr, last, journal = r['nr'], None, None
                 d = re.match(r'(\d+)([a-z]?)', nr)
                 cid = f'b{year}0000{int(d[1]):05d}{d[2]}0000'
                 real = [h for h in r['hasla'] if not re.search(r'\bzob\.', h, re.I)]
+                if len(real) > 1 and 'TEATR' in real[-2] and ' ' not in real[-1].strip():  # „TEATR ATENEUM IM. S.” | „JARACZA”
+                    real[-1] = f'{real[-2]} {real[-1]}'
                 nowe = osoby.heading(real[-1], year, nr) if real else None
-                if nowe:
-                    heading, od = nowe, int(d[1])
+                if nowe is not None:
+                    heading, druga, od = nowe[0] if nowe else None, nowe[1:], int(d[1])
                 elif heading and heading.startswith('a00000001') and not osoby.aktualne(heading, nazwy[heading], year, nr, od):
-                    heading = None
+                    heading, druga = None, []
                 if heading and heading not in nazwy:
                     nazwy[heading] = next(p['nazwa'] for p in reversed(rej.items.values()) if p['id'] == heading)
                 calostki.setdefault((year, nr), {'id': cid, 'rok': year, 'nr': nr, 'tekst': r['calostka'] or r['text'], 'haslo': heading, 'zob': []})
             c = calostki[year, nr]
             t = r['text']
-            by = defaultdict(list)
+            od_rec = omawiany_utwor(t, r['encje'])
+            by, dziela = defaultdict(list), [(a, b, lab) for a, b, lab in r['encje'] if a < od_rec and lab in ('AUTOR', 'TYTUL')]
             for a, b, lab in r['encje']:
+                if a < od_rec:
+                    continue
                 by[lab].append(re.sub(r'\s+', ' ', t[a:b]).strip())
             if r['zob']:
                 c['zob'].append(r['zob'])
@@ -286,6 +358,10 @@ def build():
             o = {'id': c['id'][:-4] + f"{order[c['id']]:04d}", 'cid': c['id'], 'rid': r['id'], 'rok': year, 'nr': nr, 'zrodlo': r['zrodlo'], 'tekst': t,
                  'tytul': by['TYTUL'], 'uwagi': by['ADNOTACJA'], 'numer': by['NUMER_CZASOPISMA'], 'wydanie': by['NUMER_WYDANIA'], 'data': by['DATA_WYDANIA'],
                  'strony': by['OPIS_FIZYCZNY'], 'relacja': by['RODZAJ_DZIELA_ZALEZNEGO']}
+            if dziela:
+                o['utwor'] = re.sub(r'\s+', ' ', t[min(a for a, _, _ in dziela):max(b for _, b, _ in dziela)]).strip(' .')
+                o['o_osobach'] = [p for p in (osoby.get(t[a:b], year, nr) for a, b, lab in dziela if lab == 'AUTOR') if p]
+                stat['recenzje z nazwanym utworem'] += 1
             if by['WYDAWNICTWO'] and not by['MIEJSCE_WYDANIA'] and PRODUCENT.match(by['WYDAWNICTWO'][0]):
                 by['WYDAWNICTWO'], by['DATA_WYDANIA'] = [], []  # film: producent, nie wydawca książki
                 stat['filmy z producentem'] += 1
@@ -294,21 +370,26 @@ def build():
             if o['typ'] == 'CreativeWork' and EMISJA.search(t):
                 o['emisja'] = EMISJA.search(t).group().strip(' ,')
             if by['CZASOPISMO']:
-                journal = czas.get(by['CZASOPISMO'][-1], year)
+                skrot = [(a, b) for a, b, lab in r['encje'] if lab == 'CZASOPISMO'][-1]
+                m = re.search(r'(?:Cl\.|M[lł]\.|K\.)\s?$', t[:skrot[0]])  # „Cl. ¦ Demokr.”: pierwszy człon skrótu poza oznaczeniem
+                pelny = m and norm(t[m.start():skrot[1]]) in czas.own[year].znane
+                journal = czas.get(t[m.start():skrot[1]] if pelny else by['CZASOPISMO'][-1], year)
                 o['czasopismo'] = journal
             elif o['typ'] == 'Article' and journal and t.lstrip().startswith(';'):
                 o['czasopismo'], o['czasopismo_z_poprzedniego'] = journal, True
             o['autorzy'] = [p for p in (osoby.get(x, year, nr) for x in by['AUTOR']) if p]
             o['podpis'] = [x for x in by['AUTOR'] if not split_name(x)]
             o['wspol'] = [p for p in (osoby.get(x, year, nr, True) for x in by['WSPOLAUTOR']) if p]
-            review = 'Review' in r['flagi'] or re.match(r'\W*Re[co]', ''.join(by['RODZAJ_DZIELA_ZALEZNEGO']))
+            review = 'Review' in r['flagi'] or bool(dziela) or re.match(r'\W*Re[co]', ''.join(by['RODZAJ_DZIELA_ZALEZNEGO']))
             first = c.get('pierwszy')
             h = heading and next((x for x in (heading,) if x.startswith('a00000001')), None)
             own_work = re.match(r'[\[/£f({]{0,2}(?:W|P|Pr)\s?:', re.sub(r'^\d+[a-z]?\s?[.,-]\s*', '', t)) or {'Wiersz', 'Proza'} & set(r['flagi'])
             if h and not by['AUTOR'] and (own_work or (last and last.get('z_hasla') and t.lstrip()[:1] == ';' and not review) or (not last and o['typ'] == 'Book')):
-                o['autorzy'], o['z_hasla'] = [h], True
+                o['autorzy'], o['z_hasla'] = [h, *druga], True
             elif heading:
                 o['temat'] = heading
+                if druga:
+                    o['o_osobach'] = [*o.get('o_osobach', []), *druga]
             if first and (review or c.get('recenzje')) and o['typ'] == 'Article':
                 o['cytuje'], c['recenzje'] = first, True
             if by['MIEJSCE_WYDANIA']:
@@ -318,7 +399,8 @@ def build():
                         k = key(y)
                         if len(k) > 1 and not BEZ_MIEJSCA.match(y.strip()):
                             name = miejscowosc(y)
-                            o['miejsca'].append(rej.get('miejsce', key(name), name, y, year))
+                            if name:
+                                o['miejsca'].append(rej.get('miejsce', key(name), name, y, year))
             m = by['WYDAWNICTWO'] and re.match(r'(.*?)\s?(?:19\d\d(?:/\d\d)?\s)?(nr\s?\d.*)', by['WYDAWNICTWO'][0])
             if m:  # „Łódź Teatr. 1946/47 nr 3” – czasopismo z miastem w tytule, nie wydawca
                 o['typ'], o['numer'] = 'Article', [m[2]] + o['numer'] + o['strony']
@@ -326,7 +408,7 @@ def build():
                 o['strony'], o['miejsca'] = [], []
             elif by['WYDAWNICTWO']:
                 x = by['WYDAWNICTWO'][0]
-                name = WYDAWCY.get(key(x), x.strip(' .,'))
+                name = WYDAWCY.get(key(x)) or WYDAWCY.get(key(wydawca(x)), wydawca(x))
                 if key(name):
                     o['wydawca'] = rej.get('organizacja', key(name), name, x, year, sposob='wydawca')
             c.setdefault('pierwszy', o['id'])
@@ -351,7 +433,12 @@ def build():
                     q['warianty'] += p['warianty']
                     q['lata'] += p['lata']
                     del rej.items[t, k]
+    wyd = scal_wydawcow(rej)
     for o in opisy:
+        if o.get('wydawca') in wyd:
+            o['wydawca'] = wyd[o['wydawca']]
+        if o.get('o_osobach'):
+            o['o_osobach'] = [swap.get(x, x) for x in o['o_osobach']]
         o['autorzy'], o['wspol'] = [swap.get(x, x) for x in o['autorzy']], [swap.get(x, x) for x in o['wspol']]
     stat['osoby połączone między rocznikami'] = len(swap)
     utwory_wlasne(opisy, {p['id']: p for p in rej.items.values()}, stat)
@@ -393,7 +480,7 @@ def serialize(opisy, calostki, podmioty, path):
         for o in opisy:
             f.write(node(f"{BASE}bibliographic/{o['id']}", 'schema:' + o['typ'], [
                 ('schema:name', [lit(x, 'pl') for x in o['tytul']]), ('schema:author', [aut(x) for x in o['autorzy']] + [lit(x) for x in o['podpis']]),
-                ('schema:contributor', [aut(x) for x in o['wspol']]), ('schema:about', [aut(o['temat'])] if o.get('temat') else []),
+                ('schema:contributor', [aut(x) for x in o['wspol']]), ('schema:about', [aut(x) for x in filter(None, [o.get('temat'), *o.get('o_osobach', [])])] + ([lit(o['utwor'], 'pl')] if o.get('utwor') else [])),
                 ('schema:isPartOf', [bib(o['cid'])] + ([aut(o['czasopismo'])] if o.get('czasopismo') else [])),
                 ('schema:pagination', [lit(x) for x in o['numer']]), ('schema:bookEdition', [lit(x) for x in o['wydanie']]),
                 ('schema:numberOfPages', [lit(x) for x in o['strony']]),

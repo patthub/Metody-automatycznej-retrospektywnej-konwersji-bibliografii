@@ -157,6 +157,7 @@ def main(argv):
             for r in recs:
                 if r['zrodlo'] == 'gramatyka':
                     r['encje'] = popraw(r['text'], r['encje'])
+                r['encje'] = popraw.uklad(r['text'], r['encje'])
                 if r['zrodlo'] == 'gramatyka' and r['powody']:
                     r['zrodlo'] = 'gramatyka (niepewne)'
                 n[r['zrodlo']] += 1

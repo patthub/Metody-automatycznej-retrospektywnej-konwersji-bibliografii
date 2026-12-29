@@ -55,6 +55,7 @@ def main():
     k = lambda p: kanon.get(p, p)
     for o in O:
         o['autorzy'], o['wspol'] = list(dict.fromkeys(map(k, o['autorzy']))), list(dict.fromkeys(map(k, o['wspol'])))
+        o['o_osobach'] = list(dict.fromkeys(map(k, o.get('o_osobach', []))))
         if o.get('temat'):
             o['temat'] = k(o['temat'])
     print('sklejone warianty osób:', sum(len(ps) - 1 for ps in po_bn.values()))
@@ -62,14 +63,14 @@ def main():
     # numeracja podmiotów dla zwartych danych: tylko użyte, od najczęstszych
     used = Counter()
     for o in O:
-        used.update([*o['autorzy'], *o['wspol'], *filter(None, [o.get('temat'), o.get('czasopismo'), o.get('wydawca')]), *o.get('miejsca', [])])
+        used.update([*o['autorzy'], *o['wspol'], *o['o_osobach'], *filter(None, [o.get('temat'), o.get('czasopismo'), o.get('wydawca')]), *o.get('miejsca', [])])
     ids = {p: i for i, (p, _) in enumerate(used.most_common())}
     T = ['osoba', 'organizacja', 'miejsce', 'czasopismo', 'temat']
     ent = []
     for p in ids:
         x, e = P[p], E.get(p, {})
         krotki = f'{int(p[5:9])}-{int(p[9:])}'  # a0000 0001 00000503 -> 1-503, stały adres na stronie
-        ent.append([x['nazwa'], T.index(x['typ']), x['warianty'][:8], e.get('bn') or '', e.get('viaf') or '', e.get('wd') or '', e.get('ur') or '', e.get('zm') or '', e.get('opis') or '', krotki])
+        ent.append([x['nazwa'], T.index(x['typ']), x['warianty'][:8], e.get('bn') or '', e.get('viaf') or '', e.get('wd') or '', e.get('ur') or '', e.get('zm') or '', e.get('opis') or '', krotki, int(x.get('sposob') == 'nierozpoznane' or x.get('sposob') == 'tytuł z opisu' and used[p] < 3)])
     assert len({e[9] for e in ent}) == len(ent)
     flagi = {r['id']: r['flagi'] for y in ROCZNIKI for r in load(f'rekordy_{y}')}
     encje = {r['id']: r['encje'] for y in ROCZNIKI for r in load(f'rekordy_{y}')}
@@ -81,7 +82,7 @@ def main():
         f = flagi[o['rid']]
         if o['typ'] == 'Book':
             return 3
-        if o.get('cytuje') or 'Review' in f or re.match(r'\W*Rec', ''.join(o['relacja'])):
+        if o.get('cytuje') or o.get('utwor') or 'Review' in f or re.match(r'\W*Rec', ''.join(o['relacja'])):
             return 4
         if 'Wiersz' in f:
             return 1
@@ -96,7 +97,8 @@ def main():
                      ids[o['temat']] if o.get('temat') else -1, ids[o['czasopismo']] if o.get('czasopismo') else -1, ids[o['wydawca']] if o.get('wydawca') else -1,
                      [ids[m] for m in o.get('miejsca', [])], ', '.join(o['numer']), nr_opisu[o['cytuje']] + 1 if o.get('cytuje') else 0,
                      ' '.join(o['uwagi']), ', '.join(o['wydanie'] + o['strony']), ', '.join(o['data']), ', '.join(o['podpis']), Z.index(o['zrodlo']), int(o['id'][-4:]),
-                     o.get('emisja') or '', w.get('mms') or '', w.get('gatunek') or '', nr_opisu[o['druk']] + 1 if o.get('druk') else 0])
+                     o.get('emisja') or '', w.get('mms') or '', w.get('gatunek') or '', nr_opisu[o['druk']] + 1 if o.get('druk') else 0,
+                     o.get('utwor') or '', [ids[a] for a in o['o_osobach']]])
         teksty.append([o['tekst'], [[a, b, L.index(l)] for a, b, l in encje[o['rid']]]])
     assert len({(r[0], r[1], r[17]) for r in rows}) == len(rows)  # adres opisu: rok-całostka-kolejny
     bib = REPO / 'docs/biblioteka/dane'
