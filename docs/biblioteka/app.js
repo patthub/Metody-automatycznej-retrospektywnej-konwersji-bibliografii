@@ -233,7 +233,7 @@ function widokDane() {
   app.innerHTML = `<main class="wrap"><div class="page-head"><p class="label">Dane otwarte</p><h1 tabindex="-1">Dane i metoda</h1><p>Katalog powstał z drukowanych roczników „Polskiej Bibliografii Literackiej”. Każdy opis jest też węzłem w grafie wiedzy (RDF, Schema.org i SKOS).</p></div><div class="tekst">
     <h2>Pobieranie</h2><ul><li><a href="dane/graf.ttl.gz" download>Graf bibliografii</a> (Turtle, spakowany)</li><li><a href="dane/wzbogacenia.ttl.gz" download>Połączenia z Biblioteką Narodową, VIAF, Wikidatą i Geonames</a> (Turtle, spakowany)</li><li>Wyniki dowolnego wyszukiwania: przycisk „Pobierz CSV” w katalogu</li></ul>
     <h2>Jak powstały opisy</h2><p>Tekst po OCR podzielono na rekordy, a w nich oznaczono elementy opisu. ${fmt(o[0])} opisów rozpoznały ścisłe reguły, a ${fmt(o[1] + o[2])} trudniejszych przeczytał model językowy (w ${fmt(o[1])} poprawił propozycję reguł). Sposób odczytu widać przy każdym opisie i można po nim filtrować.</p>
-    <h2>Czego się spodziewać</h2><ul><li>Opisów nie zweryfikowano ręcznie. W losowej próbce 96 opisów rozpoznanych regułami, przejrzanej po korekcie indeksów, błąd miało 8 (zwykle źle ucięty tytuł lub autor).</li>
+    <h2>Czego się spodziewać</h2><ul><li>Opisów nie zweryfikowano ręcznie. W losowej próbce 102 opisów, przejrzanej po korektach, wyraźny błąd miało 10 (zwykle źle ucięty tytuł, błędny autor lub brak czasopisma).</li>
     <li>Utwory wydrukowane pod hasłem pisarza nie mają w tomie podanego autora. Autorstwo przypisano im na podstawie układu działu, więc pojedyncze teksty o pisarzu mogą figurować jako jego własne.</li><li>W recenzjach teatralnych autor sztuki jest tematem opisu, a autorem jest recenzent. Rozdzielono je tam, gdzie pozwalał na to zapis.</li><li>Część skrótów czasopism pozostała nierozpoznana. Są w <a href="?indeks=czasopisma&nierozpoznane=1">osobnym wykazie</a>.</li><li>Osoby połączono przez indeksy na końcu tomów. Imiennicy mogą być pomyleni, a warianty pisowni rozdzielone.</li><li>Adresy <code>${URI}…</code> to identyfikatory w grafie; jeszcze nie otwierają się w przeglądarce.</li><li>Rocznik 1977 obejmuje tylko część II. Skanów stron tu nie ma.</li></ul></div></main>`;
 }
 
@@ -288,7 +288,7 @@ document.addEventListener("submit", e => {
 });
 addEventListener("popstate", pokaz);
 
-const json = f => fetch(`dane/${f}.json?v=2`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
+const json = f => fetch(`dane/${f}.json?v=3`).then(r => { if (!r.ok) throw Error(`${f}: ${r.status}`); return r.json(); });
 json("katalog").then(d => {
   E = d.podmioty; O = d.opisy;
   poKodzie = new Map(E.map((e, i) => [e[9], i])); poAdresie = new Map(O.map((r, k) => [adres(r), k]));
