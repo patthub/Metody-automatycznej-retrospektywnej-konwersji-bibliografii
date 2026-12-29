@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statystyki – Polska Bibliografia Literacka</title>
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+  .stat { --page:#fff; --surface:#fff; --ink2:#5b5b58; --grid:#e2e8f0; --axis:#1d1d1b; --s1:#1d1d1b; --s2:#e00010; --s3:#8a8a86; --s4:#c9c9c5; --old:#a9a9a5; --hover:#f7fafc; }
+  .card h2 { font:500 1.25rem/1.3 var(--display); margin:0 0 2px; }
+  h3 { font-size:13px; font-weight:600; margin:16px 0 6px; color:var(--ink2); }
+  p { margin:0; } .sub { color:var(--ink2); font-size:.88rem; margin-bottom:12px; } .lead { color:var(--ink2); max-width:70ch; }
+  .bar { background:var(--page); display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px 0; margin-top:12px; }
+  button,input,select { font:500 .88rem var(--ui); color:inherit; background:var(--surface); border:1px solid var(--axis); border-radius:0; padding:6px 12px; }
+  button { cursor:pointer; } button[aria-pressed=true] { background:var(--ink); color:var(--page); border-color:var(--ink); }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:0; padding:20px; min-width:0; }
+  .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:16px; } .wide { grid-column:1/-1; }
+  .kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+  .kpi b { display:block; font:400 2.3rem/1.15 var(--display); } .kpi span { color:var(--ink2); font-size:13px; }
+  .row { display:grid; grid-template-columns:minmax(0,38%) 1fr; gap:10px; align-items:center; width:100%; border:0; background:none; padding:3px 4px; border-radius:4px; text-align:left; font-size:13px; }
+  button.row:hover, .row.tip:hover { background:var(--hover); }
+  .row .n { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .track { display:flex; align-items:center; gap:6px; min-width:0; } .fill { height:14px; border-radius:0; background:var(--s1); min-width:2px; } .val { font-variant-numeric:tabular-nums; }
+  .stack { display:flex; gap:2px; height:22px; flex:1; } .stack i { display:block; border-radius:2px; min-width:2px; }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--ink2); margin:4px 0 10px; } .legend i { width:10px; height:10px; border-radius:50%; display:inline-block; margin-right:6px; }
+  .dumb { position:relative; height:16px; flex:1; background:linear-gradient(var(--grid),var(--grid)) center/100% 1px no-repeat; margin-right:44px; } .dumb i { position:absolute; top:3px; width:10px; height:10px; border-radius:50%; margin-left:-5px; box-shadow:0 0 0 2px var(--surface); } .dumb u { position:absolute; top:7px; height:2px; background:var(--axis); } .dumb b { position:absolute; right:-44px; font-weight:400; font-size:13px; line-height:16px; font-variant-numeric:tabular-nums; }
+  .search { position:relative; flex:1 1 260px; } .search input { width:100%; }
+  .hits { position:absolute; left:0; right:0; top:100%; background:var(--surface); border:1px solid var(--axis); border-radius:0; margin-top:4px; max-height:320px; overflow:auto; z-index:4; }
+  .hits button { display:block; width:100%; border:0; text-align:left; border-radius:0; font-size:14px; } .hits button:hover, .hits button:focus { background:var(--hover); } .hits small { color:var(--ink2); }
+  .links a { margin-right:14px; font-size:14px; white-space:nowrap; }
+  .profile { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:24px; }
+  svg text { font:12px system-ui,sans-serif; fill:var(--ink); } svg .node { cursor:pointer; }
+  .scroll { overflow:auto; max-height:420px; }
+  #tip { position:fixed; pointer-events:none; background:var(--ink); color:var(--page); font-size:12px; padding:6px 9px; border-radius:0; max-width:280px; opacity:0; z-index:9; white-space:pre-line; }
+  details { margin-top:10px; font-size:13px; } summary { cursor:pointer; color:var(--ink2); }
+  ul { padding-left:18px; margin:6px 0 0; } li { margin-bottom:4px; }
+  @media (max-width:760px) { .grid,.profile { grid-template-columns:minmax(0,1fr); } .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  .stat td, .stat th { padding:6px 8px 6px 0; } .stat th { width:auto; } .stat td.num, .stat th.num { text-align:right; font-variant-numeric:tabular-nums; } .stat { padding-bottom:64px; } .row { color:inherit; }
+  .stat .search { display:block; border:0; box-shadow:none; background:none; } .stat .search input { font:400 1rem var(--sans); padding:8px 12px; border:1px solid var(--line); }
+  .stat .links { border:0; display:flex; flex-wrap:wrap; } .stat td:nth-child(-n+2), .stat th { white-space:nowrap; overflow-wrap:normal; } #net path { stroke:#c9c9c5; opacity:1; } #links td { white-space:normal; }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a href="./" class="wordmark"><span class="nazwa">Polska<br>Bibliografia<br>Literacka</span></a>
+  <nav class="site-nav" aria-label="Główna"><a href="./">Katalog</a><a href="./?indeks=osoby">Indeksy</a><a href="statystyki.html" aria-current="page">Statystyki</a><a href="./?strona=dane">Dane</a></nav>
+</div></header>
+<main class="wrap stat">
+  <div class="page-head" style="margin-bottom:0"><p class="label">Statystyki</p><h1>Bibliografia jako graf</h1><p>Kto pisał, o kim, gdzie drukowano i jak odczytano rekordy w rocznikach 1946, 1959 i 1977 (cz. II).</p></div>
+  <div class="bar" id="controls">
+    <div role="group" aria-label="Rocznik" id="years"></div>
+    <div class="search"><input id="q" type="search" placeholder="Szukaj osoby, czasopisma, hasła…" autocomplete="off" aria-label="Szukaj w grafie"><div class="hits" id="hits" hidden></div></div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid">
+    <section class="card wide" id="profile" aria-live="polite"></section>
+    <section class="card"><h2>Kto pisał najwięcej</h2><p class="sub">Liczba opisów z daną osobą jako autorem. Kliknij, aby otworzyć kartę.</p><div id="authors"></div></section>
+    <section class="card"><h2>O kim pisano</h2><p class="sub">Opisy umieszczone pod hasłem osoby, bez jej własnych utworów.</p><div id="about"></div></section>
+    <section class="card"><h2>Gdzie drukowano</h2><p class="sub">Czasopisma według liczby opisów.</p><div id="journals"></div></section>
+    <section class="card"><h2>Kto tłumaczył, redagował, ilustrował</h2><p class="sub">Osoby w roli współpracownika.</p><div id="contrib"></div></section>
+    <section class="card"><h2>Kto wydawał książki</h2><p class="sub">Wydawcy według liczby książek.</p><div id="publishers"></div></section>
+    <section class="card"><h2>Gdzie wydawano książki</h2><p class="sub">Miejsca wydania.</p><div id="places"></div></section>
+    <section class="card"><h2>Jak odczytano rekordy</h2><p class="sub">Udział rekordów według sposobu odczytu.</p><div id="sources"></div></section>
+    <section class="card"><h2>Połączenia ze światem</h2><p class="sub">Trzy roczniki razem, niezależnie od filtra.</p><div id="links"></div></section>
+    <section class="card wide"><h2>Co widać teraz, a czego nie było widać wcześniej</h2><p class="sub">Odsetek rekordów, w których rozpoznano dany element.</p><div id="coverage"></div></section>
+    <section class="card wide"><h2>Jak czytać te liczby</h2>
+      <ul id="notes"></ul></section>
+  </div>
+</main>
+<footer class="site-footer"><div class="wrap footer-top">
+  <div><strong>Polska Bibliografia Literacka</strong>Retrokonwersja drukowanych roczników: 1946, 1959, 1977 (cz. II)</div>
+  <ul><li><a href="./">Katalog</a></li><li><a href="./?indeks=osoby">Indeksy</a></li><li><a href="statystyki.html">Statystyki</a></li><li><a href="./?strona=dane">Dane i metoda</a></li></ul>
+  <p>Wersja pilotażowa. Opisy odczytano automatycznie z OCR i nie zweryfikowano ich ręcznie. Mogą zawierać błędy.</p>
+</div></footer>
+<div id="tip" role="status"></div>
+<script>
+const $ = id => document.getElementById(id), YEARS = [1946, 1959, 1977];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = n => n.toLocaleString('pl'), pct = x => (100 * x).toLocaleString('pl', {maximumFractionDigits: x < .1 ? 1 : 0}) + '%';
+const DB = {1946:'1946', 1959:'1959', 1977:'1977-czII'};
+let D, S, year = 0, current = -1, rowsOf;
+// opis: [rok, nr, typ, tytuł, autorzy, współpracownicy, temat, czasopismo, wydawca, miejsca, numer, recenzja]
+const R = {rok:0, nr:1, typ:2, tyt:3, aut:4, wsp:5, tem:6, czas:7, wyd:8, msc:9, num:10, rec:11};
+const rows = () => year ? D.opisy.filter(r => r[0] === year) : D.opisy;
+const name = i => { const e = D.podmioty[i]; return e[1] === 0 ? e[0].split(', ').reverse().join(' ') : e[0]; };
+
+function count(rs, get) { const m = new Map(); for (const r of rs) for (const i of get(r)) if (i >= 0) m.set(i, (m.get(i) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); }
+function bars(el, list, n = 12, onlyType) {
+  if (onlyType !== undefined) list = list.filter(([i]) => D.podmioty[i][1] === onlyType);
+  const top = list.slice(0, n), max = top[0]?.[1] || 1;
+  $(el).innerHTML = top.map(([i, v]) => `<button class="row" data-e="${i}"><span class="n">${esc(name(i))}</span><span class="track"><span class="fill" style="width:${78 * v / max}%"></span><span class="val">${fmt(v)}</span></span></button>`).join('') || '<p class="sub">Brak danych w tym roczniku.</p>';
+}
+
+function draw() {
+  document.querySelectorAll('#years button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.y === year));
+  const rs = rows(), people = new Set(rs.flatMap(r => [...r[R.aut], ...r[R.wsp]])), linked = [...people].filter(i => D.podmioty[i][3]).length;
+  const cal = year ? S.calostki[year] : Object.values(S.calostki).reduce((a, b) => a + b);
+  $('kpis').innerHTML = [[fmt(rs.length), `opisów w ${fmt(cal)} całostkach`], [fmt(people.size), 'autorów i współpracowników'],
+    [pct(linked / people.size), 'z nich połączonych z kartoteką BN'], [fmt(new Set(rs.map(r => r[R.czas]).filter(i => i >= 0)).size), 'różnych źródeł (z wariantami OCR)']]
+    .map(([a, b]) => `<div class="card kpi"><b>${a}</b><span>${b}</span></div>`).join('');
+  bars('authors', count(rs, r => r[R.aut]));
+  bars('about', count(rs, r => r[R.aut].includes(r[R.tem]) ? [] : [r[R.tem]]), 12, 0);
+  bars('journals', count(rs, r => [r[R.czas]]));
+  bars('contrib', count(rs, r => r[R.wsp]));
+  bars('publishers', count(rs, r => [r[R.wyd]]));
+  bars('places', count(rs, r => r[R.msc]));
+  drawSources(); drawCoverage(); drawProfile();
+}
+
+const SRC = [['gramatyka', 'gramatyka, pełne dopasowanie', 'var(--s1)'], ['model (poprawione)', 'model, poprawiona propozycja', 'var(--s2)'], ['model (potwierdzone)', 'model, propozycja bez zmian', 'var(--s3)'], ['gramatyka (niepewne)', 'niesprawdzone', 'var(--s4)']];
+function drawSources() {
+  const used = SRC.filter(([k]) => YEARS.some(y => S.zrodla[y][k]));
+  $('sources').innerHTML = `<div class="legend">${used.map(([, l, c]) => `<span><i style="background:${c}"></i>${l}</span>`).join('')}</div>` +
+    YEARS.filter(y => !year || y === year).map(y => { const t = Object.values(S.zrodla[y]).reduce((a, b) => a + b);
+      return `<div class="row" style="grid-template-columns:48px 1fr"><span>${y}</span><span class="stack">${used.map(([k, l, c]) => S.zrodla[y][k] ? `<i tabindex="0" data-tip="${y}: ${l}\n${fmt(S.zrodla[y][k])} rekordów (${pct(S.zrodla[y][k] / t)})" style="background:${c};flex:${S.zrodla[y][k]}"></i>` : '').join('')}</span></div>`; }).join('') +
+    `<details><summary>Tabela</summary><table><tr><th>Sposób</th>${YEARS.map(y => `<th class="num">${y}</th>`).join('')}</tr>${used.map(([k, l]) => `<tr><td>${l}</td>${YEARS.map(y => `<td class="num">${fmt(S.zrodla[y][k] || 0)}</td>`).join('')}</tr>`).join('')}</table></details>`;
+}
+
+const EL = {TYTUL:'tytuł', AUTOR:'autor', WSPOLAUTOR:'współpracownik', OZNACZENIE_RODZAJU_WSPOLPRACY:'rodzaj współpracy', CZASOPISMO:'czasopismo', NUMER_CZASOPISMA:'numer i strony', ADNOTACJA:'adnotacja', MIEJSCE_WYDANIA:'miejsce wydania', WYDAWNICTWO:'wydawnictwo', OPIS_FIZYCZNY:'opis fizyczny', NUMER_WYDANIA:'numer wydania', DATA_WYDANIA:'data wydania', RODZAJ_DZIELA_ZALEZNEGO:'rodzaj dzieła zależnego'};
+function drawCoverage() {
+  const ys = YEARS.filter(y => !year || y === year), n = [0, 1].map(k => ys.reduce((a, y) => a + S.pokrycie[y].n[k], 0));
+  const list = Object.entries(EL).map(([k, l]) => [l, ...[0, 1].map(j => ys.reduce((a, y) => a + (S.pokrycie[y].e[k]?.[j] || 0), 0) / n[j])]);
+  $('coverage').innerHTML = `<div class="legend"><span><i style="background:var(--old)"></i>wcześniejsze przetwarzanie (spaCy i reguły)</span><span><i style="background:var(--s1)"></i>ten przepływ</span></div>` +
+    list.map(([l, a, b]) => `<div class="row tip" data-tip="${l}\nwcześniej ${pct(a)}, teraz ${pct(b)}"><span class="n">${l}</span><span class="track"><span class="dumb"><u style="left:${100 * Math.min(a, b)}%;width:${100 * Math.abs(a - b)}%"></u><i style="left:${100 * a}%;background:var(--old)"></i><i style="left:${100 * b}%;background:var(--s1)"></i><b>${pct(b)}</b></span></span></div>`).join('') +
+    `<details><summary>Tabela</summary><table><tr><th>Element</th><th class="num">Wcześniej</th><th class="num">Teraz</th></tr>${list.map(([l, a, b]) => `<tr><td>${l}</td><td class="num">${pct(a)}</td><td class="num">${pct(b)}</td></tr>`).join('')}</table></details>`;
+}
+
+function drawLinks() {
+  const w = S.wzbogacenia, all = S.osoby, tot = Object.values(all).reduce((a, b) => a + b);
+  const L = [['Osoby w grafie', tot], ['z rekordem w kartotece BN', w['osoby BN']], ['z identyfikatorem VIAF', w['osoby VIAF']], ['z Wikidatą', w['osoby Wikidata']],
+    ['Czasopisma z rekordem BN', w['czasopisma BN']], ['Książki odnalezione w katalogu BN', w['książki BN']], ['Miejsca z Wikidatą i Geonames', w['miejsca Wikidata']], ['Trójki RDF', S.trojki.graf + S.trojki.wzbogacenia]];
+  $('links').innerHTML = `<table>${L.map(([a, b]) => `<tr><td>${a}</td><td class="num">${fmt(b || 0)}</td></tr>`).join('')}</table>`;
+  $('notes').innerHTML = [
+    `Trudne rekordy odczytał model językowy, a nie człowiek. Wyniki <b>nie przeszły ręcznej weryfikacji</b>, więc nie podajemy tu miary jakości.`,
+    `Wykres pokrycia mówi, ile rekordów ma dany element, a nie, czy został oznaczony bezbłędnie.`,
+    `Osoby łączono przez indeksy końcowe roczników: numer całostki wskazuje pełne imię. ${fmt(all['z opisu'] || 0)} osób zostało z samym inicjałem.`,
+    `${fmt(w['osoby: niejednoznaczne'] || 0)} osób ma w kartotece BN kilku imienników i nie zostało połączonych. ${fmt(w['osoby: sprzeczne daty'] || 0)} dopasowań odrzucono, bo znaleziona osoba zmarła na długo przed rocznikiem. ${fmt(w['osoby: przewaga rekordu'] || 0)} połączono z najbardziej rozbudowanym rekordem spośród imienników, więc tu ryzyko pomyłki jest większe.`,
+    `Identyfikatory VIAF pochodzą z rekordów BN i Wikidaty, bo sam VIAF nie przyjmuje zapytań automatycznych.`].map(x => `<li>${x}</li>`).join('');
+}
+
+function open(i, scroll = true) { current = i; history.replaceState(null, '', '#' + encodeURIComponent(D.podmioty[i][0])); drawProfile(); if (scroll) $('profile').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'center'}); }
+function drawProfile() {
+  const e = D.podmioty[current], all = (rowsOf[current] || []).map(k => D.opisy[k]), rs = all.filter(r => !year || r[0] === year);
+  const wrote = rs.filter(r => r[R.aut].includes(current)).length, about = rs.filter(r => r[R.tem] === current && !r[R.aut].includes(current)).length, helped = rs.filter(r => r[R.wsp].includes(current)).length;
+  const dates = e[6] || e[7] ? ` (${e[6] || '?'}–${e[7] || ''})` : '';
+  const links = [e[3] && (e[1] === 0 ? [`https://dbn.bn.org.pl/descriptor-details/${e[3]}`, 'Biblioteka Narodowa'] : e[1] === 3 ? [`https://katalogi.bn.org.pl/permalink/48OMNIS_NLOP/2nrd9p/${e[3]}`, 'Biblioteka Narodowa'] : 0),
+    e[4] && [`https://viaf.org/viaf/${e[4]}`, 'VIAF'], e[5] && [`https://www.wikidata.org/wiki/${e[5]}`, 'Wikidata']].filter(Boolean);
+  const facts = [wrote && `autor: ${fmt(wrote)}`, about && `temat: ${fmt(about)}`, helped && `współpraca: ${fmt(helped)}`].filter(Boolean).join(' · ') || `opisów: ${fmt(rs.length)}`;
+  $('profile').innerHTML = `<h2 style="font-size:22px">${esc(name(current))}${dates}</h2><p class="sub">${esc(e[8] ? e[8] + ' · ' : '')}${facts}${e[2].length ? ` · w bibliografii także: ${esc(e[2].slice(0, 4).join('; '))}` : ''}</p>
+    <p class="links"><a href="./?podmiot=${e[9]}"><b>Strona w katalogu →</b></a>${links.map(([u, l]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${l} ↗</a>`).join('') || '<span class="sub">Bez połączenia z kartotekami zewnętrznymi.</span>'}</p>
+    <div class="profile"><div><h3>Najbliższe powiązania w grafie</h3><div id="net"></div></div>
+    <div><h3>Opisy (${fmt(rs.length)}${rs.length > 200 ? ', pierwsze 200' : ''})</h3><div class="scroll"><table><tr><th>Rok</th><th>Nr</th><th>Opis</th></tr>${rs.slice(0, 200).map(r => `<tr><td>${r[0]}</td><td>${esc(r[1])}</td><td>${r[R.aut].length && !r[R.aut].includes(current) ? esc(r[R.aut].map(name).join(', ')) + ': ' : ''}${esc(r[R.tyt] || (r[R.rec] ? '[recenzja]' : r[R.tem] >= 0 ? '[o: ' + name(r[R.tem]) + ']' : '[bez tytułu]'))}${r[R.czas] >= 0 ? `. <i>${esc(name(r[R.czas]))}</i> ${esc(r[R.num])}` : ''}</td></tr>`).join('')}</table></div></div></div>`;
+  network(rs);
+}
+
+function network(rs) {
+  const TYPE = ['osoba', 'instytucja', 'miejsce', 'czasopismo', 'temat'], COL = i => D.podmioty[i][1] === 0 ? 'var(--s1)' : D.podmioty[i][1] === 3 ? 'var(--s2)' : 'var(--s3)';
+  const near = count(rs, r => [...new Set([...r[R.aut], ...r[R.wsp], r[R.tem], r[R.czas], r[R.wyd]])].filter(i => i !== current));
+  const people = near.filter(([i]) => D.podmioty[i][1] === 0).slice(0, 8), rest = near.filter(([i]) => D.podmioty[i][1] !== 0).slice(0, 7);
+  if (!people.length && !rest.length) { $('net').innerHTML = '<p class="sub">Brak powiązań w wybranym roczniku.</p>'; return; }
+  const W = 560, rowH = 34, H = Math.max(people.length, rest.length, 3) * rowH + 20, cx = W / 2, cy = H / 2, max = Math.max(...[...people, ...rest].map(x => x[1]));
+  const side = (list, x, dir) => list.map(([i, v], k) => { const y = cy + (k - (list.length - 1) / 2) * rowH, n = name(i), short = n.length > 25 ? n.slice(0, 24) + '…' : n;
+    return `<g class="node" data-e="${i}" tabindex="0" role="button" aria-label="${esc(n)}, wspólnych opisów: ${v}" data-tip="${esc(n)}\n${TYPE[D.podmioty[i][1]]}, wspólnych opisów: ${fmt(v)}"><path d="M${cx},${cy} C${(cx + x) / 2},${cy} ${(cx + x) / 2},${y} ${x},${y}" fill="none" stroke="var(--axis)" stroke-width="${1 + 5 * v / max}" opacity=".7"/><circle cx="${x}" cy="${y}" r="6" fill="${COL(i)}" stroke="var(--surface)" stroke-width="2"/><rect x="${dir < 0 ? 0 : x}" y="${y - 14}" width="${dir < 0 ? x : W - x}" height="28" fill="transparent"/><text x="${x + dir * 12}" y="${y + 4}" text-anchor="${dir < 0 ? 'end' : 'start'}">${esc(short)}</text></g>`; }).join('');
+  $('net').innerHTML = `<div class="legend"><span><i style="background:var(--s1)"></i>osoby</span><span><i style="background:var(--s2)"></i>czasopisma</span><span><i style="background:var(--s3)"></i>wydawcy, instytucje, tematy</span></div><svg viewBox="0 0 ${W} ${H}" width="100%">${side(people, 190, -1)}${side(rest, 370, 1)}<circle cx="${cx}" cy="${cy}" r="11" fill="var(--ink)" stroke="var(--surface)" stroke-width="3"/></svg><p class="sub">Grubość linii: liczba wspólnych opisów. Kliknij węzeł, aby przejść dalej.</p>`;
+}
+
+const fold = s => s.toLowerCase().replaceAll('ł', 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+let keys;
+$('q').oninput = () => {
+  const words = fold($('q').value.trim()).split(/[\s,]+/).filter(Boolean);
+  if (!words.length || words.join('').length < 2) { $('hits').hidden = true; return; }
+  const out = []; for (let i = 0; i < keys.length && out.length < 12; i++) if (words.every(w => keys[i].includes(w))) out.push(i);
+  $('hits').innerHTML = out.map(i => `<button data-e="${i}">${esc(D.podmioty[i][0])} <small>${D.typy[D.podmioty[i][1]]}, ${fmt((rowsOf[i] || []).length)}</small></button>`).join('') || '<p class="sub" style="padding:8px 12px;margin:0">Nic nie znaleziono.</p>';
+  $('hits').hidden = false;
+};
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-e]'); if (t) { open(+t.dataset.e); $('hits').hidden = true; }
+  else if (!e.target.closest('.search')) $('hits').hidden = true;
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') $('hits').hidden = true;
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('g.node')) { e.preventDefault(); open(+e.target.dataset.e); }
+  if (e.key === 'Enter' && e.target === $('q')) $('hits').querySelector('button')?.click();
+});
+const tip = (t, x, y) => { $('tip').textContent = t; $('tip').style.cssText = `opacity:1;left:${Math.min(x + 12, innerWidth - 290)}px;top:${Math.min(y + 14, innerHeight - 60)}px`; };
+document.addEventListener('pointermove', e => { const t = e.target.closest?.('[data-tip]'); t ? tip(t.dataset.tip, e.clientX, e.clientY) : $('tip').style.opacity = 0; });
+document.addEventListener('focusin', e => { const t = e.target.closest('[data-tip]'); if (t) { const b = t.getBoundingClientRect(); tip(t.dataset.tip, b.left, b.bottom); } else $('tip').style.opacity = 0; });
+
+Promise.all(['katalog', 'podsumowanie'].map(f => fetch(`dane/${f}.json`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }))).then(([d, s]) => {
+  D = d; S = s; rowsOf = {}; keys = D.podmioty.map(e => fold(e[0] + ' ' + e[2].join(' ')));
+  D.opisy.forEach((r, k) => { for (const i of new Set([...r[R.aut], ...r[R.wsp], r[R.tem], r[R.czas], r[R.wyd], ...r[R.msc]])) if (i >= 0) (rowsOf[i] ||= []).push(k); });
+  $('years').innerHTML = [0, ...YEARS].map(y => `<button data-y="${y}">${y || 'Wszystkie'}</button>`).join(' ');
+  $('years').onclick = e => { const b = e.target.closest('button'); if (b) { year = +b.dataset.y; draw(); } };
+  const h = decodeURIComponent(location.hash.slice(1)); current = D.podmioty.findIndex(e => e[0] === h);
+  if (current < 0) current = Math.max(0, D.podmioty.findIndex(e => e[0] === 'Iwaszkiewicz, Jarosław'));
+  $('controls').insertAdjacentHTML('beforeend', `<span class="sub" style="margin:0">Rekordy z oznaczeniami: ${YEARS.map(y => `<a href="../#${DB[y]}-pelny-przeplyw">${y}</a>`).join(', ')}</span>`);
+  draw(); drawLinks();
+}).catch(e => { $('kpis').innerHTML = `<p class="card wide">Nie udało się wczytać danych (${esc(e.message)}). Stronę trzeba otworzyć przez serwer, np. <code>python3 -m http.server -d docs</code>.</p>`; });
+</script>
+</body>
+</html>
