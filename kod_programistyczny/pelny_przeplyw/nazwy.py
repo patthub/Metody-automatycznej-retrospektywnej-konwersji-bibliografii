@@ -8,7 +8,7 @@ from functools import lru_cache
 
 from rapidfuzz import fuzz, process
 
-from dane_wejsciowe import abbreviations
+from dane_wejsciowe import POZOSTALE, abbreviations
 from gramatyka import norm
 
 # --- czasopisma ---
@@ -74,6 +74,7 @@ class Skroty:
     """Wykaz skrótów rocznika z wyszukiwaniem odpornym na OCR."""
 
     def __init__(self, year):
+        self.kody = year == '1977' or year in POZOSTALE and bool(POZOSTALE[year][3])  # zwarte kody wrażliwe na wielkość liter: ŻW to nie Zw
         self.year, self.znane, self.scisle, cel = year, {}, {}, defaultdict(set)
         for a, full in abbreviations(year):
             if norm(a) and 2 < len(full) < 160 and not re.search(r'\[\.\.\.\]| — ', full):
@@ -85,19 +86,19 @@ class Skroty:
                 self.znane.setdefault(norm(a), t)
                 if len(norm(a)) > 1:
                     cel[szkielet(a)].add(t)
-        self.znane |= {norm(k): v for k, v in DOPISANE[year].items()}
-        if year != '1977':
-            for a, t in [*((a, self.znane.get(norm(a))) for a, _ in abbreviations(year)), *DOPISANE[year].items()]:
+        self.znane |= {norm(k): v for k, v in DOPISANE.get(year, {}).items()}
+        if not self.kody:
+            for a, t in [*((a, self.znane.get(norm(a))) for a, _ in abbreviations(year)), *DOPISANE.get(year, {}).items()]:
                 if t and norm(popraw_czlony(a)):
                     self.znane.setdefault(norm(popraw_czlony(a)), t)
-        self.scisle = self.scisle | DOPISANE[year] if year == '1977' else {}  # kody z 1977 różnią się wielkością liter: ŻW to nie Zw
-        for k, v in DOPISANE[year].items():
+        self.scisle = self.scisle | DOPISANE.get(year, {}) if self.kody else {}  # kody z 1977 różnią się wielkością liter: ŻW to nie Zw
+        for k, v in DOPISANE.get(year, {}).items():
             if len(norm(k)) > 3:
                 cel[szkielet(k)] = {v}
         self.cel = {k: next(iter(v)) for k, v in cel.items() if len(v) == 1}
 
     def tytul(self, raw):
-        return self.znane.get(norm(raw)) or (self.znane.get(norm(popraw_czlony(raw))) if self.year != '1977' else None)
+        return self.znane.get(norm(raw)) or (self.znane.get(norm(popraw_czlony(raw))) if not self.kody else None)
 
     @lru_cache(maxsize=None)
     def blisko(self, raw):
@@ -105,7 +106,7 @@ class Skroty:
         core = re.sub(r'\s?\([^)]*\)?$', '', raw).strip(' .,*')
         if re.match(r'Progr|PgT', core):
             return None
-        if self.year == '1977':
+        if self.kody:
             core = re.sub(r'\(?7\d(?:/7\d)?\)?$', '', core)
             if norm(core) in self.znane:
                 return self.znane[norm(core)]

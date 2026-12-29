@@ -2,6 +2,7 @@
 
 python konwersja.py            # gramatyka; rekordy niepewne trafiają do trudne/*.txt
 python konwersja.py sprawdz ODCZYT.txt...   # kontrola poprawek modelu
+python konwersja.py reguly ROK...   # pozostałe roczniki samymi regułami -> dane/pelny_zbior/rekordy_<rocznik>.json
 python konwersja.py scal       # dołącza odczyty modelu z odczyty/*.txt i zapisuje rekordy_<rocznik>.json
 """
 import json
@@ -11,7 +12,7 @@ from collections import Counter
 
 from graf import GATUNEK, relacja
 from poprawki import Poprawki
-from dane_wejsciowe import ROCZNIKI, WYNIKI, abbreviations, load
+from dane_wejsciowe import PELNY, POZOSTALE, ROCZNIKI, WYNIKI, abbreviations, load
 from gramatyka import L, NUM, U, build_lexicon, parse, split_joined
 
 def unclosed(t):
@@ -42,6 +43,7 @@ def records(year):
 def convert(year):
     recs = list(records(year))
     lex = build_lexicon([r['text'] for r in recs], [a for a, _ in abbreviations(year)])
+    pelne, kody = POZOSTALE[year][2:] if year in POZOSTALE else (ROCZNIKI[year][2], year == '1977')
     verse, nr = False, None
     for r in recs:
         if r['nr'] != nr:
@@ -53,7 +55,7 @@ def convert(year):
         if not re.search(rf'[{U}{L}]{{2}}|\d', r['text']):
             r.update(encje=[], powody=[], zob=None, zrodlo='pusty')
             continue
-        ents, why, see = parse(r['text'], lex, ROCZNIKI[year][2], year == '1977', verse, r['otwarta'])
+        ents, why, see = parse(r['text'], lex, pelne, kody, verse, r['otwarta'])
         r.update(encje=[list(e) for e in ents], powody=sorted(set(why)), zob=see, zrodlo='gramatyka')
     return recs
 
@@ -195,7 +197,59 @@ def read_answers(path, recs):
     return good, bad
 
 
+def dokoncz(y, recs, n):
+    """Poprawki wspólne dla wszystkich roczników: źródła, relacje, wyliczenia tytułów."""
+    popraw = Poprawki(y, recs)
+    for r in recs:
+        if r['zrodlo'] == 'gramatyka':
+            r['encje'] = popraw(r['text'], r['encje'])
+        r['encje'] = popraw.uklad(r['text'], r['encje'])
+        if r['zrodlo'] == 'gramatyka' and r['powody']:
+            r['zrodlo'] = 'gramatyka (niepewne)'
+        n[r['zrodlo']] += 1
+    ile = len(recs)
+    recs = [x for r in recs for x in rozetnij_relacje(r)]
+    popraw.licznik['opisy wydzielone przy relacji'] = len(recs) - ile
+    nr = gatunek = None
+    for r in recs:
+        if r['nr'] != nr:
+            nr, gatunek = r['nr'], None
+        m = GATUNEK.match(r['text'])
+        gatunek = 'Wiersz' if m and m[1] == 'W' or 'Wiersz' in r['flagi'] else 'Proza' if m or 'Proza' in r['flagi'] else gatunek
+        typy = {l for *_, l in r['encje']}
+        if typy & {'AUTOR', 'RODZAJ_DZIELA_ZALEZNEGO', 'WYDAWNICTWO', 'MIEJSCE_WYDANIA'} or 'Review' in r['flagi']:
+            gatunek = None
+        if not r['encje'] and not r['zob']:
+            r['encje'] = spis_zawartosci(r['text'])
+            if r['encje']:
+                r['zawartosc'] = True
+                popraw.licznik['spis zawartości tomu'] += 1
+        elif gatunek:
+            for e in [e for e in r['encje'] if e[2] == 'TYTUL']:
+                i = r['encje'].index(e)
+                nowe = rozdziel_wyliczenie(r['text'], *e[:2], gatunek, r['encje'][i + 1:i + 2] and r['encje'][i + 1][2] == 'TYTUL')
+                if nowe:
+                    r['encje'][i:i + 1] = nowe
+                    popraw.licznik['wyliczenie rozdzielone na tytuły'] += 1
+    return recs, popraw.licznik
+
+
+def reguly(y):
+    """Rocznik spoza trójki: same reguły; rekordy z niepustym `powody` czekają na drugiego czytelnika (GLiNER)."""
+    n = Counter()
+    recs, licznik = dokoncz(y, convert(y), n)
+    assert all(r['text'][a:b].strip() for r in recs for a, b, _ in r['encje'])
+    PELNY.mkdir(exist_ok=True)
+    json.dump(recs, open(PELNY / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    print(y, dict(n), dict(licznik))
+
+
 def main(argv):
+    if argv[:1] == ['reguly']:
+        for y in argv[1:]:
+            assert y in POZOSTALE, y
+            reguly(y)
+        return
     if argv[:1] == ['sprawdz']:
         from pathlib import Path
         recs = {r['id']: r for y in ROCZNIKI for r in json.load(open(WYNIKI / f'gramatyka_{y}.json', encoding='utf-8'))}
@@ -222,40 +276,9 @@ def main(argv):
                         by[b.split(':')[0]]['zrodlo'] = 'gramatyka'
                 for rid, e in good.items():
                     by[rid].update(encje=split_numbers(by[rid]['text'], e), zrodlo='model (poprawione)')
-            popraw = Poprawki(y, recs)
-            for r in recs:
-                if r['zrodlo'] == 'gramatyka':
-                    r['encje'] = popraw(r['text'], r['encje'])
-                r['encje'] = popraw.uklad(r['text'], r['encje'])
-                if r['zrodlo'] == 'gramatyka' and r['powody']:
-                    r['zrodlo'] = 'gramatyka (niepewne)'
-                n[r['zrodlo']] += 1
-            ile = len(recs)
-            recs = [x for r in recs for x in rozetnij_relacje(r)]
-            popraw.licznik['opisy wydzielone przy relacji'] = len(recs) - ile
-            nr = gatunek = None
-            for r in recs:
-                if r['nr'] != nr:
-                    nr, gatunek = r['nr'], None
-                m = GATUNEK.match(r['text'])
-                gatunek = 'Wiersz' if m and m[1] == 'W' or 'Wiersz' in r['flagi'] else 'Proza' if m or 'Proza' in r['flagi'] else gatunek
-                typy = {l for *_, l in r['encje']}
-                if typy & {'AUTOR', 'RODZAJ_DZIELA_ZALEZNEGO', 'WYDAWNICTWO', 'MIEJSCE_WYDANIA'} or 'Review' in r['flagi']:
-                    gatunek = None
-                if not r['encje'] and not r['zob']:
-                    r['encje'] = spis_zawartosci(r['text'])
-                    if r['encje']:
-                        r['zawartosc'] = True
-                        popraw.licznik['spis zawartości tomu'] += 1
-                elif gatunek:
-                    for e in [e for e in r['encje'] if e[2] == 'TYTUL']:
-                        i = r['encje'].index(e)
-                        nowe = rozdziel_wyliczenie(r['text'], *e[:2], gatunek, r['encje'][i + 1:i + 2] and r['encje'][i + 1][2] == 'TYTUL')
-                        if nowe:
-                            r['encje'][i:i + 1] = nowe
-                            popraw.licznik['wyliczenie rozdzielone na tytuły'] += 1
+            recs, licznik = dokoncz(y, recs, n)
             json.dump(recs, open(WYNIKI / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
-            print(y, dict(n), 'odrzucone poprawki:', len(errs), dict(popraw.licznik))
+            print(y, dict(n), 'odrzucone poprawki:', len(errs), dict(licznik))
         return
     for d in ('trudne', 'odczyty'):
         (WYNIKI / d).mkdir(parents=True, exist_ok=True)

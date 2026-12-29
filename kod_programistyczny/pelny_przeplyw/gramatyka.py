@@ -18,7 +18,7 @@ PSEUD = rf'\s?\(?(?:[{U}{L}]{{1,12}}\.?\s?){{1,3}}\)?\.?'
 
 # Numeracja: „nr 5/6 s. 7—8”, „12:3—4”, „t. 12 s. 180-2”, „R. 25: 1946/47 nr 6 s. 86”, „nr z XII s. 3”, „z 14 VIII:5”
 P = r'\d+[a-z]?(?:\s?[-—–/]{1,2}\s?[\dlI]+[a-z]?)*'
-PG = rf'{P}(?:\s?,\s?{P}(?!\s?:))*'
+PG = rf'{P}(?:\s?,\s?{P}(?![\d/—–-]*\s?:))*'
 ROM = r'[IVX]+(?:\s?[/—-]\s?[IVX]+)*'
 NR = rf'(?:{P}|z\s(?:\d+(?:\s?/\s?\d+)?\s)?{ROM}|z\.\s?\d+)'
 NUM = re.compile(rf"""(?:(?<![\w.])|(?<=[a-ząćęłńóśźż.])(?=\d+(?:/\d+)?:))(?:
@@ -32,12 +32,16 @@ NUM = re.compile(rf"""(?:(?<![\w.])|(?<=[a-ząćęłńóśźż.])(?=\d+(?:/\d+)?
 CITY = (r"(?:W\s?[-~—.]\s?w\s?a|Wwa|Warszawa|Warsz\.|Kraków|Krak\.|Kr\.|Poznań|Pozn\.|Wrocław|Wrocł\.|Wr\.|Łódź|Lublin|Lubl\.|Lub\.|Katowice|Kat\.|Gdańsk|Gd\.|"
         r"Gdynia|Toruń|Tor\.|Bydgoszcz|Bydg\.|Szczecin|Szczec\.|Opole|Białystok|Białyst\.|Olsztyn|Olszt\.|Rzeszów|Rzesz\.|Kielce|Częstochowa|Zakopane|Sopot|"
         r"Londyn|London|Paryż|Paris|Praha|Praga|Moskva|Moskwa|Leningrad|Kiiv|Kijów|Berlin|Wien|Wiedeń|Roma|Rzym|Milano|Budapest|Budapeszt|Bern|Bucureşti|"
-        r"Bratislava|Sofija|Sofia|Beograd|Zagreb|München|Stuttgart|Leipzig|Lipsk|Frankfurt a\.\s?M\.|New York|Nowy Jork|Chicago|Jerozolima|Tel-Aviv|Hamburg|Zielona Góra|Radom|Płock|Cieszyn|Tarnów|Sandomierz|Wilno|Lwów)")
-PLACE = re.compile(rf'(?<![\w-]){CITY}(?:\s?[-—,]\s?{CITY})*(?=[\s,.]|$)')
+        r"Bratislava|Sofija|Sofia|Beograd|Zagreb|München|Stuttgart|Leipzig|Lipsk|Frankfurt a\.\s?M\.|New York|Nowy Jork|Chicago|Jerozolima|Tel-Aviv|Hamburg|Zielona Góra|Radom|Płock|Cieszyn|Tarnów|Sandomierz|Wilno|Lwów|"
+        # „Frankfurt am Main: Suhrkamp, 307 s.” – przy tym zapisie miejscem jest każda nazwa przed dwukropkiem
+        rf"[{U}][{L}]+(?:\s(?:am|[{U}][{L}]+)){{0,2}}(?=\]?:\s[^:;]{{2,70}},\s\[?\d{{1,4}}\]?\s?s(?:\.|$)))")
+PLACE = re.compile(rf'(?<![\w-]){CITY}(?:\s?[-—,]\s?{CITY})*(?=[\s,.:]|$)')
 YEAR = r'\[?1[89]\d\d(?:\s?[/—-]\s?(?:19)?\d\d)?\]?'
 PHYS = r'ss?\s?[.•*]\s?(?:[\dXVIL]+)(?:\s?,\s?(?:\d+\s?)?(?:nlb|tabl|il|ilustr|portr|bibliogr|errata|mapa|mapy|map|nuty|faks|rys|fot|err|k|s|tab|indeks|wykr|rycin|ryc|\d+)\b\.?(?:\s?\d+)?(?:\s(?:nlb|portr|il|tabl)\b\.?)?|\s?\+\s?\d+)*'
+# od 1980: „Wwa: MON, 302 s., 12 nlb., tabl., il.”
+PHYS = rf'(?:{PHYS}|(?:\d{{1,4}}|\[\d{{1,4}}\])\s?s(?:\.|$)(?:\s?,\s?(?:\d+\s?)?(?:nlb|tabl|il|portr|bibliogr|err|mapa|mapy|map|nuty|faks|rys|fot|tab|indeks|wykr|k|s)\b\.?(?:\s(?:nlb|portr|il|tabl)\b\.?)?)*)'
 EDITION = r'[Ww]yd\s?\.\s?(?:[\dlI]+|nowe)(?:\s(?:popr|rozszerzone|rozsz|zmien|uzup|przejrz|krajowe|nowe|i|\[krajowe\])\.?)*'
-BOOK = re.compile(rf'(?P<ed0>{EDITION})?[\s.,]*(?P<place>{PLACE.pattern})\s?,?\s?(?P<year0>{YEAR})?[\s,.]*(?P<pub>(?!ss?\s?\.|[Ww]yd\s?\.\s?\d)[{U}„"][^,;:\[\]]{{0,58}}?)?\s?,?\s?(?P<ed>{EDITION})?[\s,]*(?P<year>{YEAR})?[\s,.]*(?P<phys>{PHYS})?(?=[\s.,;\[]|$)')
+BOOK = re.compile(rf'(?P<ed0>{EDITION})?[\s.,]*(?P<place>{PLACE.pattern})\s?[,:]?\s?(?P<year0>{YEAR})?[\s,.]*(?P<pub>(?!ss?\s?\.|[Ww]yd\s?\.\s?\d)[{U}„"][^,;:\[\]]{{0,58}}?)?\s?,?\s?(?P<ed>{EDITION})?[\s,]*(?P<year>{YEAR})?[\s,.]*(?P<phys>{PHYS})?(?=[\s.,;\[]|$)')
 
 # wariant z obowiązkowym opisem fizycznym: „Warszawa J. Mortkowicz, ss. 132, 2 nlb.”
 BOOK_PHYS = re.compile(BOOK.pattern.replace(',;:\\[\\]]{0,58}?', ';:\\[\\]]{0,75}?').replace(f'(?P<phys>{PHYS})?', f'(?P<phys>{PHYS})'))
@@ -48,7 +52,7 @@ NAT = rf'(?:{INI}\s?){SUR}|[{U}][{L}]{{2,}}\s{SUR}'
 CONTR = re.compile(rf'(?<![\w])(?P<role>{ROLE})\s?(?P<names>(?:{NAT})(?:\s?(?:,|i|oraz)\s(?:{NAT}))*)(?=[\s.,;:)\]]|$)')
 NOTE = re.compile(r"[\[{][^\[\]{}]{2,}[\]}]\.?|\[[^\[\]{}]{2,}$|(?:/['’\"“”\"]|/\s?~|£|\sf(?=(?:z|not|spraw|wspomn|rec|o|art|rozm|dot|fragm|m\.)\b))[^\[\]{}£]{2,}?(?:J|7|/|\]|\}|j)\.?$")
 MARK = re.compile(r"^(?:\d{1,5}[a-z]?\s?[.,-]\s+(?=\S)|[A-ZĄĆĘŁŃÓŚŻŹ-]{3,}(?:\s[A-ZĄĆĘŁŃÓŚŻŹ-]{2,}){1,2}\.\s+(?=\S)|[-\[]?Fragm\.?\s?:?\s?\][.:]?|[\[/£f'’\"({]{0,3}(?:W|P|Pr|Dr)\s?:\s?[\])}J7]{0,2}|\[?(?:Wiersze?|Proza|Prz?edr|W ks\. zb)\s?\.?:\]?|Repertuar\.)\s*")
-DERIV = re.compile(r"^[;\s]*(?P<d>[\[/£f({]{0,2}'?(?:polem|odp|nawiąz|sprost|replika|Rec|Reo|Omów|Omówienie|Sprawozdania|Wypowiedź|Wypow|Rec\. t|Wywiad|Ankieta)\s?\.?\s?:\s?[\])}J7]{0,2}|(?:Wywiad|Wyw)(?=\.))[.\s]*")
+DERIV = re.compile(r"^[;\s]*(?P<d>[\[/£f({]{0,2}'?(?:polem|odp|nawiąz|sprost|replika|Rec|Reo|Omów|Omówienie|Sprawozdania|Wypowiedź|Wypow|Rec\. t|Wywiad|Ankieta)\s?\.?\s?:\s?(?:[\])}]|[J7](?![\w.])){0,2}|(?:Wywiad|Wyw)(?=\.))[.\s]*")
 NOTEWORD = r'z\s|not|spraw|wspomn|rec|o\s|art|rozm|dot|fragm|m\.\s?in|nt|wypow|wyst|przedr|fot|omów|pt\.|w\s|także|tł|il|cykl|felieton|inf|rys|krót'
 SEE = re.compile(rf'^[;\s]*(?:(?:Nagr|Rec|Rec\.\s?t|Omów|Sprost|Polem)\s?\.?\s?)?[Zz]ob\.(?:\stakże)?\s(?:nr\s)?(?P<nr>\d+[a-z]?)(?:\s?[IVX]+)?(?:\s?,\s?(?:\d+[a-z]?\s?[IVX]*|[IVX]+))*')
 AUTH_INI = rf'{SUR}\s{INI}'
@@ -105,6 +109,10 @@ def find_journal(before, lex, compact=False):
             continue
         if 5 <= len(k) <= 24 and process.extractOne(k, lex_keys(lex), scorer=fuzz.ratio, score_cutoff=84):
             return s, end
+    if isinstance(compact, str):  # „ŻW54 111:4”, „GłP5 242:3”: kod czasopisma zakończony rokiem, często zniekształcony przez OCR
+        m = re.search(rf'(?:^|(?<=[\s.;!?”\]]))(?=\S*[^\W\d]|[£^§$&])[^\s.:,;\[\]]{{1,12}}(?:{compact})$', core)
+        if m:
+            return m.start(), end
     if compact and sent:
         s = max(sent)
         if s > 0 and re.fullmatch(rf'[{U}£][\w£-]{{0,11}}\*?', core[s:]) and core[:s].rstrip()[-1:] in '.!?…”")]':
@@ -170,6 +178,7 @@ def parse_author(seg, full_names):
 def parse(text, lex, full_names=False, compact=False, verse=False, open_note=False):
     """Zwraca (encje [(start, end, etykieta)], powody niepewności [str], numer odsyłacza lub None)."""
     ents, why = [], []
+    text = re.sub(r'(nr\s[\dIVX/]+\s)[8abkrS](?=\s?\.\s?[\d\[])', r'\1s', text)  # „nr 10 8. 1” = „nr 10 s. 1”; długość bez zmian
 
     def add(a, b, label):
         while a < b and text[a] in ' ,;:•♦*—–-':
@@ -312,7 +321,7 @@ def parse(text, lex, full_names=False, compact=False, verse=False, open_note=Fal
         head_end = len(body)
 
     if head_end > 0 and re.search(r'\w', body[:head_end]):
-        seg = body[:head_end]
+        seg = body[:head_end].rstrip(' ,')  # „; Kott J., 41:13” – autor w tym samym czasopiśmie
         au, (a, b) = parse_author(seg, full_names)
         for s, e in au:
             add(pos + s, pos + e, 'AUTOR')
@@ -404,6 +413,15 @@ if __name__ == '__main__':
     assert ('Fogiel L.', 'AUTOR') in e and ('Ż.W-wy (Dod.)', 'CZASOPISMO') in e and ('Wywiady', 'TYTUL') in e and not w, (e, w)
     e, w, _ = got('Romans królewski. Wyd. 3. Wwa, MON, s. 309.')
     assert [l for _, l in e] == ['TYTUL', 'NUMER_WYDANIA', 'MIEJSCE_WYDANIA', 'WYDAWNICTWO', 'OPIS_FIZYCZNY'] and not w, (e, w)
+    e, w, _ = got('W Łabie poiliśmy nasze konie. Wwa: MON, 302 s., 12 nlb., tabl., il., portr.')
+    assert e == [('W Łabie poiliśmy nasze konie', 'TYTUL'), ('Wwa', 'MIEJSCE_WYDANIA'), ('MON', 'WYDAWNICTWO'), ('302 s., 12 nlb., tabl., il., portr.', 'OPIS_FIZYCZNY')] and not w, (e, w)
+    assert ('Frankfurt am Main', 'MIEJSCE_WYDANIA') in got('Der Sieger. [Tł.] E. Werfel. Frankfurt am Main: Suhrkamp Verlag, 307 s.')[0]
+    assert ('[32] s.', 'OPIS_FIZYCZNY') in got('Leśny rajd. Il. R. Budecki. Wwa: SiT, [32] s. (Leśny Klub Sportowy).')[0]
+    assert [x for x, l in got('Nagość. TgKl 6:45-50, 7/8:40-4')[0] if l[:2] == 'NU'] == ['6:45-50', '7/8:40-4']
     assert got('Zob. 5702 Odnowa Andrzej: Na szlaku', full_names=True)[2] == '5702'
     assert got('Coś tam NIEZNANE 5:4')[1]
+    assert ('Jędrzejewicz J.', 'AUTOR') in got('; polem.: Jędrzejewicz J., nr 51')[0]  # „J” nazwiska to nie zniekształcony nawias
+    assert ('nr 10 8. 1', 'NUMER_CZASOPISMA') in got('Noc. TgKl nr 10 8. 1')[0]
+    t = 'Czas. £4W54 12:57'
+    assert ('£4W54', 'CZASOPISMO') in [(t[a:b], l) for a, b, l in parse(t, set(), compact='5[345]')[0]]
     print('ok')

@@ -69,7 +69,7 @@ class Poprawki:
             return [[a, b, 'AUTOR']]
         if re.fullmatch(rf'[{U}]\.\s?{SURNAME}', s):
             return [[a, b, 'WSPOLAUTOR']]
-        return [[a, b, 'ADNOTACJA' if s[0].islower() and self.skroty.year == '1977' else 'TYTUL']]
+        return [[a, b, 'ADNOTACJA' if s[0].islower() and self.skroty.kody else 'TYTUL']]
 
     def zrodlo_zamiast_ksiazki(self, text, out):
         """„O buduj się Warszawo. Kai. Warsz. s. 118” – kalendarz, a nie książka wydana w Warszawie."""
@@ -114,13 +114,13 @@ class Poprawki:
                 s = text[a:b]
                 poprz = out[i - 1] if i else None
                 for k in range(max(0, i - 3), i - 1):  # „BOGURODZICA ¦ Kai ¦ Naucz ¦ Pol. na Obczyźnie”
-                    if self.skroty.year != '1977' and out[k][2] == 'TYTUL' and b - out[k][0] < 60 and self.wykaz(text[out[k][0]:b]):
+                    if not self.skroty.kody and out[k][2] == 'TYTUL' and b - out[k][0] < 60 and self.wykaz(text[out[k][0]:b]):
                         a = out[k][0]
                         out[k:i + 1] = [[a, b, l]]
                         i, s, poprz = k, text[a:b], None
                         znak('początek skrótu przeniesiony z tytułu do czasopisma')
                         break
-                if poprz and poprz[2] == 'TYTUL' and self.skroty.year != '1977' and not text[poprz[1]:a].strip(' .'):  # „Na Zmartwychwstanie (1907 rok). Kai ¦ Ludowca”
+                if poprz and poprz[2] == 'TYTUL' and not self.skroty.kody and not text[poprz[1]:a].strip(' .'):  # „Na Zmartwychwstanie (1907 rok). Kai ¦ Ludowca”
                     p0 = poprz[0]
                     for m in re.finditer(r'(?:^|(?<=[.!?”)\]»…])\s+)(?=[^\W_])', text[p0:poprz[1]]):
                         x = text[p0 + m.end():b]
@@ -135,7 +135,7 @@ class Poprawki:
                             break
                 if poprz and poprz[2] == 'TYTUL' and not text[poprz[1]:a].strip(' .'):  # „Kościuszko. Tyg ¦ Poicsz.”
                     m = re.search(r'(?:^|(?<=[.!?”)\]»…])\s+)([^\W\d_][\w’]{0,11}\.?(?:\s?[^\W\d_][\w’]{0,6}\.)?)$', text[poprz[0]:poprz[1]])
-                    if m and not (self.skroty.year == '1977' and self.wykaz(s)) and (self.wykaz(text[poprz[0] + m.start(1):b]) or not self.znane(s) and self.skroty.blisko(text[poprz[0] + m.start(1):b])):
+                    if m and not (self.skroty.kody and self.wykaz(s)) and (self.wykaz(text[poprz[0] + m.start(1):b]) or not self.znane(s) and self.skroty.blisko(text[poprz[0] + m.start(1):b])):
                         out[i][0] = a = poprz[0] + m.start(1)
                         nowy = poprz[0] + len(text[poprz[0]:a].rstrip(' .'))
                         if nowy > poprz[0]:
@@ -146,9 +146,9 @@ class Poprawki:
                         znak('początek skrótu przeniesiony z tytułu do czasopisma')
                         s = text[a:b]
                 if not self.znane(s):
-                    for m in list(re.finditer(r'(?<=[\w)\]”^][.!?J])\s*(?=[^\W\d_a-z])|(?<=[!?])\s+|\.{3}\s*', s))[::-1 if self.skroty.year == '1977' else 1]:  # „Przegląd prasy. Kuźn”
+                    for m in list(re.finditer(r'(?<=[\w)\]”^][.!?J])\s*(?=[^\W\d_a-z])|(?<=[!?])\s+|\.{3}\s*', s))[::-1 if self.skroty.kody else 1]:  # „Przegląd prasy. Kuźn”
                         lewa, prawa = s[:m.start()].rstrip(' .') or s[:m.start()], s[m.end():]
-                        if self.wykaz(prawa) and (len(norm(prawa)) > 1 or self.skroty.year == '1977') and (re.search(rf'[{L}]{{4}}', lewa) or ROLA.match(lewa)) and not self.znane(lewa):
+                        if self.wykaz(prawa) and (len(norm(prawa)) > 1 or self.skroty.kody) and (re.search(rf'[{L}]{{4}}', lewa) or ROLA.match(lewa)) and not self.znane(lewa):
                             nowe = self.rozbij_poczatek(text, a, a + len(lewa), bool(i) and out[i - 1][2] == 'AUTOR')
                             out[i:i + 1] = nowe + [[a + m.end(), b, l]]
                             i += len(nowe)
