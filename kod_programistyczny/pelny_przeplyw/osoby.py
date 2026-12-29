@@ -53,16 +53,21 @@ def split_name(raw, natural=False):
     """Forma z opisu -> (nazwisko, imię lub inicjały, kryptonim)."""
     s = re.sub(r'\s{2,}', '', raw.strip(' .,;:')) if re.search(rf'[{L}]\s{{2,}}[{L}]', raw) else re.sub(r'\s+', ' ', raw.strip(' ,;:'))
     s = re.sub(rf'([{L}])-\s?([{L}])', r'\1\2', s)  # przeniesienie wyrazu
-    m = re.match(r'^(?:\[|[/£^][\"“^\'’]?)\s?(.+?\s.*?)\s?[\]J}/1lj7](?=\W|$)(.*)$', s)
+    # prawdziwy nawias ma pierwszeństwo: w „[Koskowski J.] Jotka” J jest inicjałem, a dopiero w „[Preger J.J J.P.” – nawiasem
+    m = re.match(r'^(?:\[|[/£^][\"“^\'’]?)\s?([^\]]+?\s[^\]]*?)\s?\](.*)$', s) or re.match(r'^(?:\[|[/£^][\"“^\'’]?)\s?(.+?\s\S.*?)\s?[J}/1lj7](?=\W|$)(.*)$', s)
     krypt = ''
     if m:
         s, krypt = m[1], m[2].strip(' ().')
+    elif m := re.match(rf'^(?:[{U}][{L}]{{0,3}}\.\s?)+\[([^\]]+\s[^\]]+)\]$', s):  # „Wł. Dw. [Dworaczek Władysław]”
+        s = m[1]
+    else:
+        s = re.sub(rf'(?<=[{L}]{{2}})\s\([^)]*\)?$', '', s)  # „Leszczyński Władysław (Żywiec, stacja kolejowa)”
     s = re.sub(r'\s0\s?\.?$', ' O.', s)
     if natural:
         m = re.match(rf'^((?:[{U}][{L}]?\s?\.\s?-?\s?)+|[{U}][{L}]+(?:\s[{U}][{L}]+)?)\s?({SURNAME})\.?$', s)
         return (*czysta_nazwa(m[2], m[1].strip()), krypt) if m else None
     m = re.match(rf'^({SURNAME})[\s.]\s?([{U}].*)$', re.sub(rf'(?<=[{L}])1(?=[{L}])', 'i', s))
-    if not m or NIE_OSOBA.search(s):
+    if not m or NIE_OSOBA.search(s) or len(m[1]) < 3 and s[len(m[1])] == '.':  # „Al. D.” to kryptonim
         return None
     return *czysta_nazwa(m[1], m[2].strip()), krypt
 
@@ -110,4 +115,6 @@ if __name__ == '__main__':
     assert split_name('Goriaczko-Borkow  ska A.')[0] == 'Goriaczko-Borkowska'
     assert split_name('S. Klonowski', True)[:2] == ('Klonowski', 'S.')
     assert split_name('Kiślewski Jan Maria')[:2] == ('Kiślewski', 'Jan Maria')
+    assert split_name('[Koskowski J.] Jotka.')[:2] == ('Koskowski', 'J.') and split_name('[Preger J.J J.P.')[:2] == ('Preger', 'J.') and split_name('[Drozdowski B.]Vrh.')[0] == 'Drozdowski' and split_name('[Kielak EJ (ek).')[:2] == ('Kielak', 'E')
+    assert split_name('Wł. Dw. [Dworaczek Władysław]')[:2] == ('Dworaczek', 'Władysław')
     print('ok')

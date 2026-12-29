@@ -21,10 +21,22 @@ KODY_1977 = {'TgP': 'Tygodnik Powszechny', 'TgD': 'Tygodnik Demokratyczny', 'ŻW
 
 
 # zapisy ustalone z kontekstu przy przeglądzie indeksu czasopism
-DOPISANE = {'1946': {'Dz. Urzęd. Min. Ośw': 'Dziennik Urzędowy Ministerstwa Oświaty', 'Gł. Pracy': 'Głos Pracy', 'Kron. Pozn': 'Kronika Miasta Poznania', 'Meander9': 'Meander', 'Mój Przyj': 'Mój Przyjaciel', 'Teatr': 'Teatr', 'Gromada': 'Gromada', 'Świat i Pol': 'Świat i Polska', 'Świat i Ż': 'Świat i Życie', 'K. P': 'Ilustrowany Kurier Polski', '7. K. P': 'Ilustrowany Kurier Polski', 'N. i Szt': 'Nauka i Sztuka', 'K. Kaliski': 'Kurier Kaliski', 'Kocytider': 'Kocynder', 'ylr/cona': 'Arkona', 'Che?z': 'Checz',
+# pozycje sklejone przez OCR w jeden wiersz wykazu 1946 („… Kai. Ludowca — Kalendarz Ludowca Kai. Mój Dom — …”) albo bez myślnika
+SKLEJONE_1946 = {'Spraw. Pozn. T. P. N': 'Sprawozdania Poznańskiego Towarzystwa Przyjaciół Nauk', 'Jedność L': 'Jedność Ludowa', 'Jedność Mazow': 'Jedność Mazowiecka', 'Jedność Nar': 'Jedność Narodowa', 'Jęz. Pol': 'Język Polski', 'Kal. Ewang': 'Kalendarz Ewangelicki', 'Kal. Gł. L': 'Kalendarz Głosu Ludu',
+                 'Kal. Gościa Niedz': 'Kalendarz Gościa Niedzielnego', 'Kal. Górniczy': 'Kalendarz Górniczy', 'Kal. Inf. dla Rodziców i Opiekunów': 'Kalendarz Informator dla Rodziców i Opiekunów', 'Kal. Ludowca': 'Kalendarz Ludowca',
+                 'Kal. Mój Dom': 'Kalendarz Mój Dom', 'Kal. Naucz. Pol. na Obczyźnie': 'Kalendarz Nauczyciela Polskiego na Obczyźnie', 'Kal. Samopomocy Chł': 'Kalendarz Samopomocy Chłopskiej', 'Kal. Słow': 'Kalendarz Słowiański', 'Kal. Warsz': 'Kalendarz Warszawski',
+                 'Ilustr. Kal. Chł': 'Ilustrowany Kalendarz Chłopski', 'Kam': 'Kamena', 'Książka i Kult': 'Książka i Kultura', 'K. Codz': 'Kurier Codzienny', 'K. Pop': 'Kurier Popularny', 'K. Sport': 'Kurier Sportowy', 'K. Szczec': 'Kurier Szczeciński', 'K. Wlkp': 'Kurier Wielkopolski',
+                 'Kuźn': 'Kuźnica', 'Kwart. Hist': 'Kwartalnik Historyczny', 'Latarnia Mor': 'Latarnia Morska', 'Łowiec Pol': 'Łowiec Polski', 'Mł. Rzeczposp': 'Młoda Rzeczpospolita', 'Mł. Pióra': 'Młode Pióra', 'Mł. Ż': 'Młode Życie', 'Mł. Opol': 'Młody Opolanin',
+                 'Mł. Zaw': 'Młody Zawodowiec', 'Mł. Idą': 'Młodzi Idą', 'Mł. Morska': 'Młodzież Morska', 'Mł. Demokr': 'Młoda Demokracja', 'Moda i Ż. Prakt': 'Moda i Życie Praktyczne', 'Monitor Pol': 'Monitor Polski', 'Msza Św': 'Msza Święta', 'Praca Ośw': 'Praca Oświatowa',
+                 'Akademik Wroc': 'Akademik Wrocławski', 'Biul. Wydz. Młodz. C. K. Żydów Pol': 'Biuletyn Wydziału Młodzieżowego Centralnego Komitetu Żydów Polskich', 'Chł. Droga': 'Chłopska Droga', 'Chł. Ż. Gospod': 'Chłopskie Życie Gospodarcze', 'Expr. Pozn': 'Express Poznański',
+                 'Marynarz Pol': 'Marynarz Polski', 'N. i Czyn': 'Nauka i Czyn', 'Niedz': 'Niedziela', 'Nowa Szk': 'Nowa Szkoła', 'Nowe Ż': 'Nowe Życie', 'Ośw. Rolnicza': 'Oświata Rolnicza', 'Pol. Zbroj': 'Polska Zbrojna', 'Przegl. Księg': 'Przegląd Księgarski',
+                 'Przegl. Socjalist': 'Przegląd Socjalistyczny', 'Przegl. Wlkp': 'Przegląd Wielkopolski', 'Przegl. Filozof': 'Przegląd Filozoficzny', 'Pam. Lit': 'Pamiętnik Literacki', 'Pam. Bibl. Kórn': 'Pamiętnik Biblioteki Kórnickiej', 'Now. Opol': 'Nowiny Opolskie',
+                 'Gł. Nar': 'Głos Narodu', 'Gł. Wlkp': 'Głos Wielkopolski', 'Gł. Rob': 'Głos Robotniczy', 'Żołn. Pol': 'Żołnierz Polski'}
+DOPISANE = {'1946': SKLEJONE_1946 | {'Dz. Urzęd. Min. Ośw': 'Dziennik Urzędowy Ministerstwa Oświaty', 'Gł. Pracy': 'Głos Pracy', 'Kron. Pozn': 'Kronika Miasta Poznania', 'Meander9': 'Meander', 'Mój Przyj': 'Mój Przyjaciel', 'Teatr': 'Teatr', 'Gromada': 'Gromada', 'Świat i Pol': 'Świat i Polska', 'Świat i Ż': 'Świat i Życie', 'K. P': 'Ilustrowany Kurier Polski', '7. K. P': 'Ilustrowany Kurier Polski', 'N. i Szt': 'Nauka i Sztuka', 'K. Kaliski': 'Kurier Kaliski', 'Kocytider': 'Kocynder', 'ylr/cona': 'Arkona', 'Che?z': 'Checz',
                      'Gł. Naucz': 'Głos Nauczycielski', 'Tyg. JEarsz': 'Tygodnik Warszawski', 'JFies': 'Wieś', 'Świat Mł': 'Świat Młodych', 'Cl. Demokr': 'Głos Demokratyczny', 'Nowe Wyzwól': 'Nowe Wyzwolenie', 'Świetl': 'Świetlica Krakowska',
                      'Ml. Spóldz': 'Młody Spółdzielca', 'Mł. Spółdz': 'Młody Spółdzielca'},
-            '1959': {'G.kr': 'Gazeta Krakowska', 'Kont': 'Kontynenty', 'Merkur. poi': 'Merkuriusz Polski', 'Kron. Pozn': 'Kronika Miasta Poznania', 'Przyjaźń': 'Przyjaźń', 'Nowa Kult': 'Nowa Kultura', 'Wrocł. Tyg. Katol': 'Wrocławski Tygodnik Katolików', 'Dz.L': 'Dziennik Ludowy', 'Dz. I': 'Dziennik Ludowy', 'Zesz. n. Uniw. Wrocł': 'Zeszyty Naukowe Uniwersytetu Wrocławskiego', 'Lit. I': 'Literatura Ludowa', 'Tyczach': 'Tygodnik Zachodni', 'Kram z Ilustr': 'Kram z Ilustracjami', 'Iryb. lit': 'Trybuna Literacka', 'Z.liU': 'Życie Literackie', 'Iryb* L': 'Trybuna Ludu', 'Twdrcz': 'Twórczość',
+            '1959': {'Spraw. PAN (Kr': 'Sprawozdania z Posiedzeń Komisji. Polska Akademia Nauk. Oddział w Krakowie', 'Karuz': 'Karuzela', 'Now.Tyg': 'Nowiny Tygodnia', 'Rocz. PTN na Obcz': 'Rocznik Polskiego Towarzystwa Naukowego na Obczyźnie', 'Rocz. bibl': 'Roczniki Biblioteczne', 'Rocz. Bibl. PAN w Kr': 'Rocznik Biblioteki Polskiej Akademii Nauk w Krakowie',
+                     'Ż.Częst': 'Życie Częstochowy', 'Ż.olszt': 'Życie Olsztyńskie', 'Ż.Partii': 'Życie Partii', 'G.kr': 'Gazeta Krakowska', 'Kont': 'Kontynenty', 'Merkur. poi': 'Merkuriusz Polski', 'Kron. Pozn': 'Kronika Miasta Poznania', 'Przyjaźń': 'Przyjaźń', 'Nowa Kult': 'Nowa Kultura', 'Wrocł. Tyg. Katol': 'Wrocławski Tygodnik Katolików', 'Dz.L': 'Dziennik Ludowy', 'Dz. I': 'Dziennik Ludowy', 'Zesz. n. Uniw. Wrocł': 'Zeszyty Naukowe Uniwersytetu Wrocławskiego', 'Lit. I': 'Literatura Ludowa', 'Tyczach': 'Tygodnik Zachodni', 'Kram z Ilustr': 'Kram z Ilustracjami', 'Iryb. lit': 'Trybuna Literacka', 'Z.liU': 'Życie Literackie', 'Iryb* L': 'Trybuna Ludu', 'Twdrcz': 'Twórczość',
                      '%iad': 'Wiadomości', 'Sł. L': 'Słowo Ludu', 'Sl.L': 'Słowo Ludu', 'Sł.L*': 'Słowo Ludu', 'H-wy': 'Życie Warszawy', 'IT-wy': 'Życie Warszawy', 'Nowa Kulu': 'Nowa Kultura', 'Z. i Mysi': 'Życie i Myśl', 'Ż. i myil': 'Życie i Myśl', 'Mieści': 'Wieści',
                      'LiUradz': 'Literatura Radziecka', 'Sobótka półr. 1': 'Śląski Kwartalnik Historyczny Sobótka', '5 Rzek': '5 Rzek', 'Rzek': '5 Rzek', 'Tryb.L': 'Trybuna Ludu', 'Ternps modemes': 'Les Temps Modernes'},
             '1977': KODY_1977 | {'BUNESCO': 'Biuletyn Polskiego Komitetu do Spraw UNESCO', 'UkrK': "Ukrains'kij Kalendar"}}
@@ -33,6 +45,15 @@ DOPISANE = {'1946': {'Dz. Urzęd. Min. Ośw': 'Dziennik Urzędowy Ministerstwa O
 def bez_znakow(s):
     s = s.lower().replace('ł', 'l')
     return ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c))
+
+
+# człony skrótów w odczytach OCR: „Kai.” = Kal., „Cl.” = Gł., „Noiv.” = Now.
+CZLONY = {w: k for k, ws in {'Gł': 'Cl Gt GL Gl Cł Ct GŁ Ci', 'Kal': 'Kai Kał KaL Kai', 'Mł': 'Ml ML MI MŁ', 'Chł': 'Chi Chl Clił Clil ChŁ ChL', 'Tyg': 'Tvg 7yg Tyjr Tijg Tgg', 'Now': 'Noiv Noio Noto Nom', 'Żołn': 'Zolu Zola Żoln Zoln Żołu', 'Pam': 'Pani',
+                             'Pol': 'Poi PoL Poł', 'Powsz': 'Poiosz Poicsz Poivsz Powśz', 'Opol': 'Opól OpoL', 'Słow': 'Slow Sloiv', 'Społ': 'Spoi Spol', 'Ż': 'Z', 'Zbroj': 'Zbrój', 'Lit': 'lit', 'Warsz': 'ITarsz JEarsz Warśz', 'Kult': 'Kuli'}.items() for w in ws.split()}
+
+
+def popraw_czlony(s):
+    return re.sub(r'\w+', lambda m: CZLONY.get(m[0], m[0]), s)
 
 
 def szkielet(s):
@@ -65,11 +86,18 @@ class Skroty:
                 if len(norm(a)) > 1:
                     cel[szkielet(a)].add(t)
         self.znane |= {norm(k): v for k, v in DOPISANE[year].items()}
+        if year != '1977':
+            for a, t in [*((a, self.znane.get(norm(a))) for a, _ in abbreviations(year)), *DOPISANE[year].items()]:
+                if t and norm(popraw_czlony(a)):
+                    self.znane.setdefault(norm(popraw_czlony(a)), t)
         self.scisle = self.scisle | DOPISANE[year] if year == '1977' else {}  # kody z 1977 różnią się wielkością liter: ŻW to nie Zw
         for k, v in DOPISANE[year].items():
             if len(norm(k)) > 3:
                 cel[szkielet(k)] = {v}
         self.cel = {k: next(iter(v)) for k, v in cel.items() if len(v) == 1}
+
+    def tytul(self, raw):
+        return self.znane.get(norm(raw)) or (self.znane.get(norm(popraw_czlony(raw))) if self.year != '1977' else None)
 
     @lru_cache(maxsize=None)
     def blisko(self, raw):
@@ -96,11 +124,11 @@ class Skroty:
         return t if r[0][1] >= prog and r[0][1] - inne >= (8 if r[0][1] >= 97 else 12) else None
 
     def zna(self, raw):
-        return norm(raw) in self.znane or bool(self.blisko(raw))
+        return bool(self.tytul(raw)) or bool(self.blisko(raw))
 
 
 # --- osoby ---
-NIE_OSOBA = re.compile(r'(?:^|\s|-)(?:Teatr\w*|Zesp[óo]ł\w*|Studio|Instytut\w*|Republika|Stany|Konkurs\w*|Festiwal\w*|Szkoła|Klub|Rada|Ludowa|Modlitwa|Hymn\w*|Pochwała|Projekt|Awans|Przebudowa|'
+NIE_OSOBA = re.compile(r'(?:^|\s|-)(?:Teatr\w*|Zesp[óo]ł\w*|Studio|Instytut\w*|Republika|Stany|Konkurs\w*|Festiwal\w*|Szkoła|Klub|Rada|Ludowa|Modlitwa|Hymn\w*|Pochwała|Projekt|Awans|Ostrzegam|Przebudowa|'
                        r'Stylistyka|Psałterz|Rozmyślanie|Żywoty?|Pieśń|Teksty?|Prezes|Jubileusz|Poezje|Polska|Polskie|Litera|Scena|Kabaret|Estrada|Cyrk|Uniwersytet\w*|Akademia|Biblioteka|Muzeum|Zjednoczone|Literackie|Erotyk|Podziemnej)(?:\s|$|[.,])')
 CZASTKI = {'de', 'von', 'van', 'da', 'di', 'la', 'le', 'du', 'del', 'z', 'i', 'y', 'of', 'des', 'der', 'yon', 'zu'}
 V_IMIE = re.compile(r'\bY(?=inci\b|ig[eé]e|il’|al[ćeé]ry|ilmor|ladi|as[iy]l|ikto|icto|incen|icen|lad|last|esel|alen|aler|ac?la[vyś]|ary|iken|irgin|ojt|issar|jać|eljk|uk\b|inogr|inokur|ozne|apcar|yso[ck]|oloś|oron|osko|olod|itt|ito\b|er[ao]\b|śnjak|olkov|orob|iś)')
