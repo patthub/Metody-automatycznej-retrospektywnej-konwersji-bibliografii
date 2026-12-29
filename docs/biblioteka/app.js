@@ -164,7 +164,8 @@ function widokOpis(k) {
   app.innerHTML = `${gora(`<a href="?rodzaj=${r[K.rodzaj]}">${RODZAJ1[r[K.rodzaj]]}</a>`)}<main class="wrap"><div class="record-head"><p class="label">${r[K.rel] || RODZAJ1[r[K.rodzaj]]}</p><h1 tabindex="-1"${bez ? ' class="bez"' : ""}>${esc(t)}</h1>
     <p class="byline">${auto.join(", ")}</p><div class="meta-row label"><span>PBL ${TOM[r[K.rok]]}</span><span>poz. ${esc(r[K.nr])}</span>${r[K.czas] >= 0 ? `<span>${esc(nazwa(r[K.czas]))}</span>` : ""}</div></div>
     <div class="record-body" style="border-top:1px solid var(--line)"><div class="record-main">
-      <section class="block"><h2 class="label">Zapis w tomie</h2><p class="zapis" id="zapis">${T ? zapis(k) : "Wczytywanie…"}</p><p class="note">Tekst po OCR, z błędami druku i skanowania. Podkreślono rozpoznane elementy opisu.</p></section>
+      <section class="block"><h2 class="label">Opis i jego elementy</h2><p class="zapis" id="zapis">${T ? zapis(k) : "Wczytywanie…"}</p><p class="note">Fragment całostki, z którego powstał ten opis. Podkreślono rozpoznane elementy.</p></section>
+      <section class="block"><h2 class="label">Całostka w tomie: poz. ${esc(r[K.nr])}</h2><div class="calostka" id="calostka" tabindex="0" role="region" aria-label="Tekst całostki">Wczytywanie…</div><p class="note">Dosłowny tekst całej pozycji po OCR, z błędami druku i skanowania. Zaznaczono miejsce tego opisu, a pozostałe fragmenty prowadzą do swoich opisów.</p></section>
       <section class="block"><h2 class="label">Szczegóły</h2><dl class="details">${pola.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl></section></div>
     <aside class="record-side"><section class="block"><h2 class="label">Jak cytować</h2><p class="cite" id="cyt">${esc(cyt)}</p><button class="btn-line" type="button" data-kopiuj>Kopiuj cytowanie</button> <button class="btn-line" type="button" data-bib="${k}">BibTeX</button> <button class="btn-line" type="button" data-ris="${k}">RIS</button></section>
       <section class="block"><h2 class="label">Identyfikatory</h2><ul class="links"><li><span>Pozycja</span><span class="sig">PBL ${r[K.rok]}/${esc(r[K.nr])}</span></li><li><span>URI w grafie</span><span class="sig">${esc(uri)}</span></li></ul></section>
@@ -172,6 +173,25 @@ function widokOpis(k) {
     ${sekcja("Recenzje, polemiki i omówienia", recenzje.length, "", recenzje)}
     ${sekcja("W tej samej pozycji bibliografii", obok.length, `?q=${encodeURIComponent(r[K.nr])}`, obok)}
     ${r[K.aut].slice(0, 2).map(a => { const x = wg.aut.get(a).filter(i => i !== k); return sekcja(`Tego samego autora: ${esc(nazwa(a))}`, x.length, `?autor=${E[a][9]}`, x.slice(0, 5)); }).join("")}<div style="height:48px"></div></main>`;
+  pokazCalostke(r);
+}
+const tomy = {}; // teksty całostek pobierane rocznikami, dopiero przy pierwszym otwartym opisie
+async function pokazCalostke(r) {
+  const el = $("calostka");
+  try {
+    const d = await (tomy[r[K.rok]] ??= json(`calostki-${r[K.rok]}`));
+    if (!el.isConnected) return;
+    const [haslo, zPoz, t, miejsca] = d[r[K.nr]], moje = miejsca[r[K.kol]];
+    let out = "", pos = 0;
+    for (const [kol, [a, b]] of Object.entries(miejsca).sort((x, y) => x[1][0] - y[1][0] || y[1][1] - x[1][1])) {
+      const ten = +kol === r[K.kol];
+      if (a < pos || (!ten && moje && a < moje[1] && b > moje[0])) continue; // zachodzące na siebie: pierwszeństwo ma otwarty opis
+      out += esc(t.slice(pos, a)) + (ten ? `<mark>${esc(t.slice(a, b))}</mark>` : `<a href="?opis=${r[K.rok]}-${r[K.nr]}-${kol}">${esc(t.slice(a, b))}</a>`); pos = b;
+    }
+    el.innerHTML = `${haslo ? `<p class="haslo">${esc(haslo)}${zPoz !== r[K.nr] ? ` <small>hasło drukowane przy poz. ${esc(zPoz)}</small>` : ""}</p>` : ""}<p>${out + esc(t.slice(pos))}</p>`;
+    const m = el.querySelector("mark");
+    if (m) el.scrollTop = m.offsetTop - el.clientHeight / 3;
+  } catch (e) { delete tomy[r[K.rok]]; if (el.isConnected) el.textContent = "Nie udało się wczytać tekstu całostki."; }
 }
 function zapis(k) {
   const [t, enc] = T[k]; let out = "", pos = 0;

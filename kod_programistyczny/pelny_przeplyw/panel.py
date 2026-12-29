@@ -5,6 +5,8 @@ import re
 import shutil
 from collections import Counter, defaultdict
 
+from rapidfuzz import fuzz
+
 from dane_wejsciowe import REPO, ROCZNIKI, WYNIKI
 
 DOCS = REPO / 'docs/data'
@@ -16,6 +18,56 @@ def dump(path, obj):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print(path.relative_to(REPO), f'{path.stat().st_size / 1e6:.1f} MB')
+
+
+def polozenie(calosc, fragmenty):
+    """Miejsce każdego fragmentu w tekście całostki [(od, do) | None]; porównuje same litery i cyfry, bo odstępy i kreski bywają wyrównane."""
+    znaki = lambda t: [(c.lower(), i) for i, c in enumerate(t) if c.isalnum()]
+    z = znaki(calosc)
+    s, out, od = ''.join(c[0] for c, _ in z), [], 0
+    for t in fragmenty:
+        f = ''.join(c[0] for c, _ in znaki(t))
+        i = s.find(f, od) if f else -1
+        i = s.find(f) if f and i < 0 else i
+        j = i + len(f)
+        if i < 0 and len(f) > 7:  # w opisie poprawiono nawiasy zepsute przez OCR („fPow.J” to „[Pow.]”)
+            m = fuzz.partial_ratio_alignment(f, s, score_cutoff=80) if len(f) <= len(s) else None
+            i, j = (m.dest_start, m.dest_end) if m else (-1, -1)
+            if m:  # dosuń brzegi do początku i końca fragmentu
+                x, y = s.find(f[:6], max(0, i - 8), i + 14), s.find(f[-6:], max(i, j - 14), j + 14)
+                i, j = x if x >= 0 else i, y + 6 if y >= 0 else j
+        if i < 0:
+            out.append(None)
+            continue
+        a, b = z[i][1], z[j - 1][1] + 1
+        przed, po = re.match(r'\W*', t.strip())[0], re.search(r'\W*$', t.strip())[0]  # nawias i kropka z brzegów fragmentu
+        out.append((a - len(przed) if przed and calosc[:a].endswith(przed) else a, b + len(po) if calosc.startswith(po, b) else b))
+        od = j
+    return out
+
+
+def calostki(C, O, rekordy):
+    """Dosłowny tekst całostek: {rok: {numer: [hasło, numer całostki z tym hasłem, tekst, {kolejny numer opisu: [od, do]}]}}"""
+    wg, haslo, wynik, bez = defaultdict(list), {}, defaultdict(dict), 0
+    for o in O:
+        wg[o['cid']].append(o)
+    for y, R in rekordy.items():
+        for r in R:
+            if r['hasla']:
+                haslo[y, r['nr']] = ' / '.join(r['hasla'])
+    ost = None
+    for c in C:
+        k = c['rok'], c['nr']
+        if k in haslo:
+            ost = c
+        h = ost if ost and ost['rok'] == c['rok'] and (k in haslo or c['haslo'] and c['haslo'] == ost['haslo']) else None
+        os = wg[c['id']]
+        # fragmenty z osobną numeracją (9001…) leżą między pozostałymi, więc nie mogą przesuwać punktu, od którego szukamy
+        p = [polozenie(c['tekst'], [o['tekst']])[0] if int(o['id'][-4:]) > 9000 else x for o, x in zip(os, polozenie(c['tekst'], [o['tekst'] if int(o['id'][-4:]) < 9000 else '' for o in os]))]
+        bez += sum(x is None for x in p)
+        wynik[c['rok']][c['nr']] = [haslo[h['rok'], h['nr']] if h else '', h['nr'] if h else '', c['tekst'], {int(o['id'][-4:]): x for o, x in zip(os, p) if x}]
+    print('opisy bez miejsca w tekście całostki:', bez, 'z', len(O))
+    return wynik
 
 
 def main():
@@ -104,6 +156,8 @@ def main():
     bib = REPO / 'docs/biblioteka/dane'
     dump(bib / 'katalog.json', {'typy': T, 'podmioty': ent, 'opisy': rows})
     dump(bib / 'teksty.json', {'etykiety': L, 'teksty': teksty})
+    for y, d in calostki(C, O, {y: load(f'rekordy_{y}') for y in ROCZNIKI}).items():
+        dump(bib / f'calostki-{y}.json', d)
     for f in ('graf', 'wzbogacenia'):
         with open(WYNIKI / f'{f}.ttl', 'rb') as src, gzip.open(bib / f'{f}.ttl.gz', 'wb') as dst:
             shutil.copyfileobj(src, dst)
@@ -117,4 +171,7 @@ def main():
 
 
 if __name__ == '__main__':
+    assert polozenie('1. Kot. Wić 2:3. — Pies.', ['Kot. Wić 2:3', 'Pies.', 'Kot', 'Lis']) == [(3, 15), (19, 24), (3, 6), None]
+    assert polozenie('9. [W:] Kot', ['[W:] Kot']) == [(3, 11)]
+    assert polozenie('9. Śmiech Sary fLe rire de SaraJ. Pax. — Rec.: K.', ['Śmiech Sary [Le rire de Sara]. Pax'])[0][0] == 3
     main()
