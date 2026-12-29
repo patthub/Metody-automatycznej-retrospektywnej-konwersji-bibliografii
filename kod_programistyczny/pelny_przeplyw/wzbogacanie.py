@@ -254,7 +254,7 @@ def zapis():
                    ([f"<http://www.wikidata.org/entity/{w['i']}>"] if w.get('i') else [])
             f.write(node(P[i]['uri'], 'schema:Person', [('schema:sameAs', same), ('schema:alternateName', [lit(h['nazwa'])]), ('schema:birthDate', [lit(ur)] if ur else []),
                                                        ('schema:deathDate', [lit(zm)] if zm else []), ('schema:description', [lit(w['opis'], 'pl')] if w.get('opis') else []),
-                                                       ('skos:editorialNote', [lit('dopasowanie do BN niepewne: nazwa zgodna w przybliżeniu', 'pl')] if CALY and h['zgodnosc'] < 100 else [])]))
+                                                       ('skos:editorialNote', [lit('dopasowanie do BN niepewne: nazwa zgodna w przybliżeniu', 'pl')] if h['zgodnosc'] < 100 else [])]))
             n['osoby BN'] += 1
             n['osoby BN – nazwa przybliżona'] += h['zgodnosc'] < 100
             n['osoby VIAF'] += bool(viaf)

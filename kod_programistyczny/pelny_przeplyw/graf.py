@@ -465,6 +465,8 @@ def odczytaj(lata, rej, osoby, czas):
             if not rej.pewny:
                 o['niepewny'] = r['powody']
                 stat['niepewne'] += 1
+            elif r['zrodlo'].startswith('model'):
+                o['trudny'] = r['powody']
             if dziela:
                 o['utwor'] = re.sub(r'\s+', ' ', t[min(a for a, _, _ in dziela):max(b for _, b, _ in dziela)]).strip(' .')
                 o['o_osobach'] = [p for p in (osoby.get(t[a:b], year, nr) for a, b, lab in dziela if lab == 'AUTOR') if p]
@@ -725,7 +727,8 @@ def serialize(opisy, calostki, podmioty, path, lata=ROCZNIKI, z_podmiotami=True)
                 ('schema:datePublished', [lit(x.strip(' []')) for x in o['data']] or ([lit(o['rok'])] if o['typ'] != 'CreativeWork' else [])),
                 ('schema:locationCreated', [aut(x) for x in o.get('miejsca', [])]), ('schema:publisher', [aut(o['wydawca'])] if o.get('wydawca') else []),
                 ('schema:citation', [bib(o['cytuje'])] if o.get('cytuje') else []), ('schema:abstract', [lit(x, 'pl') for x in o['uwagi']]),
-                ('schema:creativeWorkStatus', [lit('odczyt niepewny', 'pl')] if 'niepewny' in o else []), ('skos:editorialNote', [lit(x, 'pl') for x in o.get('niepewny', [])]),
+                ('schema:creativeWorkStatus', [lit('odczyt niepewny', 'pl')] if 'niepewny' in o else [lit('trudny zapis, odczytany przez model językowy', 'pl')] if 'trudny' in o else []),
+                ('skos:editorialNote', [lit(x, 'pl') for x in o.get('niepewny', o.get('trudny', []))]),
                 ('schema:text', [lit(o['tekst'], 'pl')])]))
         for p in podmioty.values() if z_podmiotami else ():
             concept = p['typ'] == 'temat'
