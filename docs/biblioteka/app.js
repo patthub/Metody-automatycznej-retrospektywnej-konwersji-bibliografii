@@ -232,6 +232,7 @@ function widokDane() {
   document.title = "Dane i metoda – PBL";
   const o = [0, 1, 2, 3].map(k => O.filter(r => r[K.odczyt] === k).length);
   app.innerHTML = `<main class="wrap"><div class="page-head"><p class="label">Dane otwarte</p><h1 tabindex="-1">Dane i metoda</h1><p>Katalog powstał z drukowanych roczników „Polskiej Bibliografii Literackiej”. Każdy opis jest też węzłem w grafie wiedzy (RDF, Schema.org i SKOS).</p></div><div class="tekst">
+    <h2>Zapytania</h2><p>Graf można odpytywać w przeglądarce na stronie <a href="sparql.html">SPARQL</a>. Trudne opisy, które przeczytał model językowy, i przybliżone połączenia z Biblioteką Narodową są w nim oznaczone.</p>
     <h2>Pobieranie</h2><ul><li><a href="dane/graf.ttl.gz" download>Graf bibliografii</a> (Turtle, spakowany)</li><li><a href="dane/wzbogacenia.ttl.gz" download>Połączenia z Biblioteką Narodową, VIAF, Wikidatą i Geonames</a> (Turtle, spakowany)</li><li>Wyniki dowolnego wyszukiwania: przycisk „Pobierz CSV” w katalogu</li></ul>
     <h2>Jak powstały opisy</h2><p>Tekst po OCR podzielono na rekordy, a w nich oznaczono elementy opisu. ${fmt(o[0])} opisów rozpoznały ścisłe reguły, a ${fmt(o[1] + o[2])} trudniejszych przeczytał model językowy (w ${fmt(o[1])} poprawił propozycję reguł). Sposób odczytu widać przy każdym opisie i można po nim filtrować.</p>
     <h2>Czego się spodziewać</h2><ul><li>Opisów nie zweryfikowano ręcznie. W losowej próbce 102 opisów, przejrzanej po korektach, wyraźny błąd miało 10 (zwykle źle ucięty tytuł, błędny autor lub brak czasopisma).</li>

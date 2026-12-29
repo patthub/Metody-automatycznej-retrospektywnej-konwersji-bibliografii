@@ -225,6 +225,7 @@ mark { background: #ffe3e5; color: inherit; }
 @media (max-width: 560px) {
   .search:not(.small) { flex-wrap: wrap; } .search:not(.small) input { order: -1; flex: 1 1 100%; border-bottom: 1px solid var(--line); font-size: 1.05rem; padding: 14px; }
   .search select { flex: 1; max-width: none; padding: 12px; border-right: 0; } .search .btn { min-height: 46px; }
-  .wordmark .nazwa { font-size: .8rem; } .site-nav a { padding: 0 9px; font-size: .76rem; }
+  .wordmark .nazwa { font-size: .8rem; } .site-header .wrap { flex-wrap: wrap; padding-top: 8px; } .wordmark .nazwa br { display: none; } .site-nav { flex: 1 0 100%; margin-top: 8px; border-top: 1px solid var(--hair); }
+  .site-nav a { flex: 1 0 auto; justify-content: center; padding: 10px 4px; font-size: .76rem; } .site-nav a:first-child { border-left: 0; }
   .opisy li { grid-template-columns: minmax(0, 1fr); } .opisy .bok { text-align: left; display: flex; gap: 12px; white-space: normal; } .opisy .bok .sig { margin: 0; }
 }
