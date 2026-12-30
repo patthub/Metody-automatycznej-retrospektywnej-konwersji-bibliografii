@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sprawdzanie rekordów PBL</title>
+<style>
+:root { --tlo: #f6f7f5; --karta: #fff; --tusz: #1c2422; --cichy: #5a6663; --linia: #d5dbd8; --akcent: #14614f; --na-akcencie: #fff;
+  --kto: #cfe3f7; --co: #fbe3a6; --gdzie: #cdebd6; --ksiazka: #e4d9f5; --uwaga: #f7d6d0; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --tlo: #141a18; --karta: #1d2523; --tusz: #e8edeb; --cichy: #a0aeaa; --linia: #37433f; --akcent: #7fd1ba; --na-akcencie: #10201b;
+  --kto: #23435f; --co: #5b4a17; --gdzie: #1f4f33; --ksiazka: #433463; --uwaga: #633029; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--tlo); color: var(--tusz); font: 16px/1.5 system-ui, sans-serif; }
+main, header { max-width: 860px; margin: 0 auto; padding: 16px; }
+header { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding-bottom: 0; }
+h1 { font-size: 1.15rem; margin: 0; flex: 1 1 220px; }
+button, select, .plik { font: inherit; color: inherit; background: var(--karta); border: 1px solid var(--linia); border-radius: 6px; padding: 7px 12px; cursor: pointer; min-height: 40px; }
+button:hover, .plik:hover { border-color: var(--akcent); }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible, .plik:focus-within { outline: 2px solid var(--akcent); outline-offset: 2px; }
+.glowny { background: var(--akcent); color: var(--na-akcencie); border-color: var(--akcent); font-weight: 600; }
+.rzad { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pasek { height: 6px; background: var(--linia); border-radius: 3px; overflow: hidden; margin: 12px 0 4px; }
+.pasek i { display: block; height: 100%; background: var(--akcent); }
+.cichy { color: var(--cichy); font-size: .88rem; }
+.karta { background: var(--karta); border: 1px solid var(--linia); border-radius: 10px; padding: 18px; margin: 14px 0; }
+#tekst { font: 1.2rem/2.1 Georgia, "Noto Serif", serif; white-space: pre-wrap; overflow-wrap: anywhere; margin: 8px 0; }
+#tekst mark { color: inherit; padding: 3px 4px; border-radius: 4px; cursor: pointer; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+#tekst mark::before { content: attr(data-e); font: 600 .66rem/1 system-ui, sans-serif; margin-right: 5px; opacity: .8; white-space: nowrap; }
+#tekst mark.wybrany { outline: 2px solid var(--akcent); }
+.kontekst { color: var(--cichy); font-size: .92rem; overflow-wrap: anywhere; margin: 4px 0; }
+.kto { background: var(--kto); } .co { background: var(--co); } .gdzie { background: var(--gdzie); } .ksiazka { background: var(--ksiazka); } .uwaga { background: var(--uwaga); }
+#etykiety button { padding: 5px 10px; border-color: transparent; }
+#etykiety button:hover { border-color: var(--akcent); }
+#etykiety kbd { font: 600 .72rem system-ui, sans-serif; opacity: .7; margin-right: 5px; }
+#wskazowka { min-height: 3em; margin: 10px 0; }
+textarea { width: 100%; font: inherit; color: inherit; background: var(--tlo); border: 1px solid var(--linia); border-radius: 6px; padding: 8px; }
+label.pole { display: block; margin-top: 14px; }
+.stan { font-weight: 600; }
+.plik input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 10px 0; } dt { font-weight: 600; } dd { margin: 0; }
+@media (max-width: 560px) { dl { grid-template-columns: 1fr; gap: 0; } dd { margin-bottom: 8px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sprawdzanie rekordów PBL</h1>
+  <select id="zbior" aria-label="Zbiór rekordów"></select>
+  <button id="pobierz">Pobierz wynik</button>
+  <label class="plik">Wczytaj wynik<input type="file" id="wczytaj" accept=".json"></label>
+</header>
+<main>
+  <div class="pasek"><i id="postep"></i></div>
+  <div class="cichy" id="licznik" aria-live="polite">Wczytuję rekordy…</div>
+  <section class="karta" id="karta" hidden>
+    <div class="rzad cichy"><span id="skad"></span><span class="stan" id="stan"></span></div>
+    <p class="kontekst" id="przed"></p>
+    <div id="tekst"></div>
+    <p class="kontekst" id="po"></p>
+    <div id="wskazowka" class="cichy" aria-live="polite"></div>
+    <div class="rzad" id="etykiety"></div>
+    <label class="pole cichy">Uwaga (nieobowiązkowa)<textarea id="uwaga" rows="2"></textarea></label>
+  </section>
+  <div class="rzad">
+    <button id="wstecz">← Poprzedni</button>
+    <button id="ok" class="glowny">Zatwierdź i dalej (Enter)</button>
+    <button id="niewiem">Nie wiem</button>
+    <button id="cofnij">Przywróć oznaczenia</button>
+    <button id="dalej">Następny →</button>
+    <button id="brak">Następny niesprawdzony</button>
+  </div>
+  <details class="karta"><summary>Jak sprawdzać i co znaczą etykiety</summary>
+    <p>Oznaczenia, które widzisz, zrobił model. Jeśli wszystkie są dobre, zatwierdź rekord. Jeśli nie, popraw je i dopiero wtedy zatwierdź.</p>
+    <ul>
+      <li><b>Dodanie:</b> zaznacz fragment tekstu i wybierz etykietę.</li>
+      <li><b>Zmiana lub usunięcie:</b> kliknij oznaczony fragment, a potem etykietę albo „Usuń”.</li>
+      <li><b>Zmiana granic:</b> zaznacz właściwy fragment od nowa. Nowe oznaczenie zastępuje te, na które zachodzi.</li>
+      <li>Literówek z OCR nie poprawiamy. Kropka na końcu należy do elementu tylko wtedy, gdy jest częścią skrótu: „Tł.”, „Zbyszewski K.”.</li>
+      <li>Szary tekst to sąsiednie rekordy z tej samej pozycji. Służą tylko za kontekst.</li>
+    </ul>
+    <dl id="opisy"></dl>
+    <p>Praca zapisuje się sama w tej przeglądarce i nigdzie nie jest wysyłana. Pobieraj wynik co jakiś czas: po wyczyszczeniu danych przeglądarki zostaje tylko pobrany plik. Na innym komputerze użyj „Wczytaj wynik”.</p>
+  </details>
+</main>
+<script>
+const E = [
+  ["AUTOR", "Autor", "kto", "Osoba w szyku „Nazwisko Imię”, z rozwiązaniem pseudonimu: „[Segiet J.] SEG.”. Każda osoba osobno."],
+  ["WSPOLAUTOR", "Współtwórca", "kto", "Osoba w szyku „Imię Nazwisko”, zwykle po „Tł.”, „Reż.”, „Oprac.”."],
+  ["OZNACZENIE_RODZAJU_WSPOLPRACY", "Rola", "kto", "Samo określenie roli bez nazwiska: „Tł.”, „Red.”, „Reż.”, „Zebrali i oprac.”."],
+  ["TYTUL", "Tytuł", "co", "Tytuł z podtytułem, bez kropki na końcu."],
+  ["CZASOPISMO", "Czasopismo", "gdzie", "Skrót albo nazwa czasopisma, gazety lub wydawnictwa zbiorowego."],
+  ["NUMER_CZASOPISMA", "Numer, strony", "gdzie", "Numer, tom i strony w źródle: „20:13”, „nr 16 s. 15”."],
+  ["NUMER_WYDANIA", "Wydanie", "ksiazka", "„Wyd. 5.”, „Wyd. 2 popr.”."],
+  ["MIEJSCE_WYDANIA", "Miejsce", "ksiazka", "Miejsce wydania książki: „Wwa”, „Kr.”, „Londyn”."],
+  ["WYDAWNICTWO", "Wydawca", "ksiazka", "„PIW”, „Czyt.”, „Nasza Księgarnia”."],
+  ["DATA_WYDANIA", "Data", "ksiazka", "Rok wydania książki: „1967”, „[1958]”."],
+  ["OPIS_FIZYCZNY", "Objętość", "ksiazka", "„s. 810, il.”, „ss. 39, 1 nlb.”."],
+  ["ADNOTACJA", "Adnotacja", "uwaga", "Uwaga redakcji w nawiasie kwadratowym, razem z nawiasami: „[z fot.]”."],
+  ["RODZAJ_DZIELA_ZALEZNEGO", "Relacja", "uwaga", "Znacznik recenzji lub polemiki: „Rec.:”, „[polem.:]”, „Omówienie:”."],
+], ET = Object.fromEntries(E.map(e => [e[0], e])), KLAW = "1234567890qwe";
+const $ = id => document.getElementById(id), KLUCZ = "pbl-sprawdzanie-1";
+let R = [], P = {}, lista = [], poz = 0, wyb = null;
+try { P = JSON.parse(localStorage.getItem(KLUCZ)) || {}; } catch {}
+const praca = r => P[r.id] || { encje: r.encje, stan: "", uwaga: "" };
+function zapisz(r, zmiany) {
+  P[r.id] = { ...praca(r), ...zmiany };
+  try { localStorage.setItem(KLUCZ, JSON.stringify(P)); }
+  catch { $("licznik").textContent = "Przeglądarka nie pozwala zapisać pracy. Pobierz wynik, zanim zamkniesz stronę."; }
+}
+const teraz = () => R[lista[poz]];
+
+function rysuj(podpowiedz) {
+  const r = teraz(), p = praca(r), t = $("tekst");
+  $("karta").hidden = false;
+  $("skad").textContent = [r.rok && `PBL ${r.rok.replace(/-([12])$/, " cz. $1")}`, r.nr && `poz. ${r.nr}`, `rekord ${poz + 1} z ${lista.length}`].filter(Boolean).join(" · ");
+  $("stan").textContent = { ok: "✓ sprawdzony", niewiem: "? nie wiem" }[p.stan] || "";
+  $("przed").textContent = r.przed; $("po").textContent = r.po;
+  if (document.activeElement !== $("uwaga")) $("uwaga").value = p.uwaga;
+  t.replaceChildren();
+  let k = 0;
+  for (const [a, b, l] of [...p.encje].sort((x, y) => x[0] - y[0])) {
+    t.append(r.text.slice(k, a));
+    const m = document.createElement("mark");
+    m.textContent = r.text.slice(a, b); m.dataset.e = ET[l][1]; m.dataset.a = a; m.className = ET[l][2]; m.tabIndex = 0; m.title = ET[l][1];
+    m.setAttribute("role", "button"); m.setAttribute("aria-label", `${ET[l][1]}: ${r.text.slice(a, b)}`);
+    if (wyb && wyb[0] === a && wyb[1] === b) m.classList.add("wybrany");
+    t.append(m); k = b;
+  }
+  t.append(r.text.slice(k));
+  const jest = wyb && p.encje.some(e => e[0] === wyb[0] && e[1] === wyb[1]);
+  $("wskazowka").textContent = podpowiedz || (wyb ? `${jest ? "Wybrany" : "Zaznaczony"} fragment: „${r.text.slice(...wyb)}”. ${jest ? "Zmień etykietę albo usuń." : "Wybierz etykietę."}` : "Zaznacz fragment tekstu, żeby dodać element, albo kliknij oznaczony, żeby go zmienić.");
+  $("etykiety").querySelectorAll("button").forEach(b => { b.disabled = b.id === "usun" ? !jest : !wyb; });
+  $("cofnij").disabled = JSON.stringify(p.encje) === JSON.stringify(r.encje);
+  $("wstecz").disabled = !poz; $("dalej").disabled = poz === lista.length - 1;
+  const gotowe = lista.filter(i => P[R[i].id]?.stan).length, nw = lista.filter(i => P[R[i].id]?.stan === "niewiem").length;
+  $("postep").style.width = `${100 * gotowe / lista.length}%`;
+  $("licznik").textContent = `Sprawdzone: ${gotowe} z ${lista.length}${nw ? `, w tym „nie wiem”: ${nw}` : ""}`;
+}
+function idz(i) { poz = Math.max(0, Math.min(lista.length - 1, i)); wyb = null; getSelection().removeAllRanges(); $("uwaga").blur(); rysuj(); localStorage.setItem(KLUCZ + "-poz", JSON.stringify([$("zbior").value, poz])); }
+function niesprawdzony() {
+  const n = lista.length, i = [...Array(n).keys()].map(j => (poz + 1 + j) % n).find(j => !P[R[lista[j]].id]?.stan);
+  i === undefined ? rysuj("Wszystkie rekordy z tego zbioru są sprawdzone. Pobierz wynik.") : idz(i);
+}
+function zatwierdz(stan) { zapisz(teraz(), { stan }); poz < lista.length - 1 ? idz(poz + 1) : niesprawdzony(); }
+function oznacz(l) {
+  if (!wyb) return;
+  const [a, b] = wyb, r = teraz(), reszta = praca(r).encje.filter(e => e[1] <= a || e[0] >= b);
+  if (l) reszta.push([a, b, l]);
+  zapisz(r, { encje: reszta.sort((x, y) => x[0] - y[0]), stan: "" });
+  if (!l) wyb = null;
+  getSelection().removeAllRanges(); rysuj();
+}
+function zaznaczenie() {
+  const s = getSelection(), t = $("tekst");
+  if (!s.rangeCount || s.isCollapsed || !t.contains(s.anchorNode) || !t.contains(s.focusNode)) return;
+  const z = s.getRangeAt(0), p = document.createRange();
+  p.selectNodeContents(t); p.setEnd(z.startContainer, z.startOffset);
+  let a = p.toString().length, b = a + z.toString().length;
+  const x = teraz().text;
+  while (a < b && /\s/.test(x[a])) a++;
+  while (b > a && /\s/.test(x[b - 1])) b--;
+  if (a === b) return;
+  const slowo = c => c !== undefined && /[\p{L}\p{N}]/u.test(c);  // zaznaczenie w środku słowa rozszerzamy do całego
+  while (a > 0 && slowo(x[a]) && slowo(x[a - 1])) a--;
+  while (b < x.length && slowo(x[b - 1]) && slowo(x[b])) b++;
+  wyb = [a, b]; rysuj();
+}
+let czeka;
+document.addEventListener("selectionchange", () => { clearTimeout(czeka); czeka = setTimeout(zaznaczenie, 350); });
+function wybierz(m) { const a = +m.dataset.a, e = praca(teraz()).encje.find(x => x[0] === a); wyb = [e[0], e[1]]; rysuj(); }
+$("tekst").addEventListener("click", e => { const m = e.target.closest("mark"); if (m && getSelection().isCollapsed) wybierz(m); });
+
+E.forEach(([l, n, k, o], i) => {
+  const b = document.createElement("button"), kl = document.createElement("kbd");
+  kl.textContent = KLAW[i]; b.append(kl, n); b.className = k; b.title = o; b.dataset.l = l; b.onclick = () => oznacz(l); $("etykiety").append(b);
+  const dt = document.createElement("dt"), dd = document.createElement("dd"); dt.textContent = n; dd.textContent = o; $("opisy").append(dt, dd);
+});
+const us = document.createElement("button"); us.id = "usun"; us.textContent = "Usuń"; us.onclick = () => oznacz(null); $("etykiety").append(us);
+$("ok").onclick = () => zatwierdz("ok"); $("niewiem").onclick = () => zatwierdz("niewiem");
+$("wstecz").onclick = () => idz(poz - 1); $("dalej").onclick = () => idz(poz + 1); $("brak").onclick = niesprawdzony;
+$("cofnij").onclick = () => { zapisz(teraz(), { encje: teraz().encje, stan: "" }); wyb = null; rysuj(); };
+$("uwaga").oninput = e => zapisz(teraz(), { uwaga: e.target.value });
+document.addEventListener("keydown", e => {
+  if (!R.length || e.ctrlKey || e.metaKey || e.altKey || /TEXTAREA|SELECT|INPUT|SUMMARY/.test(e.target.tagName)) return;
+  if (e.key === "Enter" && e.target.tagName === "MARK") { e.preventDefault(); return wybierz(e.target); }
+  if (e.target.tagName === "BUTTON" && (e.key === "Enter" || e.key === " ")) return;
+  const i = KLAW.indexOf(e.key.toLowerCase());
+  if (e.key === "Enter") { e.preventDefault(); zatwierdz("ok"); }
+  else if (e.key === "ArrowLeft" && !e.shiftKey) idz(poz - 1);
+  else if (e.key === "ArrowRight" && !e.shiftKey) idz(poz + 1);
+  else if (e.key === "Delete" || e.key === "Backspace") { if (wyb) { e.preventDefault(); oznacz(null); } }
+  else if (e.key === "Escape") { wyb = null; getSelection().removeAllRanges(); rysuj(); }
+  else if (i >= 0 && wyb) oznacz(E[i][0]);
+});
+function zbior(z, i = 0) { $("zbior").value = z; lista = R.map((r, j) => j).filter(j => !z || R[j].zbior === z); idz(i); }
+$("zbior").onchange = e => { zbior(e.target.value); e.target.blur(); };
+$("pobierz").onclick = () => {
+  const d = { wersja: 1, rekordy: R.filter(r => P[r.id]).map(r => ({ id: r.id, zbior: r.zbior, rok: r.rok, text: r.text, ...P[r.id] })) };
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: "application/json" }));
+  a.download = `pbl-sprawdzone-${new Date().toISOString().slice(0, 10)}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+$("wczytaj").onchange = async e => {
+  let ile = 0, pom = 0;
+  try {
+    for (const x of JSON.parse(await e.target.files[0].text()).rekordy) {
+      const r = R.find(y => y.id === x.id && y.text === x.text);
+      if (!r || !Array.isArray(x.encje) || !x.encje.every(([a, b, l]) => ET[l] && a >= 0 && a < b && b <= r.text.length)) { pom++; continue; }
+      if (P[r.id]?.stan && !x.stan) { pom++; continue; }  // nie zastępuj sprawdzonego niesprawdzonym
+      zapisz(r, { encje: x.encje, stan: ["ok", "niewiem"].includes(x.stan) ? x.stan : "", uwaga: String(x.uwaga || "") }); ile++;
+    }
+    wyb = null; rysuj(`Wczytane rekordy: ${ile}.${pom ? ` Pominięte: ${pom}.` : ""}`);
+  } catch { rysuj("To nie jest plik pobrany z tej strony."); }
+  e.target.value = "";
+};
+fetch("rekordy.json?v=1").then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => {
+  R = d.rekordy;
+  for (const [z, n] of [["", "Wszystkie"], ...d.zbiory]) $("zbior").add(new Option(`${n} (${z ? R.filter(r => r.zbior === z).length : R.length})`, z));
+  let m; try { m = JSON.parse(localStorage.getItem(KLUCZ + "-poz")); } catch {}
+  m && ["", ...d.zbiory.map(z => z[0])].includes(m[0]) ? zbior(...m) : zbior("");
+}).catch(() => { $("licznik").textContent = "Nie udało się wczytać rekordów. Odśwież stronę."; });
+</script>
+</body>
+</html>
