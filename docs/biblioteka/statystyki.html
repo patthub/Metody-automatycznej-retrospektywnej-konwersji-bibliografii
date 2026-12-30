@@ -124,7 +124,7 @@ function drawLinks() {
     ['Czasopisma z rekordem BN', w['czasopisma BN']], ['Książki odnalezione w katalogu BN', w['książki BN']], ['Miejsca z Wikidatą i Geonames', w['miejsca Wikidata']], ['Trójki RDF', S.trojki.graf + S.trojki.wzbogacenia]];
   $('links').innerHTML = `<table>${L.map(([a, b]) => `<tr><td>${a}</td><td class="num">${fmt(b || 0)}</td></tr>`).join('')}</table>`;
   $('notes').innerHTML = [
-    `Trudne rekordy odczytał model językowy, a nie człowiek. Wyniki <b>nie przeszły ręcznej weryfikacji</b>, więc nie podajemy tu miary jakości.`,
+    `Rekordy odczytały modele, a nie człowiek. Wyniki <b>nie przeszły ręcznej weryfikacji</b>, więc nie podajemy tu miary jakości.`,
     `Wykres pokrycia mówi, ile rekordów ma dany element, a nie, czy został oznaczony bezbłędnie.`,
     `Osoby łączono przez indeksy końcowe roczników: numer całostki wskazuje pełne imię. ${fmt(all['z opisu'] || 0)} osób zostało z samym inicjałem.`,
     `${fmt(w['osoby: niejednoznaczne'] || 0)} osób ma w kartotece BN kilku imienników i nie zostało połączonych. ${fmt(w['osoby: sprzeczne daty'] || 0)} dopasowań odrzucono, bo znaleziona osoba zmarła na długo przed rocznikiem. ${fmt(w['osoby: przewaga rekordu'] || 0)} połączono z najbardziej rozbudowanym rekordem spośród imienników, więc tu ryzyko pomyłki jest większe.`,
@@ -179,7 +179,7 @@ const tip = (t, x, y) => { $('tip').textContent = t; $('tip').style.cssText = `o
 document.addEventListener('pointermove', e => { const t = e.target.closest?.('[data-tip]'); t ? tip(t.dataset.tip, e.clientX, e.clientY) : $('tip').style.opacity = 0; });
 document.addEventListener('focusin', e => { const t = e.target.closest('[data-tip]'); if (t) { const b = t.getBoundingClientRect(); tip(t.dataset.tip, b.left, b.bottom); } else $('tip').style.opacity = 0; });
 
-Promise.all(['katalog', 'podsumowanie'].map(f => fetch(`dane/${f}.json?v=8`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }))).then(([d, s]) => {
+Promise.all(['katalog', 'podsumowanie'].map(f => fetch(`dane/${f}.json?v=9`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }))).then(([d, s]) => {
   D = d; S = s; rowsOf = {}; keys = D.podmioty.map(e => fold(e[0] + ' ' + e[2].join(' ')));
   D.opisy.forEach((r, k) => { for (const i of new Set([...r[R.aut], ...r[R.wsp], r[R.tem], r[R.czas], r[R.wyd], ...r[R.msc]])) if (i >= 0) (rowsOf[i] ||= []).push(k); });
   $('years').innerHTML = [0, ...YEARS].map(y => `<button data-y="${y}">${y || 'Wszystkie'}</button>`).join(' ');
