@@ -128,7 +128,7 @@ def main():
     encje = {r['id']: r['encje'] for y in ROCZNIKI for r in load(f'rekordy_{y}')}
     nr_opisu = {o['id']: i for i, o in enumerate(O)}
     L = sorted({l for e in encje.values() for *_, l in e})
-    Z = ['gramatyka', 'model (poprawione)', 'model (potwierdzone)', 'gramatyka (niepewne)']
+    Z = ['gramatyka', 'model (poprawione)', 'model (potwierdzone)', 'gramatyka (niepewne)', 'modele zgodne', 'modele niezgodne']
 
     def rodzaj(o):
         f = flagi[o['rid']]

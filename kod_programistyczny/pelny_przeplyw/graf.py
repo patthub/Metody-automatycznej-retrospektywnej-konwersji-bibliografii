@@ -60,8 +60,11 @@ PRODUCENT = re.compile(r'\W*(?:PRF|TWF|WFD|SFR|Zespół|Zesp\.|Zespoły Film)')
 @lru_cache(maxsize=None)
 def miejscowosc(x):
     """Nazwa ujednolicona; literówki OCR („Miinchen”) po podobieństwie do znanych form."""
+    x = re.sub(r'^[\W_]+|(?<=\w)\W*\d[\W\d]*$|[\W_]+$', '', x)  # „/Ostrołęka?”, „Kwa 50”
     k = key(x)
-    if k in NIE_MIEJSCE:
+    if k[-1:] == 'j' and (k[:-1] in MIEJSCA or k[:-1] in MIEJSCA_OCR):  # „Kr.J”, „Wwąj”: nawias odczytany jako j
+        k = k[:-1]
+    if not k or k in NIE_MIEJSCE:
         return None
     if k in MIEJSCA_OCR:
         return MIEJSCA_OCR[k]
@@ -174,13 +177,15 @@ class Czasopisma:
         if kody(year) and year != '1977':  # „ŻW54”, „Jut70/71”: rok nie należy do kodu
             rok = kody(year) if isinstance(kody(year), str) else r'\(?[4-8]\d(?:/[4-8]\d)?\)?'
             core = re.sub(rf'(?<=\w)(?:{rok})$', '', core) or core
+            if not isinstance(kody(year), str) and core not in self.own[year].scisle:  # „Pan (DzŁ)50”, „Pł54^55”, „Płcz52/ 53”
+                core = re.sub(r'(?<=[^\W\d_][\w).])\s?[(/^ ]*[4-8]\d(?:[/^ ]+[4-8]\d)?\)?$', '', core) or core
             if year == '1950-51':  # „KCodzSl”, „EKrakSO”: 51 i 50 odczytane jako litery
                 core = re.sub(r'(?<=\w)[S5][O0lI1]$', '', core)
         ogon = re.search(r'\.\s?(\w+)$', core)
         if kody(year) and ogon and ogon[1] in self.own[year].scisle:  # „Kucharski K. GR”: kodem jest tylko ostatni człon
             core = ogon[1]
         k = norm(core)
-        if not k:
+        if not re.search(r'[^\W\d_]', k):  # „/53”, „^5”: sam rok albo śmieć OCR
             return None
         m = re.match(r'Progr\.?\s?(?=T)|Pg(?=T)', core)
         if m:  # programy teatralne nie mają w wykazie osobnych skrótów
@@ -408,6 +413,7 @@ def scal_wydawcow(rej, blok=lambda n: ''):
 def odczytaj(lata, rej, osoby, czas):
     """Rekordy podanych tomów -> (opisy, całostki, statystyka) z odwołaniami do rejestru."""
     assert (miejscowosc('Miinchen'), miejscowosc('W-wa'), miejscowosc('Weimar'), miejscowosc('Bari')) == ('Monachium', 'Warszawa', 'Weimar', 'Bari')
+    assert (miejscowosc('Wwąj'), miejscowosc('/Ostrołęka?'), miejscowosc('Weimar 50'), miejscowosc('50')) == ('Warszawa', 'Ostrołęka', 'Weimar', None)
     opisy, calostki, stat, nazwy = [], {}, Counter(), {}
     for year in lata:
         rok = year if year in ROCZNIKI else re.sub(r'-[12]$', '', year)  # części jednego rocznika mają wspólną numerację
@@ -432,7 +438,7 @@ def odczytaj(lata, rej, osoby, czas):
                 calostki.setdefault((year, nr), {'id': cid, 'rok': rok, 'nr': nr, 'tekst': r['calostka'] or r['text'], 'haslo': heading, 'zob': []})
             c = calostki[year, nr]
             t = r['text']
-            rej.pewny = r['zrodlo'] != 'gramatyka (niepewne)'
+            rej.pewny = r['zrodlo'] not in ('gramatyka (niepewne)', 'modele niezgodne')
             od_rec = omawiany_utwor(t, r['encje'])
             by, dziela = defaultdict(list), [(a, b, lab) for a, b, lab in r['encje'] if a < od_rec and lab in ('AUTOR', 'TYTUL')]
             for a, b, lab in r['encje']:
@@ -467,7 +473,7 @@ def odczytaj(lata, rej, osoby, czas):
             if not rej.pewny:
                 o['niepewny'] = r['powody']
                 stat['niepewne'] += 1
-            elif r['zrodlo'].startswith('model'):
+            elif r['zrodlo'].startswith('model ('):
                 o['trudny'] = r['powody']
             if dziela:
                 o['utwor'] = re.sub(r'\s+', ' ', t[min(a for a, _, _ in dziela):max(b for _, b, _ in dziela)]).strip(' .')
@@ -651,15 +657,16 @@ def pelny():
             for (typ, klucz), p in items.items():
                 m[p['id']] = rej.get(typ, klucz, p['nazwa'], **{k: v for k, v in p.items() if k not in ('id', 'typ', 'nazwa', 'warianty', 'lata', 'pewne', 'uri')})
                 q = rej.items[typ, klucz]
-                if typ == 'czasopismo':
-                    tytuly[klucz][p['nazwa']] += 1
+                if typ in ('czasopismo', 'osoba'):
+                    czysta = typ == 'czasopismo' or re.fullmatch(r"[^\W\d_][\w\s,.'’-]*[\w.]", p['nazwa'])
+                    tytuly[typ, klucz][p['nazwa']] += (1 if typ == 'czasopismo' else sum(p['lata'].values())) if czysta else 0
                 q['pewne'] += p['pewne'] - 1
                 q['warianty'] += p['warianty']
                 q['lata'] += p['lata']
                 if q.get('sposob') == 'z opisu' != p.get('sposob'):
                     q['sposob'] = p['sposob']
-        for klucz, c in tytuly.items():  # „Zycie Literackie”, „Teat”r”: wygrywa zapis z największej liczby tomów
-            rej.items['czasopismo', klucz]['nazwa'] = c.most_common(1)[0][0]
+        for k, c in tytuly.items():  # „Zycie Literackie”, „Sadkowski, Wacław’”: wygrywa zapis z największej liczby tomów, u osób – najczęstszy
+            rej.items[k]['nazwa'] = c.most_common(1)[0][0]
         swap = polacz_osoby(rej)
         stat['osoby połączone między rocznikami'] = len(swap)
         swap |= scal_wydawcow(rej, lambda n: n[:1])  # ponytail: porównanie w obrębie pierwszej litery, inaczej czas rośnie z kwadratem

@@ -2,13 +2,16 @@
 
 python konwersja.py            # gramatyka; rekordy niepewne trafiają do trudne/*.txt
 python konwersja.py sprawdz ODCZYT.txt...   # kontrola poprawek modelu
-python konwersja.py reguly ROK...   # pozostałe roczniki samymi regułami -> dane/pelny_zbior/rekordy_<rocznik>.json
-python konwersja.py scal       # dołącza odczyty modelu z odczyty/*.txt i zapisuje rekordy_<rocznik>.json
+python konwersja.py reguly ROK...   # pozostałe roczniki samymi regułami -> dane/pelny_zbior/reguly/rekordy_<rocznik>.json
+python konwersja.py modele          # zastępuje reguły odczytem wytrenowanych modeli -> dane/pelny_zbior/rekordy_<rocznik>.json
+python konwersja.py scal       # trudne rekordy: odczyty/*.txt modelu językowego, łatwe: odczyty_modeli.json.gz -> rekordy_<rocznik>.json
 """
+import gzip
 import json
 import re
 import sys
 from collections import Counter
+from multiprocessing import get_context
 
 from graf import GATUNEK, relacja
 from poprawki import Poprawki
@@ -285,7 +288,7 @@ def read_answers(path, recs):
     return good, bad
 
 
-def dokoncz(y, recs, n):
+def dokoncz(y, recs, n, klej=True):
     """Poprawki wspólne dla wszystkich roczników: źródła, relacje, wyliczenia tytułów."""
     popraw = Poprawki(y, recs)
     for r in recs:
@@ -296,7 +299,7 @@ def dokoncz(y, recs, n):
             r['zrodlo'] = 'gramatyka (niepewne)'
         n[r['zrodlo']] += 1
     ile = len(recs)
-    if y in ROCZNIKI:
+    if y in ROCZNIKI and klej:
         recs = sklej(recs, y == '1977')
         popraw.licznik['kawałki przecięte w nawiasie, dołączone'] = ile - len(recs)
         ile = len(recs)
@@ -331,9 +334,61 @@ def reguly(y):
     n = Counter()
     recs, licznik = dokoncz(y, convert(y), n)
     assert all(r['text'][a:b].strip() for r in recs for a, b, _ in r['encje'])
-    PELNY.mkdir(exist_ok=True)
-    json.dump(recs, open(PELNY / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    (PELNY / 'reguly').mkdir(parents=True, exist_ok=True)
+    json.dump(recs, open(PELNY / 'reguly' / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
     print(y, dict(n), dict(licznik))
+
+
+ODCZYT = {}  # tekst -> (odczyt RoBERTy, odczyt GLiNER-a) jako surowy JSON, żeby zmieścić półtora miliona w pamięci
+
+
+def tak_samo(t, a, b):
+    k = lambda e: {(l, re.sub(r'[\W_]', '', t[x:y]).lower()) for x, y, l, *_ in e}
+    return k(a) == k(b)
+
+
+def podstaw(y, recs, odczyt, adresy=False):
+    """Elementy z odczytu RoBERTy; gdy GLiNER czyta rekord inaczej, rekord jest niepewny. Reszta poprawek jak przy regułach.
+
+    `adresy`: rekord, którego nowy odczyt przesunąłby numery opisów na stronie, zostaje przy regułach."""
+    n = Counter()
+    for r in recs:
+        para = odczyt(r)
+        if not para:
+            continue
+        a, b = ([e for e in x if re.search(r'\w', r['text'][e[0]:e[1]])] for x in para)
+        if adresy and z_numerem(r) != z_numerem({'encje': [e[:3] for e in a or b]}):
+            continue
+        zgodne = tak_samo(r['text'], a, b)
+        r.pop('zawartosc', None)
+        r.update(encje=split_numbers(r['text'], [e[:3] for e in a or b]), zrodlo='modele zgodne' if zgodne else 'modele niezgodne',
+                 powody=[] if zgodne else ['dwa modele czytają ten rekord inaczej'])
+    recs, licznik = dokoncz(y, recs, n, klej=False)
+    znane = set()
+    for r in recs:  # rekord rozcięty już przez reguły mógł zostać rozcięty ponownie
+        while r['id'] in znane:
+            r['id'] += 'm'
+        znane.add(r['id'])
+    assert all(r['text'][a:b].strip() for r in recs for a, b, _ in r['encje'])
+    return recs, n, licznik
+
+
+def z_modeli(y):
+    recs = json.load(open(PELNY / 'reguly' / f'rekordy_{y}.json', encoding='utf-8'))
+    recs, n, licznik = podstaw(y, recs, lambda r: None if r['zob'] or not r['text'].strip() else [json.loads(x) for x in ODCZYT[r['text']]])
+    json.dump(recs, open(PELNY / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    return y, dict(n), dict(licznik)
+
+
+def wczytaj_modele():
+    for p in sorted((PELNY / 'teksty').glob('*.json.gz')):
+        czytaj = lambda q: json.load(gzip.open(q, 'rt', encoding='utf-8'))
+        a, b = (czytaj(PELNY / f'odczyt_{m}' / p.name) for m in ('roberta', 'gliner'))
+        for t, x, y in zip(czytaj(p), a, b, strict=True):
+            ODCZYT[t] = json.dumps(x), json.dumps(y)
+    with get_context('fork').Pool(4) as pula:  # ponytail: 4 procesy ze wspólnym słownikiem odczytów; więcej zje pamięć
+        for w in pula.imap_unordered(z_modeli, list(POZOSTALE), chunksize=1):
+            print(*w, flush=True)
 
 
 def main(argv):
@@ -341,6 +396,9 @@ def main(argv):
         for y in argv[1:]:
             assert y in POZOSTALE, y
             reguly(y)
+        return
+    if argv[:1] == ['modele']:
+        wczytaj_modele()
         return
     if argv[:1] == ['sprawdz']:
         from pathlib import Path
@@ -350,6 +408,7 @@ def main(argv):
             print(f'{p.name}: poprawnych {len(good)}, błędnych {len(bad)}', *bad, sep='\n  ')
         return
     if argv[:1] == ['scal']:
+        modele = json.load(gzip.open(WYNIKI / 'odczyty_modeli.json.gz', 'rt', encoding='utf-8'))
         for y in ROCZNIKI:
             recs = json.load(open(WYNIKI / f'gramatyka_{y}.json', encoding='utf-8'))
             by = {r['id']: r for r in recs}
@@ -369,6 +428,8 @@ def main(argv):
                 for rid, e in good.items():
                     by[rid].update(encje=split_numbers(by[rid]['text'], e), zrodlo='model (poprawione)')
             recs, licznik = dokoncz(y, recs, n)
+            recs, n, l2 = podstaw(y, recs, lambda r: modele.get(r['text']) if r['zrodlo'] == 'gramatyka' and not r['zob'] else None, adresy=True)
+            licznik += l2
             json.dump(recs, open(WYNIKI / f'rekordy_{y}.json', 'w', encoding='utf-8'), ensure_ascii=False)
             print(y, dict(n), 'odrzucone poprawki:', len(errs), dict(licznik))
         return

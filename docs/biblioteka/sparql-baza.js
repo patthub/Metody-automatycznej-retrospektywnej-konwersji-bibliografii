@@ -5,7 +5,7 @@ const wczytaj = async () => {
   await init({ module_or_path: new URL("./oxigraph/web_bg.wasm", import.meta.url) });
   const s = new Store();
   const pliki = ["graf", "wzbogacenia"].map(async f => {
-    const r = await fetch(`dane/${f}.ttl.gz`);
+    const r = await fetch(`dane/${f}.ttl.gz?v=9`);
     if (!r.ok) throw new Error(`Nie udało się pobrać danych (${r.status}).`);
     return new Uint8Array(await new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
   });
